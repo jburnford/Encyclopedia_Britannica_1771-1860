@@ -1,0 +1,2654 @@
+[
+{
+"headword": "LANCASHIRE",
+"norm": "LANCASHIRE",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "LANARKSHIRE",
+"offset": 12426,
+"host_cc": 180789,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 48,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "f which, in 1791, was 1100. Lancashire. LANCASHIRE, a great commercial and manufacturing county in the north-west of Eng"
+},
+{
+"headword": "ANTRIM",
+"norm": "ANTRIM",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "ANT",
+"offset": 40670,
+"host_cc": 53799,
+"file": "EB.12_suppl_v01_193057498.jsonl",
+"line": 215,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "al ruin. (w.) Situation and Boundaries. ANTRIM, a maritime County of Ireland, in the province of Ulster, situate in the"
+},
+{
+"headword": "BRASS",
+"norm": "BRASS",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "BRASIL",
+"offset": 66576,
+"host_cc": 76331,
+"file": "EB.12_suppl_v02_193108319.jsonl",
+"line": 19,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "avels in Brasil, 4to. 1816. (o.) Brass. BRASS, in Chemistry and Manufactures, an alloy of copper and zinc. This name, ho"
+},
+{
+"headword": "Dupin",
+"norm": "DUPIN",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "DIVING",
+"offset": 45096,
+"host_cc": 134119,
+"file": "EB.12_suppl_v03_192016360.jsonl",
+"line": 61,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ned to every possible advantage. M. Ch. Dupin, a French officer, who lately examined all our dock-yards with a skilful e"
+},
+{
+"headword": "KERRY",
+"norm": "KERRY",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 3645,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 37,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "or Geographical Dictionary. Situation. KERRY, a county in Ireland, situated on the south-west coast, between 51^{\\circ}"
+},
+{
+"headword": "KILDARE",
+"norm": "KILDARE",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 9376,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 37,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "e very injurious to the salmon-fishery. KILDARE, an inland county of Ireland, bounded on the north by Meath, on the east"
+},
+{
+"headword": "Kilkenny",
+"norm": "KILKENNY",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 20516,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 37,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "the counties of Wexford and Waterford. Kilkenny, the county town, is in north latitude 52° 35', west longitude 9° 50'."
+},
+{
+"headword": "Shrewsbury",
+"norm": "SHREWSBURY",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "SALOP",
+"offset": 13556,
+"host_cc": 19312,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 49,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s for clothing the negroes. Shrewsbury. Shrewsbury, the county town of Shropshire, from its vicinity to Wales, in which"
+},
+{
+"headword": "WEXFORD",
+"norm": "WEXFORD",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "WESTMORELAND",
+"offset": 4520,
+"host_cc": 10636,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 85,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "Population Returns. (w. w.) Boundaries. WEXFORD, a county in the province of Leinster in Ireland, having the county of W"
+},
+{
+"headword": "MECHANICS",
+"norm": "MECHANICS",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "MECHANICAL",
+"offset": 937,
+"host_cc": 79581,
+"file": "EB.15_ed7_v14_Magnetism-Mexico_193322689.jsonl",
+"line": 648,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "h without them. See MECHANICS. History. MECHANICS, from μηχανη, a machine, is the science which inquires into the laws o"
+},
+{
+"headword": "Tunis",
+"norm": "TUNIS",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "TUMBELAN",
+"offset": 6629,
+"host_cc": 7794,
+"file": "EB.15_ed7_v21_Surveying-ZYM_193819045.jsonl",
+"line": 862,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "egs by hammering them into their holes. Tunis, a country of Africa, bounded on the north and east by the Mediterranean S"
+},
+{
+"headword": "EDINBURGH",
+"norm": "EDINBURGH",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "EDICT",
+"offset": 365,
+"host_cc": 135329,
+"file": "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl",
+"line": 742,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "reign but in the parliament. Situation. EDINBURGH, the capital of Scotland, and chief town of Mid-Lothian, or Edinburghs"
+},
+{
+"headword": "BLENHEIM",
+"norm": "BLENHEIM",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "BLEACHING",
+"offset": 70883,
+"host_cc": 74191,
+"file": "EB.1_ed1_v01_A-B_144133901.jsonl",
+"line": 4636,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "quart of new milk and a pint of earing. BLENHEIM, a village of Swabia in Germany, situated on the west side of the Danub"
+},
+{
+"headword": "BLIGHT",
+"norm": "BLIGHT",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "BLEACHING",
+"offset": 74033,
+"host_cc": 74191,
+"file": "EB.1_ed1_v01_A-B_144133901.jsonl",
+"line": 4636,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "st be dressed like the prick of a nail. BLIGHT, in husbandry; a disease incident to plants, which affects them variously"
+},
+{
+"headword": "GARTER",
+"norm": "GARTER",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "GARDENING",
+"offset": 132152,
+"host_cc": 134135,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 5063,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "this river twenty miles above Bordeaux. GARTER, a ligature for tying up the stocking; but particularly used for the badg"
+},
+{
+"headword": "HYMN",
+"norm": "HYMN",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "HYDROSTATICS",
+"offset": 97114,
+"host_cc": 99195,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 6102,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "long to marriage, so called from hymen. HYMN, a religious song. The hymns sung in the christian church, as distinguished"
+},
+{
+"headword": "Michael",
+"norm": "MICHAEL",
+"kind": "title",
+"chandra_edition": "EB.1",
+"host": "MAHOMETANS",
+"offset": 56192,
+"host_cc": 111544,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 49,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "yed in writing down the divine decrees; Michael, the friend and protector of the Jews; Azrael, the angel of death, who s"
+},
+{
+"headword": "SIAM",
+"norm": "SIAM",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 125141,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "tine, viz. ut, re, mi, fa, sol, la, si. SIAM, the capital of a kingdom of the same name, in the Vol. III. No 94. S I C S"
+},
+{
+"headword": "SIBERIA",
+"norm": "SIBERIA",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 125652,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "astard cinquefoil, a native of Britain. SIBERIA, or ASIATIC RUSSIA, the most northern country of Asia, situated between"
+},
+{
+"headword": "WATER",
+"norm": "WATER",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "WATCH and CLOCK-WORK",
+"offset": 16456,
+"host_cc": 18392,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 5865,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "e fifth chapter of the book of Numbers. WATER, among jewellers, is properly the colour or lustre of diamonds and pearls."
+},
+{
+"headword": "EXORCISM",
+"norm": "EXORCISM",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "EXISTENCE",
+"offset": 2642,
+"host_cc": 5324,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1783,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "s which invest that cavity *. Exorcism. EXORCISM, among ecclesiastical writers, the expelling devils from persons posses"
+},
+{
+"headword": "CABIRIA",
+"norm": "CABIRIA",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "CABINET",
+"offset": 2361,
+"host_cc": 9546,
+"file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+"line": 167,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s, Axiocersa, Axiocersus, and Casmilus. CABIRIA, festivals in honour of the Cabiri, celebrated in Thebes and Lemnos, but"
+},
+{
+"headword": "CABLE",
+"norm": "CABLE",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "CABINET",
+"offset": 2868,
+"host_cc": 9546,
+"file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+"line": 167,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ts and persons before initiated danced. CABLE, a thick, large, strong rope, commonly of hemp, which serves to keep a shi"
+},
+{
+"headword": "COMPARISON",
+"norm": "COMPARISON",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "COMPANY",
+"offset": 175177,
+"host_cc": 178820,
+"file": "EB.11_ed6_v06_CHI-Crystallization_192200322.jsonl",
+"line": 999,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "ty above or below the level of another. COMPARISON, in a general sense, the consideration of the relation between two pe"
+},
+{
+"headword": "PLACENTIA",
+"norm": "PLACENTIA",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "PLACENTA",
+"offset": 205,
+"host_cc": 2395,
+"file": "EB.11_ed6_v16_PAR-Poetry_192547783.jsonl",
+"line": 973,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "epar uterinum, uterine liver. Placenta. PLACENTIA, called by the natives Piacenza, is a town of Italy, and capital of a"
+},
+{
+"headword": "Scotland",
+"norm": "SCOTLAND",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "SAXONY",
+"offset": 21483,
+"host_cc": 132049,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 50,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": ", and resources of the nation at large. Scotland, the northern division of Great Britain, is situated between 54° 37' an"
+},
+{
+"headword": "Azores",
+"norm": "AZORES",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "ABDALLATIF",
+"offset": 2296,
+"host_cc": 13483,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 98,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "eorge). Australasia. Austria. Ayrshire. Azores, or Western Islands Babylon. Bacon (John). Baking. Balance of Power. Bald"
+},
+{
+"headword": "SAVIOUR",
+"norm": "SAVIOUR",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "SAVILLE",
+"offset": 5017,
+"host_cc": 5141,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 1109,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "amden's Letters, 1691, 4to. Savonarola. SAVIOUR, an appellation which is peculiarly given to Jesus Christ, as being the"
+},
+{
+"headword": "Chivalry",
+"norm": "CHIVALRY",
+"kind": "title",
+"chandra_edition": "EB.16",
+"host": "CHIUSA",
+"offset": 112445,
+"host_cc": 190654,
+"file": "EB.16_ed8_v06_Burning-glasses-Climate_193109113.jsonl",
+"line": 1518,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "the Cid, appended to Mr Southey's Cid. Chivalry, the respectful title of Messire in French, and Sir in English, and his"
+},
+{
+"headword": "Huygens",
+"norm": "HUYGENS",
+"kind": "title",
+"chandra_edition": "EB.16",
+"host": "HAGUE",
+"offset": 3679,
+"host_cc": 3799,
+"file": "EB.16_ed8_v11_GRA-HUM_193469392.jsonl",
+"line": 292,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ence frequently arise offensive smells. Huygens, the inventor of the pendulum clock, and William III. of England, were n"
+},
+{
+"headword": "JANIZARIES",
+"norm": "JANIZARIES",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "JANESVILLE",
+"offset": 627,
+"host_cc": 9430,
+"file": "EB.16_ed8_v12_Hume-JOM_193696087.jsonl",
+"line": 1318,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "51; in 1853, estimated at 5000. Jansen. JANIZARIES, or JANISSARIES. See Ottoman Army, under ARMY. JANSEN or JANSENIUS, C"
+},
+{
+"headword": "Love",
+"norm": "LOVE",
+"kind": "title",
+"chandra_edition": "EB.16",
+"host": "LAPLAND",
+"offset": 42384,
+"host_cc": 88323,
+"file": "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl",
+"line": 458,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "aracterize the men of warmer latitudes. Love, or the amatory feeling, is but a lingering spark, only sufficient to answe"
+},
+{
+"headword": "LOMBARDS",
+"norm": "LOMBARDS",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "LOMBARD",
+"offset": 1985,
+"host_cc": 152895,
+"file": "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl",
+"line": 809,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "the divines of Paris in 1300. Lombards. LOMBARDS, or more correctly LONGOBARDS, a northern nation who settled in Italy i"
+},
+{
+"headword": "Luther",
+"norm": "LUTHER",
+"kind": "title",
+"chandra_edition": "EB.16",
+"host": "LUTE",
+"offset": 105517,
+"host_cc": 146683,
+"file": "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl",
+"line": 941,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "rary to the constitution of the empire. Luther, the proscribed, was not present; but Melancthon, who had accompanied the"
+},
+{
+"headword": "ORNITHOLOGY",
+"norm": "ORNITHOLOGY",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "ORNE",
+"offset": 371,
+"host_cc": 11170,
+"file": "EB.16_ed8_v16_Navigation-Ornithology_193322699.jsonl",
+"line": 589,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "Caen, 10 miles from its mouth. History. ORNITHOLOGY, from ὄρνις, bird, and λόγος, discourse, is that department of Zoolo"
+},
+{
+"headword": "PHILOLOGY",
+"norm": "PHILOLOGY",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "PHILOLAUS",
+"offset": 848,
+"host_cc": 57050,
+"file": "EB.16_ed8_v17_ORO-Plato_193819046.jsonl",
+"line": 697,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "y Böckh, 8vo, Berlin, 1819. Definition. PHILOLOGY, in the usual and generally correct acceptance of the term, is a branc"
+},
+{
+"headword": "VIRGINIA",
+"norm": "VIRGINIA",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "VIRGIL",
+"offset": 31419,
+"host_cc": 49662,
+"file": "EB.16_ed8_v21_T-ZWO_193819047.jsonl",
+"line": 789,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": ", and J. H. Voss. (w. r.—n.) Bound-les. VIRGINIA, the largest and most central of the eastern states in the North Americ"
+},
+{
+"headword": "ALLOA",
+"norm": "ALLOA",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "ALLIGATION",
+"offset": 10135,
+"host_cc": 12482,
+"file": "EB.1_ed1_v01_A-B_144133901.jsonl",
+"line": 1563,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "with honey, has good effects in asthma. ALLOA, a port-town of Scotland, situated on the river Forth, remarkable for the"
+},
+{
+"headword": "COMMISSION",
+"norm": "COMMISSION",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "COMMERCE",
+"offset": 71161,
+"host_cc": 73793,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 1769,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "f the bread and provisions of the army. COMMISSION, in common-law, the warrant or letters-patent which all persons exerc"
+},
+{
+"headword": "COMMODATE",
+"norm": "COMMODATE",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "COMMERCE",
+"offset": 73353,
+"host_cc": 73793,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 1769,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "e SCOTS LAW, title, Division of rights. COMMODATE, in Scots law, is a gratuitous loan, wherein the property of the thing"
+},
+{
+"headword": "CONNECTICUT",
+"norm": "CONNECTICUT",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "CONIC SECTIONS",
+"offset": 23690,
+"host_cc": 23848,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 1939,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "viz. the monocarpus, a native of India. CONNECTICUT, a British colony of North America, bounded by the Massachusetts col"
+},
+{
+"headword": "FORUM",
+"norm": "FORUM",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "FORTIFICATION",
+"offset": 49046,
+"host_cc": 51562,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 4780,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "bute wealth and honour at her pleasure. FORUM, in Roman antiquity, a public standing place within the city of Rome, wher"
+},
+{
+"headword": "GARONNE",
+"norm": "GARONNE",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "GARDENING",
+"offset": 131722,
+"host_cc": 134135,
+"file": "EB.1_ed1_v02_C-L_144133902.jsonl",
+"line": 5063,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "so true a fire-colour as the carbuncle. GARONNE, a large river of France, which taking its G A R rise in the Pyrenean mo"
+},
+{
+"headword": "SHROPSHIRE",
+"norm": "SHROPSHIRE",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 123841,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "box, to hold the relics of some saint. SHROPSHIRE, a county of England, bounded by Cheshire on the north, by Staffordsh"
+},
+{
+"headword": "SICILY",
+"norm": "SICILY",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 127162,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.12",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "was a state-trick or fetch of politics. SICILY, the largest of all the Italian islands, anciently called Trinacria, from"
+},
+{
+"headword": "ACCIPITER",
+"norm": "ACCIPITER",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "ACCIPENGER",
+"offset": 4937,
+"host_cc": 5687,
+"file": "EB.4_ed2_v01_A-AST_144850370.jsonl",
+"line": 351,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "rotuberances. It is a native of Russia. ACCIPITER, the name of Linnaeus's first order of Birds. See ZOOLOGY, n° 8, a. Am"
+},
+{
+"headword": "CANZONE",
+"norm": "CANZONE",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "CANUTE",
+"offset": 4400,
+"host_cc": 4900,
+"file": "EB.4_ed2_v03_C_144850374.jsonl",
+"line": 549,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "ster, in the old monastery. Caoutchouc. CANZONE, in music, signifies, in general, a song where some little fugues are in"
+},
+{
+"headword": "COMPARISON",
+"norm": "COMPARISON",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "COMPARATIVE ANATOMY",
+"offset": 127704,
+"host_cc": 129630,
+"file": "EB.4_ed2_v03_C_144850374.jsonl",
+"line": 2480,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "above or beneath the level of another. COMPARISON, in a general sense, the consideration of the relation between two pe"
+},
+{
+"headword": "CREATION",
+"norm": "CREATION",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "CRAYON-PAINTING",
+"offset": 33902,
+"host_cc": 37905,
+"file": "EB.4_ed2_v03_C_144850374.jsonl",
+"line": 3213,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "hing the art of riding the great horse. CREATION, is commonly applied to the original formation of the materials whereof"
+},
+{
+"headword": "DIPHTHONG",
+"norm": "DIPHTHONG",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "DIOPTRICS",
+"offset": 46816,
+"host_cc": 49300,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 625,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "sist the greatest cold of this country. DIPHTHONG, in grammar, a double vowel, or the mixture of two vowels pronounced t"
+},
+{
+"headword": "EXPANSION",
+"norm": "EXPANSION",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "EXISTENCE",
+"offset": 4490,
+"host_cc": 5324,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1783,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "roduce of foreign countries. Expansion. EXPANSION, among metaphysicians, denotes the idea we have of lasting distance, a"
+},
+{
+"headword": "HOSANNA",
+"norm": "HOSANNA",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "HORSEMANSHIP",
+"offset": 84774,
+"host_cc": 87076,
+"file": "EB.4_ed2_v05_G-J_144850376.jsonl",
+"line": 1517,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "r best, and is done with least trouble. HOSANNA, a Hebrew word, signifying save now, or save, we beseech thee; from the"
+},
+{
+"headword": "Menander",
+"norm": "MENANDER",
+"kind": "title",
+"chandra_edition": "EB.4",
+"host": "MEMORY",
+"offset": 12619,
+"host_cc": 17311,
+"file": "EB.4_ed2_v07_Medicines-Optics_144850378.jsonl",
+"line": 80,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "alled also Meph and Noph, in scripture. Menander, a celebrated French writer, born at Angers in 1613. He finished his st"
+},
+{
+"headword": "ORPHEUS",
+"norm": "ORPHEUS",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "ORNITHOLOGY",
+"offset": 37227,
+"host_cc": 38109,
+"file": "EB.4_ed2_v08_Optics-Poetry_144850379.jsonl",
+"line": 68,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "is deprived both of father and mother. ORPHEUS, a celebrated poet and musician of antiquity. His reputation was establi"
+},
+{
+"headword": "PADERBORN",
+"norm": "PADERBORN",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "PACKAGE",
+"offset": 2171,
+"host_cc": 4201,
+"file": "EB.4_ed2_v08_Optics-Poetry_144850379.jsonl",
+"line": 190,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "n by the dog who first leaps the ditch. PADERBORN, a duchy of Germany in the circle of Westphalia, has the county of Lip"
+},
+{
+"headword": "Bearded",
+"norm": "BEARDED",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "BEARD",
+"offset": 18114,
+"host_cc": 21229,
+"file": "EB.5_ed3_v03_BAR-BZO_149977873.jsonl",
+"line": 414,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "nats, and in the moths and butterflies. Bearded, denotes a person or thing with a beard, or some resemblance thereof. Th"
+},
+{
+"headword": "KIRKWALL",
+"norm": "KIRKWALL",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "KIRKOSWALD",
+"offset": 391,
+"host_cc": 2456,
+"file": "EB.5_ed3_v09_Hydrostatics-LES_149982181.jsonl",
+"line": 1229,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "umjacent villages. Kirkwall, Kirkenieu. KIRKWALL, the capital of the Orkneys, situated in the island of Pomona, in W. Lo"
+},
+{
+"headword": "Thessaly",
+"norm": "THESSALY",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "THESEUS",
+"offset": 2754,
+"host_cc": 5142,
+"file": "EB.5_ed3_v18_STR-ZYM_191253817.jsonl",
+"line": 695,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "shed and accommodated to the operation. Thessaly, a country of Greece, whose boundaries have been different at different"
+},
+{
+"headword": "BATTEN",
+"norm": "BATTEN",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "BATTEL",
+"offset": 11930,
+"host_cc": 12414,
+"file": "EB.9_ed4_v03_Part2_BAR-BOO_191809866.jsonl",
+"line": 237,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "se for the same offence. Battering-Ram. BATTEN, a name that workmen give to a scantling of wooden stuff, from two to fou"
+},
+{
+"headword": "CONGREGATION",
+"norm": "CONGREGATION",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "CONGO",
+"offset": 30691,
+"host_cc": 32928,
+"file": "EB.9_ed4_v06_Part2_Conchology-Crystallization_192547777.jsonl",
+"line": 98,
+"other_editions": [
+"EB.1",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "m applied to tea of the second quality. CONGREGATION, an assembly of several ecclesiastics, united so as to constitute a"
+},
+{
+"headword": "AGADES",
+"norm": "AGADES",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "AFRICA",
+"offset": 139910,
+"host_cc": 141761,
+"file": "EB.11_ed6_v01_A-AME_192547781.jsonl",
+"line": 1191,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "caliph, with the title of Dey or King. AGADES, a kingdom and city of Negroland in Africa. It lies nearly under the trop"
+},
+{
+"headword": "GERONTES",
+"norm": "GERONTES",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "GERMANY",
+"offset": 131209,
+"host_cc": 133470,
+"file": "EB.11_ed6_v09_FOR-GOT_192547782.jsonl",
+"line": 798,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "ce appear the result of a new creation. GERONTES, in antiquity, a kind of judges, or magistrates, in ancient Sparta, ans"
+},
+{
+"headword": "GERUND",
+"norm": "GERUND",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "GERMANY",
+"offset": 132959,
+"host_cc": 133470,
+"file": "EB.11_ed6_v09_FOR-GOT_192547782.jsonl",
+"line": 798,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "that of the Holy Land, and other works. GERUND, in Grammar, a verbal noun of the neuter gender, partaking of the nature"
+},
+{
+"headword": "LUTHERANISM",
+"norm": "LUTHERANISM",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "LUTHER",
+"offset": 39652,
+"host_cc": 40867,
+"file": "EB.11_ed6_v12_LIE-Materia-medica_191689064.jsonl",
+"line": 468,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "concerning the funeral pomp. Lutheran. LUTHERANISM, the sentiments of Martin Luther with regard to religion. See LUTHER"
+},
+{
+"headword": "MASORA",
+"norm": "MASORA",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "MASONRY,FREE",
+"offset": 187171,
+"host_cc": 189668,
+"file": "EB.11_ed6_v12_LIE-Materia-medica_191689064.jsonl",
+"line": 1083,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "nce and unaffected piety. M A S Masora. MASORA, a term in the Jewish theology, signifying a work on the Bible, performed"
+},
+{
+"headword": "HUNGER",
+"norm": "HUNGER",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "HUNFELD",
+"offset": 56735,
+"host_cc": 73201,
+"file": "EB.15_ed7_v11_Grotius-HYD_193638940.jsonl",
+"line": 1177,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "or whose use it was first made. Hunger. HUNGER, an uneasy sensation occasioned by long abstinence from food when the bod"
+},
+{
+"headword": "Jib",
+"norm": "JIB",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "JHYLUM",
+"offset": 2128,
+"host_cc": 2894,
+"file": "EB.15_ed7_v12_Hydrodynamics-KYR_192693199.jsonl",
+"line": 984,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": ", may be estimated to exceed 400 miles. Jib, the foremost sail of a ship, being a large stay-sail, extended from the out"
+},
+{
+"headword": "Phoenix",
+"norm": "PHOENIX",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "PESTUM",
+"offset": 89716,
+"host_cc": 129656,
+"file": "EB.15_ed7_v18_PLA-QUI_193469092.jsonl",
+"line": 73,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "be endured in the most ancient of men. Phoenix, the friend of Achilles, on the other hand, is also old, but his youth h"
+},
+{
+"headword": "PUMP",
+"norm": "PUMP",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "PUMICE-STONE",
+"offset": 205,
+"host_cc": 91914,
+"file": "EB.15_ed7_v18_PLA-QUI_193469092.jsonl",
+"line": 608,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s. It falls into Glass-house Bay. Pump. PUMP, an hydraulic machine for raising water by means of the pressure of the atm"
+},
+{
+"headword": "HOSPITALLERS",
+"norm": "HOSPITALLERS",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "HOSPITAL",
+"offset": 2014,
+"host_cc": 2075,
+"file": "EB.16_ed8_v11_GRA-HUM_193469392.jsonl",
+"line": 991,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "under these towns respectively. Hound. HOSPITALLERS, or KNIGHTS OF MALTA. See KNIGHTHOOD, Orders of."
+},
+{
+"headword": "BLEEDING",
+"norm": "BLEEDING",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "BLEACHING",
+"offset": 69756,
+"host_cc": 74191,
+"file": "EB.1_ed1_v01_A-B_144133901.jsonl",
+"line": 4636,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "; and the orientale, a native of China. BLEEDING, in surgery. See SURGERY.BLEEDING at the nose. See HEMORRHAGE, and MEDI"
+},
+{
+"headword": "MECHOACAN",
+"norm": "MECHOACAN",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "MECHANICS",
+"offset": 157960,
+"host_cc": 162435,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 278,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.9"
+],
+"context": "t, twelve miles north east of Brussels. MECHOACAN, a province of Mexico, bounded by Panuco, on the north; by Mexico Prop"
+},
+{
+"headword": "SHROVE-TUESDAY",
+"norm": "SHROVETUESDAY",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 124005,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "th, and by Montgomeryshire on the west. SHROVE-TUESDAY, is the Tuesday after Quinquagesima Sunday, or the day immediatel"
+},
+{
+"headword": "SIBYLS",
+"norm": "SIBYLS",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 126332,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "cells, with a transverse dissepimentum. SIBYLS, in pagan antiquity, certain women said to have been endowed with a proph"
+},
+{
+"headword": "EXOTIC",
+"norm": "EXOTIC",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "EXISTENCE",
+"offset": 4399,
+"host_cc": 5324,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1783,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "r the like. See ORATORY, n° 26. Exotic. EXOTIC, an appellation denoting a thing to be the produce of foreign countries."
+},
+{
+"headword": "EXPLOSION",
+"norm": "EXPLOSION",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "EXPERIMENTAL PHILOSOPHY",
+"offset": 23982,
+"host_cc": 27073,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1784,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.9"
+],
+"context": "clear, distinct, formal, and unfolded. EXPLOSION, in physics, is properly applied to the going off of gun-powder and th"
+},
+{
+"headword": "Divan",
+"norm": "DIVAN",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "DITTO",
+"offset": 765,
+"host_cc": 2470,
+"file": "EB.5_ed3_v06_DIA-ETH_149979622.jsonl",
+"line": 295,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.9"
+],
+"context": "y all the sorrows and chagrans of life. Divan, a council-chamber or court of justice among the eastern nations, particul"
+},
+{
+"headword": "EXPLOSION",
+"norm": "EXPLOSION",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "EXPERIMENTAL PHILOSOPHY",
+"offset": 26594,
+"host_cc": 27249,
+"file": "EB.5_ed3_v07_ETM-GOA_149981189.jsonl",
+"line": 228,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.9"
+],
+"context": "clear, distinct, formal, and unfolded. EXPLOSION, in natural philosophy, a sudden and violent expansion of an aerial or"
+},
+{
+"headword": "Hippocrates",
+"norm": "HIPPOCRATES",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "HEAT",
+"offset": 37253,
+"host_cc": 81417,
+"file": "EB.5_ed3_v08_GOB-HYD_149981670.jsonl",
+"line": 859,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "the influence of a supernatural power. Hippocrates, the father and founder of medicine, accounted animal heat a mystery"
+},
+{
+"headword": "Hippocrates",
+"norm": "HIPPOCRATES",
+"kind": "title",
+"chandra_edition": "EB.9",
+"host": "HEAT",
+"offset": 15615,
+"host_cc": 22444,
+"file": "EB.9_ed4_v10_Part1_GOT-Heraldry_192692192.jsonl",
+"line": 755,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "the influence of a supernatural power. Hippocrates, the father and founder of medicine, accounted animal heat a mystery"
+},
+{
+"headword": "Carniola",
+"norm": "CARNIOLA",
+"kind": "title",
+"chandra_edition": "EB.10",
+"host": "CARNIFEX",
+"offset": 597,
+"host_cc": 3284,
+"file": "EB.10_ed5_v05_BUR-CHI_192984254.jsonl",
+"line": 1055,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "magnæ dignita-ti victor Londinum misit. Carniola, a duchy of Germany, bounded on the south by the Adriatic sea, and that"
+},
+{
+"headword": "NARRATION",
+"norm": "NARRATION",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "NAREA",
+"offset": 2745,
+"host_cc": 8810,
+"file": "EB.10_ed5_v14_MIC-NIC_192200900.jsonl",
+"line": 809,
+"other_editions": [
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "ar to themselves. NARRATION, Narration. NARRATION, in oratory, poetry, and history, a recital or rehearsal of a fact as"
+},
+{
+"headword": "OPHIR",
+"norm": "OPHIR",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "OPHIOLOGY",
+"offset": 111364,
+"host_cc": 115702,
+"file": "EB.10_ed5_v15_NIC-PAR_192200897.jsonl",
+"line": 579,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "he order is doubtful. See BOTANY Index. OPHIR, a country mentioned in Scripture, from which Solomon had great quantities"
+},
+{
+"headword": "POMERANIA",
+"norm": "POMERANIA",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "POLYTHEISM",
+"offset": 96527,
+"host_cc": 97934,
+"file": "EB.10_ed5_v17_Poetry-RHI_191689062.jsonl",
+"line": 126,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": ". POMERANATE. See PUNICA, BOTANY Index. POMERANIA, a province in Germany, in the circle of Upper Saxony, having formerly"
+},
+{
+"headword": "POSTURE",
+"norm": "POSTURE",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "POSTULATE",
+"offset": 251,
+"host_cc": 2261,
+"file": "EB.10_ed5_v17_Poetry-RHI_191689062.jsonl",
+"line": 277,
+"other_editions": [
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "n from one point to another. Postulate. POSTURE, in painting and sculpture, the situation of a figure with regard to the"
+},
+{
+"headword": "Carniola",
+"norm": "CARNIOLA",
+"kind": "title",
+"chandra_edition": "EB.11",
+"host": "CARNIFEX",
+"offset": 607,
+"host_cc": 3323,
+"file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+"line": 1044,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "digni- II tatis victor Londinum misit. Carniola, a duchy of Germany, bounded on the south by the Adriatic sea, and that"
+},
+{
+"headword": "HELMONT",
+"norm": "HELMONT",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "HELMINTHOLOGY",
+"offset": 198432,
+"host_cc": 199716,
+"file": "EB.11_ed6_v10_GOT-Hydrodynamics_191679036.jsonl",
+"line": 905,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "ch curious and interesting speculation. HELMONT, a small town in the Netherlands, in Dutch Brabant, and capital of the d"
+},
+{
+"headword": "OPHIR",
+"norm": "OPHIR",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "OPHIOLOGY",
+"offset": 112900,
+"host_cc": 117229,
+"file": "EB.11_ed6_v15_NIC-PAR_192015837.jsonl",
+"line": 580,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "he order is doubtful. See BOTANY Index. OPHIR, a country mentioned in Scripture, from which Solomon had great quantities"
+},
+{
+"headword": "POMERANIA",
+"norm": "POMERANIA",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "POLYTHEISM",
+"offset": 95946,
+"host_cc": 97284,
+"file": "EB.11_ed6_v17_Poetry-RHI_192547784.jsonl",
+"line": 126,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "POMEGRANATE. See PUNICA, BOTANY Index. POMERANIA, a province in Germany, in the circle of Upper Saxony, having formerly"
+},
+{
+"headword": "ELI",
+"norm": "ELI",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "ELGINSHIRE",
+"offset": 4805,
+"host_cc": 6579,
+"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
+"line": 956,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.9"
+],
+"context": "hese marbles, see PARTHENON. EliElijah. ELI, a high priest of the Israelites, and judge over them for forty years, was d"
+},
+{
+"headword": "Fontinalia",
+"norm": "FONTINALIA",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "FONTENOY",
+"offset": 831,
+"host_cc": 118525,
+"file": "EB.15_ed7_v09_England-FRA_193696084.jsonl",
+"line": 1238,
+"other_editions": [
+"EB.10",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "ich they had formerly several priories. Fontinalia, or Frontanalia, in Antiquity, a religious feast held amongst the Rom"
+},
+{
+"headword": "Resistance",
+"norm": "RESISTANCE",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "RESINA",
+"offset": 335,
+"host_cc": 172833,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 380,
+"other_editions": [
+"EB.10",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "and produce the wine lachryma Christi. Resistance, or RESISTING FORCE, in Philosophy, denotes, in general, any power wh"
+},
+{
+"headword": "ROTATION",
+"norm": "ROTATION",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "ROTA",
+"offset": 2901,
+"host_cc": 115357,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 627,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "itself is smaller or greater. Rotation. ROTATION, in mechanical philosophy, denotes the motion of the different parts of"
+},
+{
+"headword": "ROTATION",
+"norm": "ROTATION",
+"kind": "caps",
+"chandra_edition": "EB.16",
+"host": "ROTA",
+"offset": 330,
+"host_cc": 98560,
+"file": "EB.16_ed8_v19_Reid-Scythia_193322701.jsonl",
+"line": 293,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "e, a Venetian, and a Tuscan). Rotation. ROTATION, in mechanical philosophy, denotes the motion of the different parts of"
+},
+{
+"headword": "SHRUB",
+"norm": "SHRUB",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "SHORT-HAND WRITING",
+"offset": 124726,
+"host_cc": 127440,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 3940,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "d eyes and laniards, as the others are. SHRUB, among naturalists, denotes a dwarf-tree, or a woody plant less than a tre"
+},
+{
+"headword": "CATTLE",
+"norm": "CATTLE",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "CATOPTRICS",
+"offset": 29425,
+"host_cc": 30009,
+"file": "EB.4_ed2_v03_C_144850374.jsonl",
+"line": 1045,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "orest began and ended in their country. CATTLE, a collective word, which signifies the fourfooted animals, which serve e"
+},
+{
+"headword": "EXPERIENCE",
+"norm": "EXPERIENCE",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "EXISTENCE",
+"offset": 4967,
+"host_cc": 5324,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1783,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "ing, hawking, spitting, &c. Experience. EXPERIENCE, a kind of knowledge acquired by long use, without any teacher. See M"
+},
+{
+"headword": "LEGUMEN",
+"norm": "LEGUMEN",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "LEGENDEMAIN",
+"offset": 65172,
+"host_cc": 66045,
+"file": "EB.4_ed2_v06_K-Medicine_144850377.jsonl",
+"line": 512,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "husband's death falls to the children. LEGUMEN, a rod; a species of feed-vessel which has two valves or external openin"
+},
+{
+"headword": "MARINES",
+"norm": "MARINES",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "MARINE",
+"offset": 830,
+"host_cc": 2548,
+"file": "EB.4_ed2_v06_K-Medicine_144850377.jsonl",
+"line": 1387,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "ate and judicious Dr Campbell. Mariner. MARINES, or MARINE Forces, a body of soldiers raised for the sea-service, and tr"
+},
+{
+"headword": "MATHEMATICS",
+"norm": "MATHEMATICS",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "MATERIA MEDICA",
+"offset": 96066,
+"host_cc": 98429,
+"file": "EB.4_ed2_v06_K-Medicine_144850377.jsonl",
+"line": 1529,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "the original. M A T M A T Mathematics. MATHEMATICS, the science of quantity; or a science that considers magnitudes eit"
+},
+{
+"headword": "PADDOCK",
+"norm": "PADDOCK",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "PACKAGE",
+"offset": 726,
+"host_cc": 4201,
+"file": "EB.4_ed2_v08_Optics-Poetry_144850379.jsonl",
+"line": 190,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "nguage and manners, as Josephus allows. PADDOCK, or PADDOCK-COURSE, a piece of ground encompassed with pales or a wall,"
+},
+{
+"headword": "STEPHENS",
+"norm": "STEPHENS",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "STENOGRAPHY",
+"offset": 26044,
+"host_cc": 29964,
+"file": "EB.4_ed2_v10_SCU-Appendix_190273290.jsonl",
+"line": 860,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "memory of the first martyr St Stephen. STEPHENS, the name of a family of printers to whom the world is obliged for the"
+},
+{
+"headword": "ACQUITTANCE",
+"norm": "ACQUITTANCE",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "ACOUSTICS",
+"offset": 91723,
+"host_cc": 92021,
+"file": "EB.5_ed3_v01_A-ANG_190273291.jsonl",
+"line": 537,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.9"
+],
+"context": "m the guilt or suspicion of an offence. ACQUITTANCE, a release or discharge in writing for a sum of money, witnessing th"
+},
+{
+"headword": "CHRONICLE",
+"norm": "CHRONICLE",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "CHROMATICS",
+"offset": 129897,
+"host_cc": 130630,
+"file": "EB.5_ed3_v04_CAA-CIC_149978642.jsonl",
+"line": 1977,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.9"
+],
+"context": "at soon terminate and are called acute. CHRONICLE, in matters of literature, a species or kind of history disposed accor"
+},
+{
+"headword": "MATHEMATICS",
+"norm": "MATHEMATICS",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "MATERIA MEDICA",
+"offset": 132075,
+"host_cc": 135671,
+"file": "EB.5_ed3_v10_LES-MEC_149982692.jsonl",
+"line": 1307,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "ost of his prints are greatly esteemed. MATHEMATICS, the science of quantity; ora science that considers magnitudes eith"
+},
+{
+"headword": "Assassins",
+"norm": "ASSASSINS",
+"kind": "title",
+"chandra_edition": "EB.9",
+"host": "ASSASIN",
+"offset": 1344,
+"host_cc": 8918,
+"file": "EB.9_ed4_v02_Part2_ANT-ASS_192545784.jsonl",
+"line": 1136,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5"
+],
+"context": "eated him a magistrate for that moment. Assassins, a tribe or clan in Syria, called also Ismaelians and Batenians or Bat"
+},
+{
+"headword": "NARRATION",
+"norm": "NARRATION",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "NAREA",
+"offset": 2745,
+"host_cc": 8819,
+"file": "EB.9_ed4_v14_Part2_Moral-philosophy-NIC_191253839.jsonl",
+"line": 372,
+"other_editions": [
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "ar to themselves. NARRATION, Narration. NARRATION, in oratory, poetry, and history, a recital or rehearsal of a fact as"
+},
+{
+"headword": "OPHIR",
+"norm": "OPHIR",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "OPHIOLOGY",
+"offset": 111933,
+"host_cc": 116329,
+"file": "EB.9_ed4_v15_Part1_NIC-ORB_191253836.jsonl",
+"line": 571,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "he order is doubtful. See BOTANY Index. OPHIR, a country mentioned in Scripture, from which Solomon had great quantities"
+},
+{
+"headword": "POMERANIA",
+"norm": "POMERANIA",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "POLYTHEISM",
+"offset": 97338,
+"host_cc": 98748,
+"file": "EB.9_ed4_v17_Part1_Poetry-Projectiles_191320559.jsonl",
+"line": 119,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": ". POMERANATE. See PUNICA, BOTANY Index. POMERANIA, a province in Germany, in the circle of Upper Saxony, having formerly"
+},
+{
+"headword": "ROOF",
+"norm": "ROOF",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "RONFARD",
+"offset": 6901,
+"host_cc": 135969,
+"file": "EB.9_ed4_v18_Part1_RHI-RUS_192692194.jsonl",
+"line": 174,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5"
+],
+"context": ". Strictures on various kinds of roofs. ROOF, expresses the covering of a house or building, by which its inhabitants or"
+},
+{
+"headword": "ANALYTIC",
+"norm": "ANALYTIC",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "ANALYSIS",
+"offset": 2313,
+"host_cc": 3860,
+"file": "EB.10_ed5_v02_AME-ASS_191689063.jsonl",
+"line": 203,
+"other_editions": [
+"EB.11",
+"EB.4",
+"EB.5"
+],
+"context": "we otherwise call a synopsis. Anamaboa. ANALYTIC, or ANALYTICAL, something that belongs to, or partakes of, the nature o"
+},
+{
+"headword": "Discretion",
+"norm": "DISCRETION",
+"kind": "title",
+"chandra_edition": "EB.10",
+"host": "DISCRETE",
+"offset": 2100,
+"host_cc": 2896,
+"file": "EB.10_ed5_v07_CTE-Electricity_191678897.jsonl",
+"line": 1134,
+"other_editions": [
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "t able to discern things at a distance. Discretion, the more it is discovered, gives the greater authority to the person"
+},
+{
+"headword": "LEGION",
+"norm": "LEGION",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "LEGERDEMAIN",
+"offset": 123837,
+"host_cc": 124655,
+"file": "EB.10_ed5_v11_HYD-LIE_192547785.jsonl",
+"line": 1834,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.5"
+],
+"context": "editerranean. Now thought to be Legune. LEGION, in Roman antiquity, a body of foot which consisted of different numbers"
+},
+{
+"headword": "MYUS",
+"norm": "MYUS",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "MYSTERIES",
+"offset": 196706,
+"host_cc": 198821,
+"file": "EB.10_ed5_v14_MIC-NIC_192200900.jsonl",
+"line": 744,
+"other_editions": [
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "d vinegar, and reckoned very wholesome. MYUS, in Ancient Geography, one of the twelve towns of Ionia; seated on the Mean"
+},
+{
+"headword": "TRINIDAD",
+"norm": "TRINIDAD",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "TRIGONOMETRY",
+"offset": 61654,
+"host_cc": 68056,
+"file": "EB.10_ed5_v20_SUI-ZYM_191678899.jsonl",
+"line": 877,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.5"
+],
+"context": "order of grallæ. See ORNITHOLOGYIndex. TRINIDAD, an island in the gulf of Mexico, sepa-rated from New Andalusia, in Ter"
+},
+{
+"headword": "TURKEY",
+"norm": "TURKEY",
+"kind": "caps",
+"chandra_edition": "EB.10",
+"host": "TURIN",
+"offset": 1628,
+"host_cc": 42247,
+"file": "EB.10_ed5_v20_SUI-ZYM_191678899.jsonl",
+"line": 986,
+"other_editions": [
+"EB.11",
+"EB.4",
+"EB.5"
+],
+"context": "ong. 7. 45. N. Lat. 44. 50. 1. Section. TURKEY, an extensive empire, situated partly in Europe, and partly in Asia. It i"
+},
+{
+"headword": "BOOKSELLER",
+"norm": "BOOKSELLER",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "BOOK",
+"offset": 100807,
+"host_cc": 104789,
+"file": "EB.11_ed6_v04_BOO-BUR_192200662.jsonl",
+"line": 0,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15"
+],
+"context": "ong without being observed. Bookseller. BOOKSELLER, one who trades in books, whe-ther he prints them himself, or gives t"
+},
+{
+"headword": "Critias",
+"norm": "CRITIAS",
+"kind": "title",
+"chandra_edition": "EB.11",
+"host": "CLEMATIS",
+"offset": 4739,
+"host_cc": 10178,
+"file": "EB.11_ed6_v06_CHI-Crystallization_192200322.jsonl",
+"line": 437,
+"other_editions": [
+"EB.10",
+"EB.16",
+"EB.9"
+],
+"context": "le ensued. The tyrants were overthrown. Critias, the most savage of them all, was killed on the spot: and as the army wa"
+},
+{
+"headword": "Discretion",
+"norm": "DISCRETION",
+"kind": "title",
+"chandra_edition": "EB.11",
+"host": "DISCRETE",
+"offset": 2101,
+"host_cc": 2897,
+"file": "EB.11_ed6_v07_CTE-Electricity_192015838.jsonl",
+"line": 1114,
+"other_editions": [
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "t able to discern things at a distance. Discretion, the more it is discovered, gives the greater authority to the person"
+},
+{
+"headword": "Lais",
+"norm": "LAIS",
+"kind": "title",
+"chandra_edition": "EB.11",
+"host": "LAIRESSE",
+"offset": 1341,
+"host_cc": 3698,
+"file": "EB.11_ed6_v11_HYD-LIE_192984257.jsonl",
+"line": 1458,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.9"
+],
+"context": "printed at London both in 4to and 8vo. Lais, a celebrated courtesan, daughter of Timandra, the mistress of Alcibiades,"
+},
+{
+"headword": "LEGION",
+"norm": "LEGION",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "LEGERDEMAIN",
+"offset": 123865,
+"host_cc": 124683,
+"file": "EB.11_ed6_v11_HYD-LIE_192984257.jsonl",
+"line": 1805,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.5"
+],
+"context": "editerranean. Now thought to be Legone. LEGION, in Roman antiquity, a body of foot which consisted of different numbers"
+},
+{
+"headword": "MYUS",
+"norm": "MYUS",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "MYSTERIES",
+"offset": 195369,
+"host_cc": 197460,
+"file": "EB.11_ed6_v14_MIC-NIC_191689065.jsonl",
+"line": 738,
+"other_editions": [
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "d vinegar, and reckoned very wholesome. MYUS, in Ancient Geography, one of the twelve towns of Ionia; seated on the Mean"
+},
+{
+"headword": "TRINIDAD",
+"norm": "TRINIDAD",
+"kind": "caps",
+"chandra_edition": "EB.11",
+"host": "TRIGONOMETRY",
+"offset": 61745,
+"host_cc": 65281,
+"file": "EB.11_ed6_v20_SUI-ZYM_193696081.jsonl",
+"line": 867,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.5"
+],
+"context": "order of grallæ. See ORNITHOLOGYIndex. TRINIDAD, an island in the gulf of Mexico, se-parated from New Andalusia, in Ter"
+},
+{
+"headword": "Wicklow",
+"norm": "WICKLOW",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "WHITAKER",
+"offset": 24335,
+"host_cc": 26016,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 86,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "feet of water on its bar at high tides. Wicklow, the county town, with Baltinglass, Blessington, and Carysfort, were Par"
+},
+{
+"headword": "Archytas",
+"norm": "ARCHYTAS",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "AEROPHYLACEA",
+"offset": 2105,
+"host_cc": 144944,
+"file": "EB.15_ed7_v02_A-Anatomy_192984259.jsonl",
+"line": 999,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "nd danger, were yet equally fallacious. Archytas, a most eminent Greek geometer and astronomer, who perished by shipwrec"
+},
+{
+"headword": "Critias",
+"norm": "CRITIAS",
+"kind": "title",
+"chandra_edition": "EB.15",
+"host": "CLEF",
+"offset": 6791,
+"host_cc": 12230,
+"file": "EB.15_ed7_v06_CAL-Clock_193322690.jsonl",
+"line": 1653,
+"other_editions": [
+"EB.10",
+"EB.16",
+"EB.9"
+],
+"context": "the tyrants were completely overthrown. Critias, the most savage of their number, was killed on the spot; and as the arm"
+},
+{
+"headword": "Archytas",
+"norm": "ARCHYTAS",
+"kind": "title",
+"chandra_edition": "EB.16",
+"host": "AERONAUTICA",
+"offset": 2159,
+"host_cc": 145340,
+"file": "EB.16_ed8_v02_A-Anatomy_193322698.jsonl",
+"line": 925,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "nd danger, were yet equally fallacious. Archytas, a most eminent Greek geometer and astronomer, who perished by shipwrec"
+},
+{
+"headword": "OPUNTIA",
+"norm": "OPUNTIA",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "OPTICS",
+"offset": 162362,
+"host_cc": 164441,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 1330,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "ght, as what would please the populace. OPUNTIA, in botany. See CACTUS. OR, in heraldry, denotes yellow, or gold colour."
+},
+{
+"headword": "TRINIDAD",
+"norm": "TRINIDAD",
+"kind": "caps",
+"chandra_edition": "EB.1",
+"host": "TRIGONOMETRY",
+"offset": 37715,
+"host_cc": 70292,
+"file": "EB.1_ed1_v03_M-Z_144133903.jsonl",
+"line": 5285,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.5"
+],
+"context": "e the guttæ or pendant drops hang down. TRINIDAD, or TRINITY-ISLAND, is situated in the Atlantic or American ocean, betw"
+},
+{
+"headword": "THEOPHRASTUS",
+"norm": "THEOPHRASTUS",
+"kind": "caps",
+"chandra_edition": "EB.4",
+"host": "THEOLOGY",
+"offset": 52309,
+"host_cc": 54463,
+"file": "EB.4_ed2_v10_SCU-Appendix_190273290.jsonl",
+"line": 1450,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.5"
+],
+"context": "but these are written by later authors. THEOPHRASTUS, a celebrated Greek philosopher, was the son of Melanthus, and was"
+},
+{
+"headword": "BOSHIES-MEN",
+"norm": "BOSHIESMEN",
+"kind": "caps",
+"chandra_edition": "EB.5",
+"host": "BOSBOS",
+"offset": 8261,
+"host_cc": 13208,
+"file": "EB.5_ed3_v03_BAR-BZO_149977873.jsonl",
+"line": 1602,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "he open air at that season of the year. BOSHIES-MEN, a species of Hottentots, so called, according to Dr Sparrman, from"
+},
+{
+"headword": "Critias",
+"norm": "CRITIAS",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "CLEMENCY",
+"offset": 4695,
+"host_cc": 10099,
+"file": "EB.5_ed3_v05_CIC-DIA_149979156.jsonl",
+"line": 245,
+"other_editions": [
+"EB.10",
+"EB.16",
+"EB.9"
+],
+"context": "le ensued. The tyrants were overthrown. Critias, the most savage of them all, was killed on the spot: and as the army wa"
+},
+{
+"headword": "Lais",
+"norm": "LAIS",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "LAIRESSE",
+"offset": 1343,
+"host_cc": 3703,
+"file": "EB.5_ed3_v09_Hydrostatics-LES_149982181.jsonl",
+"line": 1401,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.9"
+],
+"context": "printed at London both in 4to and 8vo. Lais, a celebrated courtesan, daughter of Timandra the mistress of Alcibiades, b"
+},
+{
+"headword": "Terms",
+"norm": "TERMS",
+"kind": "title",
+"chandra_edition": "EB.5",
+"host": "TERM",
+"offset": 1322,
+"host_cc": 7326,
+"file": "EB.5_ed3_v18_STR-ZYM_191253817.jsonl",
+"line": 572,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "eculiar meaning in some art or science. Terms, the several times or seasons of the year, wherein the tribunals, or court"
+},
+{
+"headword": "ANALYTIC",
+"norm": "ANALYTIC",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "ANALYSIS",
+"offset": 2310,
+"host_cc": 3857,
+"file": "EB.9_ed4_v02_Part1_AME-ANS_192545783.jsonl",
+"line": 202,
+"other_editions": [
+"EB.11",
+"EB.4",
+"EB.5"
+],
+"context": "we otherwise call a synopsis. Anamaboa. ANALYTIC, or ANALYTICAL, something that belongs to, or partakes of, the nature o"
+},
+{
+"headword": "BOOKSELLER",
+"norm": "BOOKSELLER",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "BOOK-BINDING",
+"offset": 100448,
+"host_cc": 104432,
+"file": "EB.9_ed4_v04_Part1_Book-keeping-BRE_191253825.jsonl",
+"line": 0,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.15"
+],
+"context": "ong without being observed. Bookfeller. BOOKSELLER, one who trades in books, whe-ther he prints them himself, or gives t"
+},
+{
+"headword": "LEGION",
+"norm": "LEGION",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "LEGERDEMAIN",
+"offset": 124694,
+"host_cc": 125512,
+"file": "EB.9_ed4_v11_Part2_JUP-LIE_191679020.jsonl",
+"line": 758,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.5"
+],
+"context": "editerranean. Now thought to be Legune. LEGION, in Roman antiquity, a body of foot which consisted of different numbers"
+},
+{
+"headword": "MANTA",
+"norm": "MANTA",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "MANSLAUGHTER",
+"offset": 4468,
+"host_cc": 5972,
+"file": "EB.9_ed4_v12_Part2_MAH-Materia-medica_192545786.jsonl",
+"line": 173,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5"
+],
+"context": "provocation. See STABBING. MANTICHO-ra. MANTA, in Ichthyology; a flat fish mentioned by Ulloa and others, as exceedingly"
+},
+{
+"headword": "MILL",
+"norm": "MILL",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "MEK",
+"offset": 5606,
+"host_cc": 11876,
+"file": "EB.9_ed4_v14_Part1_MIC-Moral-philosophy_191253838.jsonl",
+"line": 50,
+"other_editions": [
+"EB.10",
+"EB.15",
+"EB.5"
+],
+"context": "atient. Milky Way. See ASTRONOMY Index. MILL, a machine for grinding corn, &c. of which there are various kinds, accordi"
+},
+{
+"headword": "TRINIDAD",
+"norm": "TRINIDAD",
+"kind": "caps",
+"chandra_edition": "EB.9",
+"host": "TRIGONOMETRY",
+"offset": 61818,
+"host_cc": 63641,
+"file": "EB.9_ed4_v20_Part2_THE-ZYM_191678901.jsonl",
+"line": 326,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.5"
+],
+"context": "order of grallæ. See ORNITHOLOGYIndex. TRINIDAD, an island in the gulf of Mexico, se-parated from New Andalusia, in Ter"
+}
+]
