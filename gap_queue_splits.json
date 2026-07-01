@@ -1,0 +1,127 @@
+[
+ {
+  "headword": "EDUCATION",
+  "norm": "EDUCATION",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "EDMUND",
+  "offset": 58,
+  "host_cc": 276640,
+  "file": "EB.5_ed3_v06_DIA-ETH_149979622.jsonl",
+  "line": 852,
+  "other_editions": [
+   "EB.4",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "EDUCATION may be defined, that series of means"
+ },
+ {
+  "headword": "EDUCATION",
+  "norm": "EDUCATION",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "EDMUND",
+  "offset": 44,
+  "host_cc": 276425,
+  "file": "EB.9_ed4_v07_Part2_Dyeing-Electricity_192692190.jsonl",
+  "line": 157,
+  "other_editions": [
+   "EB.4",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "EDUCATION may be defined, that series of means"
+ },
+ {
+  "headword": "EDUCATION",
+  "norm": "EDUCATION",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "EDMUND",
+  "offset": 44,
+  "host_cc": 275246,
+  "file": "EB.10_ed5_v07_CTE-Electricity_191678897.jsonl",
+  "line": 1821,
+  "other_editions": [
+   "EB.4",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "EDUCATION may be defined, that series of means"
+ },
+ {
+  "headword": "SCRIPTURE",
+  "norm": "SCRIPTURE",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "SCRIBONIUS",
+  "offset": 16761,
+  "host_cc": 451049,
+  "file": "EB.5_ed3_v17_SCO-STR_191253800.jsonl",
+  "line": 11,
+  "other_editions": [
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "SCRIPTURE is a word derived from the Latin Scriptura"
+ },
+ {
+  "headword": "CHINA",
+  "norm": "CHINA",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "VOCABULARY",
+  "offset": 2883,
+  "host_cc": 300197,
+  "file": "EB.9_ed4_v06_Part1_CHI-Conchology_192547776.jsonl",
+  "line": 14,
+  "other_editions": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "CHINA, a country of Asia"
+ },
+ {
+  "headword": "G E O M E T R Y",
+  "norm": "GEOMETRY",
+  "kind": "manual",
+  "chandra_edition": "EB.4",
+  "host": "GEOGRAPHY",
+  "offset": 139487,
+  "host_cc": 305708,
+  "file": "EB.4_ed2_v05_G-J_144850376.jsonl",
+  "line": 222,
+  "other_editions": [
+   "EB.1",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "G E O M E T R Y ORIGINALLY signified"
+ },
+ {
+  "headword": "G E O M E T R Y",
+  "norm": "GEOMETRY",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "GEOGRAPHY",
+  "offset": 204243,
+  "host_cc": 369725,
+  "file": "EB.5_ed3_v07_ETM-GOA_149981189.jsonl",
+  "line": 1746,
+  "other_editions": [
+   "EB.1",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "context": "G E O M E T R Y ORIGINALLY signified"
+ }
+]

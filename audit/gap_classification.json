@@ -1,0 +1,2731 @@
+[
+ {
+  "eb": "EB.10",
+  "key": "ANNUITIES",
+  "display": "ANNUITIES.1",
+  "peak": 210386,
+  "head_pages": 0,
+  "best_host_occ": 38,
+  "host": [
+   "ANNUITY",
+   33668,
+   "EB.10_ed5_v02_AME-ASS_19168906:491"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "ARGYLESHIRE",
+  "display": "ARGYLESHIRE",
+  "peak": 158883,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "SCOTLAND",
+   1352898,
+   "EB.10_ed5_v18_RHI-SCR_19298425:837"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "BOOKBINDING",
+  "display": "BOOK-BINDING",
+  "peak": 100447,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BOOK",
+   100005,
+   "EB.10_ed5_v04_Book-keeping-BUR:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "BUCAINEER",
+  "display": "BUCAINEER",
+  "peak": 49834,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "BUENOSAYRES",
+  "display": "BUENOSAYRES",
+  "peak": 165435,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "CANARYISLANDS",
+  "display": "CanaryIslands",
+  "peak": 32448,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "CEYLON",
+  "display": "CEYLON",
+  "peak": 83119,
+  "head_pages": 0,
+  "best_host_occ": 49,
+  "host": [
+   "BOTANY",
+   1409063,
+   "EB.10_ed5_v04_Book-keeping-BUR:116"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "CHINA",
+  "display": "CHINA",
+  "peak": 316872,
+  "head_pages": 0,
+  "best_host_occ": 96,
+  "host": [
+   "BOTANY",
+   1409063,
+   "EB.10_ed5_v04_Book-keeping-BUR:116"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "COPYHOLD",
+  "display": "COPYHOLD",
+  "peak": 60825,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "LAVORI",
+   796050,
+   "EB.10_ed5_v11_HYD-LIE_19254778:1725"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "COPYRIGHT",
+  "display": "COPYRIGHT",
+  "peak": 53169,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "CRIME",
+  "display": "CRIME and PUNISHMENT",
+  "peak": 36833,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "CRIM-TARTARS",
+   38349,
+   "EB.10_ed5_v06_CHI-Crystallizat:1999"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "EDUCATION",
+  "display": "EDUCATION",
+  "peak": 277059,
+  "head_pages": 0,
+  "best_host_occ": 241,
+  "host": [
+   "EDMUND",
+   275246,
+   "EB.10_ed5_v07_CTE-Electricity_:1821"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "FOUNDERY",
+  "display": "FOUNDERY OF BELLS",
+  "peak": 34585,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "GALWAY",
+  "display": "GALWAY",
+  "peak": 36888,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "GALVANISM",
+   252739,
+   "EB.10_ed5_v09_FOR-GOT_19310910:569"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "HERBACEOUS",
+  "display": "HERBACEOUS PLANTS",
+  "peak": 214670,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "BOTANY",
+   1409063,
+   "EB.10_ed5_v04_Book-keeping-BUR:116"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "MACEDONIA",
+  "display": "MACEDONIA",
+  "peak": 125552,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "PAUL",
+   54113,
+   "EB.10_ed5_v16_PAR-Poetry_19269:139"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "MAN",
+  "display": "MAN",
+  "peak": 98551,
+  "head_pages": 0,
+  "best_host_occ": 477,
+  "host": [
+   "METAPHYSICS",
+   864594,
+   "EB.10_ed5_v13_MAT-MIC_19220089:354"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "treatise reorganization"
+ },
+ {
+  "eb": "EB.10",
+  "key": "MYTHOLOGY",
+  "display": "MYTHOLOGY",
+  "peak": 68961,
+  "head_pages": 0,
+  "best_host_occ": 56,
+  "host": [
+   "MYSTERIES",
+   196705,
+   "EB.10_ed5_v14_MIC-NIC_19220090:744"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "PAPERMONEY",
+  "display": "PAPERMONEY",
+  "peak": 178327,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "PARTHIA",
+  "display": "PARTHIA",
+  "peak": 62866,
+  "head_pages": 0,
+  "best_host_occ": 12,
+  "host": [
+   "ROME",
+   914997,
+   "EB.10_ed5_v18_RHI-SCR_19298425:170"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "PENNSYLVANIA",
+  "display": "PENNSYLVANIA",
+  "peak": 34647,
+  "head_pages": 0,
+  "best_host_occ": 32,
+  "host": [
+   "AMERICA",
+   656590,
+   "EB.10_ed5_v02_AME-ASS_19168906:3"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "PHYSICS",
+  "display": "PHYSICS",
+  "peak": 151250,
+  "head_pages": 0,
+  "best_host_occ": 14,
+  "host": [
+   "PHYSIOLOGY",
+   727895,
+   "EB.10_ed5_v16_PAR-Poetry_19269:773"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "covered under NATURAL PHILOSOPHY"
+ },
+ {
+  "eb": "EB.10",
+  "key": "PRECESSION",
+  "display": "PRECESSION",
+  "peak": 45358,
+  "head_pages": 0,
+  "best_host_occ": 87,
+  "host": [
+   "ASTRONOMY",
+   1183484,
+   "EB.10_ed5_v03_ASS-BOO_19310831:63"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "PROBABILITY",
+  "display": "PROBABILITY",
+  "peak": 363353,
+  "head_pages": 0,
+  "best_host_occ": 21,
+  "host": [
+   "PAINTING",
+   458354,
+   "EB.10_ed5_v15_NIC-PAR_19220089:890"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone treatise from 6th/7th ed"
+ },
+ {
+  "eb": "EB.10",
+  "key": "PROPHECY",
+  "display": "PROPHECY",
+  "peak": 51206,
+  "head_pages": 0,
+  "best_host_occ": 64,
+  "host": [
+   "PROPERTY",
+   50983,
+   "EB.10_ed5_v17_Poetry-RHI_19168:605"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "ROSSSHIRE",
+  "display": "ROSS-SHIRE",
+  "peak": 43887,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "SCOTLAND",
+   1352898,
+   "EB.10_ed5_v18_RHI-SCR_19298425:837"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "SHEEP",
+  "display": "SHEEP",
+  "peak": 57267,
+  "head_pages": 0,
+  "best_host_occ": 232,
+  "host": [
+   "BOTANY",
+   1409063,
+   "EB.10_ed5_v04_Book-keeping-BUR:116"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "SIMSON",
+  "display": "SIMSON, Dr. ROBERT",
+  "peak": 31127,
+  "head_pages": 0,
+  "best_host_occ": 7,
+  "host": [
+   "PORISM",
+   31484,
+   "EB.10_ed5_v17_Poetry-RHI_19168:192"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "STEAMENGINE",
+  "display": "STEAM-ENGINE",
+  "peak": 384465,
+  "head_pages": 0,
+  "best_host_occ": 53,
+  "host": [
+   "STEAM-E",
+   198752,
+   "EB.10_ed5_v19_Scripture-SUG_19:1187"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "SWITZERLAND",
+  "display": "SWITZERLAND",
+  "peak": 69847,
+  "head_pages": 0,
+  "best_host_occ": 28,
+  "host": [
+   "MINERALOGY",
+   627494,
+   "EB.10_ed5_v14_MIC-NIC_19220090:109"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "TONNAGE",
+  "display": "TONNAGE",
+  "peak": 60776,
+  "head_pages": 0,
+  "best_host_occ": 46,
+  "host": [
+   "SHIP-BUILDING",
+   369923,
+   "EB.10_ed5_v19_Scripture-SUG_19:481"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "WAR",
+  "display": "WAR",
+  "peak": 244179,
+  "head_pages": 0,
+  "best_host_occ": 745,
+  "host": [
+   "BRITAIN",
+   1943085,
+   "EB.10_ed5_v04_Book-keeping-BUR:565"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone WAR treatise is a 7th-ed innovation"
+ },
+ {
+  "eb": "EB.10",
+  "key": "WATERWORKS",
+  "display": "WATER-WORKS",
+  "peak": 204307,
+  "head_pages": 0,
+  "best_host_occ": 10,
+  "host": [
+   "WATER-W",
+   198508,
+   "EB.10_ed5_v20_SUI-ZYM_19167889:1502"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "SPAIN",
+   396312,
+   "EB.10_ed5_v19_Scripture-SUG_19:927"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.10",
+  "key": "WIND",
+  "display": "WIND",
+  "peak": 76539,
+  "head_pages": 0,
+  "best_host_occ": 205,
+  "host": [
+   "SEAMANSHIP",
+   157259,
+   "EB.10_ed5_v19_Scripture-SUG_19:63"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "ALEUTIAN",
+  "display": "ALEUTIAN",
+  "peak": 41116,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "KAMTSCHATKA",
+   48567,
+   "EB.11_ed6_v11_HYD-LIE_19298425:1096"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "ANGLING",
+  "display": "ANGLING",
+  "peak": 136763,
+  "head_pages": 0,
+  "best_host_occ": 8,
+  "host": [
+   "ANGLESEY",
+   33028,
+   "EB.11_ed6_v02_America-ASS_1920:397"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "ANNUITIES",
+  "display": "ANNUITIES.1",
+  "peak": 210386,
+  "head_pages": 0,
+  "best_host_occ": 40,
+  "host": [
+   "ANNUITY",
+   34577,
+   "EB.11_ed6_v02_America-ASS_1920:494"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "ARGYLESHIRE",
+  "display": "ARGYLESHIRE",
+  "peak": 158883,
+  "head_pages": 0,
+  "best_host_occ": 7,
+  "host": [
+   "SCOTLAND",
+   1297314,
+   "EB.11_ed6_v18_RHI-Scripture_19:812"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "BOOKBINDING",
+  "display": "BOOK-BINDING",
+  "peak": 100447,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BOOK",
+   100806,
+   "EB.11_ed6_v04_BOO-BUR_19220066:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "BUCANEER",
+  "display": "BUCANEER",
+  "peak": 49873,
+  "head_pages": 0,
+  "best_host_occ": 10,
+  "host": [
+   "BUCAINEER",
+   49834,
+   "EB.11_ed6_v04_BOO-BUR_19220066:720"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "BUENOSAYRES",
+  "display": "BUENOSAYRES",
+  "peak": 165435,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "CANARYISLANDS",
+  "display": "CanaryIslands",
+  "peak": 32448,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "CELTAE",
+  "display": "CELTAE",
+  "peak": 30832,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "ROME",
+   910912,
+   "EB.11_ed6_v18_RHI-Scripture_19:167"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "CEYLON",
+  "display": "CEYLON",
+  "peak": 83119,
+  "head_pages": 0,
+  "best_host_occ": 49,
+  "host": [
+   "BOTANY",
+   1434023,
+   "EB.11_ed6_v04_BOO-BUR_19220066:118"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "CHINA",
+  "display": "CHINA",
+  "peak": 316872,
+  "head_pages": 0,
+  "best_host_occ": 97,
+  "host": [
+   "BOTANY",
+   1434023,
+   "EB.11_ed6_v04_BOO-BUR_19220066:118"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "COPYHOLD",
+  "display": "COPYHOLD",
+  "peak": 60825,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "CAPIII",
+   785921,
+   "EB.11_ed6_v11_HYD-LIE_19298425:1693"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "COPYRIGHT",
+  "display": "COPYRIGHT",
+  "peak": 53169,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "FOUNDRY",
+  "display": "FOUNDRY of Statues",
+  "peak": 41091,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "GALWAY",
+  "display": "GALWAY",
+  "peak": 36888,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "IRELAND",
+   242379,
+   "EB.11_ed6_v11_HYD-LIE_19298425:840"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "GUNPOWDER",
+  "display": "GUNPOWDER",
+  "peak": 77284,
+  "head_pages": 0,
+  "best_host_occ": 43,
+  "host": [
+   "GUNNERY",
+   269000,
+   "EB.11_ed6_v10_GOT-Hydrodynamic:381"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "GUNS",
+  "display": "GUN-Smithery",
+  "peak": 44208,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "GUN-SMITHERY",
+   44172,
+   "EB.11_ed6_v10_GOT-Hydrodynamic:384"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "HERBACEOUS",
+  "display": "HERBACEOUS PLANTS",
+  "peak": 214670,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "BOTANY",
+   1434023,
+   "EB.11_ed6_v04_BOO-BUR_19220066:118"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "II",
+  "display": "Improvements in the Machinery during the Reign of Charles II",
+  "peak": 569989,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "INVERNESSSHIRE",
+  "display": "INVERNESS-SHIRE",
+  "peak": 326476,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "MINERALOGY",
+   628780,
+   "EB.11_ed6_v14_MIC-NIC_19168906:105"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "MACEDONIA",
+  "display": "MACEDONIA",
+  "peak": 125552,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "PAUL",
+   54082,
+   "EB.11_ed6_v16_PAR-Poetry_19254:131"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "MAN",
+  "display": "MAN",
+  "peak": 98551,
+  "head_pages": 0,
+  "best_host_occ": 469,
+  "host": [
+   "METAPHYSICS",
+   867817,
+   "EB.11_ed6_v13_MAT-MIC_19220032:358"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "treatise reorganization"
+ },
+ {
+  "eb": "EB.11",
+  "key": "MYTHOLOGY",
+  "display": "MYTHOLOGY",
+  "peak": 68961,
+  "head_pages": 0,
+  "best_host_occ": 57,
+  "host": [
+   "MYSTERIES",
+   195368,
+   "EB.11_ed6_v14_MIC-NIC_19168906:738"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "NEWTONIAN",
+  "display": "NEWTONIAN Philosophy",
+  "peak": 35686,
+  "head_pages": 0,
+  "best_host_occ": 12,
+  "host": [
+   "NEWTON",
+   53817,
+   "EB.11_ed6_v14_MIC-NIC_19168906:1029"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "PAPERMONEY",
+  "display": "PAPERMONEY",
+  "peak": 178327,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "PENNSYLVANIA",
+  "display": "PENNSYLVANIA",
+  "peak": 34647,
+  "head_pages": 0,
+  "best_host_occ": 32,
+  "host": [
+   "AMERICA",
+   904281,
+   "EB.11_ed6_v02_America-ASS_1920:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "PETERSBURG",
+  "display": "PETERSBURG",
+  "peak": 58091,
+  "head_pages": 0,
+  "best_host_occ": 64,
+  "host": [
+   "RUSSIA",
+   356513,
+   "EB.11_ed6_v18_RHI-Scripture_19:313"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "PHYSICS",
+  "display": "PHYSICS",
+  "peak": 151250,
+  "head_pages": 0,
+  "best_host_occ": 15,
+  "host": [
+   "PHYSIOLOGY",
+   727277,
+   "EB.11_ed6_v16_PAR-Poetry_19254:761"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "covered under NATURAL PHILOSOPHY"
+ },
+ {
+  "eb": "EB.11",
+  "key": "PROPHECY",
+  "display": "PROPHECY",
+  "peak": 51206,
+  "head_pages": 0,
+  "best_host_occ": 56,
+  "host": [
+   "PROPERTY",
+   81806,
+   "EB.11_ed6_v17_Poetry-RHI_19254:596"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "RESISTANCE",
+  "display": "RESISTANCE",
+  "peak": 231826,
+  "head_pages": 0,
+  "best_host_occ": 191,
+  "host": [
+   "RESISTANCEOFFLUIDS",
+   221289,
+   "EB.11_ed6_v17_Poetry-RHI_19254:1454"
+  ],
+  "status": "RENAME_VARIANT",
+  "note": "RESISTANCE OF FLUIDS"
+ },
+ {
+  "eb": "EB.11",
+  "key": "SIMSON",
+  "display": "SIMSON, Dr. ROBERT",
+  "peak": 31127,
+  "head_pages": 0,
+  "best_host_occ": 7,
+  "host": [
+   "PORISM",
+   31525,
+   "EB.11_ed6_v17_Poetry-RHI_19254:191"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "SWITZERLAND",
+  "display": "SWITZERLAND",
+  "peak": 69847,
+  "head_pages": 0,
+  "best_host_occ": 28,
+  "host": [
+   "MINERALOGY",
+   628780,
+   "EB.11_ed6_v14_MIC-NIC_19168906:105"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "THUNDER",
+  "display": "THUNDER",
+  "peak": 78979,
+  "head_pages": 0,
+  "best_host_occ": 76,
+  "host": [
+   "ELECTRICITY",
+   1106835,
+   "EB.11_ed6_v07_CTE-Electricity_:1864"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "TONNAGE",
+  "display": "TONNAGE",
+  "peak": 60776,
+  "head_pages": 0,
+  "best_host_occ": 43,
+  "host": [
+   "SHIP-BUILDING",
+   373172,
+   "EB.11_ed6_v19_Scripture-SUG_19:463"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "VI",
+  "display": "free masonry flourished in the reign of Henry VI",
+  "peak": 61663,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "WAR",
+  "display": "WAR",
+  "peak": 244179,
+  "head_pages": 0,
+  "best_host_occ": 725,
+  "host": [
+   "BRITAIN",
+   1944563,
+   "EB.11_ed6_v04_BOO-BUR_19220066:555"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone WAR treatise is a 7th-ed innovation"
+ },
+ {
+  "eb": "EB.11",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 5,
+  "host": [
+   "SPAIN",
+   394559,
+   "EB.11_ed6_v19_Scripture-SUG_19:900"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.11",
+  "key": "WIND",
+  "display": "WIND",
+  "peak": 76539,
+  "head_pages": 0,
+  "best_host_occ": 202,
+  "host": [
+   "SEAMANSHIP",
+   155268,
+   "EB.11_ed6_v19_Scripture-SUG_19:44"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "ARGYLESHIRE",
+  "display": "ARGYLESHIRE",
+  "peak": 158883,
+  "head_pages": 2,
+  "best_host_occ": 5,
+  "host": [
+   "MINERALOGY",
+   872679,
+   "EB.15_ed7_v15_MEY-Navigation_1:105"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "ART",
+  "display": "ART",
+  "peak": 61540,
+  "head_pages": 0,
+  "best_host_occ": 314,
+  "host": [
+   "PAINTING",
+   318256,
+   "EB.15_ed7_v16_Navigation-PAN_1:1013"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "BELGIUM",
+  "display": "BELGIUM",
+  "peak": 262132,
+  "head_pages": 0,
+  "best_host_occ": 139,
+  "host": [
+   "NETHERLANDS",
+   294988,
+   "EB.15_ed7_v16_Navigation-PAN_1:98"
+  ],
+  "status": "EDITORIAL_PLACEMENT",
+  "note": "inside NETHERLANDS"
+ },
+ {
+  "eb": "EB.15",
+  "key": "BORING",
+  "display": "BORING",
+  "peak": 40294,
+  "head_pages": 6,
+  "best_host_occ": 21,
+  "host": [
+   "COLLIERY",
+   109363,
+   "EB.15_ed7_v07_CLO-Dialling_193:158"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "BUCAINEER",
+  "display": "BUCAINEER",
+  "peak": 49834,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "BUENOS",
+  "display": "BUENOS AYRES",
+  "peak": 72199,
+  "head_pages": 0,
+  "best_host_occ": 145,
+  "host": [
+   "BUENOSAYRES",
+   165435,
+   "EB.15_ed7_v05_BOR-CAL_19369608:459"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "BURNS",
+  "display": "BURNS, ROBERT",
+  "peak": 42406,
+  "head_pages": 4,
+  "best_host_occ": 123,
+  "host": [
+   "CHEMISTRY",
+   1089424,
+   "EB.15_ed7_v06_CAL-Clock_193322:1292"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "CANARYISLANDS",
+  "display": "CanaryIslands",
+  "peak": 32448,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "CLAY",
+  "display": "CLAY",
+  "peak": 35099,
+  "head_pages": 0,
+  "best_host_occ": 138,
+  "host": [
+   "MINERALOGY",
+   872679,
+   "EB.15_ed7_v15_MEY-Navigation_1:105"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "COPYHOLD",
+  "display": "COPYHOLD",
+  "peak": 60825,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BRITAIN",
+   2264549,
+   "EB.15_ed7_v05_BOR-CAL_19369608:312"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "DOMINGO",
+  "display": "DOMINGO, St",
+  "peak": 66400,
+  "head_pages": 0,
+  "best_host_occ": 29,
+  "host": [
+   "STDOMINGO",
+   38431,
+   "EB.15_ed7_v08_DIA-England_1933:369"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "EARTHQUAKE",
+  "display": "EARTHQUAKE",
+  "peak": 157080,
+  "head_pages": 0,
+  "best_host_occ": 11,
+  "host": [
+   "\u00c6TNA",
+   66218,
+   "EB.15_ed7_v02_A-Anatomy_192984:1019"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "ENGLISH",
+  "display": "ENGLISH CHANNEL",
+  "peak": 43608,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "MINERALOGY",
+   872679,
+   "EB.15_ed7_v15_MEY-Navigation_1:105"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "FIXED",
+  "display": "FIXED",
+  "peak": 47451,
+  "head_pages": 0,
+  "best_host_occ": 155,
+  "host": [
+   "MECHANICS",
+   679703,
+   "EB.15_ed7_v14_Magnetism-Mexico:533"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "FOUNDRY",
+  "display": "FOUNDRY of Statues",
+  "peak": 41091,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "GALIANI",
+  "display": "GALIANI",
+  "peak": 124846,
+  "head_pages": 0,
+  "best_host_occ": 5,
+  "host": [
+   "DISSERTATION FIRST",
+   1468021,
+   "EB.15_ed7_v01_Preliminary-diss:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "GRANDEE",
+  "display": "GRANDEE",
+  "peak": 42678,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "PHILOLOGY",
+   552746,
+   "EB.15_ed7_v17_PAN-Plastic-natu:626"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "GUNS",
+  "display": "GUN-Smithery",
+  "peak": 44208,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "HUSBAND",
+  "display": "HUSBAND AND WIFE",
+  "peak": 57943,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "ENGLAND",
+   322310,
+   "EB.15_ed7_v09_England-FRA_1936:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "JEW",
+  "display": "JEW",
+  "peak": 102496,
+  "head_pages": 0,
+  "best_host_occ": 8,
+  "host": [
+   "JEWS",
+   132063,
+   "EB.15_ed7_v12_Hydrodynamics-KY:751"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "LINNAEUS",
+  "display": "LINN\u00c6US",
+  "peak": 34399,
+  "head_pages": 0,
+  "best_host_occ": 90,
+  "host": [
+   "MOLLUSCA",
+   413034,
+   "EB.15_ed7_v15_MEY-Navigation_1:249"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "LONGITUDE",
+  "display": "LONGITUDE",
+  "peak": 59502,
+  "head_pages": 5,
+  "best_host_occ": 206,
+  "host": [
+   "PRELIMINARYPRINCIPLES",
+   81727,
+   "EB.15_ed7_v15_MEY-Navigation_1:795"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "MADEIRAS",
+  "display": "MADEIRAS",
+  "peak": 46670,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "PORTUGAL",
+   167083,
+   "EB.15_ed7_v18_PLA-QUI_19346909:285"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "MAHOMET",
+  "display": "MAHOMET",
+  "peak": 34383,
+  "head_pages": 0,
+  "best_host_occ": 24,
+  "host": [
+   "ARABIA",
+   167622,
+   "EB.15_ed7_v03_Anatomy-Astronom:533"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "MILK",
+  "display": "MILK",
+  "peak": 44470,
+  "head_pages": 4,
+  "best_host_occ": 145,
+  "host": [
+   "MILITIA",
+   69633,
+   "EB.15_ed7_v15_MEY-Navigation_1:73"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "MINERAL",
+  "display": "MINERAL Waters",
+  "peak": 59808,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "PHYSICALGEOGRAPHY",
+   430606,
+   "EB.15_ed7_v17_PAN-Plastic-natu:673"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "NEUTRALITY",
+  "display": "NEUTRALITY",
+  "peak": 32648,
+  "head_pages": 0,
+  "best_host_occ": 24,
+  "host": [
+   "BRITAIN",
+   2264549,
+   "EB.15_ed7_v05_BOR-CAL_19369608:312"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "NEWTONIAN",
+  "display": "NEWTONIAN Philosophy",
+  "peak": 35686,
+  "head_pages": 0,
+  "best_host_occ": 11,
+  "host": [
+   "DISSERTATION THIRD",
+   695749,
+   "EB.15_ed7_v01_Preliminary-diss:2"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "RESISTANCE",
+  "display": "RESISTANCE",
+  "peak": 231826,
+  "head_pages": 0,
+  "best_host_occ": 172,
+  "host": [
+   "RESISTANCEOFFLUIDS",
+   166756,
+   "EB.15_ed7_v19_RAB-SCU_19305750:364"
+  ],
+  "status": "RENAME_VARIANT",
+  "note": "RESISTANCE OF FLUIDS"
+ },
+ {
+  "eb": "EB.15",
+  "key": "ROME",
+  "display": "ROME",
+  "peak": 914997,
+  "head_pages": 13,
+  "best_host_occ": 556,
+  "host": [
+   "ROMANHISTORY",
+   634492,
+   "EB.15_ed7_v19_RAB-SCU_19305750:566"
+  ],
+  "status": "RENAME_VARIANT",
+  "note": "ROMAN HISTORY"
+ },
+ {
+  "eb": "EB.15",
+  "key": "SCEPTICISM",
+  "display": "SCEPTICISM",
+  "peak": 39676,
+  "head_pages": 0,
+  "best_host_occ": 39,
+  "host": [
+   "DISSERTATION FIRST",
+   1468021,
+   "EB.15_ed7_v01_Preliminary-diss:0"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "SERPENT",
+  "display": "SERPENT",
+  "peak": 36226,
+  "head_pages": 0,
+  "best_host_occ": 48,
+  "host": [
+   "SERPENTS",
+   268504,
+   "EB.15_ed7_v20_Sculpture-SUR_19:225"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "STEAMENGINE",
+  "display": "STEAM-ENGINE",
+  "peak": 384465,
+  "head_pages": 15,
+  "best_host_occ": 177,
+  "host": [
+   "THESTEAM-ENGINE",
+   459751,
+   "EB.15_ed7_v20_Sculpture-SUR_19:923"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "TAXATION",
+  "display": "TAXATION",
+  "peak": 296747,
+  "head_pages": 0,
+  "best_host_occ": 24,
+  "host": [
+   "POLITICAL ECONOMY",
+   398433,
+   "EB.15_ed7_v18_PLA-QUI_19346909:121"
+  ],
+  "status": "EDITORIAL_PLACEMENT",
+  "note": "inside POLITICAL ECONOMY (spun out as TAXATION in 8th ed)"
+ },
+ {
+  "eb": "EB.15",
+  "key": "TRADE",
+  "display": "TRADE MUSEUMS AND TRADE SCHOOLS",
+  "peak": 36688,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "VENICE",
+  "display": "VENICE",
+  "peak": 47982,
+  "head_pages": 0,
+  "best_host_occ": 18,
+  "host": [
+   "ITALY",
+   193765,
+   "EB.15_ed7_v12_Hydrodynamics-KY:551"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.15",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 68,
+  "host": [
+   "BRITAIN",
+   2264549,
+   "EB.15_ed7_v05_BOR-CAL_19369608:312"
+  ],
+  "status": "EDITORIAL_PLACEMENT",
+  "note": "biography appears only after death (8th ed)"
+ },
+ {
+  "eb": "EB.15",
+  "key": "YORKSHIRE",
+  "display": "YORKSHIRE",
+  "peak": 30852,
+  "head_pages": 0,
+  "best_host_occ": 75,
+  "host": [
+   "MINERALOGY",
+   872679,
+   "EB.15_ed7_v15_MEY-Navigation_1:105"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "BATHING",
+  "display": "BATHING",
+  "peak": 44831,
+  "head_pages": 0,
+  "best_host_occ": 28,
+  "host": [
+   "MEDICINE",
+   1957931,
+   "EB.4_ed2_v06_K-Medicine_144850:1619"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "BUENOSAYRES",
+  "display": "BUENOSAYRES",
+  "peak": 165435,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "COLOURS",
+  "display": "COLOURS, in the Latin and Greek churches",
+  "peak": 67683,
+  "head_pages": 0,
+  "best_host_occ": 175,
+  "host": [
+   "CHROMATICS",
+   76302,
+   "EB.4_ed2_v03_C_144850374.jsonl:1716"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "CONNECTICUT",
+  "display": "CONNECTICUT",
+  "peak": 57302,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "CRAYON",
+  "display": "CRAYON",
+  "peak": 33440,
+  "head_pages": 0,
+  "best_host_occ": 25,
+  "host": [
+   "CRAYON-PAINTING",
+   33901,
+   "EB.4_ed2_v03_C_144850374.jsonl:3217"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "CRIME",
+  "display": "CRIME and PUNISHMENT",
+  "peak": 36833,
+  "head_pages": 0,
+  "best_host_occ": 7,
+  "host": [
+   "CRIM-TARTARY",
+   37377,
+   "EB.4_ed2_v03_C_144850374.jsonl:3268"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "DOCKYARDS",
+  "display": "Dock-Yards",
+  "peak": 70918,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "SHIP-BUILDING",
+   49110,
+   "EB.4_ed2_v10_SCU-Appendix_1902:321"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "FOUNDERY",
+  "display": "FOUNDERY OF BELLS",
+  "peak": 34585,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "GEOMETRY",
+  "display": "GEOMETRY",
+  "peak": 264060,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "GEOGRAPHY",
+   305708,
+   "EB.4_ed2_v05_G-J_144850376.jso:222"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "GUNPOWDER",
+  "display": "GUNPOWDER",
+  "peak": 77284,
+  "head_pages": 0,
+  "best_host_occ": 26,
+  "host": [
+   "GUNNERY",
+   229423,
+   "EB.4_ed2_v05_G-J_144850376.jso:750"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "HIPPOPOTAMUS",
+  "display": "HIPPOPOTAMUS",
+  "peak": 40264,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "MEDICINE",
+   1957931,
+   "EB.4_ed2_v06_K-Medicine_144850:1619"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "MACEDONIA",
+  "display": "MACEDONIA",
+  "peak": 125552,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "MACEDON",
+   138747,
+   "EB.4_ed2_v06_K-Medicine_144850:1098"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "NEW",
+  "display": "NEW YORK",
+  "peak": 55050,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "BRITAIN",
+   537994,
+   "EB.4_ed2_v02_Astronomy-BZO_144:2600"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "PASSION",
+  "display": "PASSION",
+  "peak": 79176,
+  "head_pages": 0,
+  "best_host_occ": 52,
+  "host": [
+   "SENTIMENTS",
+   44336,
+   "EB.4_ed2_v10_SCU-Appendix_1902:151"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "PENNSYLVANIA",
+  "display": "PENNSYLVANIA",
+  "peak": 34647,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "AMERICA",
+   131415,
+   "EB.4_ed2_v01_A-AST_144850370.j:1694"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "PROBABILITY",
+  "display": "PROBABILITY",
+  "peak": 363353,
+  "head_pages": 0,
+  "best_host_occ": 29,
+  "host": [
+   "METAPHYSICS",
+   187718,
+   "EB.4_ed2_v07_Medicines-Optics_:166"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone treatise from 6th/7th ed"
+ },
+ {
+  "eb": "EB.4",
+  "key": "SCULPTURE",
+  "display": "SCULPTURE",
+  "peak": 209131,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "ATHENS",
+   37367,
+   "EB.4_ed2_v02_Astronomy-BZO_144:45"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "STATICS",
+  "display": "STATICS",
+  "peak": 65521,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "WAR",
+  "display": "WAR",
+  "peak": 244179,
+  "head_pages": 0,
+  "best_host_occ": 188,
+  "host": [
+   "ROME",
+   909945,
+   "EB.4_ed2_v09_POI-SCU_190273289:1330"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone WAR treatise is a 7th-ed innovation"
+ },
+ {
+  "eb": "EB.4",
+  "key": "WATERWORKS",
+  "display": "WATER-WORKS",
+  "peak": 204307,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "PYROTECHNY",
+   220694,
+   "EB.4_ed2_v09_POI-SCU_190273289:606"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.4",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BRITAIN",
+   537994,
+   "EB.4_ed2_v02_Astronomy-BZO_144:2600"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "BUCAINEER",
+  "display": "BUCAINEER",
+  "peak": 49834,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "BUENOSAYRES",
+  "display": "BUENOSAYRES",
+  "peak": 165435,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "CELTAE",
+  "display": "CELTAE",
+  "peak": 30832,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "COMET",
+  "display": "COMET",
+  "peak": 90399,
+  "head_pages": 0,
+  "best_host_occ": 228,
+  "host": [
+   "ASTRONOMY",
+   1231916,
+   "EB.5_ed3_v02_ANG-BAR_149977338:1383"
+  ],
+  "status": "EDITORIAL_PLACEMENT",
+  "note": "inside ASTRONOMY treatise"
+ },
+ {
+  "eb": "EB.5",
+  "key": "CRIME",
+  "display": "CRIME and PUNISHMENT",
+  "peak": 36833,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "CRIM-TARTARY",
+   36803,
+   "EB.5_ed3_v05_CIC-DIA_149979156:1747"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "DOCKYARDS",
+  "display": "Dock-Yards",
+  "peak": 70918,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "INDIA",
+   258806,
+   "EB.5_ed3_v09_Hydrostatics-LES_:472"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "EDUCATION",
+  "display": "EDUCATION",
+  "peak": 277059,
+  "head_pages": 0,
+  "best_host_occ": 274,
+  "host": [
+   "EDMUND",
+   276640,
+   "EB.5_ed3_v06_DIA-ETH_149979622:852"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "FOUNDERY",
+  "display": "FOUNDERY OF BELLS",
+  "peak": 34585,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "FOUNDRY",
+   41091,
+   "EB.5_ed3_v07_ETM-GOA_149981189:1113"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "GEOMETRY",
+  "display": "GEOMETRY",
+  "peak": 264060,
+  "head_pages": 0,
+  "best_host_occ": 25,
+  "host": [
+   "ALGEBRA",
+   236214,
+   "EB.5_ed3_v01_A-ANG_190273291.j:1485"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "HERCULANEUM",
+  "display": "HERCULANEUM",
+  "peak": 48519,
+  "head_pages": 0,
+  "best_host_occ": 5,
+  "host": [
+   "PAINTING",
+   445224,
+   "EB.5_ed3_v13_NEH-PAS_191253798:1011"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "LINLITHGOWSHIRE",
+  "display": "LINLITHGOWSHIRE",
+  "peak": 57882,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "MACEDONIA",
+  "display": "MACEDONIA",
+  "peak": 125552,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "PAUL",
+   54042,
+   "EB.5_ed3_v14_PAS-PLA_192200061:102"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "NEW",
+  "display": "NEW YORK",
+  "peak": 55050,
+  "head_pages": 0,
+  "best_host_occ": 62,
+  "host": [
+   "AMERICA",
+   293334,
+   "EB.5_ed3_v01_A-ANG_190273291.j:1862"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "NEWTONIAN",
+  "display": "NEWTONIAN Philosophy",
+  "peak": 35686,
+  "head_pages": 0,
+  "best_host_occ": 12,
+  "host": [
+   "NEWTON",
+   56155,
+   "EB.5_ed3_v13_NEH-PAS_191253798:95"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "PAPERMONEY",
+  "display": "PAPERMONEY",
+  "peak": 178327,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "PENNSYLVANIA",
+  "display": "PENNSYLVANIA",
+  "peak": 34647,
+  "head_pages": 0,
+  "best_host_occ": 9,
+  "host": [
+   "AMERICA",
+   293334,
+   "EB.5_ed3_v01_A-ANG_190273291.j:1862"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "PLANT",
+  "display": "PLANT",
+  "peak": 61776,
+  "head_pages": 0,
+  "best_host_occ": 138,
+  "host": [
+   "AGRICULTURE",
+   544143,
+   "EB.5_ed3_v01_A-ANG_190273291.j:1122"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "PROBABILITY",
+  "display": "PROBABILITY",
+  "peak": 363353,
+  "head_pages": 0,
+  "best_host_occ": 20,
+  "host": [
+   "PHILOLOGY",
+   541278,
+   "EB.5_ed3_v14_PAS-PLA_192200061:646"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone treatise from 6th/7th ed"
+ },
+ {
+  "eb": "EB.5",
+  "key": "SCRIPTURE",
+  "display": "SCRIPTURE",
+  "peak": 317297,
+  "head_pages": 0,
+  "best_host_occ": 102,
+  "host": [
+   "SCRIBONIUS",
+   451049,
+   "EB.5_ed3_v17_SCO-STR_191253800:11"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "STRENGTH",
+  "display": "STRENGTH OF MATERIALS",
+  "peak": 252395,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "WATER-WORKS",
+   176262,
+   "EB.5_ed3_v18_STR-ZYM_191253817:1819"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.5",
+  "key": "WAR",
+  "display": "WAR",
+  "peak": 244179,
+  "head_pages": 0,
+  "best_host_occ": 295,
+  "host": [
+   "BRITAIN",
+   986192,
+   "EB.5_ed3_v03_BAR-BZO_149977873:2056"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone WAR treatise is a 7th-ed innovation"
+ },
+ {
+  "eb": "EB.5",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BRITAIN",
+   986192,
+   "EB.5_ed3_v03_BAR-BZO_149977873:2056"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "ANNUITIES",
+  "display": "ANNUITIES.1",
+  "peak": 210386,
+  "head_pages": 0,
+  "best_host_occ": 38,
+  "host": [
+   "ANNUITY",
+   34042,
+   "EB.9_ed4_v02_Part1_AME-ANS_192:483"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "ARGYLESHIRE",
+  "display": "ARGYLESHIRE",
+  "peak": 158883,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "GEOLOGY",
+   788475,
+   "EB.9_ed4_v09_Part2_Gardening-G:236"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "BUCAINEER",
+  "display": "BUCAINEER",
+  "peak": 49834,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "BUENOSAYRES",
+  "display": "BUENOSAYRES",
+  "peak": 165435,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "CANARYISLANDS",
+  "display": "CanaryIslands",
+  "peak": 32448,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "CEYLON",
+  "display": "CEYLON",
+  "peak": 83119,
+  "head_pages": 0,
+  "best_host_occ": 49,
+  "host": [
+   "BOTANY",
+   1442453,
+   "EB.9_ed4_v04_Part1_Book-keepin:115"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "CHINA",
+  "display": "CHINA",
+  "peak": 316872,
+  "head_pages": 0,
+  "best_host_occ": 193,
+  "host": [
+   "VOCABULARY",
+   300197,
+   "EB.9_ed4_v06_Part1_CHI-Conchol:14"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "COPYHOLD",
+  "display": "COPYHOLD",
+  "peak": 60825,
+  "head_pages": 0,
+  "best_host_occ": 6,
+  "host": [
+   "LAW OF ENGLAND",
+   529632,
+   "EB.9_ed4_v11_Part2_JUP-LIE_191:658"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "COPYRIGHT",
+  "display": "COPYRIGHT",
+  "peak": 53169,
+  "head_pages": 0,
+  "best_host_occ": 1,
+  "host": [
+   "BURNS",
+   42307,
+   "EB.9_ed4_v05_Part1_BUR-CHA_191:26"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "CRIME",
+  "display": "CRIME and PUNISHMENT",
+  "peak": 36833,
+  "head_pages": 0,
+  "best_host_occ": 3,
+  "host": [
+   "CRIM-TARTARS",
+   38256,
+   "EB.9_ed4_v06_Part2_Conchology-:869"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "DOCKYARDS",
+  "display": "Dock-Yards",
+  "peak": 70918,
+  "head_pages": 0,
+  "best_host_occ": 8,
+  "host": [
+   "BRITAIN",
+   1946798,
+   "EB.9_ed4_v04_Part2_BRE-BUR_191:98"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "EDUCATION",
+  "display": "EDUCATION",
+  "peak": 277059,
+  "head_pages": 0,
+  "best_host_occ": 273,
+  "host": [
+   "EDMUND",
+   276425,
+   "EB.9_ed4_v07_Part2_Dyeing-Elec:157"
+  ],
+  "status": "FIXED_THIS_PASS",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "FOUNDRY",
+  "display": "FOUNDRY of Statues",
+  "peak": 41091,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "GALWAY",
+  "display": "GALWAY",
+  "peak": 36888,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "IRELAND",
+   241233,
+   "EB.9_ed4_v11_Part1_HYD-JUN_191:826"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "GUNPOWDER",
+  "display": "GUNPOWDER",
+  "peak": 77284,
+  "head_pages": 0,
+  "best_host_occ": 44,
+  "host": [
+   "GUNNERY",
+   270686,
+   "EB.9_ed4_v10_Part1_GOT-Heraldr:353"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "HERBACEOUS",
+  "display": "HERBACEOUS PLANTS",
+  "peak": 214670,
+  "head_pages": 0,
+  "best_host_occ": 4,
+  "host": [
+   "BOTANY",
+   1442453,
+   "EB.9_ed4_v04_Part1_Book-keepin:115"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "HERCULANEUM",
+  "display": "HERCULANEUM",
+  "peak": 48519,
+  "head_pages": 0,
+  "best_host_occ": 5,
+  "host": [
+   "PAINTING",
+   458898,
+   "EB.9_ed4_v15_Part2_ORC-PAR_191:276"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "MACEDONIA",
+  "display": "MACEDONIA",
+  "peak": 125552,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "PAUL",
+   54095,
+   "EB.9_ed4_v16_Part1_PAR-PHL_191:133"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "MAN",
+  "display": "MAN",
+  "peak": 98551,
+  "head_pages": 0,
+  "best_host_occ": 473,
+  "host": [
+   "METAPHYSICS",
+   861783,
+   "EB.9_ed4_v13_Part2_Medicine-MI:238"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "treatise reorganization"
+ },
+ {
+  "eb": "EB.9",
+  "key": "MYTHOLOGY",
+  "display": "MYTHOLOGY",
+  "peak": 68961,
+  "head_pages": 0,
+  "best_host_occ": 61,
+  "host": [
+   "MYSTERIES",
+   204439,
+   "EB.9_ed4_v14_Part2_Moral-philo:309"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "NEWTONIAN",
+  "display": "NEWTONIAN Philosophy",
+  "peak": 35686,
+  "head_pages": 0,
+  "best_host_occ": 13,
+  "host": [
+   "NEWTON",
+   53858,
+   "EB.9_ed4_v14_Part2_Moral-philo:584"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "PAPERMONEY",
+  "display": "PAPERMONEY",
+  "peak": 178327,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "PARTHIA",
+  "display": "PARTHIA",
+  "peak": 62866,
+  "head_pages": 0,
+  "best_host_occ": 12,
+  "host": [
+   "ROME",
+   909469,
+   "EB.9_ed4_v18_Part1_RHI-RUS_192:166"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "PENNSYLVANIA",
+  "display": "PENNSYLVANIA",
+  "peak": 34647,
+  "head_pages": 0,
+  "best_host_occ": 32,
+  "host": [
+   "AMERICA",
+   657075,
+   "EB.9_ed4_v02_Part1_AME-ANS_192:2"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "PHYSICS",
+  "display": "PHYSICS",
+  "peak": 151250,
+  "head_pages": 0,
+  "best_host_occ": 15,
+  "host": [
+   "PHYSIOLOGY",
+   756465,
+   "EB.9_ed4_v16_Part2_PHO-Poetry_:58"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "covered under NATURAL PHILOSOPHY"
+ },
+ {
+  "eb": "EB.9",
+  "key": "PRINTED",
+  "display": "PRINTED FOR ARCHIBALD CONSTABLE AND COMPANY",
+  "peak": 90484,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "PROBABILITY",
+  "display": "PROBABILITY",
+  "peak": 363353,
+  "head_pages": 0,
+  "best_host_occ": 21,
+  "host": [
+   "PAINTING",
+   458898,
+   "EB.9_ed4_v15_Part2_ORC-PAR_191:276"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone treatise from 6th/7th ed"
+ },
+ {
+  "eb": "EB.9",
+  "key": "PROPHECY",
+  "display": "PROPHECY",
+  "peak": 51206,
+  "head_pages": 0,
+  "best_host_occ": 62,
+  "host": [
+   "PROPERTY",
+   82508,
+   "EB.9_ed4_v17_Part2_Projectiles:32"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "SABBATH",
+  "display": "SABBATH",
+  "peak": 35235,
+  "head_pages": 0,
+  "best_host_occ": 39,
+  "host": [
+   "SABEANS",
+   36260,
+   "EB.9_ed4_v18_Part2_RUS-SCR_192:25"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "SCRIPTURE",
+  "display": "SCRIPTURE",
+  "peak": 317297,
+  "head_pages": 0,
+  "best_host_occ": 54,
+  "host": [
+   "THEOLOGY",
+   523714,
+   "EB.9_ed4_v20_Part1_SUI-THE_191:551"
+  ],
+  "status": "EDITORIAL_PLACEMENT",
+  "note": "inside THEOLOGY"
+ },
+ {
+  "eb": "EB.9",
+  "key": "SIMSON",
+  "display": "SIMSON, Dr. ROBERT",
+  "peak": 31127,
+  "head_pages": 0,
+  "best_host_occ": 9,
+  "host": [
+   "PORISM",
+   43719,
+   "EB.9_ed4_v17_Part1_Poetry-Proj:183"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "SWITZERLAND",
+  "display": "SWITZERLAND",
+  "peak": 69847,
+  "head_pages": 0,
+  "best_host_occ": 27,
+  "host": [
+   "MINERALOGY",
+   623478,
+   "EB.9_ed4_v14_Part1_MIC-Moral-p:104"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "TONNAGE",
+  "display": "TONNAGE",
+  "peak": 60776,
+  "head_pages": 0,
+  "best_host_occ": 46,
+  "host": [
+   "SHIP-BUILDING",
+   393686,
+   "EB.9_ed4_v19_Part1_SCR-SLE_193:481"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "VI",
+  "display": "free masonry flourished in the reign of Henry VI",
+  "peak": 61663,
+  "head_pages": 0,
+  "best_host_occ": 0,
+  "host": null,
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "WAR",
+  "display": "WAR",
+  "peak": 244179,
+  "head_pages": 0,
+  "best_host_occ": 752,
+  "host": [
+   "BRITAIN",
+   1946798,
+   "EB.9_ed4_v04_Part2_BRE-BUR_191:98"
+  ],
+  "status": "LIKELY_GENUINE",
+  "note": "standalone WAR treatise is a 7th-ed innovation"
+ },
+ {
+  "eb": "EB.9",
+  "key": "WELLINGTON",
+  "display": "WELLINGTON",
+  "peak": 124011,
+  "head_pages": 0,
+  "best_host_occ": 2,
+  "host": [
+   "SPAIN",
+   398340,
+   "EB.9_ed4_v19_Part2_SLE-SUG_193:227"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ },
+ {
+  "eb": "EB.9",
+  "key": "WIND",
+  "display": "WIND",
+  "peak": 76539,
+  "head_pages": 0,
+  "best_host_occ": 201,
+  "host": [
+   "SEAMANSHIP",
+   156456,
+   "EB.9_ed4_v19_Part1_SCR-SLE_193:66"
+  ],
+  "status": "UNVERIFIED",
+  "note": ""
+ }
+]
