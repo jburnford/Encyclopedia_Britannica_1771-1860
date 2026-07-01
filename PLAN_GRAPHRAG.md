@@ -120,19 +120,51 @@ Why a wiki fits this corpus unusually well:
    diffs — the same way Claude Code navigates a codebase without embeddings.
    Cosine similarity's homogenization problem never arises.
 
-**Wiki page types** (generated batch, every claim linked to source record +
-page image; extractive/structured style to limit hallucination):
+**The wiki skeleton is deterministic — no LLM required.** (Revised: the records
+already carry headword, type, cross_refs, treatise outlines, page provenance;
+the lineage table is code; Wikidata matches exist. LLM passes are optional
+*overlays* added incrementally, not a prerequisite.)
 
-- **Lineage page** (one per topic): timeline strip, per-edition version table
-  (length, type, volume/page), transition diffs, name variants, QID, links.
-- **Version page** (one per article-version): abstract, outline, entities,
-  frame descriptors, full-text link, page-image links.
-- **Diff page** (one per lineage transition): claims added/dropped, reframings,
-  authorities cited — the citable answer to "what changed between eds N/N+1".
-- **Entity page** (person/place/concept): every article mentioning it, by
-  edition — the entity's trajectory through the corpus.
-- **Index pages**: per-domain, per-edition, new-in-edition, dropped-after,
-  most-changed. The macroscope views, as browsable pages.
+Deterministic (pure code over existing fields):
+
+- **Version page** (one per article-version): full text, outline, metadata,
+  cross-refs resolved to links, page-image links, prev/next-in-volume.
+- **Lineage page** (one per topic): per-edition version table, length
+  trajectory, presence timeline, name variants (from redirects + normalized
+  matching), QID where grounded, lineage events (NEW/DROPPED/SPLIT/MERGED).
+- **Deterministic diff page** (per transition): word-level added/dropped text,
+  length delta, outline-section diff, reprint-vs-revised verdict from shingle
+  fingerprinting (verbatim stereotyping is common — TAWING is byte-identical
+  for five editions), cross-ref changes.
+- **Entity page** (from the 3,137 existing QID matches, growing as grounding
+  continues): every grounded article by edition, Wikidata label/description.
+- **Index pages**: per-edition, per-letter, new-in-edition, dropped-after,
+  most-changed (by fingerprint distance), longest, treatises, redirects.
+
+LLM overlays (each optional, incremental, sample-validated, always citing the
+deterministic layer; run on Nibi open models):
+
+- **Semantic diff summary** on top of the word-level diff — "phlogiston
+  framework abandoned; Lavoisier's nomenclature adopted" is a judgment the
+  deterministic diff can't make. Highest value per token in the project.
+- **Abstracts** for long treatises (short entries don't need them).
+- **Domain tags** — though first try cheap semi-deterministic routes:
+  xref-graph clustering + QID types may cover most of it.
+- **NER beyond grounded headwords** (people/places/works cited in bodies) —
+  classical NER first, LLM only for the tail.
+- **Index prose** — an LLM-written guide page per domain, if wanted.
+
+**Serving it: files are canonical, wiki software is a view.** Generate plain
+markdown (+ a JSON sidecar per page) into a git repo — greppable, versioned,
+regenerable, and exactly what an agent navigates best (Claude Code-style:
+grep/open/follow-link, no API needed). Then import into MediaWiki (or DokuWiki,
+which stores pages as plain files) as the historian-facing view: familiar UI,
+search, categories-as-facets, watchlists — and crucially **editing**: historian
+corrections/annotations become a change stream that flows back to the canonical
+layer rather than being lost in a database. SQLite/DuckDB FTS over the same
+files serves both audiences' search. Keeping generation → files → view strictly
+one-directional means the whole wiki can be rebuilt from article_data at any
+time without losing human annotations.
 
 **Access layer over the wiki:** full-text search (BM25/SQLite-FTS/DuckDB) over
 pages AND raw article text; graph queries (Neo4j) for structural questions; the
