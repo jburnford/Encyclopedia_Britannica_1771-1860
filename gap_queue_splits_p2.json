@@ -1,0 +1,227 @@
+[
+ {
+  "headword": "CEYLON",
+  "norm": "CEYLON",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "CETOLOGY",
+  "offset": 203624,
+  "host_cc": 205201,
+  "file": "EB.10_ed5_v05_BUR-CHI_192984254.jsonl",
+  "line": 1705,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "elongs to Spain. In 1697, it sustained a vigorous siege by the Moors. CEYLON, a large island in the East Indies, which l"
+ },
+ {
+  "headword": "GALWAY",
+  "norm": "GALWAY",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "GALVANISM",
+  "offset": 249549,
+  "host_cc": 252739,
+  "file": "EB.10_ed5_v09_FOR-GOT_193109108.jsonl",
+  "line": 569,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "mpleted, contractions were excited in the animal. G A L G A L GALWAY. GALWAY, or GALLOWAY, a county of Ireland, which is"
+ },
+ {
+  "headword": "HERBACEOUS PLANTS",
+  "norm": "HERBACEOUS",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "HERALDRY",
+  "offset": 186789,
+  "host_cc": 189079,
+  "file": "EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+  "line": 1007,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "ndex. HERB-Robert, a species of GERANIUM. See GERANIUM, BOTANY Index. HERBACEOUS PLANTS, are those which have succulent "
+ },
+ {
+  "headword": "ROSS-SHIRE",
+  "norm": "ROSSSHIRE",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "ROS",
+  "offset": 282,
+  "host_cc": 17759,
+  "file": "EB.10_ed5_v18_RHI-SCR_192984256.jsonl",
+  "line": 218,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": " juice of the plant ros solis, or drosera. See DROSERA, BOTANY INDEX. ROSS-SHIRE is the most extensive county in Scotlan"
+ },
+ {
+  "headword": "CEYLON",
+  "norm": "CEYLON",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "CETOLOGY",
+  "offset": 208122,
+  "host_cc": 209690,
+  "file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+  "line": 1691,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "belongs to Spain. In 1697 it sustained a vigorous siege by the Moors. CEYLON, a large island in the East Indies, which l"
+ },
+ {
+  "headword": "GALWAY",
+  "norm": "GALWAY",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "GALVANISM",
+  "offset": 249470,
+  "host_cc": 252186,
+  "file": "EB.11_ed6_v09_FOR-GOT_192547782.jsonl",
+  "line": 540,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "sends two members to the imperial parliament. See GALWAY, SUPPLEMENT. GALWAY, a town of Ireland, in the county of the sa"
+ },
+ {
+  "headword": "HERBACEOUS PLANTS",
+  "norm": "HERBACEOUS",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "HERALDRY",
+  "offset": 185559,
+  "host_cc": 187849,
+  "file": "EB.11_ed6_v10_GOT-Hydrodynamics_191679036.jsonl",
+  "line": 999,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "ndex. HERB-Robert, a species of GERANIUM. See GERANIUM, BOTANY Index. HERBACEOUS PLANTS, are those which have succulent "
+ },
+ {
+  "headword": "BURNS",
+  "norm": "BURNS",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "BURNISHER",
+  "offset": 1067,
+  "host_cc": 27711,
+  "file": "EB.15_ed7_v05_BOR-CAL_193696083.jsonl",
+  "line": 557,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "ation amounted in 1801 to 3305, in 1811 to 4368, and in 1821 to 6378. BURNS, ROBERT, the national bard of Scotland, was "
+ },
+ {
+  "headword": "GRANDEE",
+  "norm": "GRANDEE",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "GRAND",
+  "offset": 140,
+  "host_cc": 25125,
+  "file": "EB.15_ed7_v10_France-GRO_193469090.jsonl",
+  "line": 771,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "omething in the picture calculated to surprise, please, and instruct. GRANDEE is a term applied to a lord of the first r"
+ },
+ {
+  "headword": "LONGITUDE",
+  "norm": "LONGITUDE",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "LONGINUS",
+  "offset": 5645,
+  "host_cc": 54181,
+  "file": "EB.15_ed7_v13_LAB-Magnetism_193108323.jsonl",
+  "line": 798,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": " by J. G. Schlosser, Leipzig, 1781, and by Von Heincken, Basel, 1784. LONGITUDE is the distance of any place from anothe"
+ },
+ {
+  "headword": "CEYLON",
+  "norm": "CEYLON",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "CETOLOGY",
+  "offset": 205073,
+  "host_cc": 206650,
+  "file": "EB.9_ed4_v05_Part1_BUR-CHA_191320556.jsonl",
+  "line": 1690,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "elongs to Spain. In 1697, it sustained a vigorous siege by the Moors. CEYLON, a large island in the East Indies, which l"
+ },
+ {
+  "headword": "GALWAY",
+  "norm": "GALWAY",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "GALVANISM",
+  "offset": 249571,
+  "host_cc": 252122,
+  "file": "EB.9_ed4_v09_Part1_FOR-Gardening_193109110.jsonl",
+  "line": 526,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": ", 17 baronies, and 13 boroughs. The capital town is of the same name. GALWAY, a town of Ireland, in the county of the sa"
+ },
+ {
+  "headword": "GUNPOWDER",
+  "norm": "GUNPOWDER",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "GUNNERY",
+  "offset": 268026,
+  "host_cc": 270686,
+  "file": "EB.9_ed4_v10_Part1_GOT-Heraldry_192692192.jsonl",
+  "line": 353,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": " The barrel of a pistol is generally 14 inches long. G U N Gunpowder. GUNPOWDER, a composition of nitre, sulphur, and ch"
+ },
+ {
+  "headword": "HERBACEOUS PLANTS",
+  "norm": "HERBACEOUS",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "HERALDRY",
+  "offset": 164048,
+  "host_cc": 166340,
+  "file": "EB.9_ed4_v10_Part2_Heraldry-Hydrodynamics_192692193.jsonl",
+  "line": 0,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "dex. HAB-ROBERT, (a species of GERANIUM). See GERANIUM, BOTANY Index. HERBACEOUS PLANTS, are those which have succulent "
+ },
+ {
+  "headword": "SABBATH",
+  "norm": "SABBATH",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "SABEANS",
+  "offset": 733,
+  "host_cc": 36260,
+  "file": "EB.9_ed4_v18_Part2_RUS-SCR_192692195.jsonl",
+  "line": 25,
+  "other_editions": [
+   "cross-edition-gap-evidence"
+  ],
+  "context": "ogated in the New Testament by the institution of any other. Sabbath. SABBATH, in the Hebrew language, signifies rest. T"
+ }
+]
