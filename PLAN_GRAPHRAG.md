@@ -179,17 +179,20 @@ deterministic layer; run on Nibi open models):
     1815EncyclopediaBritannicaNLS repo.
 - **Index prose** — an LLM-written guide page per domain, if wanted.
 
-**Serving it: files are canonical, wiki software is a view.** Generate plain
-markdown (+ a JSON sidecar per page) into a git repo — greppable, versioned,
-regenerable, and exactly what an agent navigates best (Claude Code-style:
-grep/open/follow-link, no API needed). Then import into MediaWiki (or DokuWiki,
-which stores pages as plain files) as the historian-facing view: familiar UI,
-search, categories-as-facets, watchlists — and crucially **editing**: historian
-corrections/annotations become a change stream that flows back to the canonical
-layer rather than being lost in a database. SQLite/DuckDB FTS over the same
-files serves both audiences' search. Keeping generation → files → view strictly
-one-directional means the whole wiki can be rebuilt from article_data at any
-time without losing human annotations.
+**Serving it: static HTML on GitHub Pages.** (Decided 2026-07-01: no
+crowdsourced editing wanted, no vandal management — which removes the only
+argument for wiki software.) The generator emits lean static HTML; **Pagefind**
+provides client-side full-text search (chunked static index, lazy-loaded per
+query — built for exactly this scale); high-value facet views are prebuilt
+index pages. Corrections arrive as GitHub PRs via per-page "suggest a
+correction" links. Size: body text is 754 MB against the ~1 GB/site soft
+limit — split across 2–3 Pages repos if needed (nav/lineage site + full-text
+site), stable cross-links. `git push` = publication; stable citable URLs per
+article-version and lineage. The analytical layer (DuckDB FTS, Neo4j graph)
+stays local for research and agent use; a MediaWiki annotation instance can be
+added later as a second view of the same canonical files if ever wanted.
+Generation → files → deploy stays strictly one-directional: the whole site is
+rebuildable from article_data + lineages.jsonl at any time.
 
 **Access layer over the wiki:** full-text search (BM25/SQLite-FTS/DuckDB) over
 pages AND raw article text; graph queries (Neo4j) for structural questions; the
