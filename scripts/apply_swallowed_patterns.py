@@ -43,12 +43,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--article-dir", default="article_data")
     ap.add_argument("--candidates", default="swallowed_patterns.json")
+    ap.add_argument("--kinds", default="caps",
+                    help="comma-sep candidate kinds to apply (caps,caps_nc,nospace)")
+    ap.add_argument("--min-recovered", type=int, default=0,
+                    help="skip a split whose recovered segment is shorter than this "
+                         "(avoids minting truncated 'spanning-opening' fragment stubs)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--show", type=int, default=12, help="dry-run: hosts to print")
     args = ap.parse_args()
     adir = Path(args.article_dir)
 
-    cands = [c for c in json.load(open(args.candidates)) if c["kind"] == "caps"]
+    kinds = set(args.kinds.split(","))
+    cands = [c for c in json.load(open(args.candidates)) if c["kind"] in kinds]
     cands = [c for c in cands
              if (c["file"], c["line"], c["norm"]) not in EXCLUDE]
 
@@ -86,7 +92,20 @@ def main():
                 if dedup and off - dedup[-1][0] < 40:
                     continue
                 dedup.append((off, phrase, c))
-            pts = dedup
+            # drop offsets whose recovered segment (to next offset / body end) is
+            # too short — a truncated spanning-opening, not a whole article.
+            if args.min_recovered:
+                keep = []
+                for j, (off, phrase, c) in enumerate(pts):
+                    end = pts[j + 1][0] if j + 1 < len(pts) else len(body)
+                    if end - off >= args.min_recovered:
+                        keep.append((off, phrase, c))
+                    else:
+                        n_skip += 1
+                pts = keep
+                if not pts:
+                    out.append(r)
+                    continue
             n_hosts += 1
             orig_cc, orig_hw = r["char_count"], r["headword"]
 

@@ -241,6 +241,25 @@ treatise filter** corpus-wide (use size/content), and `body_html` carries no sec
 re-type from. Two known residuals: EB.12 has ~96 spaceless multi-word headwords (`ALEUTIANISLANDS`) — a
 headword-spacing issue separate from segmentation — and EB.12 headword reconciliation (D4) was not run.
 
+**Cleanup pass (Stage C — 2026-07-01 review-driven, in-place, provenance-stamped).** A
+corpus-wide quality review (`audit/AUDIT_SCALE.md` estimated ~5.8% flagged, ~3.8% structural)
+drove four deterministic fixes on `article_data/`, all idempotent and reversible (git-tracked):
+
+| # | fix | script | effect |
+|---|-----|--------|--------|
+| 1 | recompute `is_cross_reference` from body SHAPE | `scripts/recompute_xref.py` | **3,377 flips** (2,392→redirect missed by the empty-residual rule when a qualifier/apposition sat before "See": `RUBBER, INDIA. See CAOUTCHOUC`; 985→article that merely OPENED with "See" then ran on — `COAL-MINE` 96 KB. **False-positive redirects on >1.5 KB bodies: 471 → 0.**) `provenance.xref_recomputed` |
+| 2 | extended swallowed-article detector (comma-LESS + no-space) | `scripts/find_swallowed_v2.py` + `apply_swallowed_patterns.py --kinds caps_nc,nospace --min-recovered 200` | **86 new articles recovered** (`CALENDER` 36.7 KB←CALEDONIAN, `NORTHAMPTONSHIRE` 9.7 KB, `ROSS-SHIRE` 17 KB, `CHAPLAIN`, `INTEREST`, `DEATH`, `DRUM`…). Closes the audit's #1 blind spot (RE_CAPS needed `, <lc>`; the dominant swallow is `WORD is/are/were/denotes…`). Same cross-edition + alphabetical-neighbour gates → ~100% precision on inspection. `--min-recovered` skips truncated spanning-openings (`WIND` 154 c). `provenance.pattern_split` |
+| 3 | flag (not delete) apparatus / front-matter | `scripts/flag_apparatus.py` | **249 flagged**: 225 shattered-dedication/index/syllogism fragments (`detected_by=runon` + <60 c + no "See", sparing real short redirects) + 24 treatise-labels (`COR. 1`, `PROB I`). `provenance.apparatus` |
+| 4 | strip Chandra-2 blank-page VLM hallucination tails | `scripts/strip_blankpage_halluc.py` | **63 tails truncated** (only where the whole post-anchor tail is narration+plate junk — no fragments, no real prose lost); **311 flagged** where real content interleaves (`provenance.blank_page_narration_at`). `provenance.blank_page_stripped` |
+
+0 bad JSON lines post-pass (215,114 records). **Not done (deferred, need a human/strategy call):**
+(a) the OLMoCR-verified **272 spanning swallows** (`swallowed_candidates.json` — `WAR` 121 K words, `MOLLUSCA`,
+`RIVERS`: only the opening is welded, bulk spans past the host — naive split makes fragments; needs the
+reconstruct-from-OLMoCR vs leave decision); (b) **patch `detect_headword`** (mid-block caps + no-space) to
+PREVENT future swallows — a code change that only takes effect on a re-parse, which would wipe these in-place
+repairs and require re-applying from provenance (a coordinated next-version task); (c) the ~311 interleaved
+hallucination tails and the same-headword two-article merges (`CORK` city+material) — OCR-level, not parser.
+
 ### Record schema
 ### Record schema
 

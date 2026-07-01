@@ -1,0 +1,1724 @@
+[
+{
+"headword": "CALENDER",
+"norm": "CALENDER",
+"kind": "nospace",
+"chandra_edition": "EB.12",
+"host": "CALEDONIAN",
+"offset": 58864,
+"host_cc": 95605,
+"file": "EB.12_suppl_v02_193108319.jsonl",
+"line": 56,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s to the country. (H.H.) Use of the Calender.CALENDER, a mechanical engine employed by cloth-lappers, for dressing and finishing c"
+},
+{
+"headword": "PRINTING",
+"norm": "PRINTING",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PRINKIPO",
+"offset": 640,
+"host_cc": 46655,
+"file": "EB.15_ed7_v18_PLA-QUI_193469092.jsonl",
+"line": 432,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": ". Long. 28. 56. E. Lat. 40. 51. N. Printing. PRINTING is the art of taking one or more impressions from the same surface, whereby"
+},
+{
+"headword": "SPINNING",
+"norm": "SPINNING",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SPINET",
+"offset": 261,
+"host_cc": 84471,
+"file": "EB.15_ed7_v20_Sculpture-SUR_193913444.jsonl",
+"line": 842,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "ssor of the harpsichord and the piano-forte. SPINNING is the art of forming continuous threads by drawing out and twisting togethe"
+},
+{
+"headword": "PAPER",
+"norm": "PAPER",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "PAPENBURG",
+"offset": 315,
+"host_cc": 119577,
+"file": "EB.16_ed8_v17_ORO-Plato_193819046.jsonl",
+"line": 269,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "ing the village of Drostensyhl, 5641. Paper. PAPER is a word derived from the Greek πάπυρος, papyrus, the name applied to the cele"
+},
+{
+"headword": "CORK",
+"norm": "CORK",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "COPPER",
+"offset": 1564,
+"host_cc": 3178,
+"file": "EB.7_suppl_v01_ABE-IMP_191253807.jsonl",
+"line": 236,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.12",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ts of copper, zinc,silver, iron, and nickel. CORK is the exterior bark of a tree which has beendescribed in the Encyclopædia. When"
+},
+{
+"headword": "ENGINEER",
+"norm": "ENGINEER",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "ENFIELD",
+"offset": 9044,
+"host_cc": 9352,
+"file": "EB.7_suppl_v01_ABE-IMP_191253807.jsonl",
+"line": 335,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "to enable every reader to detect the deceit. ENGINEER is the appellation of him whose profession it is to contrive or make any kin"
+},
+{
+"headword": "CONGREGATION",
+"norm": "CONGREGATION",
+"kind": "caps_nc",
+"chandra_edition": "EB.10",
+"host": "CONGO",
+"offset": 1747,
+"host_cc": 2274,
+"file": "EB.10_ed5_v06_CHI-Crystallization_192984255.jsonl",
+"line": 1231,
+"other_editions": [
+"EB.1",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "istence of Rome and the state of the church. CONGREGATION is also used for a company or society of religious cantoned out of this"
+},
+{
+"headword": "KILKENNY",
+"norm": "KILKENNY",
+"kind": "caps_nc",
+"chandra_edition": "EB.12",
+"host": "KILDARE",
+"offset": 10771,
+"host_cc": 15198,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 39,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "r this reason, according Dairies. Situation. KILKENNY is an inland county in the Province of Leinster, in Ireland, bounded on the"
+},
+{
+"headword": "NORTHAMPTONSHIRE",
+"norm": "NORTHAMPTONSHIRE",
+"kind": "nospace",
+"chandra_edition": "EB.12",
+"host": "NORFOLK",
+"offset": 16322,
+"host_cc": 26061,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 6,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "Beauties of England, Vol. II. (w. w.) Extent.NORTHAMPTONSHIRE, an inland county of England, nearly in the centre of the kingdom. I"
+},
+{
+"headword": "EMBALMING",
+"norm": "EMBALMING",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "EMATHIA",
+"offset": 456,
+"host_cc": 34922,
+"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
+"line": 1001,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s district the cities of Berrhoea and Pella. EMBALMING is the opening of a dead body, taking out the intestines, and filling the s"
+},
+{
+"headword": "INTEREST",
+"norm": "INTEREST",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "INTERDICTION",
+"offset": 1741,
+"host_cc": 82934,
+"file": "EB.16_ed8_v12_Hume-JOM_193696087.jsonl",
+"line": 1195,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "ave been applied for wrongfully. Definition. INTEREST is the annual sum or rate per cent. which the borrower of a capital agrees,"
+},
+{
+"headword": "DUKE",
+"norm": "DUKE",
+"kind": "caps_nc",
+"chandra_edition": "EB.4",
+"host": "DUGDALE",
+"offset": 978,
+"host_cc": 3003,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 1002,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "Elizabeth married the famous Elias Ashmole. DUKE is either the title of a sovereign prince, as the duke of Savoy, Parma, &c. the"
+},
+{
+"headword": "TANNING",
+"norm": "TANNING",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "TAMASCAL",
+"offset": 1281,
+"host_cc": 7860,
+"file": "EB.7_suppl_v02_IND-ZEM_191253808.jsonl",
+"line": 527,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "getable and Animal SUBSTANCES in this Suppl. TANNING is an art, of which a full account, according to the general practice in Lond"
+},
+{
+"headword": "BLUBBER",
+"norm": "BLUBBER",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "BLOWING",
+"offset": 24859,
+"host_cc": 25393,
+"file": "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl",
+"line": 1600,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "he year is a fact notorious to iron masters. BLUBBER denotes the fat of whales and other large sea-animals, of which train-oil is"
+},
+{
+"headword": "DEFENDERS",
+"norm": "DEFENDERS",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "DEFENDER",
+"offset": 1008,
+"host_cc": 2176,
+"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+"line": 1589,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "l was only a renovation of an ancient right. DEFENDERS were anciently notable dignitaries both in church and state, whose business"
+},
+{
+"headword": "DELTA",
+"norm": "DELTA",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "DELPHOS",
+"offset": 492,
+"host_cc": 105507,
+"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+"line": 1650,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "hich it commands of the surrounding country. DELTA is a part of Lower Egypt, included in the space between the branches of the Nil"
+},
+{
+"headword": "DIVING",
+"norm": "DIVING",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "DIVINE",
+"offset": 203,
+"host_cc": 90593,
+"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
+"line": 283,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.12",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "nature and the capacity of mankind. living. DIVING is the art of descending under water to considerable depths, and of remaining"
+},
+{
+"headword": "DRUM",
+"norm": "DRUM",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "DRUIDS",
+"offset": 51992,
+"host_cc": 52756,
+"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
+"line": 545,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "upon their ignorance to their own advantage. DRUM is a martial instrument in the form of a cylinder, hollow within, and covered at"
+},
+{
+"headword": "HOPE",
+"norm": "HOPE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "HOP",
+"offset": 376,
+"host_cc": 16819,
+"file": "EB.15_ed7_v11_Grotius-HYD_193638940.jsonl",
+"line": 1009,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "were then produced in abundance in England. HOPE is the desire of some good, attended with a belief of the possibility at least o"
+},
+{
+"headword": "MARRIAGE",
+"norm": "MARRIAGE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "MARRACCI",
+"offset": 1752,
+"host_cc": 12746,
+"file": "EB.15_ed7_v14_Magnetism-Mexico_193322689.jsonl",
+"line": 449,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "m Orientalium. Rome, 1671, in 3 vols. folio. MARRIAGE is a contract entered into between two persons of different sexes, with a vi"
+},
+{
+"headword": "MATHEMATICS",
+"norm": "MATHEMATICS",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "MATERIALISTS",
+"offset": 904,
+"host_cc": 85086,
+"file": "EB.15_ed7_v14_Magnetism-Mexico_193322689.jsonl",
+"line": 563,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "rse, and that the Deity himself is material. MATHEMATICS are divided into two kinds, pure and mixed. In pure mathematics magnitude"
+},
+{
+"headword": "MOTION",
+"norm": "MOTION",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "MOTAPA",
+"offset": 554,
+"host_cc": 58238,
+"file": "EB.15_ed7_v15_MEY-Navigation_193819044.jsonl",
+"line": 501,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "regarding which little or nothing is known. MOTION is now generally considered as incapable of definition, being merely a simple"
+},
+{
+"headword": "SAINT",
+"norm": "SAINT",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SAILING",
+"offset": 2947,
+"host_cc": 9169,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 824,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "atitude, Parallel, and Great-circle Sailing. SAINT means a person eminent for piety and virtue, and is generally applied to the ap"
+},
+{
+"headword": "CHARIOTS",
+"norm": "CHARIOTS",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "CHARIOT",
+"offset": 3103,
+"host_cc": 4062,
+"file": "EB.16_ed8_v06_Burning-glasses-Climate_193109113.jsonl",
+"line": 1315,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "to their chariots with incredible dexterity. CHARIOTS were sometimes consecrated to the sun; and it is related in Scripture that J"
+},
+{
+"headword": "DRUM",
+"norm": "DRUM",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "DRUIDS",
+"offset": 52064,
+"host_cc": 52857,
+"file": "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl",
+"line": 508,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "upon their ignorance to their own advantage. DRUM is a martial instrument in the form of a cylinder, hollow within, and covered at"
+},
+{
+"headword": "NEMESIS",
+"norm": "NEMESIS",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "NEMESIANUS",
+"offset": 1183,
+"host_cc": 2810,
+"file": "EB.16_ed8_v16_Navigation-Ornithology_193322699.jsonl",
+"line": 48,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "s erroneously attributed to the same author. NEMESIS is generally represented in Grecian mythology as the daughter of Night. The i"
+},
+{
+"headword": "PALLIUM",
+"norm": "PALLIUM",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "PALLEE",
+"offset": 3195,
+"host_cc": 4342,
+"file": "EB.16_ed8_v17_ORO-Plato_193819046.jsonl",
+"line": 207,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "of the toga or gown from all other nations. PALLIUM is the name applied in the Roman Catholic church to that peculiar vestment be"
+},
+{
+"headword": "SOUTHAMPTON",
+"norm": "SOUTHAMPTON",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "SOUTH",
+"offset": 4407,
+"host_cc": 19271,
+"file": "EB.16_ed8_v20_Seamanship-SZO_193469393.jsonl",
+"line": 500,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "823, or in any of the recent issues of them. SOUTHAMPTON is situated on the south coast of Hampshire (Lat. 50. 55; Long. 1. 32), a"
+},
+{
+"headword": "SYRIA",
+"norm": "SYRIA",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "SYRACUSE",
+"offset": 15013,
+"host_cc": 100096,
+"file": "EB.16_ed8_v20_Seamanship-SZO_193469393.jsonl",
+"line": 824,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ICILY, Teo. Its population is 18,000. Syria. SYRIA is a country of high historic and sacred interest. Take it in its full extent,"
+},
+{
+"headword": "CONSTITUTION",
+"norm": "CONSTITUTION",
+"kind": "nospace",
+"chandra_edition": "EB.4",
+"host": "CONSTANTINOPLE",
+"offset": 166582,
+"host_cc": 170518,
+"file": "EB.4_ed2_v03_C_144850374.jsonl",
+"line": 2724,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "hat is otherwise called element or principle.CONSTITUTION, in matters of policy, signifies the form of government established in a"
+},
+{
+"headword": "BEDFORDSHIRE",
+"norm": "BEDFORDSHIRE",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "BEDFORD",
+"offset": 1591,
+"host_cc": 5572,
+"file": "EB.5_ed3_v03_BAR-BZO_149977873.jsonl",
+"line": 497,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "t it is going to lay their fens under water. BEDFORDSHIRE is a small inland county. When the Romans landed in Britain, 55 years be"
+},
+{
+"headword": "OSTIA",
+"norm": "OSTIA",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "OSTERVALD",
+"offset": 1514,
+"host_cc": 3480,
+"file": "EB.5_ed3_v13_NEH-PAS_191253798.jsonl",
+"line": 865,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "died in 1747, regretted by all who knew him. OSTIA is a borough situated at the mouth of the Tiber, about 12 miles to the westward"
+},
+{
+"headword": "KAMTSCHATKA",
+"norm": "KAMTSCHATKA",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "KAJAAGA",
+"offset": 6900,
+"host_cc": 15309,
+"file": "EB.7_suppl_v02_IND-ZEM_191253808.jsonl",
+"line": 28,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "e.\" This was generous, if the story be true. KAMTSCHATKA is inhabited by a people, who are represented in the Encyclopaedia as pos"
+},
+{
+"headword": "BREECHES",
+"norm": "BREECHES",
+"kind": "nospace",
+"chandra_edition": "EB.9",
+"host": "BREDA",
+"offset": 2855,
+"host_cc": 4154,
+"file": "EB.9_ed4_v04_Part1_Book-keeping-BRE_191253825.jsonl",
+"line": 396,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "gun, or cannon, the end next the touch-hole.BREECHES, a garment worn by males, reaching from the girdle to the knees, and serving"
+},
+{
+"headword": "IMPRESSION",
+"norm": "IMPRESSION",
+"kind": "caps_nc",
+"chandra_edition": "EB.10",
+"host": "IMPRESSING",
+"offset": 2550,
+"host_cc": 3204,
+"file": "EB.10_ed5_v11_HYD-LIE_192547785.jsonl",
+"line": 434,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "g security to go to the fishing next season. IMPRESSION is applied to the species of objects which are supposed to make some mark"
+},
+{
+"headword": "CHAPLAIN",
+"norm": "CHAPLAIN",
+"kind": "caps_nc",
+"chandra_edition": "EB.11",
+"host": "CHAPITERS",
+"offset": 398,
+"host_cc": 3382,
+"file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+"line": 1819,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "chapel, or who discharges the duty thereof. CHAPLAIN is also used for an ecclesiastical person, in the house of a prince, or a pe"
+},
+{
+"headword": "IMPRESSION",
+"norm": "IMPRESSION",
+"kind": "caps_nc",
+"chandra_edition": "EB.11",
+"host": "IMPRESSING",
+"offset": 2550,
+"host_cc": 3204,
+"file": "EB.11_ed6_v11_HYD-LIE_192984257.jsonl",
+"line": 433,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "g security to go to the fishing next season. IMPRESSION is applied to the species of objects which are supposed to make some mark"
+},
+{
+"headword": "ADOPTIVE",
+"norm": "ADOPTIVE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "ADOPTION",
+"offset": 1018,
+"host_cc": 2308,
+"file": "EB.15_ed7_v02_A-Anatomy_192984259.jsonl",
+"line": 850,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "n equal portion in Israel with his own sons. ADOPTIVE denotes a person or thing adopted by another. Adoptive children, among the R"
+},
+{
+"headword": "BLASTING",
+"norm": "BLASTING",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "BLAST",
+"offset": 255,
+"host_cc": 24166,
+"file": "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl",
+"line": 1539,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": ", produced by the mouth, belows, or the air. BLASTING is a term used by the engineer and miner to denote the application of the ex"
+},
+{
+"headword": "CHAPLAIN",
+"norm": "CHAPLAIN",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "CHAPERON",
+"offset": 671,
+"host_cc": 2387,
+"file": "EB.15_ed7_v06_CAL-Clock_193322690.jsonl",
+"line": 1160,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.16",
+"EB.4",
+"EB.9"
+],
+"context": "chapel, or who discharges the duty thereof. CHAPLAIN is also used for an ecclesiastical person in the house of a prince, or a per"
+},
+{
+"headword": "DEW",
+"norm": "DEW",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "DEVOTION",
+"offset": 941,
+"host_cc": 44506,
+"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+"line": 1826,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "f devoting themselves to their country. Dew. DEW is the humidity which the air, under certain circumstances, deposits, in the form"
+},
+{
+"headword": "GALVANISM",
+"norm": "GALVANISM",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "GALVANI",
+"offset": 7686,
+"host_cc": 9285,
+"file": "EB.15_ed7_v10_France-GRO_193469090.jsonl",
+"line": 297,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.7",
+"EB.9"
+],
+"context": "culari Commenta. Galvani, already mentioned. GALVANISM is the name which has been given to that branch of physical science which t"
+},
+{
+"headword": "PATRONAGE",
+"norm": "PATRONAGE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PATRON",
+"offset": 206,
+"host_cc": 40785,
+"file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+"line": 210,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "in whose name a church or order is founded. PATRONAGE is a real or heritable right, of a peculiar nature, connected with ecclesia"
+},
+{
+"headword": "PHILISTINES",
+"norm": "PHILISTINES",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PHILIPS",
+"offset": 1608,
+"host_cc": 16124,
+"file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+"line": 612,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "the Humours of the facetious Harry St John. PHILISTINES were the ancient inhabitants of Palestine, well known in sacred history."
+},
+{
+"headword": "PHILOSOPHY",
+"norm": "PHILOSOPHY",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PHILOSOPHER",
+"offset": 5308,
+"host_cc": 167885,
+"file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+"line": 622,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "cceeding times all over Europe.\" Definition. PHILOSOPHY is a word derived from the Greek, and literally signifies the love of wisd"
+},
+{
+"headword": "POLYTHEISM",
+"norm": "POLYTHEISM",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "POLYSYLLABLE",
+"offset": 201,
+"host_cc": 92649,
+"file": "EB.15_ed7_v18_PLA-QUI_193469092.jsonl",
+"line": 155,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "a disyllable, or a trisyllable. Definition. POLYTHEISM is the doctrine of a plurality of gods, or invisible powers superior to ma"
+},
+{
+"headword": "REFORMATION",
+"norm": "REFORMATION",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "REFLUX",
+"offset": 276,
+"host_cc": 75166,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 264,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "ected discipline, or a correction of abuses. REFORMATION is, in general, the act of reforming or correcting an error or abuse in r"
+},
+{
+"headword": "SACRAMENT",
+"norm": "SACRAMENT",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SACMARA",
+"offset": 256,
+"host_cc": 4444,
+"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+"line": 775,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "ed, though they are rich in mines of copper. SACRAMENT is derived from the Latin word sacramentum, which signifies an oath, partic"
+},
+{
+"headword": "SHILOH",
+"norm": "SHILOH",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SHILLING",
+"offset": 5565,
+"host_cc": 9526,
+"file": "EB.15_ed7_v20_Sculpture-SUR_193913444.jsonl",
+"line": 402,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "rth about one fourth of a farthing sterling. SHILOH is a term famous among interpreters and commentators upon Scripture. It is fou"
+},
+{
+"headword": "CATOPTRICS",
+"norm": "CATOPTRICS",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "CATO",
+"offset": 8834,
+"host_cc": 9410,
+"file": "EB.16_ed8_v06_Burning-glasses-Climate_193109113.jsonl",
+"line": 1024,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "d Cato, in the forty-eighth year of his age. CATOPTRICS is that part of optics which explains the properties of reflected light, a"
+},
+{
+"headword": "CANONS",
+"norm": "CANONS",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "CANON",
+"offset": 2655,
+"host_cc": 4844,
+"file": "EB.5_ed3_v04_CAA-CIC_149978642.jsonl",
+"line": 555,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.9"
+],
+"context": "fter they had abandoned living in community. CANONS are of various kinds; as, Canon. Cardinal Canons, which are those attached, an"
+},
+{
+"headword": "PERSECUTION",
+"norm": "PERSECUTION",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "PERRY",
+"offset": 2750,
+"host_cc": 4662,
+"file": "EB.5_ed3_v14_PAS-PLA_192200061.jsonl",
+"line": 415,
+"other_editions": [
+"EB.1",
+"EB.10",
+"EB.11",
+"EB.4",
+"EB.9"
+],
+"context": "efore they were laid up in order to be kept. PERSECUTION is any pain or affliction which a person designedly inflicts upon another"
+},
+{
+"headword": "ETON",
+"norm": "ETON",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "ERKOOM",
+"offset": 3277,
+"host_cc": 9311,
+"file": "EB.7_suppl_v01_ABE-IMP_191253807.jsonl",
+"line": 346,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.9"
+],
+"context": "round: the entry is always on the east side. ETON is a place which, on account of its college, should not be omitted in a reposito"
+},
+{
+"headword": "TAN",
+"norm": "TAN",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "TAMASCAL",
+"offset": 1087,
+"host_cc": 7860,
+"file": "EB.7_suppl_v02_IND-ZEM_191253808.jsonl",
+"line": 527,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "ds GOVERNANTE, which see in this Supplement. TAN is a substance found in most vegetables, which, not having hitherto been resolved"
+},
+{
+"headword": "IMPRESSION",
+"norm": "IMPRESSION",
+"kind": "caps_nc",
+"chandra_edition": "EB.9",
+"host": "IMPRESSING",
+"offset": 2551,
+"host_cc": 3204,
+"file": "EB.9_ed4_v11_Part1_HYD-JUN_191679019.jsonl",
+"line": 415,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5"
+],
+"context": "g security to go to the fishing next season. IMPRESSION is applied to the species of objects which are supposed to make some mark"
+},
+{
+"headword": "NOD",
+"norm": "NOD",
+"kind": "nospace",
+"chandra_edition": "EB.10",
+"host": "NOCTURNAL",
+"offset": 2379,
+"host_cc": 2929,
+"file": "EB.10_ed5_v15_NIC-PAR_192200897.jsonl",
+"line": 118,
+"other_editions": [
+"EB.11",
+"EB.15",
+"EB.5",
+"EB.9"
+],
+"context": "ite reflexo inter crura. A... IN... NodNodet.NOD, or the Land of NOD. It was to this country that Cain withdrew after his fratrici"
+},
+{
+"headword": "PETROJOANNITES",
+"norm": "PETROJOANNITES",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PETROBRUSSIANS",
+"offset": 1611,
+"host_cc": 2130,
+"file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+"line": 529,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "an any real sentiment of the Petrobrussians. PETROJOANNITES were followers of Peter John, or Peter Joannis, that is, Peter the son"
+},
+{
+"headword": "PHARMACI",
+"norm": "PHARMACI",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "PHARISEES",
+"offset": 4961,
+"host_cc": 5404,
+"file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+"line": 568,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "r the oral law as their ancestors ever were. PHARMACI were two persons employed in the lustration or purification of cities. Some"
+},
+{
+"headword": "SELF-LOVE",
+"norm": "SELFLOVE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SELEUCIDÆ",
+"offset": 6990,
+"host_cc": 12857,
+"file": "EB.15_ed7_v20_Sculpture-SUR_193913444.jsonl",
+"line": 113,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "from the established laws of female honour. SELF-LOVE is that instinctive principle which impels every animal, rational and irrat"
+},
+{
+"headword": "SLAVERY",
+"norm": "SLAVERY",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "SLACKEN",
+"offset": 364,
+"host_cc": 75168,
+"file": "EB.15_ed7_v20_Sculpture-SUR_193913444.jsonl",
+"line": 577,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "ore, in the running of the poorer gold ores. SLAVERY is a word, of which, though generally understood, it is not easy to give a pr"
+},
+{
+"headword": "AMBACHT",
+"norm": "AMBACHT",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "AMAZONS",
+"offset": 10700,
+"host_cc": 11371,
+"file": "EB.16_ed8_v02_A-Anatomy_193322698.jsonl",
+"line": 1821,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "less and redoubtable as the ancient Amazons. AMBACHT is a word which denotes a kind of jurisdiction or territory, the possessor wh"
+},
+{
+"headword": "SLAVERY",
+"norm": "SLAVERY",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "SLAVE",
+"offset": 502,
+"host_cc": 76521,
+"file": "EB.16_ed8_v20_Seamanship-SZO_193469393.jsonl",
+"line": 354,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "by the Mackenzie River into the Polar Ocean. SLAVERY is a word, of which, though generally understood, it is not easy to give a pr"
+},
+{
+"headword": "WEAVING",
+"norm": "WEAVING",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "WAVRE",
+"offset": 5263,
+"host_cc": 102762,
+"file": "EB.16_ed8_v21_T-ZWO_193819047.jsonl",
+"line": 914,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.12",
+"EB.7"
+],
+"context": "to have been by Berzelius in 1563. History. WEAVING is the art of regularly interlacing threads or filaments, whatever their subs"
+},
+{
+"headword": "DEATH",
+"norm": "DEATH",
+"kind": "caps_nc",
+"chandra_edition": "EB.4",
+"host": "DEANERY",
+"offset": 432,
+"host_cc": 3768,
+"file": "EB.4_ed2_v04_D-F_144850375.jsonl",
+"line": 134,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "the election, but only by the consecration. DEATH is generally considered as the separation of the soul from the body; in which s"
+},
+{
+"headword": "NOYON",
+"norm": "NOYON",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "NOWED",
+"offset": 1299,
+"host_cc": 2734,
+"file": "EB.5_ed3_v13_NEH-PAS_191253798.jsonl",
+"line": 355,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.16",
+"EB.9"
+],
+"context": "carried on a chariot drawn by owls and bats. NOYON is a town in France, situated on the delicacy of a hill of an easy descent, on"
+},
+{
+"headword": "SEDAN",
+"norm": "SEDAN",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "SECUTORES",
+"offset": 859,
+"host_cc": 2175,
+"file": "EB.5_ed3_v17_SCO-STR_191253800.jsonl",
+"line": 115,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.9"
+],
+"context": "nqueror. This post was usually taken by lot. SEDAN is a town of Champagne in France, in E. Long. 4. 45. N. Lat. 49. 46. This is th"
+},
+{
+"headword": "CELLA",
+"norm": "CELLA",
+"kind": "caps_nc",
+"chandra_edition": "EB.9",
+"host": "CELL",
+"offset": 307,
+"host_cc": 2473,
+"file": "EB.9_ed4_v05_Part1_BUR-CHA_191320556.jsonl",
+"line": 1525,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.5"
+],
+"context": "is formed from the Latin celare, to conceal. CELLA was also used for the lodge or habitation of a common prostitute, as being anci"
+},
+{
+"headword": "CONCUBINAGE",
+"norm": "CONCUBINAGE",
+"kind": "caps_nc",
+"chandra_edition": "EB.10",
+"host": "CONCRETION",
+"offset": 1764,
+"host_cc": 3258,
+"file": "EB.10_ed5_v06_CHI-Crystallization_192984255.jsonl",
+"line": 1154,
+"other_editions": [
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "n, Socrates tells us, allowed every man two. CONCUBINAGE is also used for a marriage performed with less solemnity than the formal"
+},
+{
+"headword": "PHOCION",
+"norm": "PHOCION",
+"kind": "caps_nc",
+"chandra_edition": "EB.10",
+"host": "PHOCILIDES",
+"offset": 237,
+"host_cc": 5502,
+"file": "EB.10_ed5_v16_PAR-Poetry_192692638.jsonl",
+"line": 724,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "other poet who lived in the reign of Adrian. PHOCION was a distinguished Athenian general and orator in the time of Philip II. of"
+},
+{
+"headword": "WIND",
+"norm": "WIND",
+"kind": "caps_nc",
+"chandra_edition": "EB.10",
+"host": "WINCKLEMAN",
+"offset": 6956,
+"host_cc": 7110,
+"file": "EB.10_ed5_v20_SUI-ZYM_191678899.jsonl",
+"line": 1664,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "s among persons of every rank and condition. WIND is a sensible agitation of the atmosphere, occasioned by a quantity of air flowi"
+},
+{
+"headword": "CONCUBINAGE",
+"norm": "CONCUBINAGE",
+"kind": "caps_nc",
+"chandra_edition": "EB.11",
+"host": "CONCRETION",
+"offset": 1764,
+"host_cc": 3258,
+"file": "EB.11_ed6_v06_CHI-Crystallization_192200322.jsonl",
+"line": 1124,
+"other_editions": [
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "n, Socrates tells us, allowed every man two. CONCUBINAGE is also used for a marriage performed with less solemnity than the formal"
+},
+{
+"headword": "ROSS-SHIRE",
+"norm": "ROSSSHIRE",
+"kind": "caps_nc",
+"chandra_edition": "EB.11",
+"host": "ROS",
+"offset": 282,
+"host_cc": 17760,
+"file": "EB.11_ed6_v18_RHI-Scripture_192015834.jsonl",
+"line": 212,
+"other_editions": [
+"EB.12",
+"EB.15",
+"EB.9"
+],
+"context": "olis, or drosera. See Drosera, Botany Index. ROSS-SHIRE is the most extensive county in Scotland, land, measuring about 80 miles i"
+},
+{
+"headword": "WIND",
+"norm": "WIND",
+"kind": "caps_nc",
+"chandra_edition": "EB.11",
+"host": "WINCKLEMAN",
+"offset": 6955,
+"host_cc": 7109,
+"file": "EB.11_ed6_v20_SUI-ZYM_193696081.jsonl",
+"line": 1648,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "s among persons of every rank and condition. WIND is a sensible agitation of the atmosphere, occasioned by a quantity of air flowi"
+},
+{
+"headword": "BUCKINGHAMSHIRE",
+"norm": "BUCKINGHAMSHIRE",
+"kind": "caps_nc",
+"chandra_edition": "EB.12",
+"host": "BUAT-NANCAY",
+"offset": 2203,
+"host_cc": 15511,
+"file": "EB.12_suppl_v02_193108319.jsonl",
+"line": 37,
+"other_editions": [
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "ee Biographie Universelle. (ii.) Boundaries. BUCKINGHAMSHIRE is divided from Berkshire by the river Thames, during a course of abo"
+},
+{
+"headword": "CONCUBINAGE",
+"norm": "CONCUBINAGE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "CONCRETION",
+"offset": 1793,
+"host_cc": 3278,
+"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+"line": 398,
+"other_editions": [
+"EB.16",
+"EB.5",
+"EB.9"
+],
+"context": "n, Socrates tells us, allowed every man two. CONCUBINAGE is also used to signify a marriage performed with less solemnity than the"
+},
+{
+"headword": "CORNWALL",
+"norm": "CORNWALL",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "CORNUCOPIA",
+"offset": 668,
+"host_cc": 19951,
+"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+"line": 777,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "ves, the cornucopia is given to all deities. CORNWALL is the most westerly county in England, and stretches also farthest to the s"
+},
+{
+"headword": "FIFESHIRE",
+"norm": "FIFESHIRE",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "FIESOLE",
+"offset": 374,
+"host_cc": 25904,
+"file": "EB.15_ed7_v09_England-FRA_193696084.jsonl",
+"line": 1033,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "eral country-seats of the Florentine nobles. FIFESHIRE is situated between 56° 3' and 56° 25' north latitude, and bounded by the R"
+},
+{
+"headword": "NAMES",
+"norm": "NAMES",
+"kind": "caps_nc",
+"chandra_edition": "EB.15",
+"host": "NAMBOODY",
+"offset": 818,
+"host_cc": 10019,
+"file": "EB.15_ed7_v15_MEY-Navigation_193819044.jsonl",
+"line": 761,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.5"
+],
+"context": "uently give various senses to the same word. NAMES are distinguished into proper and appellative. Proper names are those which rep"
+},
+{
+"headword": "EVAPORATION",
+"norm": "EVAPORATION",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "EVANGELISTS",
+"offset": 1363,
+"host_cc": 64144,
+"file": "EB.16_ed8_v09_Entomology-FRA_193322700.jsonl",
+"line": 769,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "nse to the authors of the canonical Gospels. EVAPORATION is that process by which liquids and solids gradually assume the gaseous"
+},
+{
+"headword": "FIFESHIRE",
+"norm": "FIFESHIRE",
+"kind": "caps_nc",
+"chandra_edition": "EB.16",
+"host": "FIFE",
+"offset": 222,
+"host_cc": 25747,
+"file": "EB.16_ed8_v09_Entomology-FRA_193322700.jsonl",
+"line": 1106,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "of treble clef, up to D above in altissimo. FIFESHIRE is situated between 56. 3. and 56. 25. N. Lat., and 2. 30. and 3. 50. W. Lo"
+},
+{
+"headword": "BASTARDS",
+"norm": "BASTARDS",
+"kind": "caps_nc",
+"chandra_edition": "EB.4",
+"host": "BASTARD",
+"offset": 11922,
+"host_cc": 12715,
+"file": "EB.4_ed2_v02_Astronomy-BZO_144850373.jsonl",
+"line": 1001,
+"other_editions": [
+"EB.11",
+"EB.5",
+"EB.9"
+],
+"context": "parent) is admitted to convict the prisoner. BASTARDS is also an appellation given to a kind of faction or troop of banditti, who"
+},
+{
+"headword": "DITCH-WATER",
+"norm": "DITCHWATER",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "DITCH",
+"offset": 800,
+"host_cc": 2345,
+"file": "EB.5_ed3_v06_DIA-ETH_149979622.jsonl",
+"line": 288,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.4"
+],
+"context": "should be three deep; and so in proportion. DITCH-WATER is often used as an object for the microscope, and seldom fails to afford"
+},
+{
+"headword": "MONOCHORD",
+"norm": "MONOCHORD",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "MONOCEROS",
+"offset": 3693,
+"host_cc": 3854,
+"file": "EB.5_ed3_v12_MIE-NEG_190273372.jsonl",
+"line": 313,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "ord, &c. in his Physiological Disquisitions. MONOCHORD is also used for any musical instrument that consists of only one string or"
+},
+{
+"headword": "PHARAMOND",
+"norm": "PHARAMOND",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "PHARÆ",
+"offset": 511,
+"host_cc": 2123,
+"file": "EB.5_ed3_v14_PAS-PLA_192200061.jsonl",
+"line": 565,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15"
+],
+"context": "ad Phare. Pharisa is the name of the people. PHARAMOND is the name which is given by the generality of historians to the first kin"
+},
+{
+"headword": "PHOCION",
+"norm": "PHOCION",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "PHOCILIDES",
+"offset": 237,
+"host_cc": 5514,
+"file": "EB.5_ed3_v14_PAS-PLA_192200061.jsonl",
+"line": 676,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "other poet who lived in the reign of Adrian. PHOCION was a distinguished Athenian general and orator in the time of Philip II. of"
+},
+{
+"headword": "PROPHECY",
+"norm": "PROPHECY",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "PROPERTY",
+"offset": 31170,
+"host_cc": 82376,
+"file": "EB.5_ed3_v15_PLA-RAM_191253799.jsonl",
+"line": 743,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "finition. Literary PROPERTY. See Copy-Right. PROPHECY is a word derived from προφητεία, and in its original import signifies the p"
+},
+{
+"headword": "REPUTATION",
+"norm": "REPUTATION",
+"kind": "caps_nc",
+"chandra_edition": "EB.5",
+"host": "REPULSION",
+"offset": 1463,
+"host_cc": 3515,
+"file": "EB.5_ed3_v16_RAN-SCO_191319917.jsonl",
+"line": 323,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "ation of fire, and in others of electricity. REPUTATION means credit, honour, or the character of good; and since we are destined"
+},
+{
+"headword": "POTTERY",
+"norm": "POTTERY",
+"kind": "caps_nc",
+"chandra_edition": "EB.7",
+"host": "POSITION",
+"offset": 2910,
+"host_cc": 10122,
+"file": "EB.7_suppl_v02_IND-ZEM_191253808.jsonl",
+"line": 334,
+"other_editions": [
+"EB.1",
+"EB.15",
+"EB.5"
+],
+"context": "... = proof. This is called double position. POTTERY is an art of very considerable importance; and in addition to what has been s"
+},
+{
+"headword": "PHARAMOND",
+"norm": "PHARAMOND",
+"kind": "caps_nc",
+"chandra_edition": "EB.9",
+"host": "PHARÆ",
+"offset": 522,
+"host_cc": 2135,
+"file": "EB.9_ed4_v16_Part1_PAR-PHL_191689060.jsonl",
+"line": 602,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15"
+],
+"context": "ad Phare. Pharite is the name of the people. PHARAMOND is the name which is given by the generality of historians to the first kin"
+},
+{
+"headword": "PHOCION",
+"norm": "PHOCION",
+"kind": "caps_nc",
+"chandra_edition": "EB.9",
+"host": "PHOCILIDES",
+"offset": 237,
+"host_cc": 5522,
+"file": "EB.9_ed4_v16_Part2_PHO-Poetry_191689061.jsonl",
+"line": 6,
+"other_editions": [
+"EB.15",
+"EB.16",
+"EB.4"
+],
+"context": "other poet who lived in the reign of Adrian. PHOCION was a distinguished Athenian general and orator in the time of Philip II. of"
+},
+{
+"headword": "WIND",
+"norm": "WIND",
+"kind": "caps_nc",
+"chandra_edition": "EB.9",
+"host": "WINCKLEMAN",
+"offset": 6956,
+"host_cc": 7110,
+"file": "EB.9_ed4_v20_Part2_THE-ZYM_191678901.jsonl",
+"line": 1105,
+"other_editions": [
+"EB.15",
+"EB.4",
+"EB.5"
+],
+"context": "s among persons of every rank and condition. WIND is a sensible agitation of the atmosphere, occasioned by a quantity of air flowi"
+}
+]
