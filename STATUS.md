@@ -260,6 +260,33 @@ PREVENT future swallows — a code change that only takes effect on a re-parse, 
 repairs and require re-applying from provenance (a coordinated next-version task); (c) the ~311 interleaved
 hallucination tails and the same-headword two-article merges (`CORK` city+material) — OCR-level, not parser.
 
+**Displayed-title treatise recovery (Stage D — 2026-07-01, EB.15/16 re-parse).** The Stage-B1
+`running_head:"word"` synthesis had a blind spot: in EB.15/16, *dictionary* pages carry spaced
+trigrams (`A F R`) while *treatise* pages carry the treatise word (`AFRICA.`) — the synthesis
+disguised every treatise page as a dict page, so major treatises whose headword is a displayed
+`Section-Header` banner (`A F R I C A.`) were welded into the preceding short entry (AFRICA into
+AFRANIUS, AGRICULTURE 1.28 MB into AGRICOLA, ELECTRICITY into the ELECTIVE AFFINITY redirect,
+MAGNETISM into MAGNETICAL ISLAND, TAXATION into TAWING), and `segment_dissertation_volume` lost its
+ordinal signal — **both Preliminary-Dissertations volumes were 0 records**. Fix
+(`banner_treatises` profile flag, EB.15/16 only; EB.12 untouched): `PageHead.synth` marks
+word-derived trigrams; `detect_treatise_spans` treats synth pages as gap pages, splits abutting
+treatises at interior banner "marks" (banner matching the *next* word head, unbounded lookahead
+for short-head treatises like WAR), requires a banner (or the volume opener) to accept a span,
+tolerates affix banners (`HISTORY OF SCOTLAND.` / `BRITAIN, OR GREAT BRITAIN,`), accepts
+letter-spaced short banners (`W A R.`), and exempts `FIGURE OF THE EARTH` from the `FIG` head guard
+(exact-label match only). Recovered as `treatise` records in both editions: AFRICA, AFGHANISTAN,
+AGRICULTURE, ABYSSINIA, BRITAIN (2.26/2.34 MB — largest texts in the corpus), EGYPT, ELECTRICITY
+(EB.15's was also truncated 104 KB → 698 KB), LAW, MAGNETISM, MAGNETISM ANIMAL (EB.15; previously
+dropped entirely), SCOTLAND, TAXATION, VOLTAIC ELECTRICITY, WAR + the 4+5 Preliminary
+Dissertations (Stewart/Playfair/Leslie, ~3.5 MB each edition). Non-treatise records >150 KB:
+28 → 3 (all verified genuine or content-preserving splits). Restore chain re-run for EB.15/16:
+270 archived headword corrections, swallow detectors re-run fresh (52 records recovered; stale
+offsets skipped), `postpass_fields` (34 qualifiers, 55 clamps), xref recompute + apparatus +
+blank-page passes. 211,421 records, 0 bad JSON. Known residuals: EB.15 v13 MACEDONIA split by a
+promoted `Perdiccas II` sub-entry (content intact); EB.16 WAR PART II carries the section title
+`WARLIKEOPERATIONSATSEA` as its headword; EB.12 supplement still has mega-welds (JOHN LOCKE 723 KB,
+AGNESI 595 KB) — its essays fail differently (no banners) and need their own pass.
+
 ### Record schema
 ### Record schema
 

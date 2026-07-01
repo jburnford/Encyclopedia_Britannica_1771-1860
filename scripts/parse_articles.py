@@ -33,6 +33,10 @@ from lxml import etree
 COL_SPLIT = 500          # bbox x1 < 500 => left column, else right column
 MIN_TREATISE_PAGES = 2   # a trigram-gap run this long with a word running head
 NONWORD_HEAD = ("PLATE", "FIG", "PART", "CHAP", "SECT")   # not treatise titles
+# exact structural label (possibly with a Roman-numeral suffix once punctuation is
+# normed away: "PART II" -> "PARTII", "PLATE CXLII" -> "PLATECXLII"). A mere prefix
+# is NOT enough: "FIGURE OF THE EARTH" must survive the "FIG" guard.
+NONWORD_HEAD_RE = re.compile(r"^(?:PLATE|FIG|PART|CHAP|SECT)[IVXLCDM]*$")
 # treatise-internal section labels ("RULE", "EXAMP.", "PROB. I", "COR.", "QUEST.")
 # that the 4th-edition math articles (Annuities, Algebra, Arithmetic) print in caps
 # and the OCR bolds. STRUCTURAL already drops the numbered forms ("CASE 1"); these
@@ -78,8 +82,15 @@ EDITION_PROFILES = {
     # full-word head must be accepted as the dictionary-page signal (else continuation
     # pages look like treatise gaps and truncate the article into junk treatises).
     "EB.12": {"margin_notes": True, "multivol": True, "running_head": "word"},     # 1824, Suppl. to 4/5/6, 6 vols (alpha_range null)
-    "EB.15": {"margin_notes": True, "multivol": True, "running_head": "word"},     # 1842, 7th ed, 21 vols + index (skipped); v1 dissertations
-    "EB.16": {"margin_notes": True, "multivol": True, "running_head": "word"},     # 1853-60, 8th ed, 21 vols + index (skipped); v1 dissertations
+    # banner_treatises: EB.15/16 print major treatises with a displayed Section-Header
+    # title ("A F R I C A.") and repeat the word as the page running head; the word
+    # head must be seen through the synth-trigram disguise or every such treatise is
+    # swallowed into the preceding dictionary entry (AFRICA into AFRANIUS). EB.12
+    # essays open like dictionary entries (caps+comma), so it stays off there.
+    "EB.15": {"margin_notes": True, "multivol": True, "running_head": "word",
+              "banner_treatises": True},   # 1842, 7th ed, 21 vols + index (skipped); v1 dissertations
+    "EB.16": {"margin_notes": True, "multivol": True, "running_head": "word",
+              "banner_treatises": True},   # 1853-60, 8th ed, 21 vols + index (skipped); v1 dissertations
 }
 
 
@@ -229,6 +240,11 @@ TREATISE_DISPLAY = {
     # EB.9 (4th ed.)
     "MATERIAMEDICAC": "MATERIA MEDICA",
     "LAWOFENGLAND": "LAW OF ENGLAND",
+    # EB.15/16 (7th/8th ed.) word-running-head treatises
+    "MAGNETISMANIMAL": "MAGNETISM, ANIMAL",
+    "VOLTAICELECTRICITY": "VOLTAIC ELECTRICITY",
+    "POLITICALECONOMY": "POLITICAL ECONOMY",
+    "NATURALPHILOSOPHY": "NATURAL PHILOSOPHY",
 }
 
 
@@ -354,13 +370,14 @@ def order_blocks(blocks):
 
 
 class PageHead:
-    __slots__ = ("page_no", "mode", "running", "trigram")
+    __slots__ = ("page_no", "mode", "running", "trigram", "synth")
 
-    def __init__(self, page_no, mode, running, trigram):
+    def __init__(self, page_no, mode, running, trigram, synth=False):
         self.page_no = page_no
         self.mode = mode            # dict | treatise | plate | unknown
         self.running = running      # alphabetic running-head token (raw, un-normalised)
         self.trigram = trigram      # 3-letter trigram when mode == dict
+        self.synth = synth          # trigram synthesized from a full-word head (word editions)
 
 
 VOL_HEAD = re.compile(r"VOL[IVXLC]+$")   # "VOL. XIV" end-of-volume plate/flyleaf head
@@ -391,8 +408,12 @@ def parse_page_header(blocks, running_head="trigram"):
     # Word-running-head editions (EB.12/15/16): a full-word head IS the dictionary
     # signal. Synthesize a trigram from it so continuation pages stay in dict mode
     # instead of being mistaken for treatise gaps (which truncated the article).
+    # Mark it synth so treatise detection can still see through the disguise —
+    # in these editions a repeated word head is ALSO the treatise-page signal.
+    synth = False
     if not trigram and running_head == "word" and word and not vol_like:
         trigram = norm_caps(word)[:3]
+        synth = True
     if vol_like:
         mode = "plate"
     elif trigram:
@@ -403,8 +424,10 @@ def parse_page_header(blocks, running_head="trigram"):
         mode = "treatise"
     else:
         mode = "unknown"
-    running = trigram or word or (alphas[0] if alphas else "")
-    return PageHead(page_no, mode, running, trigram)
+    # keep the full word as `running` on synthesized pages: treatise-span titling
+    # and dissertation-ordinal detection need the word, not the 3-char stub.
+    running = word if synth else (trigram or word or (alphas[0] if alphas else ""))
+    return PageHead(page_no, mode, running, trigram, synth)
 
 
 # ----------------------------------------------------------------------------
@@ -562,67 +585,151 @@ def runon_headword(line, trigram=None):
 # ----------------------------------------------------------------------------
 # treatise detection (trigram-gap runs)
 # ----------------------------------------------------------------------------
+def _title_match(text_norm, title_norm):
+    """Banner text matches the running-head word exactly, or extends it —
+    'BRITAIN, OR GREAT BRITAIN,' / 'HISTORY OF SCOTLAND.' vs heads 'BRITAIN.' /
+    'SCOTLAND.' (≥6 letters, to keep short words from affix-matching unrelated
+    banners)."""
+    return text_norm == title_norm or (
+        len(title_norm) >= 6 and (text_norm.startswith(title_norm)
+                                  or text_norm.endswith(title_norm)))
+
+
 def h2_title_matching(blocks, title_norm):
+    def disp(text):
+        # exact banner: use its cleaned text; extended banner ('BRITAIN, OR GREAT
+        # BRITAIN,'): the running-head word is the cleaner title.
+        return clean_title(text) if norm_caps(text) == title_norm else title_norm
+
     for b in blocks:
         if b.label != "Section-Header":
             continue
         for h in b.el.iter("h1", "h2", "h3"):
-            if norm_caps(text_of(h)) == title_norm:
-                return clean_title(text_of(h))
+            if _title_match(norm_caps(text_of(h)), title_norm):
+                return disp(text_of(h))
         # some treatise banners carry the title as the Section-Header's direct text
         # rather than an <h*> child (EB.15 'N A V Y.'); match the block text too.
-        if norm_caps(text_of(b.el)) == title_norm:
-            return clean_title(text_of(b.el))
+        if _title_match(norm_caps(text_of(b.el)), title_norm):
+            return disp(text_of(b.el))
     return None
 
 
 def is_title_block(b, title_norm):
     if b.label != "Section-Header":
         return False
-    if any(norm_caps(text_of(h)) == title_norm for h in b.el.iter("h1", "h2", "h3")):
+    if any(_title_match(norm_caps(text_of(h)), title_norm) for h in b.el.iter("h1", "h2", "h3")):
         return True
-    return norm_caps(text_of(b.el)) == title_norm
+    return _title_match(norm_caps(text_of(b.el)), title_norm)
+
+
+# a fully letter-spaced short title ("W A R.", "L A W.") — the letter-spacing
+# itself is the treatise-banner signal, so 3 letters suffice where a plain-set
+# title needs 8.
+LETTERSPACED_TITLE = re.compile(r"(?:[A-Z][.,]?\s+){2,}[A-Z]\.?$")
 
 
 def allcaps_h2_title(blocks):
-    """First h1/h2 that is a predominantly-uppercase title (e.g. the LAW treatise
-    banner 'PRINCIPLES OF THE LAW OF SCOTLAND.'), for treatises whose running head
-    is too short to be a word (LAW -> running head 'L')."""
+    """First h1/h2 (or Section-Header direct text) that is a predominantly-uppercase
+    title (e.g. the LAW treatise banner 'PRINCIPLES OF THE LAW OF SCOTLAND.'), for
+    treatises whose running head is too short to be a word (LAW -> running head 'L')
+    or is a per-section title (WAR -> 'PART I.—WARLIKE OPERATIONS BY LAND.')."""
+    def spaced(raw):
+        raw = re.sub(r"\s+", " ", raw or "").strip()
+        if LETTERSPACED_TITLE.fullmatch(raw):
+            return unspace_caps(raw).strip(" .,;:")
+        return None
+
     for b in blocks:
         if b.label != "Section-Header":
             continue
         for h in b.el.iter("h1", "h2"):
+            t = spaced(text_of(h))
+            if t:
+                return t
             t = unspace_caps(re.sub(r"\s+", " ", text_of(h)).strip(" .,;:"))
             letters = [c for c in t if c.isalpha()]
             if len(letters) >= 8 and sum(c.isupper() for c in letters) / len(letters) >= 0.8:
                 return t
+        # direct Section-Header text: only the letter-spaced form is trusted —
+        # a plain-caps section title ("HISTORY OF ELECTRICITY.") is not a banner.
+        t = spaced(text_of(b.el))
+        if t:
+            return t
     return None
 
 
-def detect_treatise_spans(pages, body_start):
+def detect_treatise_spans(pages, body_start, banner_mode=False, opener_norm=None):
     """Return {start_idx: {"title","title_norm","end_idx"}}.
 
     A treatise = a maximal run of pages with no dictionary trigram whose dominant
     running head is a real word (>=5 letters, not PLATE/FIG/PART/CHAP). The title
     page is the <h2> matching that word, on the page before the run or its first
     page; the body runs to the page before the trigram sequence resumes.
+
+    banner_mode (EB.15/16, word running heads): dictionary pages carry spaced
+    trigrams ("A F R") while treatise pages carry the treatise word ("AFRICA."),
+    which parse_page_header disguises as a synthesized trigram — so synth pages
+    count as treatise-gap pages here. Treatises frequently ABUT with no dictionary
+    page between (AFGHANISTAN pp.201-208, A F R I C A pp.209-), so inside each run
+    a new span starts at every page whose Section-Header banner matches the word
+    head of the following pages — a treatise begins exactly where its title banner
+    is. (Splitting on every word-head CHANGE is too brittle: OCR-garbled heads
+    would fragment a single treatise.) The leading segment before the first banner
+    mark keeps the dominant-word logic, requiring a banner on its first page / the
+    page before, or a match with opener_norm (the volume's alpha_range opener) so
+    a mid-treatise volume continuation ("Anatomy-…" opening inside ANATOMY) is
+    still captured despite having no banner.
     """
-    spans, n, i = {}, len(pages), body_start
+    def in_gap(p):
+        return not p["head"].trigram or (banner_mode and p["head"].synth)
+
+    def head_word(p):
+        r = norm_caps(p["head"].running)
+        return r if len(r) >= 4 and not NONWORD_HEAD_RE.match(r) else None
+
+    def upcoming_word(j, hi):
+        # nearest word head at or after j within the run — unbounded, because a
+        # treatise whose running head is too short to qualify (WAR -> 'WAR.') may
+        # not show a qualifying word until a PART-title page much later.
+        for k in range(j, hi + 1):
+            w = head_word(pages[k])
+            if w:
+                return w
+        return None
+
+    spans, n, i, last_start = {}, len(pages), body_start, None
     while i < n:
-        if pages[i]["head"].trigram:
+        if not in_gap(pages[i]):
             i += 1
             continue
         lo = i
-        while i < n and not pages[i]["head"].trigram:
+        while i < n and in_gap(pages[i]):
             i += 1
         hi = i - 1
         if hi - lo + 1 < MIN_TREATISE_PAGES:
             continue
+
+        # banner-confirmed treatise starts inside the run (banner_mode only):
+        # page j opens a new treatise iff its blocks carry a title banner matching
+        # the word head of the pages that follow it (the banner page itself often
+        # has no running head — chapter openings drop it).
+        marks = []
+        if banner_mode:
+            for j in range(lo + 1, hi + 1):
+                w = upcoming_word(j, hi)
+                if not w:
+                    continue
+                d = h2_title_matching(pages[j]["blocks"], w)
+                if d:
+                    marks.append((j, d, w))
+        lead_hi = (marks[0][0] - 1) if marks else hi
+
+        # leading segment: dominant-word logic with banner/opener confirmation
         cnt = Counter()
-        for p in pages[lo:hi + 1]:
-            r = norm_caps(p["head"].running)
-            if len(r) >= 4 and not r.startswith(NONWORD_HEAD):
-                cnt[r] += 1
+        for p in pages[lo:lead_hi + 1]:
+            w = head_word(p)
+            if w:
+                cnt[w] += 1
         start, display, title_norm = lo, None, None
         if cnt and cnt.most_common(1)[0][1] >= 2:
             # path 1: dominant word running head (ANATOMY, ALGEBRA, ...). A >=5-letter
@@ -630,6 +737,9 @@ def detect_treatise_spans(pages, body_start):
             # trusted when a matching title banner on the run's first page confirms it.
             cand_norm = cnt.most_common(1)[0][0]
             banner = None
+            # only the run's first page / the page before qualify: an interior
+            # banner is a marks case — accepting it here would abandon the pages
+            # between lo and the banner (they'd weld into the previous entry).
             for cand in (lo - 1, lo):
                 if cand < 0:
                     continue
@@ -637,12 +747,19 @@ def detect_treatise_spans(pages, body_start):
                 if d:
                     start, banner = cand, d
                     break
-            if len(cand_norm) >= 5 or banner is not None:
+            if banner_mode:
+                accept = banner is not None or (
+                    opener_norm and cand_norm[:5] == opener_norm[:5])
+            else:
+                accept = len(cand_norm) >= 5 or banner is not None
+            if accept:
                 title_norm = cand_norm
                 display = banner or cand_norm
-        elif hi - lo + 1 >= 4:
-            # path 2: running head too short to be a word (LAW -> 'L'); use the
-            # all-caps banner h2 on the run's first page as the title.
+        if title_norm is None and lead_hi - lo + 1 >= 4 and (
+                banner_mode or not (cnt and cnt.most_common(1)[0][1] >= 2)):
+            # path 2: running head too short to be a word (LAW -> 'L') or a
+            # per-section title (WAR pages head 'PART I.—WARLIKE OPERATIONS...');
+            # use the all-caps / letter-spaced banner on the run's first page.
             for cand in (lo, lo - 1):
                 if cand < 0:
                     continue
@@ -650,11 +767,24 @@ def detect_treatise_spans(pages, body_start):
                 if t:
                     start, display, title_norm = cand, t, norm_caps(t)
                     break
-        if title_norm is None:
-            continue
-        display = TREATISE_DISPLAY.get(title_norm, display)
-        spans[start] = {"title": display, "title_norm": title_norm,
-                        "end_idx": hi, "from_h2": True}
+        if title_norm is not None:
+            display = TREATISE_DISPLAY.get(title_norm, display)
+            spans[start] = {"title": display, "title_norm": title_norm,
+                            "end_idx": lead_hi, "from_h2": True}
+            last_start = start
+        elif (banner_mode and last_start is not None and cnt
+              and cnt.most_common(1)[0][0] == spans[last_start]["title_norm"]
+              and lo - spans[last_start]["end_idx"] <= 3):
+            # continuation: a banner-less run still headed by the previous
+            # treatise's word (SCOTLAND resumes after a stray page broke the run)
+            spans[last_start]["end_idx"] = lead_hi
+
+        # banner-marked segments: title comes straight from the confirmed banner
+        for m, (j, d, w) in enumerate(marks):
+            seg_hi = marks[m + 1][0] - 1 if m + 1 < len(marks) else hi
+            spans[j] = {"title": TREATISE_DISPLAY.get(w, d), "title_norm": w,
+                        "end_idx": seg_hi, "from_h2": True}
+            last_start = j
 
     # merge adjacent runs of the same treatise split by a stray plate/OCR page
     merged, prev = {}, None
@@ -942,8 +1072,9 @@ def process_volume(vol_dir: Path):
         # means a normal dictionary start. Only then do we scan/process from page 0,
         # capturing the continuation — otherwise front matter (PREFACE) would be
         # mis-captured and find_body_start lands on a stray headword inside it.
-        spans = detect_treatise_spans(pages, 0)
         opener = norm_caps(alpha_range.split("-")[0])
+        spans = detect_treatise_spans(pages, 0, prof.get("banner_treatises", False),
+                                      opener if len(opener) >= 4 else None)
         lead = None
         if len(opener) >= 4:                       # a treatise title, not "A"/"AST"
             lead = next((s for s in sorted(spans)
@@ -956,7 +1087,8 @@ def process_volume(vol_dir: Path):
             lead = next((s for s in sorted(spans) if s < body_start), None)
         loop_start = lead if lead is not None else body_start
     else:
-        spans = detect_treatise_spans(pages, body_start)
+        spans = detect_treatise_spans(pages, body_start,
+                                      prof.get("banner_treatises", False))
         loop_start = body_start
 
     records, cur = [], None
