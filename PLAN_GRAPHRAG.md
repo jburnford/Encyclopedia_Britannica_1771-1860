@@ -150,8 +150,33 @@ deterministic layer; run on Nibi open models):
 - **Abstracts** for long treatises (short entries don't need them).
 - **Domain tags** — though first try cheap semi-deterministic routes:
   xref-graph clustering + QID types may cover most of it.
-- **NER beyond grounded headwords** (people/places/works cited in bodies) —
-  classical NER first, LLM only for the tail.
+- **NER via the corpus's own gazetteer** (replaces generic NER, which is weak
+  on historical text). The 41,714 base headwords ARE the dictionary; redirects
+  supply period spelling variants for free. Probed 2026-07-01: London ≈255
+  mentions/volume in the 8th ed., Newton 26–70, and mention counts already
+  carry reception-history signal (Lavoisier: 1 mention in a 1797 volume vs 8 in
+  an 8th-ed. volume). Tiered:
+  - **Tier 0 (deterministic matching):** word-boundary match of capitalized
+    headword tokens in bodies. Auto-classify proper-name vs concept headwords
+    by each token's capitalization ratio in mid-sentence running text (LONDON
+    is always capitalized; WATER almost never) — concept headwords (~millions
+    of hits: water/air/law) are excluded from entity mentions and kept only as
+    term statistics.
+  - **Tier 1 (deterministic disambiguation):** single-lineage headwords link
+    directly. Multi-referent ones (NEWTON has 24 article records: Sir Isaac +
+    towns; MERCURY 23: planet/metal/god) resolve by context rules — surface
+    cues ("Sir Isaac", "Newton-Stewart") and TF-IDF similarity between the
+    mention's context and each candidate article's own vocabulary.
+  - **Tier 2 (LLM, batch, residuals only):** mentions the rules can't settle,
+    plus flagged high-ambiguity headwords whose senses aren't all present as
+    articles (VICTORIA: queen/colony/lake — only 1 article record) — these get
+    QID-level senses.
+  - **Outputs:** entity-page "mentioned in" sections; a co-citation graph (a
+    second knowledge map alongside explicit cross-refs); diachronic mention
+    trajectories per entity (Newton/Lavoisier/Franklin across 1771–1860 =
+    reception history, a publishable artifact in itself). Prior art to
+    recover: `build_mention_index.py` / colocation scripts in the
+    1815EncyclopediaBritannicaNLS repo.
 - **Index prose** — an LLM-written guide page per domain, if wanted.
 
 **Serving it: files are canonical, wiki software is a view.** Generate plain
