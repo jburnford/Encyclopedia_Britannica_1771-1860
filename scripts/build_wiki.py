@@ -213,7 +213,8 @@ header.site{border-bottom:1px solid var(--ink);padding:2.2rem 0 1.2rem;margin-bo
 .strip .c[data-ed]:hover::after{content:attr(data-ed);position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);font:500 .62rem/1.6 "IBM Plex Mono",monospace;letter-spacing:.05em;background:var(--ink);color:var(--paper);padding:0 .5em;white-space:nowrap;z-index:2}
 .strip.small{height:20px}.strip.small .c{width:11px}
 .v-none i{background:transparent}
-.v-first i,.v-reprint i{background:var(--slate)}
+.v-first i{background:#6B6156}
+.v-reprint i{background:var(--slate)}
 .v-revised i{background:var(--ochre)}
 .v-subst i{background:var(--sienna)}
 .v-rewritten i{background:var(--madder)}
@@ -228,6 +229,7 @@ header.site{border-bottom:1px solid var(--ink);padding:2.2rem 0 1.2rem;margin-bo
 .legend .l1 b{background:var(--slate)}.legend .l2 b{background:var(--ochre)}
 .legend .l3 b{background:var(--sienna)}.legend .l4 b{background:var(--madder)}
 .legend .l0 b{background:var(--paper-2);border:1px solid var(--hairline)}
+.legend .l5 b{background:#6B6156}
 .eyebrow{font:500 .7rem/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--prussian);margin:2rem 0 .8rem}
 h1.headword{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(1.5rem,4vw,2.2rem);margin:.2rem 0 .6rem}
 h1.headword.spaced{letter-spacing:.3em}
@@ -599,6 +601,7 @@ def main():
             'tenfold, is stereotyped through the 1820s, then rewritten from scratch '
             'for the 7th edition.'
             '<div class="legend"><span class="l0"><b></b>absent</span>'
+            '<span class="l5"><b></b>first appearance</span>'
             '<span class="l1"><b></b>reprint</span><span class="l2"><b></b>revised</span>'
             '<span class="l3"><b></b>reworked</span><span class="l4"><b></b>rewritten</span>'
             "</div></div></div>")
