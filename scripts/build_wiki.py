@@ -476,7 +476,9 @@ def main():
         pts = [json.loads(l) for l in places_path.open()]
         data = [[p["lat"], p["lon"], p["headword"][:40], p["eb"],
                  ident_of(p["ref"]), int(p["ref"].split(":")[1]),
-                 p.get("w", "")] for p in pts]
+                 p.get("verdict") or p.get("w", ""),
+                 p.get("note", ""), p.get("real_lat"), p.get("real_lon")]
+                for p in pts]
         (out / "places.json").write_text(json.dumps(data, ensure_ascii=False))
         art_base = {eb: (SITE_ARTICLES[eb] if DEPLOY else ".") for eb in EDITION_ORDER}
         ed_colors = {"EB.1": "#8E2318", "EB.4": "#A85423", "EB.5": "#B98A2E",
@@ -504,15 +506,22 @@ def main():
             ' L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",'
             '{attribution:"&copy; OpenStreetMap contributors",maxZoom:12}).addTo(map);\n'
             ' const groups={};\n'
-            ' const WNOTE={digit:"⚠ likely misprint/OCR — other editions place this elsewhere",'
-            'hemi:"⚠ hemisphere flip suspected",differs:"⚠ differs from other editions '
-            '(may be a different place of the same name)"};\n'
-            ' for(const [lat,lon,hw,eb,ident,line,w] of pts){\n'
+            ' const WNOTE={digit:"⚠ likely misprint — other editions place this elsewhere",'
+            'hemi:"⚠ hemisphere flip suspected",differs:"⚠ differs from other editions",'
+            'misprint:"⚠ misprint (verified against Wikidata)",'
+            'different_place:"⚠ a different place of this name",'
+            'period:"○ the era’s own reckoning — off by 1.5–4°",unsure:"⚠ unverified"};\n'
+            ' for(const [lat,lon,hw,eb,ident,line,w,note,rlat,rlon] of pts){\n'
             '  if(!groups[eb]) groups[eb]=L.markerClusterGroup({maxClusterRadius:38});\n'
+            '  const sus=["digit","hemi","differs","misprint","different_place","unsure"].includes(w);\n'
             '  const m=L.circleMarker([lat,lon],{radius:5,color:COL[eb]||"#26201B",'
-            'weight:1.5,fillOpacity:.55,dashArray:WNOTE[w]?"2 3":null});\n'
-            '  m.bindPopup(`<b>${hw}</b><br>${LBL[eb]||eb}<br>'
-            '${WNOTE[w]?WNOTE[w]+"<br>":""}'
+            'weight:1.5,fillOpacity:.55,dashArray:sus?"2 3":null});\n'
+            '  let extra="";\n'
+            '  if(WNOTE[w]) extra+=WNOTE[w]+"<br>";\n'
+            '  if(note) extra+="<i>"+note+"</i><br>";\n'
+            '  if(rlat!=null) extra+=`actually near <a href="https://www.openstreetmap.org/'
+            '?mlat=${rlat}&mlon=${rlon}&zoom=6">${rlat}, ${rlon}</a><br>`;\n'
+            '  m.bindPopup(`<b>${hw}</b><br>${LBL[eb]||eb}<br>${extra}'
             '<a href="${ART[eb]}/a/${eb}/${ident}/${line}.html">read the article</a>`);\n'
             '  groups[eb].addLayer(m);}\n'
             ' const overlays={};\n'
