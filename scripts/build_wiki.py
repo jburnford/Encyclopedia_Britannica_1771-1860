@@ -475,7 +475,8 @@ def main():
     if places_path.exists():
         pts = [json.loads(l) for l in places_path.open()]
         data = [[p["lat"], p["lon"], p["headword"][:40], p["eb"],
-                 ident_of(p["ref"]), int(p["ref"].split(":")[1])] for p in pts]
+                 ident_of(p["ref"]), int(p["ref"].split(":")[1]),
+                 p.get("w", "")] for p in pts]
         (out / "places.json").write_text(json.dumps(data, ensure_ascii=False))
         art_base = {eb: (SITE_ARTICLES[eb] if DEPLOY else ".") for eb in EDITION_ORDER}
         ed_colors = {"EB.1": "#8E2318", "EB.4": "#A85423", "EB.5": "#B98A2E",
@@ -503,11 +504,15 @@ def main():
             ' L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",'
             '{attribution:"&copy; OpenStreetMap contributors",maxZoom:12}).addTo(map);\n'
             ' const groups={};\n'
-            ' for(const [lat,lon,hw,eb,ident,line] of pts){\n'
+            ' const WNOTE={digit:"⚠ likely misprint/OCR — other editions place this elsewhere",'
+            'hemi:"⚠ hemisphere flip suspected",differs:"⚠ differs from other editions '
+            '(may be a different place of the same name)"};\n'
+            ' for(const [lat,lon,hw,eb,ident,line,w] of pts){\n'
             '  if(!groups[eb]) groups[eb]=L.markerClusterGroup({maxClusterRadius:38});\n'
             '  const m=L.circleMarker([lat,lon],{radius:5,color:COL[eb]||"#26201B",'
-            'weight:1.5,fillOpacity:.55});\n'
+            'weight:1.5,fillOpacity:.55,dashArray:WNOTE[w]?"2 3":null});\n'
             '  m.bindPopup(`<b>${hw}</b><br>${LBL[eb]||eb}<br>'
+            '${WNOTE[w]?WNOTE[w]+"<br>":""}'
             '<a href="${ART[eb]}/a/${eb}/${ident}/${line}.html">read the article</a>`);\n'
             '  groups[eb].addLayer(m);}\n'
             ' const overlays={};\n'
