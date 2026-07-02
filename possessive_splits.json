@@ -1,0 +1,737 @@
+[
+ {
+  "headword": "ADAM'S Apple",
+  "norm": "ADAMSAPPLE",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "ADAM",
+  "offset": 26490,
+  "host_cc": 27476,
+  "file": "EB.10_ed5_v01_A-AME_192016229.jsonl",
+  "line": 759,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ADAM'S Apple, a name given to a species of CITRUS. See BOTANY INDEX. A"
+ },
+ {
+  "headword": "ADAM'S Peak",
+  "norm": "ADAMSPEAK",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "ADAM",
+  "offset": 26837,
+  "host_cc": 27476,
+  "file": "EB.10_ed5_v01_A-AME_192016229.jsonl",
+  "line": 759,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ADAM'S Peak, a high mountain of the East Indies, in the island of Ceyl"
+ },
+ {
+  "headword": "BOYLE'S Lectures",
+  "norm": "BOYLESLECTURES",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "BOYLE",
+  "offset": 950,
+  "host_cc": 1908,
+  "file": "EB.10_ed5_v04_Book-keeping-BUR_191679033.jsonl",
+  "line": 239,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BOYLE'S Lectures, a course of eight sermons or lectures preached annua"
+ },
+ {
+  "headword": "CLERKE'S Island",
+  "norm": "CLERKESISLAND",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "CLERKE",
+  "offset": 1876,
+  "host_cc": 2396,
+  "file": "EB.10_ed5_v06_CHI-Crystallization_192984255.jsonl",
+  "line": 490,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "CLERKE'S Island lies on the western side of the American continent, in"
+ },
+ {
+  "headword": "GUY'S Cliff",
+  "norm": "GUYSCLIFF",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "GUY",
+  "offset": 511,
+  "host_cc": 1255,
+  "file": "EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+  "line": 410,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "GUY'S Cliff, in Warwickshire, a great cliff on the west side of the Av"
+ },
+ {
+  "headword": "HERCULES'S Pillars",
+  "norm": "HERCULESSPILLARS",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "HERCULES",
+  "offset": 198,
+  "host_cc": 659,
+  "file": "EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+  "line": 1014,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HERCULES'S Pillars, in antiquity, a name given to two lofty mountains,"
+ },
+ {
+  "headword": "HULSON'S Bay",
+  "norm": "HULSONSBAY",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "HUDSON",
+  "offset": 1366,
+  "host_cc": 15561,
+  "file": "EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+  "line": 1544,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HULSON'S Bay, a large bay of North America, lying between 51 and 69 de"
+ },
+ {
+  "headword": "HUDSON'S River",
+  "norm": "HUDSONSRIVER",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "HUDSON",
+  "offset": 15278,
+  "host_cc": 15561,
+  "file": "EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+  "line": 1544,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HUDSON'S River, a large river of North America which rises on the east"
+ },
+ {
+  "headword": "JAMES'S Powder",
+  "norm": "JAMESSPOWDER",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "JAMES",
+  "offset": 1660,
+  "host_cc": 2810,
+  "file": "EB.10_ed5_v11_HYD-LIE_192547785.jsonl",
+  "line": 163,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "JAMES'S Powder, a medicine prepared by Robert James, which is known al"
+ },
+ {
+  "headword": "JAMES'S Town",
+  "norm": "JAMESSTOWN",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "JAMES",
+  "offset": 1796,
+  "host_cc": 2810,
+  "file": "EB.10_ed5_v11_HYD-LIE_192547785.jsonl",
+  "line": 163,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "JAMES'S Town, a borough and market town of Ireland, in the county of L"
+ },
+ {
+  "headword": "MARTHA'S Vineyard",
+  "norm": "MARTHASVINEYARD",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "MARTHA",
+  "offset": 347,
+  "host_cc": 577,
+  "file": "EB.10_ed5_v12_LIE-Materia-medica_192200901.jsonl",
+  "line": 1079,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "MARTHA'S Vineyard, an island of North America, near the coast of New E"
+ },
+ {
+  "headword": "PHILOSOPHER'S Stone",
+  "norm": "PHILOSOPHERSSTONE",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "PHILOSOPHER",
+  "offset": 118,
+  "host_cc": 9033,
+  "file": "EB.10_ed5_v16_PAR-Poetry_192692638.jsonl",
+  "line": 697,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "PHILOSOPHER'S Stone, the greatest object of alchemy,is a long sought f"
+ },
+ {
+  "headword": "POMPEY'S Pillar",
+  "norm": "POMPEYSPILLAR",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "POMPEYS",
+  "offset": 757,
+  "host_cc": 1019,
+  "file": "EB.10_ed5_v17_Poetry-RHI_191689062.jsonl",
+  "line": 135,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "POMPEY'S Pillar, a celebrated column near Alexandria in Egypt, 114 fee"
+ },
+ {
+  "headword": "SEVERUS'S Wall",
+  "norm": "SEVERUSSWALL",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "SEVERUS",
+  "offset": 975,
+  "host_cc": 15479,
+  "file": "EB.10_ed5_v19_Scripture-SUG_192200899.jsonl",
+  "line": 361,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "SEVERUS'S Wall, in British topography, the fourth and last barrier ere"
+ },
+ {
+  "headword": "WILLIAM'S Fort",
+  "norm": "WILLIAMSFORT",
+  "kind": "manual",
+  "chandra_edition": "EB.10",
+  "host": "WILLIAM",
+  "offset": 542,
+  "host_cc": 1810,
+  "file": "EB.10_ed5_v20_SUI-ZYM_191678899.jsonl",
+  "line": 1651,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "WILLIAM'S Fort, is a factory of Asia belonging to the East-India Compa"
+ },
+ {
+  "headword": "ANTONINUS'S Wall",
+  "norm": "ANTONINUSSWALL",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "ANTONINUS",
+  "offset": 9015,
+  "host_cc": 15827,
+  "file": "EB.11_ed6_v02_America-ASS_192015835.jsonl",
+  "line": 747,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ANTONINUS'S Wall, the name of the third rampart or defence that had be"
+ },
+ {
+  "headword": "BOYLE'S Lectures",
+  "norm": "BOYLESLECTURES",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "BOYLE",
+  "offset": 934,
+  "host_cc": 1892,
+  "file": "EB.11_ed6_v04_BOO-BUR_192200662.jsonl",
+  "line": 233,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BOYLE'S Lectures, a course of eight sermons or lectures preached annua"
+ },
+ {
+  "headword": "CABLE'S Length",
+  "norm": "CABLESLENGTH",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "CABLE",
+  "offset": 2452,
+  "host_cc": 6678,
+  "file": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+  "line": 169,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "CABLE'S Length, a measure of 120 fathoms, or of the usual length of th"
+ },
+ {
+  "headword": "FROBISHER'S Straits",
+  "norm": "FROBISHERSSTRAITS",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "FROBISHER",
+  "offset": 2073,
+  "host_cc": 2237,
+  "file": "EB.11_ed6_v09_FOR-GOT_192547782.jsonl",
+  "line": 285,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "FROBISHER'S Straits, lie a little to the northward of Cape Farewell in"
+ },
+ {
+  "headword": "MARTHA'S Vineyard",
+  "norm": "MARTHASVINEYARD",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "MARTHA",
+  "offset": 1035,
+  "host_cc": 1617,
+  "file": "EB.11_ed6_v12_LIE-Materia-medica_191689064.jsonl",
+  "line": 1037,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "MARTHA'S Vineyard, an island of North America, near the coast of New E"
+ },
+ {
+  "headword": "PHILOSOPHER'S Stone",
+  "norm": "PHILOSOPHERSSTONE",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "PHILOSOPHER",
+  "offset": 118,
+  "host_cc": 9077,
+  "file": "EB.11_ed6_v16_PAR-Poetry_192547783.jsonl",
+  "line": 686,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "PHILOSOPHER'S Stone, the greatest object of alchemy,is a long sought f"
+ },
+ {
+  "headword": "POMPEY'S Pillar",
+  "norm": "POMPEYSPILLAR",
+  "kind": "manual",
+  "chandra_edition": "EB.11",
+  "host": "POMPEYS",
+  "offset": 757,
+  "host_cc": 1019,
+  "file": "EB.11_ed6_v17_Poetry-RHI_192547784.jsonl",
+  "line": 135,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "POMPEY'S Pillar, a celebrated column near Alexandria in Egypt, 114 fee"
+ },
+ {
+  "headword": "BASS'S Straits",
+  "norm": "BASSSSTRAITS",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "BASS",
+  "offset": 2232,
+  "host_cc": 2845,
+  "file": "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl",
+  "line": 761,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BASS'S Straits, the channel which separates New Holland from Van Dieme"
+ },
+ {
+  "headword": "BOYLE'S Lectures",
+  "norm": "BOYLESLECTURES",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "BOYLE",
+  "offset": 934,
+  "host_cc": 1909,
+  "file": "EB.15_ed7_v05_BOR-CAL_193696083.jsonl",
+  "line": 134,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BOYLE'S Lectures, a course of eight sermons or lectures preached annua"
+ },
+ {
+  "headword": "GIANT'S Causeway",
+  "norm": "GIANTSCAUSEWAY",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "GIANT",
+  "offset": 9802,
+  "host_cc": 19334,
+  "file": "EB.15_ed7_v10_France-GRO_193469090.jsonl",
+  "line": 525,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "GIANT'S Causeway, a vast collection of basaltic pillars in the county "
+ },
+ {
+  "headword": "HERCULES'S Pillars",
+  "norm": "HERCULESSPILLARS",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "HERCULES",
+  "offset": 196,
+  "host_cc": 660,
+  "file": "EB.15_ed7_v11_Grotius-HYD_193638940.jsonl",
+  "line": 675,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HERCULES'S Pillars, in Antiquity, a name given to two lofty mountains,"
+ },
+ {
+  "headword": "PHILOSOPHER'S Stone",
+  "norm": "PHILOSOPHERSSTONE",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "PHILOSOPHER",
+  "offset": 139,
+  "host_cc": 5295,
+  "file": "EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+  "line": 630,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "PHILOSOPHER'S Stone, the great object of alchemy, a long-sought-for pr"
+ },
+ {
+  "headword": "WILSON'S Promontory",
+  "norm": "WILSONSPROMONTORY",
+  "kind": "manual",
+  "chandra_edition": "EB.15",
+  "host": "WILSON",
+  "offset": 3679,
+  "host_cc": 3899,
+  "file": "EB.15_ed7_v21_Surveying-ZYM_193819045.jsonl",
+  "line": 1550,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "WILSON'S Promontory, a remarkable projecting headland of granite, the "
+ },
+ {
+  "headword": "ARTHUR'S Seat",
+  "norm": "ARTHURSSEAT",
+  "kind": "manual",
+  "chandra_edition": "EB.16",
+  "host": "ARTHUR",
+  "offset": 3545,
+  "host_cc": 4162,
+  "file": "EB.16_ed8_v03_Anatomy-Astronomy_193696085.jsonl",
+  "line": 874,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ARTHUR'S Seat, a hill in the immediate vicinity of Edinburgh, said to "
+ },
+ {
+  "headword": "BOYLE'S Lectures",
+  "norm": "BOYLESLECTURES",
+  "kind": "manual",
+  "chandra_edition": "EB.16",
+  "host": "BOYLE",
+  "offset": 5716,
+  "host_cc": 6671,
+  "file": "EB.16_ed8_v05_Bombay-BUR_193108324.jsonl",
+  "line": 242,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BOYLE'S Lectures, a course of eight sermons or lectures preached annua"
+ },
+ {
+  "headword": "ADAM'S Peak",
+  "norm": "ADAMSPEAK",
+  "kind": "manual",
+  "chandra_edition": "EB.4",
+  "host": "ADAM",
+  "offset": 1414,
+  "host_cc": 1729,
+  "file": "EB.4_ed2_v01_A-AST_144850370.jsonl",
+  "line": 627,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ADAM'S Peak, a high mountain of the East Indies, in the island of Ceyl"
+ },
+ {
+  "headword": "CABLE'S Length",
+  "norm": "CABLESLENGTH",
+  "kind": "manual",
+  "chandra_edition": "EB.4",
+  "host": "CABLE",
+  "offset": 517,
+  "host_cc": 595,
+  "file": "EB.4_ed2_v03_C_144850374.jsonl",
+  "line": 29,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "CABLE'S Length, a measure of 120 fathoms, or of the usual length of th"
+ },
+ {
+  "headword": "MARTHA'S Vineyard",
+  "norm": "MARTHASVINEYARD",
+  "kind": "manual",
+  "chandra_edition": "EB.4",
+  "host": "MARTHA",
+  "offset": 348,
+  "host_cc": 577,
+  "file": "EB.4_ed2_v06_K-Medicine_144850377.jsonl",
+  "line": 1463,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "MARTHA'S Vineyard, an island of North America near the coast of New-En"
+ },
+ {
+  "headword": "RUPERT'S Drops",
+  "norm": "RUPERTSDROPS",
+  "kind": "manual",
+  "chandra_edition": "EB.4",
+  "host": "RUPERT",
+  "offset": 3130,
+  "host_cc": 3614,
+  "file": "EB.4_ed2_v09_POI-SCU_190273289.jsonl",
+  "line": 1440,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "RUPERT'S Drops, a sort of glass-drops with long andslender tails, whic"
+ },
+ {
+  "headword": "ADAM'S Apple",
+  "norm": "ADAMSAPPLE",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "ADAM",
+  "offset": 1358,
+  "host_cc": 1578,
+  "file": "EB.5_ed3_v01_A-ANG_190273291.jsonl",
+  "line": 646,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ADAM'S Apple, a name given to a species of Citrus. ADAM'S Needle. See "
+ },
+ {
+  "headword": "ADAM'S Peak",
+  "norm": "ADAMSPEAK",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "ADAM",
+  "offset": 1435,
+  "host_cc": 1578,
+  "file": "EB.5_ed3_v01_A-ANG_190273291.jsonl",
+  "line": 646,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ADAM'S Peak, a high mountain of the East Indies, in the island of Ceyl"
+ },
+ {
+  "headword": "ENCHANTER'S Nightshade",
+  "norm": "ENCHANTERSNIGHTSHADE",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "ENCHANTER",
+  "offset": 102,
+  "host_cc": 1440,
+  "file": "EB.5_ed3_v06_DIA-ETH_149979622.jsonl",
+  "line": 1104,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ENCHANTER'S Nightshade, in botany. See CIRCIA.ENCHASING, INCASING, or "
+ },
+ {
+  "headword": "FROBISHER'S Straits",
+  "norm": "FROBISHERSSTRAITS",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "FROBISHER",
+  "offset": 2070,
+  "host_cc": 2234,
+  "file": "EB.5_ed3_v07_ETM-GOA_149981189.jsonl",
+  "line": 1280,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "FROBISHER'S Straits, lie a little to the northward of Cape Farewell in"
+ },
+ {
+  "headword": "HERCULES'S Pillars",
+  "norm": "HERCULESSPILLARS",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "HERCULES",
+  "offset": 198,
+  "host_cc": 660,
+  "file": "EB.5_ed3_v08_GOB-HYD_149981670.jsonl",
+  "line": 1075,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HERCULES'S Pillars, in antiquity, a name given to two lofty mountains,"
+ },
+ {
+  "headword": "MARTHA'S Vineyard",
+  "norm": "MARTHASVINEYARD",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "MARTHA",
+  "offset": 356,
+  "host_cc": 585,
+  "file": "EB.5_ed3_v10_LES-MEC_149982692.jsonl",
+  "line": 1191,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "MARTHA'S Vineyard, an island of North America near the coast of New-En"
+ },
+ {
+  "headword": "RUPERT'S Drops",
+  "norm": "RUPERTSDROPS",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "RUPERT",
+  "offset": 3112,
+  "host_cc": 3599,
+  "file": "EB.5_ed3_v16_RAN-SCO_191319917.jsonl",
+  "line": 748,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "RUPERT'S Drops, a sort of glass-drops with long and slender tails, whi"
+ },
+ {
+  "headword": "TRAJAN'S Column",
+  "norm": "TRAJANSCOLUMN",
+  "kind": "manual",
+  "chandra_edition": "EB.5",
+  "host": "TRAJAN",
+  "offset": 277,
+  "host_cc": 936,
+  "file": "EB.5_ed3_v18_STR-ZYM_191253817.jsonl",
+  "line": 912,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "TRAJAN'S Column, a famous historical column erected in Rome, in honour"
+ },
+ {
+  "headword": "BOYLE'S Lectures",
+  "norm": "BOYLESLECTURES",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "BOYLE",
+  "offset": 951,
+  "host_cc": 1909,
+  "file": "EB.9_ed4_v04_Part1_Book-keeping-BRE_191253825.jsonl",
+  "line": 226,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "BOYLE'S Lectures, a course of eight sermons or lectures preached annua"
+ },
+ {
+  "headword": "GUNTER'S Line",
+  "norm": "GUNTERSLINE",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "GUNTER",
+  "offset": 953,
+  "host_cc": 3864,
+  "file": "EB.9_ed4_v10_Part1_GOT-Heraldry_192692192.jsonl",
+  "line": 356,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "GUNTER'S Line, a logarithmic line, usually graduated upon scales, sect"
+ },
+ {
+  "headword": "HERCULES'S Pillars",
+  "norm": "HERCULESSPILLARS",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "HERCULES",
+  "offset": 198,
+  "host_cc": 660,
+  "file": "EB.9_ed4_v10_Part2_Heraldry-Hydrodynamics_192692193.jsonl",
+  "line": 7,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "HERCULES'S Pillars, in antiquity, a name given to two lofty mountains,"
+ },
+ {
+  "headword": "MARTHA'S Vineyard",
+  "norm": "MARTHASVINEYARD",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "MARTHA",
+  "offset": 347,
+  "host_cc": 576,
+  "file": "EB.9_ed4_v12_Part2_MAH-Materia-medica_192545786.jsonl",
+  "line": 370,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "MARTHA'S Vineyard, an island of North America near the coast of New En"
+ },
+ {
+  "headword": "ORFFYREUS'S Wheel",
+  "norm": "ORFFYREUSSWHEEL",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "ORFA",
+  "offset": 462,
+  "host_cc": 2351,
+  "file": "EB.9_ed4_v15_Part2_ORC-PAR_191253837.jsonl",
+  "line": 36,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "ORFFYREUS'S Wheel, in Mechanics, is a machine so called from its inven"
+ },
+ {
+  "headword": "POMPER'S Pillar",
+  "norm": "POMPERSPILLAR",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "POMPEYS",
+  "offset": 757,
+  "host_cc": 1019,
+  "file": "EB.9_ed4_v17_Part1_Poetry-Projectiles_191320559.jsonl",
+  "line": 128,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "POMPER'S Pillar, a celebrated column near Alexandria in Egypt, 114 fee"
+ },
+ {
+  "headword": "SEVERUS'S Wall",
+  "norm": "SEVERUSSWALL",
+  "kind": "manual",
+  "chandra_edition": "EB.9",
+  "host": "SEVERUS",
+  "offset": 972,
+  "host_cc": 15518,
+  "file": "EB.9_ed4_v19_Part1_SCR-SLE_193108316.jsonl",
+  "line": 361,
+  "other_editions": [
+   "possessive-subentry-pattern"
+  ],
+  "context": "SEVERUS'S Wall, in British topography, the fourth and last barrier ere"
+ }
+]
