@@ -147,6 +147,39 @@ def strip_html(chars_by_ed, vclass_by_ed, redirect_eds, small=False, labels=Fals
     return out
 
 
+# in-text linking: proper-name tokens -> lineage pages (build_gazetteer.py).
+# First occurrence per article only; never the article's own headword.
+LINK_TOKENS = {}
+if Path("link_tokens.json").exists():
+    LINK_TOKENS = json.load(open("link_tokens.json"))
+TOKRE = re.compile(r"[A-Z][A-Za-zÀ-ÿ-]{3,}")
+
+
+def link_body(text, self_key, seen):
+    """Link first occurrences of linkable proper names to their lineage pages.
+    In a run of consecutive capitalized words ('Sir John Pringle', 'Royal
+    Society of London') only the LAST word is a link candidate — surnames trail
+    given names, and linking 'John' to the JOHN lineage helps nobody."""
+    matches = list(TOKRE.finditer(text))
+    linkable = []
+    for i, m in enumerate(matches):
+        nxt = matches[i + 1] if i + 1 < len(matches) else None
+        if nxt and text[m.end():nxt.start()].strip() == "" :
+            continue  # a capitalized word follows immediately: not chain-final
+        linkable.append(m)
+    out, last = [], 0
+    for m in linkable:
+        key = LINK_TOKENS.get(norm_headword(m.group(0)))
+        if not key or key == self_key or key in seen:
+            continue
+        seen.add(key)
+        out.append(esc(text[last:m.start()]))
+        out.append(f'<a href="{lineage_url(key, 3, True)}">{esc(m.group(0))}</a>')
+        last = m.end()
+    out.append(esc(text[last:]))
+    return "".join(out)
+
+
 FOOTER = ('<footer class="site">Page images digitised by the National Library of '
           'Scotland · Text extraction, article segmentation, and lineage analysis '
           'are this project\'s own · '
@@ -327,7 +360,9 @@ def main():
                     links.append(f'<a href="{lineage_url(tk,3,True)}">{esc(t)}</a>'
                                  if tk in by_key else esc(t))
                 xr = '<p class="meta">Cross-references: ' + " · ".join(links) + "</p>"
-            paras = "".join(f"<p>{esc(p)}</p>" for p in r["body_text"].split("\n") if p.strip())
+            seen_links = set()
+            paras = "".join(f"<p>{link_body(p, key, seen_links)}</p>"
+                            for p in r["body_text"].split("\n") if p.strip())
             hw = r["headword"]
             # letter-spacing (with the banner's closing period) suits only the
             # bare treatise-style headword, not qualified forms ('BURNS, ROBERT')
