@@ -33,21 +33,32 @@ def val(deg, minute):
     return int(deg) + (int(minute) if minute else 0) / 60.0
 
 
+def lon_val(lod, lom, lam):
+    """Longitude, decoding the sub-degree convention: whole degrees are printed
+    with an explicit minutes field ('W. Long. 27. 0.'), so a minute-LESS
+    longitude next to a minuted latitude is minutes of a dropped 0° field
+    ('ANCASTER ... W. Long. 30. N. Lat. 52. 30.' = 0°30'W — Ancaster is at
+    0°32'W; reading it as 30° put half of Britain in the mid-Atlantic)."""
+    if lom is None and lam is not None and int(lod) <= 59:
+        return int(lod) / 60.0
+    return val(lod, lom)
+
+
 def parse(text):
     """Return (pos, lat, lon, raw) for the match closest to the entry end."""
     cands = []
     for m in RE_LONGLAT.finditer(text):
         ew, lod, lom, ns, lad, lam = m.groups()
         cands.append((m.start(), val(lad, lam) * (1 if ns.upper() == "N" else -1),
-                      val(lod, lom) * (1 if ew.upper() == "E" else -1), m.group(0)))
+                      lon_val(lod, lom, lam) * (1 if ew.upper() == "E" else -1), m.group(0)))
     for m in RE_LATLONG.finditer(text):
         ns, lad, lam, ew, lod, lom = m.groups()
         cands.append((m.start(), val(lad, lam) * (1 if ns.upper() == "N" else -1),
-                      val(lod, lom) * (1 if ew.upper() == "E" else -1), m.group(0)))
+                      lon_val(lod, lom, lam) * (1 if ew.upper() == "E" else -1), m.group(0)))
     for m in RE_DEG.finditer(text):
         lad, lam, ns, lod, lom, ew = m.groups()
         cands.append((m.start(), val(lad, lam) * (1 if ns.upper() == "N" else -1),
-                      val(lod, lom) * (1 if ew.upper() == "E" else -1), m.group(0)))
+                      lon_val(lod, lom, lam) * (1 if ew.upper() == "E" else -1), m.group(0)))
     cands = [c for c in cands if abs(c[1]) <= 90 and abs(c[2]) <= 180]
     if not cands:
         return None
