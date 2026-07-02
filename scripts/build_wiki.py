@@ -45,8 +45,10 @@ MAIN_EDITIONS = ["EB.1", "EB.4", "EB.5", "EB.9", "EB.10", "EB.11", "EB.15", "EB.
 ORD = {eb: i for i, eb in enumerate(EDITION_ORDER)}
 K = 256  # bottom-k sketch size
 
-# --deploy: the site is split across three GitHub Pages repos (Pages soft-limits
-# a site to ~1GB; article full text alone is 1.5GB). Cross-repo links become
+# --deploy: the site is split across five GitHub Pages repos — Pages FAILS the
+# build ("Page build failed") once a published site passes ~1GB, and each
+# repo's Pagefind index adds ~0.8x its HTML, so article repos must stay under
+# ~450MB of HTML. Cross-repo links become
 # absolute; links within a repo stay relative so each repo also browses locally.
 # canonical custom domain: github.io URLs 301-redirect here, and the redirect
 # breaks Pagefind's cross-site index merging and (in some browsers) CORS font
@@ -57,12 +59,12 @@ SITE_ARTICLES = {
     "EB.4": "https://jimclifford.ca/britannica-articles-1",
     "EB.5": "https://jimclifford.ca/britannica-articles-1",
     "EB.7": "https://jimclifford.ca/britannica-articles-1",
-    "EB.9": "https://jimclifford.ca/britannica-articles-1",
+    "EB.9": "https://jimclifford.ca/britannica-articles-3",
     "EB.10": "https://jimclifford.ca/britannica-articles-2",
     "EB.11": "https://jimclifford.ca/britannica-articles-2",
-    "EB.12": "https://jimclifford.ca/britannica-articles-2",
-    "EB.15": "https://jimclifford.ca/britannica-articles-2",
-    "EB.16": "https://jimclifford.ca/britannica-articles-2",
+    "EB.12": "https://jimclifford.ca/britannica-articles-3",
+    "EB.15": "https://jimclifford.ca/britannica-articles-4",
+    "EB.16": "https://jimclifford.ca/britannica-articles-4",
 }
 DEPLOY = False  # set by --deploy
 
@@ -654,8 +656,10 @@ def main():
             f'<script src="pagefind/pagefind-ui.js"></script>'
             f'<script>window.addEventListener("DOMContentLoaded",()=>{{'
             f'if(window.PagefindUI)new PagefindUI({{element:"#search",showSubResults:true'
-            + (f',mergeIndex:[{{bundlePath:"{sorted(set(SITE_ARTICLES.values()))[0]}/pagefind/"}},'
-               f'{{bundlePath:"{sorted(set(SITE_ARTICLES.values()))[1]}/pagefind/"}}]'
+            + ((',mergeIndex:['
+                + ','.join(f'{{bundlePath:"{u}/pagefind/"}}'
+                           for u in sorted(set(SITE_ARTICLES.values())))
+                + ']')
                if DEPLOY else "")
             + f'}});}});</script>')
     (out / "index.html").write_text(
