@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design mock — Britannica 1771–1860</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2EFE8; --paper-2:#EAE6DC; --ink:#26201B; --ink-soft:#5A5147;
+  --prussian:#1D4E68; --prussian-bright:#2A6E92;
+  --slate:#8E9AA0; --ochre:#B98A2E; --sienna:#A85423; --madder:#8E2318;
+  --hairline:#D8D2C4;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Literata,Georgia,serif;font-size:17px;line-height:1.55}
+a{color:var(--prussian);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--prussian);outline-offset:2px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+
+/* ---------- masthead ---------- */
+header.site{border-bottom:1px solid var(--ink);padding:2.2rem 0 1.2rem;margin-bottom:2.5rem}
+.site-title{font-family:"Libre Caslon Text",serif;font-size:clamp(1.4rem,3.5vw,2.2rem);
+  letter-spacing:.38em;text-transform:uppercase;margin:0;font-weight:400}
+.site-sub{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-soft);margin:.5rem 0 0}
+
+/* ---------- the edition strip ---------- */
+.strip{display:inline-flex;align-items:flex-end;gap:3px;height:44px}
+.strip .c{width:26px;height:100%;position:relative;border:1px solid var(--hairline);
+  background:var(--paper-2)}
+.strip .c i{position:absolute;left:0;right:0;bottom:0;display:block}
+.strip .c[data-ed]:hover::after{content:attr(data-ed);position:absolute;left:50%;bottom:calc(100% + 5px);
+  transform:translateX(-50%);font:500 .62rem/1.6 "IBM Plex Mono",monospace;letter-spacing:.05em;
+  background:var(--ink);color:var(--paper);padding:0 .5em;white-space:nowrap;z-index:2}
+.strip.small{height:20px}.strip.small .c{width:11px;border-width:1px}
+.strip.small .c[data-ed]:hover::after{display:none}
+.v-none i{background:transparent}
+.v-first i,.v-reprint i{background:var(--slate)}
+.v-revised i{background:var(--ochre)}
+.v-subst i{background:var(--sienna)}
+.v-rewritten i{background:var(--madder)}
+.c.redir{border-style:dashed}
+.striplabels{display:flex;gap:3px;margin-top:4px}
+.striplabels span{width:26px;text-align:center;font:400 .58rem/1 "IBM Plex Mono",monospace;color:var(--ink-soft)}
+
+/* ---------- front-page specimen ---------- */
+.specimen{border:1px solid var(--ink);padding:1.8rem 2rem 1.4rem;margin:0 0 2.5rem;
+  display:flex;gap:2.5rem;flex-wrap:wrap;align-items:flex-end;background:linear-gradient(0deg,var(--paper),#F6F3EC)}
+.specimen h2{font-family:"Libre Caslon Text",serif;font-weight:400;letter-spacing:.3em;
+  font-size:1.5rem;margin:0 0 .8rem}
+.specimen .note{max-width:22rem;font-size:.85rem;color:var(--ink-soft);font-style:italic}
+.legend{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font:400 .68rem/1.6 "IBM Plex Mono",monospace;
+  letter-spacing:.06em;color:var(--ink-soft)}
+.legend b{display:inline-block;width:.75em;height:.75em;margin-right:.45em;vertical-align:-1px}
+.legend .l1 b{background:var(--slate)}.legend .l2 b{background:var(--ochre)}
+.legend .l3 b{background:var(--sienna)}.legend .l4 b{background:var(--madder)}
+.legend .l0 b{background:var(--paper-2);border:1px solid var(--hairline)}
+
+/* ---------- eyebrow + section heads ---------- */
+.eyebrow{font:500 .7rem/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--prussian);margin:2.4rem 0 .8rem}
+h1.headword{font-family:"Libre Caslon Text",serif;font-weight:400;letter-spacing:.3em;
+  font-size:clamp(1.5rem,4vw,2.4rem);margin:.2rem 0 .6rem}
+h1.headword::after{content:".";letter-spacing:0}
+
+/* ---------- lineage timeline table ---------- */
+table.timeline{border-collapse:collapse;width:100%;margin-top:1rem;font-size:.92rem}
+.timeline th{font:500 .68rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-soft);text-align:left;border-bottom:1px solid var(--ink);padding:.4rem .7rem .4rem 0;font-weight:500}
+.timeline td{padding:.55rem .7rem .55rem 0;border-bottom:1px solid var(--hairline);vertical-align:baseline}
+.timeline .num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.8rem}
+.verdict{font:500 .7rem/1 "IBM Plex Mono",monospace;letter-spacing:.05em;padding:.2em .5em;border:1px solid}
+.verdict.reprint{color:var(--slate);border-color:var(--slate)}
+.verdict.revised{color:var(--ochre);border-color:var(--ochre)}
+.verdict.subst{color:var(--sienna);border-color:var(--sienna)}
+.verdict.rewritten{color:var(--madder);border-color:var(--madder)}
+
+/* events as margin glosses on wide screens */
+.lineage-grid{display:grid;grid-template-columns:1fr 11rem;gap:2.5rem}
+.gloss{font-size:.8rem;font-style:italic;color:var(--ink-soft);border-left:2px solid var(--hairline);
+  padding-left:.9rem;margin-bottom:1.1rem}
+.gloss .mono{font-style:normal;font-size:.68rem;letter-spacing:.08em;color:var(--prussian);display:block}
+@media(max-width:52rem){.lineage-grid{grid-template-columns:1fr}.gloss{border-left:none;padding-left:0}}
+
+/* ---------- index rows ---------- */
+.ixrow{display:flex;align-items:center;gap:1.2rem;padding:.45rem 0;border-bottom:1px solid var(--hairline)}
+.ixrow .t{flex:1;font-size:.98rem}
+.ixrow .n{font:400 .72rem/1 "IBM Plex Mono",monospace;color:var(--ink-soft);min-width:5.5rem;text-align:right}
+
+/* ---------- article page: running heads ---------- */
+.folio{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);
+  padding-bottom:.5rem;font-family:"Libre Caslon Text",serif;letter-spacing:.22em;font-size:.8rem;
+  text-transform:uppercase;color:var(--ink-soft);margin-bottom:2rem}
+.folio .pg{font-family:"IBM Plex Mono",monospace;letter-spacing:.05em}
+.article-body{max-width:42rem;font-size:1.05rem;line-height:1.68}
+.article-body p{margin:0 0 .9em}
+.provenance{font:400 .72rem/1.7 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--ink-soft);
+  margin-bottom:1.6rem}
+.demo-sep{margin:4rem 0 0;border:none;border-top:1px solid var(--ink)}
+.demo-tag{font:500 .65rem/1 "IBM Plex Mono",monospace;letter-spacing:.2em;color:#fff;background:var(--prussian);
+  display:inline-block;padding:.35em .8em;margin:0 0 1.2rem}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div style="margin-top:1rem"><span class="demo-tag">MOCK · FRONT PAGE</span></div>
+<header class="site">
+  <h1 class="site-title">Encyclopædia Britannica</h1>
+  <p class="site-sub">Ten editions · 1771–1860 · 41,816 topics · 211,441 articles</p>
+</header>
+
+<div class="specimen">
+  <div>
+    <h2>ELECTRICITY</h2>
+    <div class="strip" id="spec"></div>
+    <div class="striplabels"><span>1st</span><span>2nd</span><span>3rd</span><span>4th</span><span>5th</span><span>6th</span><span>7th</span><span>8th</span></div>
+  </div>
+  <div class="note">Each topic wears its history: cell height is article size, colour is what the
+    edition did to the text. Electricity grows tenfold, is stereotyped through the 1820s,
+    then rewritten from scratch for the 7th edition.
+    <div class="legend">
+      <span class="l0"><b></b>absent</span><span class="l1"><b></b>reprint</span>
+      <span class="l2"><b></b>revised</span><span class="l3"><b></b>reworked</span><span class="l4"><b></b>rewritten</span>
+    </div>
+  </div>
+</div>
+
+<div class="eyebrow">Browse the topics</div>
+<div id="ixdemo"></div>
+
+<hr class="demo-sep">
+<div style="margin-top:1rem"><span class="demo-tag">MOCK · LINEAGE PAGE</span></div>
+
+<div class="eyebrow">Topic · 7 of 8 editions</div>
+<h1 class="headword">Phlogiston</h1>
+<div class="lineage-grid">
+  <div>
+    <div class="strip" id="phlog"></div>
+    <div class="striplabels"><span>1st</span><span>2nd</span><span>3rd</span><span>4th</span><span>5th</span><span>6th</span><span>7th</span><span>8th</span></div>
+    <table class="timeline">
+      <tr><th>Edition</th><th>As printed</th><th class="num">Chars</th><th>Location</th><th>vs. previous</th></tr>
+      <tr><td>1st (1771)</td><td><a href="#">PHLOGISTON</a></td><td class="num">33</td><td>vol. 3</td><td></td></tr>
+      <tr><td>2nd (1778–83)</td><td><a href="#">PHLOGISTON</a></td><td class="num">45,462</td><td>vol. 8, p. 407</td><td><span class="verdict rewritten">rewritten · J 0.02</span></td></tr>
+      <tr><td>3rd (1797)</td><td><a href="#">PHLOGISTON</a></td><td class="num">10,549</td><td>vol. 14, p. 733</td><td><span class="verdict revised">revised · J 0.74</span></td></tr>
+      <tr><td>4th (1810)</td><td><a href="#">PHLOGISTON</a></td><td class="num">8,083</td><td>vol. 16, p. 621</td><td><span class="verdict revised">revised · J 0.81</span></td></tr>
+      <tr><td>5th (1815)</td><td><a href="#">PHLOGISTON</a></td><td class="num">10,290</td><td>vol. 16, p. 601</td><td><span class="verdict reprint">reprint · J 1.00</span></td></tr>
+      <tr><td>6th (1823)</td><td><a href="#">PHLOGISTON</a></td><td class="num">10,282</td><td>vol. 16, p. 601</td><td><span class="verdict revised">revised · J 0.82</span></td></tr>
+      <tr><td>7th (1842)</td><td><a href="#">PHLOGISTON</a></td><td class="num">9,025</td><td>vol. 17, p. 495</td><td><span class="verdict revised">revised · J 0.78</span></td></tr>
+    </table>
+  </div>
+  <aside>
+    <div class="gloss"><span class="mono">DROPPED AFTER 7TH</span>
+      The 8th edition (1853–60) carries no phlogiston article — the theory's
+      last trace leaves the alphabet.</div>
+    <div class="gloss"><span class="mono">SEE ALSO</span>
+      <a href="#">CHEMISTRY</a> · <a href="#">CALORIC</a> · <a href="#">FIRE</a></div>
+  </aside>
+</div>
+
+<hr class="demo-sep">
+<div style="margin-top:1rem"><span class="demo-tag">MOCK · ARTICLE PAGE</span></div>
+
+<div style="margin-top:2rem">
+  <div class="folio">
+    <a href="#">‹ Elaterium</a>
+    <span class="pg">3rd ed. · vol. 6 · p. 418</span>
+    <a href="#">Electrometer ›</a>
+  </div>
+  <h1 class="headword" style="letter-spacing:.24em;font-size:1.7rem">Electricity</h1>
+  <p class="provenance">TREATISE · 849,979 CHARS · <a href="#">LINEAGE ↗</a> · <a href="#">PAGE IMAGE (NLS) ↗</a></p>
+  <div class="article-body">
+    <p>ELECTRICITY, a very extensive branch of natural philosophy, comprehending
+    all the phenomena of the electric fluid; the nature and laws of which have,
+    within these last fifty years, been investigated with a degree of success
+    unknown in any former age…</p>
+    <p><em>(article text continues — set in Literata at a 42rem reading measure,
+    with the full treatise outline available as a table of contents)</em></p>
+  </div>
+</div>
+
+<footer style="margin-top:4rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--hairline);
+  font:400 .72rem/1.8 'IBM Plex Mono',monospace;letter-spacing:.04em;color:var(--ink-soft)">
+  Page images digitised by the National Library of Scotland ·
+  Text extraction, article segmentation, and lineage analysis are this project's own ·
+  <a href="#">About &amp; method</a> · <a href="#">Suggest a correction</a>
+</footer>
+</div>
+<script>
+const ORDER=["EB.1","EB.4","EB.5","EB.9","EB.10","EB.11","EB.15","EB.16"];
+const LBL={"EB.1":"1st","EB.4":"2nd","EB.5":"3rd","EB.9":"4th","EB.10":"5th","EB.11":"6th","EB.15":"7th","EB.16":"8th"};
+function strip(el, chars, verdicts, small){
+  const max=Math.log10(Math.max(...Object.values(chars),10));
+  el.innerHTML=ORDER.map((eb,i)=>{
+    const c=chars[eb];
+    if(c===undefined||c<40) return `<span class="c v-none" data-ed="${LBL[eb]}: absent"></span>`;
+    const h=Math.max(8,Math.round(100*Math.log10(c)/max));
+    const v=verdicts[i]||"first";
+    return `<span class="c v-${v}" data-ed="${LBL[eb]}: ${c.toLocaleString()} chars"><i style="height:${h}%"></i></span>`;
+  }).join("");
+}
+strip(document.getElementById("spec"),
+  {"EB.1":94275,"EB.4":397880,"EB.5":849979,"EB.9":1060571,"EB.10":1089821,"EB.11":1106835,"EB.15":698316,"EB.16":789309},
+  ["first","rewritten","subst","subst","revised","revised","rewritten","revised"]);
+strip(document.getElementById("phlog"),
+  {"EB.1":33,"EB.4":45462,"EB.5":10549,"EB.9":8083,"EB.10":10290,"EB.11":10282,"EB.15":9025},
+  ["first","rewritten","revised","revised","reprint","revised","revised"]);
+const IX=[["Africa",{"EB.1":2360,"EB.4":16928,"EB.5":19460,"EB.9":141940,"EB.10":142031,"EB.11":139909,"EB.15":146213,"EB.16":158042},["first","rewritten","subst","rewritten","reprint","reprint","rewritten","rewritten"],"8 eds"],
+ ["Chemistry",{"EB.1":729297,"EB.4":611983,"EB.5":1806964,"EB.9":2101732,"EB.10":2103588,"EB.11":2089792,"EB.15":1089424,"EB.16":681596},["first","revised","rewritten","subst","reprint","reprint","rewritten","rewritten"],"8 eds"],
+ ["Galvanism",{"EB.9":249570,"EB.10":249548,"EB.11":249469,"EB.15":1599,"EB.16":790},["first","reprint","reprint","rewritten","rewritten"],"5 eds"],
+ ["Railways",{"EB.15":317860,"EB.16":262776},["first","subst"],"new in 7th"],
+ ["Steam-engine",{"EB.9":116,"EB.10":198752,"EB.11":256508,"EB.15":459751,"EB.16":384465},["first","rewritten","revised","rewritten","revised"],"5 eds"],
+ ["Tanning",{"EB.1":14323,"EB.4":21432,"EB.5":16211,"EB.9":24221,"EB.10":32880,"EB.11":24053,"EB.15":22472,"EB.16":21},["first","rewritten","rewritten","rewritten","revised","revised","rewritten","rewritten"],"merged → LEATHER"]];
+document.getElementById("ixdemo").innerHTML=IX.map(([name,ch,vs,note],k)=>{
+  const id="ix"+k;
+  return `<div class="ixrow"><span class="strip small" id="${id}"></span><span class="t"><a href="#">${name}</a></span><span class="n">${note}</span></div>`;
+}).join("");
+IX.forEach(([name,ch,vs],k)=>{
+  const el=document.getElementById("ix"+k);
+  const max=Math.log10(Math.max(...Object.values(ch),10));
+  el.innerHTML=ORDER.map((eb,i)=>{
+    const c=ch[eb];
+    if(c===undefined||c<40) return `<span class="c v-none"></span>`;
+    const h=Math.max(12,Math.round(100*Math.log10(c)/max));
+    const idx=Object.keys(ch).indexOf(eb);
+    return `<span class="c v-${vs[idx]||"first"}"><i style="height:${h}%"></i></span>`;
+  }).join("");
+});
+</script>
+</body>
+</html>
