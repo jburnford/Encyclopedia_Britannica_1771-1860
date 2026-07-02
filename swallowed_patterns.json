@@ -1,16 +1,37 @@
 [
 {
-"headword": "Scotland",
-"norm": "SCOTLAND",
-"kind": "title",
+"headword": "LANCASHIRE",
+"norm": "LANCASHIRE",
+"kind": "caps",
 "chandra_edition": "EB.12",
-"host": "SAXONY",
-"offset": 21483,
-"host_cc": 132049,
-"file": "EB.12_suppl_v06_192547787.jsonl",
-"line": 51,
+"host": "LANARKSHIRE",
+"offset": 12426,
+"host_cc": 47556,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 42,
 "other_editions": [
-"EB.1",
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.7",
+"EB.9"
+],
+"context": "f which, in 1791, was 1100. Lancashire. LANCASHIRE, a great commercial and manufacturing county in the north-west of Eng"
+},
+{
+"headword": "ANTRIM",
+"norm": "ANTRIM",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "ANT",
+"offset": 40670,
+"host_cc": 53799,
+"file": "EB.12_suppl_v01_193057498.jsonl",
+"line": 131,
+"other_editions": [
 "EB.10",
 "EB.11",
 "EB.15",
@@ -19,18 +40,39 @@
 "EB.5",
 "EB.9"
 ],
-"context": ", and resources of the nation at large. Scotland, the northern division of Great Britain, is situated between 54° 37' an"
+"context": "al ruin. (w.) Situation and Boundaries. ANTRIM, a maritime County of Ireland, in the province of Ulster, situate in the"
+},
+{
+"headword": "BRASS",
+"norm": "BRASS",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "BRASIL",
+"offset": 66576,
+"host_cc": 76331,
+"file": "EB.12_suppl_v02_193108319.jsonl",
+"line": 80,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "avels in Brasil, 4to. 1816. (o.) Brass. BRASS, in Chemistry and Manufactures, an alloy of copper and zinc. This name, ho"
 },
 {
 "headword": "Dupin",
 "norm": "DUPIN",
 "kind": "title",
 "chandra_edition": "EB.12",
-"host": "DIVING",
-"offset": 45096,
-"host_cc": 134119,
+"host": "DOCK-YARDS",
+"offset": 9204,
+"host_cc": 98227,
 "file": "EB.12_suppl_v03_192016360.jsonl",
-"line": 61,
+"line": 62,
 "other_editions": [
 "EB.10",
 "EB.11",
@@ -43,6 +85,69 @@
 "context": "ned to every possible advantage. M. Ch. Dupin, a French officer, who lately examined all our dock-yards with a skilful e"
 },
 {
+"headword": "KERRY",
+"norm": "KERRY",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 3645,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 31,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "or Geographical Dictionary. Situation. KERRY, a county in Ireland, situated on the south-west coast, between 51^{\\circ}"
+},
+{
+"headword": "KILDARE",
+"norm": "KILDARE",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 9376,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 31,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "e very injurious to the salmon-fishery. KILDARE, an inland county of Ireland, bounded on the north by Meath, on the east"
+},
+{
+"headword": "Kilkenny",
+"norm": "KILKENNY",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "KERGUELEN",
+"offset": 20516,
+"host_cc": 24574,
+"file": "EB.12_suppl_v05_192547786.jsonl",
+"line": 31,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "the counties of Wexford and Waterford. Kilkenny, the county town, is in north latitude 52° 35', west longitude 9° 50'."
+},
+{
 "headword": "Shrewsbury",
 "norm": "SHREWSBURY",
 "kind": "title",
@@ -51,7 +156,7 @@
 "offset": 13556,
 "host_cc": 19312,
 "file": "EB.12_suppl_v06_192547787.jsonl",
-"line": 50,
+"line": 59,
 "other_editions": [
 "EB.10",
 "EB.11",
@@ -64,25 +169,46 @@
 "context": "s for clothing the negroes. Shrewsbury. Shrewsbury, the county town of Shropshire, from its vicinity to Wales, in which"
 },
 {
-"headword": "BREACH",
-"norm": "BREACH",
+"headword": "SELKIRKSHIRE",
+"norm": "SELKIRKSHIRE",
 "kind": "caps",
-"chandra_edition": "EB.15",
-"host": "BRAZIL",
-"offset": 172663,
-"host_cc": 194469,
-"file": "EB.15_ed7_v05_BOR-CAL_193696083.jsonl",
-"line": 213,
+"chandra_edition": "EB.12",
+"host": "SCOTLAND",
+"offset": 111448,
+"host_cc": 111979,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 61,
 "other_editions": [
-"EB.1",
 "EB.10",
 "EB.11",
+"EB.15",
 "EB.16",
 "EB.4",
 "EB.5",
 "EB.9"
 ],
-"context": "buried many ages before were laid bare. BREACH, in Fortification, is a gap or opening made in any part of the works of a"
+"context": "bunal. Situation,Boundaries,and Extent. SELKIRKSHIRE, a county in Scotland, situated between 55° 21' and 55° 42' north l"
+},
+{
+"headword": "WEXFORD",
+"norm": "WEXFORD",
+"kind": "caps",
+"chandra_edition": "EB.12",
+"host": "WESTMORELAND",
+"offset": 4520,
+"host_cc": 10636,
+"file": "EB.12_suppl_v06_192547787.jsonl",
+"line": 100,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.15",
+"EB.16",
+"EB.4",
+"EB.5",
+"EB.9"
+],
+"context": "Population Returns. (w. w.) Boundaries. WEXFORD, a county in the province of Leinster in Ireland, having the county of W"
 },
 {
 "headword": "Tunis",
@@ -127,146 +253,6 @@
 "context": "yed in writing down the divine decrees; Michael, the friend and protector of the Jews; Azrael, the angel of death, who s"
 },
 {
-"headword": "Azores",
-"norm": "AZORES",
-"kind": "title",
-"chandra_edition": "EB.12",
-"host": "ABDALLATIF",
-"offset": 2296,
-"host_cc": 13483,
-"file": "EB.12_suppl_v06_192547787.jsonl",
-"line": 100,
-"other_editions": [
-"EB.10",
-"EB.15",
-"EB.16",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "eorge). Australasia. Austria. Ayrshire. Azores, or Western Islands Babylon. Bacon (John). Baking. Balance of Power. Bald"
-},
-{
-"headword": "CUBA",
-"norm": "CUBA",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "CRYSTALLIZATION",
-"offset": 143194,
-"host_cc": 158515,
-"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
-"line": 1060,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.16",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "of the first year are also called cubs. CUBA, the largest and most westerly of the Antilles. Its configuration, extent,"
-},
-{
-"headword": "MORTAR",
-"norm": "MORTAR",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "MORTALITY,HUMAN",
-"offset": 12868,
-"host_cc": 15844,
-"file": "EB.15_ed7_v15_MEY-Navigation_193819044.jsonl",
-"line": 411,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.16",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "s in building walls of stone and brick. MORTAR, a chemical utensil, very useful for the division of bodies, partly by pe"
-},
-{
-"headword": "SAVIOUR",
-"norm": "SAVIOUR",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "SAVILLE",
-"offset": 5017,
-"host_cc": 5141,
-"file": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
-"line": 1098,
-"other_editions": [
-"EB.1",
-"EB.10",
-"EB.11",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "amden's Letters, 1691, 4to. Savonarola. SAVIOUR, an appellation which is peculiarly given to Jesus Christ, as being the"
-},
-{
-"headword": "ARAFAT",
-"norm": "ARAFAT",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "ARACHNIDES",
-"offset": 156158,
-"host_cc": 156211,
-"file": "EB.16_ed8_v03_Anatomy-Astronomy_193696085.jsonl",
-"line": 545,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "erform their devotions on Mount Arafat. ARAFAT, a mountain near Mecca in Arabia, held in high"
-},
-{
-"headword": "DISTRESS",
-"norm": "DISTRESS",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "DISTILLATION",
-"offset": 41816,
-"host_cc": 44333,
-"file": "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl",
-"line": 240,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "denotes calamity, misery, or suffering. DISTRESS, in English Law, the seizing or distraining of the cattle or goods of a"
-},
-{
-"headword": "DISTRIBUTION",
-"norm": "DISTRIBUTION",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "DISTILLATION",
-"offset": 44011,
-"host_cc": 44333,
-"file": "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl",
-"line": 240,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "for the seizure of a defaulter's goods. DISTRIBUTION, the act of dividing among numbers: a dealing into parts or portion"
-},
-{
 "headword": "Huygens",
 "norm": "HUYGENS",
 "kind": "title",
@@ -287,26 +273,6 @@
 "context": "ence frequently arise offensive smells. Huygens, the inventor of the pendulum clock, and William III. of England, were n"
 },
 {
-"headword": "JANIZARIES",
-"norm": "JANIZARIES",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "JANESVILLE",
-"offset": 627,
-"host_cc": 9430,
-"file": "EB.16_ed8_v12_Hume-JOM_193696087.jsonl",
-"line": 304,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "51; in 1853, estimated at 5000. Jansen. JANIZARIES, or JANISSARIES. See Ottoman Army, under ARMY. JANSEN or JANSENIUS, C"
-},
-{
 "headword": "Love",
 "norm": "LOVE",
 "kind": "title",
@@ -325,46 +291,6 @@
 "EB.9"
 ],
 "context": "aracterize the men of warmer latitudes. Love, or the amatory feeling, is but a lingering spark, only sufficient to answe"
-},
-{
-"headword": "LOMBARDS",
-"norm": "LOMBARDS",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "LOMBARD",
-"offset": 1985,
-"host_cc": 46158,
-"file": "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl",
-"line": 815,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "the divines of Paris in 1300. Lombards. LOMBARDS, or more correctly LONGOBARDS, a northern nation who settled in Italy i"
-},
-{
-"headword": "VIRGINIA",
-"norm": "VIRGINIA",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "VIRGIL",
-"offset": 31419,
-"host_cc": 49662,
-"file": "EB.16_ed8_v21_T-ZWO_193819047.jsonl",
-"line": 775,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.15",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": ", and J. H. Voss. (w. r.—n.) Bound-les. VIRGINIA, the largest and most central of the eastern states in the North Americ"
 },
 {
 "headword": "Menander",
@@ -427,25 +353,6 @@
 "context": "shed and accommodated to the operation. Thessaly, a country of Greece, whose boundaries have been different at different"
 },
 {
-"headword": "CTESIPHON",
-"norm": "CTESIPHON",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "CRYSTALLIZATION",
-"offset": 142874,
-"host_cc": 158515,
-"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
-"line": 1060,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.16",
-"EB.5",
-"EB.9"
-],
-"context": "mitation of the clepsydra of Ctesibius. CTESIPHON, a celebrated Greek architect, who furnished the designs of the famous"
-},
-{
 "headword": "Jib",
 "norm": "JIB",
 "kind": "title",
@@ -463,25 +370,6 @@
 "EB.9"
 ],
 "context": ", may be estimated to exceed 400 miles. Jib, the foremost sail of a ship, being a large stay-sail, extended from the out"
-},
-{
-"headword": "ARAFAH",
-"norm": "ARAFAH",
-"kind": "caps",
-"chandra_edition": "EB.16",
-"host": "ARACHNIDES",
-"offset": 156007,
-"host_cc": 156211,
-"file": "EB.16_ed8_v03_Anatomy-Astronomy_193696085.jsonl",
-"line": 545,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.4",
-"EB.5",
-"EB.9"
-],
-"context": "e carried off by the pores of the skin. ARAFAH, the ninth day of the last month of the Arabic year, named Dhoulehgiat, o"
 },
 {
 "headword": "Divan",
@@ -530,7 +418,7 @@
 "offset": 15615,
 "host_cc": 22444,
 "file": "EB.9_ed4_v10_Part1_GOT-Heraldry_192692192.jsonl",
-"line": 755,
+"line": 756,
 "other_editions": [
 "EB.10",
 "EB.11",
@@ -575,60 +463,6 @@
 "EB.9"
 ],
 "context": "digni- II tatis victor Londinum misit. Carniola, a duchy of Germany, bounded on the south by the Adriatic sea, and that"
-},
-{
-"headword": "BURNISHER",
-"norm": "BURNISHER",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "BURNINGGLASSES",
-"offset": 111607,
-"host_cc": 139318,
-"file": "EB.15_ed7_v05_BOR-CAL_193696083.jsonl",
-"line": 555,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.5",
-"EB.9"
-],
-"context": "ame area of glass to the incident rays. BURNISHER, a round polished piece of steel, serving to smooth and give a lustre"
-},
-{
-"headword": "CTESIBIUS",
-"norm": "CTESIBIUS",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "CRYSTALLIZATION",
-"offset": 142225,
-"host_cc": 158515,
-"file": "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
-"line": 1060,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.5",
-"EB.9"
-],
-"context": "d his chronology of the Assyrian kings. CTESIBIUS, a mathematician of Alexandria, who flourished about 120 years before"
-},
-{
-"headword": "ELI",
-"norm": "ELI",
-"kind": "caps",
-"chandra_edition": "EB.15",
-"host": "ELGINSHIRE",
-"offset": 4805,
-"host_cc": 6579,
-"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
-"line": 941,
-"other_editions": [
-"EB.10",
-"EB.11",
-"EB.16",
-"EB.9"
-],
-"context": "hese marbles, see PARTHENON. EliElijah. ELI, a high priest of the Israelites, and judge over them for forty years, was d"
 },
 {
 "headword": "Assassins",
@@ -717,6 +551,23 @@
 "context": "printed at London both in 4to and 8vo. Lais, a celebrated courtesan, daughter of Timandra, the mistress of Alcibiades,"
 },
 {
+"headword": "Archytas",
+"norm": "ARCHYTAS",
+"kind": "title",
+"chandra_edition": "EB.12",
+"host": "AERONAUTICS",
+"offset": 3759,
+"host_cc": 146576,
+"file": "EB.12_suppl_v01_193057498.jsonl",
+"line": 88,
+"other_editions": [
+"EB.10",
+"EB.11",
+"EB.9"
+],
+"context": "nd danger, were yet equally fallacious. Archytas, a most eminent Greek geometer and astronomer, who perished by shipwrec"
+},
+{
 "headword": "Wicklow",
 "norm": "WICKLOW",
 "kind": "title",
@@ -725,7 +576,7 @@
 "offset": 24335,
 "host_cc": 26016,
 "file": "EB.12_suppl_v06_192547787.jsonl",
-"line": 88,
+"line": 101,
 "other_editions": [
 "EB.15",
 "EB.16",
@@ -742,7 +593,7 @@
 "offset": 1997,
 "host_cc": 158277,
 "file": "EB.15_ed7_v02_A-Anatomy_192984259.jsonl",
-"line": 999,
+"line": 1000,
 "other_editions": [
 "EB.10",
 "EB.11",
@@ -759,13 +610,30 @@
 "offset": 6791,
 "host_cc": 12230,
 "file": "EB.15_ed7_v06_CAL-Clock_193322690.jsonl",
-"line": 1647,
+"line": 1648,
 "other_editions": [
 "EB.10",
 "EB.16",
 "EB.9"
 ],
 "context": "the tyrants were completely overthrown. Critias, the most savage of their number, was killed on the spot; and as the arm"
+},
+{
+"headword": "EDINBURGHSHIRE",
+"norm": "EDINBURGHSHIRE",
+"kind": "caps",
+"chandra_edition": "EB.15",
+"host": "EDINBURGH",
+"offset": 129859,
+"host_cc": 145666,
+"file": "EB.15_ed7_v08_DIA-England_193322688.jsonl",
+"line": 812,
+"other_editions": [
+"EB.10",
+"EB.12",
+"EB.9"
+],
+"context": "added together. It is so in the return. EDINBURGHSHIRE, or, as it is frequently called, MID LOTHIAN, is the seat of the"
 },
 {
 "headword": "Archytas",

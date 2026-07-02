@@ -81,7 +81,11 @@ EDITION_PROFILES = {
     # running head ("ACOUSTICS.", "VOL. XIV") instead of a 3-letter trigram, so a
     # full-word head must be accepted as the dictionary-page signal (else continuation
     # pages look like treatise gaps and truncate the article into junk treatises).
-    "EB.12": {"margin_notes": True, "multivol": True, "running_head": "word"},     # 1824, Suppl. to 4/5/6, 6 vols (alpha_range null)
+    # EB.12 shares the EB.15/16 architecture: long essays under displayed
+    # Section-Header banners ('DRY-ROT,') with word running heads, interleaved
+    # with trigram-headed short-entry pages — banner_treatises applies.
+    "EB.12": {"margin_notes": True, "multivol": True, "running_head": "word",
+              "banner_treatises": True},   # 1824, Suppl. to 4/5/6, 6 vols (alpha_range null)
     # banner_treatises: EB.15/16 print major treatises with a displayed Section-Header
     # title ("A F R I C A.") and repeat the word as the page running head; the word
     # head must be seen through the synth-trigram disguise or every such treatise is
