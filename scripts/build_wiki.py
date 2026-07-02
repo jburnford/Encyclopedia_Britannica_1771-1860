@@ -48,18 +48,21 @@ K = 256  # bottom-k sketch size
 # --deploy: the site is split across three GitHub Pages repos (Pages soft-limits
 # a site to ~1GB; article full text alone is 1.5GB). Cross-repo links become
 # absolute; links within a repo stay relative so each repo also browses locally.
-SITE_WIKI = "https://jburnford.github.io/britannica-wiki"
+# canonical custom domain: github.io URLs 301-redirect here, and the redirect
+# breaks Pagefind's cross-site index merging and (in some browsers) CORS font
+# loading — so bake the canonical host into every cross-repo URL.
+SITE_WIKI = "https://jimclifford.ca/britannica-wiki"
 SITE_ARTICLES = {
-    "EB.1": "https://jburnford.github.io/britannica-articles-1",
-    "EB.4": "https://jburnford.github.io/britannica-articles-1",
-    "EB.5": "https://jburnford.github.io/britannica-articles-1",
-    "EB.7": "https://jburnford.github.io/britannica-articles-1",
-    "EB.9": "https://jburnford.github.io/britannica-articles-1",
-    "EB.10": "https://jburnford.github.io/britannica-articles-2",
-    "EB.11": "https://jburnford.github.io/britannica-articles-2",
-    "EB.12": "https://jburnford.github.io/britannica-articles-2",
-    "EB.15": "https://jburnford.github.io/britannica-articles-2",
-    "EB.16": "https://jburnford.github.io/britannica-articles-2",
+    "EB.1": "https://jimclifford.ca/britannica-articles-1",
+    "EB.4": "https://jimclifford.ca/britannica-articles-1",
+    "EB.5": "https://jimclifford.ca/britannica-articles-1",
+    "EB.7": "https://jimclifford.ca/britannica-articles-1",
+    "EB.9": "https://jimclifford.ca/britannica-articles-1",
+    "EB.10": "https://jimclifford.ca/britannica-articles-2",
+    "EB.11": "https://jimclifford.ca/britannica-articles-2",
+    "EB.12": "https://jimclifford.ca/britannica-articles-2",
+    "EB.15": "https://jimclifford.ca/britannica-articles-2",
+    "EB.16": "https://jimclifford.ca/britannica-articles-2",
 }
 DEPLOY = False  # set by --deploy
 
@@ -533,6 +536,17 @@ def main():
             page("The Encyclopædia’s World — map", map_body, 0))
         map_link = '<a href="map.html">Map of the encyclopædia’s world</a> · '
 
+    # headword typeahead index: [key, display, n_editions, peak_chars]
+    # + one row per redirect variant name pointing at its target lineage
+    topics = []
+    for l in lineages:
+        topics.append([l["key"], l["display"][:48],
+                       len(l["editions_present"]), l["peak_chars"]])
+        for v in (l.get("name_variants") or [])[:4]:
+            topics.append([l["key"], f'{v[:40]} → {l["display"][:30]}',
+                           len(l["editions_present"]), l["peak_chars"]])
+    (out / "topics.json").write_text(json.dumps(topics, ensure_ascii=False))
+
     letters = " ".join(f'<a href="ix/az-{c}.html">{c}</a>'
                        for c in sorted({l["key"][0] for l in lineages}))
     news = " · ".join(f'<a href="ix/new-{eb}.html">{EDITION_LABEL[eb]}</a>' for eb in MAIN_EDITIONS[1:])
@@ -557,7 +571,34 @@ def main():
             f'<p class="site-sub">Ten editions · 1771–1860 · {len(lineages):,} topics'
             f' · {n_pages:,} articles</p></header>'
             + specimen
-            + f'<div class="eyebrow">Search the corpus</div><div id="search"></div>'
+            + '<div class="eyebrow">Find a topic</div>'
+            '<input id="hwq" type="search" placeholder="Headword — TANNING, PHLOGISTON, QUEBEC…" '
+            'autocomplete="off" style="width:100%;max-width:34rem;font:1rem Literata,serif;'
+            'padding:.55rem .8rem;border:1px solid var(--ink);background:#FBF9F4;color:var(--ink)">'
+            '<div id="hwr"></div>'
+            '<script>\n'
+            'let TOPICS=null, hwT=null;\n'
+            'const hwq=document.getElementById("hwq"), hwr=document.getElementById("hwr");\n'
+            'function norm(s){return s.toUpperCase().normalize("NFKD").replace(/[^A-Z]/g,"");}\n'
+            'function hwrun(){\n'
+            ' const q=norm(hwq.value); if(q.length<2){hwr.innerHTML="";return;}\n'
+            ' const pre=[],mid=[];\n'
+            ' for(const [k,d,n,pc] of TOPICS){\n'
+            '  if(k.startsWith(q))pre.push([k,d,n,pc]); else if(k.includes(q))mid.push([k,d,n,pc]);\n'
+            '  if(pre.length>200)break;}\n'
+            ' const rank=(a,b)=>b[2]-a[2]||b[3]-a[3];\n'
+            ' const rows=pre.sort(rank).concat(mid.sort(rank)).slice(0,15);\n'
+            ' hwr.innerHTML=rows.map(([k,d,n,pc])=>`<div class="ixrow">'
+            '<span class="t"><a href="l/${k[0]}/${k}.html">${d}</a></span>'
+            '<span class="n">${n} eds · ${pc.toLocaleString()} ch</span></div>`).join("")\n'
+            '  ||\'<div class="meta" style="padding:.4rem 0">No matching headword — try the full-text search below.</div>\';\n'
+            '}\n'
+            'hwq.addEventListener("focus",()=>{if(!TOPICS)fetch("topics.json").then(r=>r.json())'
+            '.then(t=>{TOPICS=t;hwrun();});});\n'
+            'hwq.addEventListener("input",()=>{clearTimeout(hwT);hwT=setTimeout(()=>{'
+            'TOPICS?hwrun():null;},120);});\n'
+            '</script>'
+            f'<div class="eyebrow">Search the full text (211,000 articles — slower)</div><div id="search"></div>'
             f'<div class="eyebrow">Browse the alphabet</div><p>{letters}</p>'
             f'<div class="eyebrow">Views</div>'
             f'<p>{map_link}<a href="ix/fullrun.html">Present in all eight editions</a> · '
