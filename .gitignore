@@ -13,3 +13,4 @@ absorbed_candidates.jsonl
 # Resumable repair batch files (regenerate with make_repair_batches.py)
 repair_batches/
 wiki/
+wiki-deploy/

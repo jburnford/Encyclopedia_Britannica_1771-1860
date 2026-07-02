@@ -45,6 +45,24 @@ MAIN_EDITIONS = ["EB.1", "EB.4", "EB.5", "EB.9", "EB.10", "EB.11", "EB.15", "EB.
 ORD = {eb: i for i, eb in enumerate(EDITION_ORDER)}
 K = 256  # bottom-k sketch size
 
+# --deploy: the site is split across three GitHub Pages repos (Pages soft-limits
+# a site to ~1GB; article full text alone is 1.5GB). Cross-repo links become
+# absolute; links within a repo stay relative so each repo also browses locally.
+SITE_WIKI = "https://jburnford.github.io/britannica-wiki"
+SITE_ARTICLES = {
+    "EB.1": "https://jburnford.github.io/britannica-articles-1",
+    "EB.4": "https://jburnford.github.io/britannica-articles-1",
+    "EB.5": "https://jburnford.github.io/britannica-articles-1",
+    "EB.7": "https://jburnford.github.io/britannica-articles-1",
+    "EB.9": "https://jburnford.github.io/britannica-articles-1",
+    "EB.10": "https://jburnford.github.io/britannica-articles-2",
+    "EB.11": "https://jburnford.github.io/britannica-articles-2",
+    "EB.12": "https://jburnford.github.io/britannica-articles-2",
+    "EB.15": "https://jburnford.github.io/britannica-articles-2",
+    "EB.16": "https://jburnford.github.io/britannica-articles-2",
+}
+DEPLOY = False  # set by --deploy
+
 
 def norm_headword(s: str) -> str:
     s = (s or "").upper()
@@ -109,23 +127,28 @@ table{border-collapse:collapse;width:100%}td,th{padding:.25em .6em;border-bottom
 """
 
 
-def page(title, body_html, depth, pagefind=False, filters=None):
+def page(title, body_html, depth, pagefind=False, filters=None, home=None):
     rel = "../" * depth
     f = "".join(f' data-pagefind-filter="{k}:{esc(v)}"' for k, v in (filters or {}).items())
     pf = f' data-pagefind-body{f}' if pagefind else ""
+    home = home or f"{rel}index.html"
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{esc(title)}</title>'
             f'<link rel="stylesheet" href="{rel}style.css"></head>'
-            f'<body><div class="crumb"><a href="{rel}index.html">Encyclopaedia Britannica 1771–1860</a></div>'
+            f'<body><div class="crumb"><a href="{home}">Encyclopaedia Britannica 1771–1860</a></div>'
             f'<main{pf}>{body_html}</main></body></html>')
 
 
-def lineage_url(key, depth):
+def lineage_url(key, depth, from_article=False):
+    if DEPLOY and from_article:
+        return f"{SITE_WIKI}/l/{key[0]}/{key}.html"
     return "../" * depth + f"l/{key[0]}/{key}.html"
 
 
 def article_url(eb, ident, lineno, depth):
+    if DEPLOY:
+        return f"{SITE_ARTICLES[eb]}/a/{eb}/{ident}/{lineno}.html"
     return "../" * depth + f"a/{eb}/{ident}/{lineno}.html"
 
 
@@ -138,7 +161,11 @@ def main():
     ap.add_argument("--article-dir", default="article_data")
     ap.add_argument("--lineages", default="lineages.jsonl")
     ap.add_argument("--out", default="wiki")
+    ap.add_argument("--deploy", action="store_true",
+                    help="absolute cross-links for the split GitHub Pages repos")
     args = ap.parse_args()
+    global DEPLOY
+    DEPLOY = args.deploy
     out = Path(args.out)
     out.mkdir(exist_ok=True)
     (out / "style.css").write_text(CSS)
@@ -168,7 +195,7 @@ def main():
             lin = by_key.get(key)
             crumbs = []
             if lin:
-                crumbs.append(f'<a href="{lineage_url(key,3)}">lineage: {esc(lin["display"])}</a>')
+                crumbs.append(f'<a href="{lineage_url(key,3,True)}">lineage: {esc(lin["display"])}</a>')
             if i > 0:
                 crumbs.append(f'<a href="{i-1}.html">&larr; {esc(rows[i-1]["headword"][:40])}</a>')
             if i + 1 < len(rows):
@@ -178,7 +205,7 @@ def main():
                 links = []
                 for t in r["cross_refs"][:30]:
                     tk = norm_headword(t)
-                    links.append(f'<a href="{lineage_url(tk,3)}">{esc(t)}</a>'
+                    links.append(f'<a href="{lineage_url(tk,3,True)}">{esc(t)}</a>'
                                  if tk in by_key else esc(t))
                 xr = '<p class="meta">Cross-references: ' + " · ".join(links) + "</p>"
             paras = "".join(f"<p>{esc(p)}</p>" for p in r["body_text"].split("\n") if p.strip())
@@ -192,7 +219,8 @@ def main():
             (adir / f"{i}.html").write_text(
                 page(f'{r["headword"]} — {EDITION_LABEL.get(eb, eb)}', body, 3,
                      pagefind=not r["is_cross_reference"],
-                     filters={"edition": EDITION_LABEL.get(eb, eb), "type": r["type"]}))
+                     filters={"edition": EDITION_LABEL.get(eb, eb), "type": r["type"]},
+                     home=(SITE_WIKI + "/" if DEPLOY else None)))
             n_pages += 1
 
     # ---------- pass 2: lineage pages ----------
@@ -310,7 +338,11 @@ def main():
             f'<link href="pagefind/pagefind-ui.css" rel="stylesheet">'
             f'<script src="pagefind/pagefind-ui.js"></script>'
             f'<script>window.addEventListener("DOMContentLoaded",()=>{{'
-            f'if(window.PagefindUI)new PagefindUI({{element:"#search",showSubResults:true}});}});</script>')
+            f'if(window.PagefindUI)new PagefindUI({{element:"#search",showSubResults:true'
+            + (f',mergeIndex:[{{bundlePath:"{sorted(set(SITE_ARTICLES.values()))[0]}/pagefind/"}},'
+               f'{{bundlePath:"{sorted(set(SITE_ARTICLES.values()))[1]}/pagefind/"}}]'
+               if DEPLOY else "")
+            + f'}});}});</script>')
     (out / "index.html").write_text(page("Encyclopaedia Britannica 1771–1860", body, 0))
     print(f"article pages: {n_pages:,}   lineage pages: {len(lineages):,}   "
           f"sketches: {len(sketches):,}   changed-ranked: {len(changed_rank):,}")
