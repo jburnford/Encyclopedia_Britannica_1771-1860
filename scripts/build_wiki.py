@@ -469,6 +469,56 @@ def main():
            [ixrow(l, f'{l["peak_chars"]:,} ch') for l in tre],
            f"{len(tre):,} topics over 100,000 chars")
 
+    # ---------- map (from places.jsonl: the corpus's own printed coordinates) ----------
+    map_link = ""
+    places_path = Path("places.jsonl")
+    if places_path.exists():
+        pts = [json.loads(l) for l in places_path.open()]
+        data = [[p["lat"], p["lon"], p["headword"][:40], p["eb"],
+                 ident_of(p["ref"]), int(p["ref"].split(":")[1])] for p in pts]
+        (out / "places.json").write_text(json.dumps(data, ensure_ascii=False))
+        art_base = {eb: (SITE_ARTICLES[eb] if DEPLOY else ".") for eb in EDITION_ORDER}
+        ed_colors = {"EB.1": "#8E2318", "EB.4": "#A85423", "EB.5": "#B98A2E",
+                     "EB.9": "#6b7f3d", "EB.10": "#3d7f6f", "EB.11": "#1D4E68",
+                     "EB.15": "#4a3d7f", "EB.16": "#26201B",
+                     "EB.7": "#8E9AA0", "EB.12": "#8E9AA0"}
+        map_body = (
+            '<div class="eyebrow">' + f'{len(pts):,} places, as the editions printed them</div>'
+            '<h1 class="headword">The Encyclopædia’s World</h1>'
+            '<p class="meta">Every point is a coordinate printed in a gazetteer entry '
+            '(“W. Long. 69. 48. N. Lat. 46. 55.”) — the world as the '
+            'Britannica measured it, not as we do. Toggle editions to watch coverage grow.</p>'
+            '<div id="map" style="height:72vh;border:1px solid var(--ink)"></div>'
+            '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">'
+            '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>'
+            '<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">'
+            '<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">'
+            '<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>'
+            '<script>\n'
+            f'const ART={json.dumps(art_base)};\n'
+            f'const COL={json.dumps(ed_colors)};\n'
+            f'const LBL={json.dumps(EDITION_LABEL)};\n'
+            'fetch("places.json").then(r=>r.json()).then(pts=>{\n'
+            ' const map=L.map("map").setView([30,0],2);\n'
+            ' L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",'
+            '{attribution:"&copy; OpenStreetMap contributors",maxZoom:12}).addTo(map);\n'
+            ' const groups={};\n'
+            ' for(const [lat,lon,hw,eb,ident,line] of pts){\n'
+            '  if(!groups[eb]) groups[eb]=L.markerClusterGroup({maxClusterRadius:38});\n'
+            '  const m=L.circleMarker([lat,lon],{radius:5,color:COL[eb]||"#26201B",'
+            'weight:1.5,fillOpacity:.55});\n'
+            '  m.bindPopup(`<b>${hw}</b><br>${LBL[eb]||eb}<br>'
+            '<a href="${ART[eb]}/a/${eb}/${ident}/${line}.html">read the article</a>`);\n'
+            '  groups[eb].addLayer(m);}\n'
+            ' const overlays={};\n'
+            ' for(const eb of Object.keys(LBL)){if(groups[eb])overlays[LBL[eb]]=groups[eb];}\n'
+            ' for(const eb of ["EB.1","EB.5","EB.11"]) if(groups[eb]) map.addLayer(groups[eb]);\n'
+            ' L.control.layers(null,overlays,{collapsed:false}).addTo(map);});\n'
+            '</script>')
+        (out / "map.html").write_text(
+            page("The Encyclopædia’s World — map", map_body, 0))
+        map_link = '<a href="map.html">Map of the encyclopædia’s world</a> · '
+
     letters = " ".join(f'<a href="ix/az-{c}.html">{c}</a>'
                        for c in sorted({l["key"][0] for l in lineages}))
     news = " · ".join(f'<a href="ix/new-{eb}.html">{EDITION_LABEL[eb]}</a>' for eb in MAIN_EDITIONS[1:])
@@ -496,7 +546,7 @@ def main():
             + f'<div class="eyebrow">Search the corpus</div><div id="search"></div>'
             f'<div class="eyebrow">Browse the alphabet</div><p>{letters}</p>'
             f'<div class="eyebrow">Views</div>'
-            f'<p><a href="ix/fullrun.html">Present in all eight editions</a> · '
+            f'<p>{map_link}<a href="ix/fullrun.html">Present in all eight editions</a> · '
             f'<a href="ix/treatises.html">Treatise-scale texts</a> · '
             f'<a href="ix/changed.html">Most rewritten</a> · '
             f'<a href="ix/dropped.html">Dropped &amp; merged</a></p>'
