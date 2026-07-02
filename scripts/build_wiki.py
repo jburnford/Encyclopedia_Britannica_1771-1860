@@ -152,32 +152,51 @@ def strip_html(chars_by_ed, vclass_by_ed, redirect_eds, small=False, labels=Fals
 # in-text linking: proper-name tokens -> lineage pages (build_gazetteer.py).
 # First occurrence per article only; never the article's own headword.
 LINK_TOKENS = {}
+ALIAS_KEYS = {}  # norm(display/variant) -> lineage key, filled once lineages load
 if Path("link_tokens.json").exists():
     LINK_TOKENS = json.load(open("link_tokens.json"))
 TOKRE = re.compile(r"[A-Z][A-Za-zÀ-ÿ-]{3,}")
 
 
-def link_body(text, self_key, seen):
+def link_body(text, self_key, seen, lead=0):
     """Link first occurrences of linkable proper names to their lineage pages.
-    In a run of consecutive capitalized words ('Sir John Pringle', 'Royal
-    Society of London') only the LAST word is a link candidate — surnames trail
-    given names, and linking 'John' to the JOHN lineage helps nobody."""
+    Runs of consecutive capitalized words are tried longest-suffix-first
+    against the display-name alias map, so 'See NOVA SCOTIA' links the whole
+    name even though the lineage key is SCOTIA (and the leading 'See' is
+    skipped). A run that ends in a single unmatched word falls back to the
+    gazetteer tokens — surnames trail given names, and linking 'John' to the
+    JOHN lineage helps nobody. `lead` chars are exempt: the headword echo
+    that opens every body ('NEW SCOTLAND. See…') must not self-link."""
     matches = list(TOKRE.finditer(text))
-    linkable = []
+    chains, cur = [], []
     for i, m in enumerate(matches):
+        cur.append(m)
         nxt = matches[i + 1] if i + 1 < len(matches) else None
-        if nxt and text[m.end():nxt.start()].strip() == "" :
-            continue  # a capitalized word follows immediately: not chain-final
-        linkable.append(m)
+        if not (nxt and text[m.end():nxt.start()].strip() == ""):
+            chains.append(cur)
+            cur = []
     out, last = [], 0
-    for m in linkable:
-        key = LINK_TOKENS.get(norm_headword(m.group(0)))
-        if not key or key == self_key or key in seen:
+    for ch in chains:
+        if ch[0].start() < lead:
+            continue
+        hit = None
+        for j in range(len(ch)):
+            joined = norm_headword(" ".join(m.group(0) for m in ch[j:]))
+            key = (ALIAS_KEYS.get(joined) if len(ch) - j > 1
+                   else LINK_TOKENS.get(joined))
+            if key:
+                hit = (j, key)
+                break
+        if not hit:
+            continue
+        j, key = hit
+        if key == self_key or key in seen:
             continue
         seen.add(key)
-        out.append(esc(text[last:m.start()]))
-        out.append(f'<a href="{lineage_url(key, 3, True)}">{esc(m.group(0))}</a>')
-        last = m.end()
+        s, e = ch[j].start(), ch[-1].end()
+        out.append(esc(text[last:s]))
+        out.append(f'<a href="{lineage_url(key, 3, True)}">{esc(text[s:e])}</a>')
+        last = e
     out.append(esc(text[last:]))
     return "".join(out)
 
@@ -185,7 +204,7 @@ def link_body(text, self_key, seen):
 FOOTER = ('<footer class="site">Page images digitised by the National Library of '
           'Scotland · Text extraction, article segmentation, and lineage analysis '
           'are this project\'s own · '
-          '<a href="https://github.com/jburnford/britannica-wiki">About &amp; method</a> · '
+          '<a href="ABOUTHREF">About &amp; method</a> · '
           '<a href="https://github.com/jburnford/britannica-wiki/issues">Suggest a correction</a>'
           '</footer>')
 
@@ -203,6 +222,7 @@ a{color:var(--prussian);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--prussian);outline-offset:2px}
 .mono{font-family:"IBM Plex Mono",monospace}
+.tchip{font-family:"IBM Plex Mono",monospace;color:var(--ink-soft);font-size:.85em}
 .wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
 .crumb{padding:1.1rem 0 .7rem;border-bottom:1px solid var(--ink);margin-bottom:1.8rem}
 .crumb a{font-family:"Libre Caslon Text",serif;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;color:var(--ink)}
@@ -261,6 +281,7 @@ table.timeline{border-collapse:collapse;width:100%;margin-top:1rem;font-size:.92
 .provenance{font:400 .72rem/1.7 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:1.6rem;text-transform:uppercase}
 .provenance a{text-transform:none}
 .meta{color:var(--ink-soft);font-size:.88em}
+main h2{font-family:"Libre Caslon Text",serif;font-weight:400;letter-spacing:.12em;font-size:1.02rem;margin:2.2rem 0 .6rem;text-transform:uppercase}
 footer.site{margin-top:4rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--hairline);font:400 .72rem/1.8 "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--ink-soft)}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 """
@@ -278,7 +299,10 @@ def page(title, body_html, depth, pagefind=False, filters=None, home=None, crumb
             f'<title>{esc(title)}</title>'
             f'<link rel="stylesheet" href="{rel}style.css"></head>'
             f'<body><div class="wrap">{top}'
-            f'<main{pf}>{body_html}</main>{FOOTER}</div></body></html>')
+            f'<main{pf}>{body_html}</main>'
+            + FOOTER.replace("ABOUTHREF", (SITE_WIKI + "/about.html") if DEPLOY
+                             else rel + "about.html")
+            + '</div></body></html>')
 
 
 def lineage_url(key, depth, from_article=False):
@@ -323,11 +347,31 @@ def main():
 
     lineages = [json.loads(l) for l in open(args.lineages)]
     by_key = {l["key"]: l for l in lineages}
-    # which refs need sketches (members of multi-edition lineages, substantive)
+    # display names + printed variants resolve references like "NOVA SCOTIA"
+    # whose lineage key (SCOTIA) keeps only the base headword; ascending sort
+    # lets the most substantial lineage win a contested alias, and variants go
+    # first so a true display name always overrides a mere redirect variant
+    # (SCOTLAND once carried a "NOVA-SCOTIA" redirect — it must not capture
+    # the name from the actual NOVA SCOTIA lineage)
+    ranked = sorted(lineages, key=lambda l: (len(l["editions_present"]),
+                                             l["peak_chars"]))
+    for l in ranked:
+        for v in (l.get("name_variants") or []):
+            a = norm_headword(v)
+            if a and a not in by_key:
+                ALIAS_KEYS[a] = l["key"]
+    for l in ranked:
+        a = norm_headword(l["display"])
+        if a and a not in by_key:
+            ALIAS_KEYS[a] = l["key"]
+    # which refs need sketches: any lineage with 2+ substantive members —
+    # verdicts need them across editions, thread-splitting needs them within
+    # one (the 300-char ABERNETHY town entry must be sketchable to separate
+    # it from the 1,900-char ABERNETHY the minister)
     need_sketch = set()
     for l in lineages:
-        subs = [m for m in l["members"] if not m["is_redirect"] and m["chars"] > 300]
-        if len({m["eb"] for m in subs}) >= 2:
+        subs = [m for m in l["members"] if not m["is_redirect"] and m["chars"] > 120]
+        if len(subs) >= 2:
             need_sketch.update(m["ref"] for m in subs)
 
     # ---------- pass 1: article pages + sketches ----------
@@ -361,12 +405,19 @@ def main():
                 links = []
                 for t in r["cross_refs"][:30]:
                     tk = norm_headword(t)
+                    if tk not in by_key:
+                        tk = ALIAS_KEYS.get(tk)
                     links.append(f'<a href="{lineage_url(tk,3,True)}">{esc(t)}</a>'
-                                 if tk in by_key else esc(t))
+                                 if tk else esc(t))
                 xr = '<p class="meta">Cross-references: ' + " · ".join(links) + "</p>"
             seen_links = set()
-            paras = "".join(f"<p>{link_body(p, key, seen_links)}</p>"
-                            for p in r["body_text"].split("\n") if p.strip())
+            # a redirect stub's "See X" names its own lineage — the one page
+            # where a self-link is the point, not noise
+            body_self = None if r["is_cross_reference"] else key
+            paras = "".join(
+                f'<p>{link_body(p, body_self, seen_links, lead=(len(r["headword"]) + 2 if pi == 0 else 0))}</p>'
+                for pi, p in enumerate(p for p in r["body_text"].split("\n")
+                                       if p.strip()))
             hw = r["headword"]
             # letter-spacing (with the banner's closing period) suits only the
             # bare treatise-style headword, not qualified forms ('BURNS, ROBERT')
@@ -396,9 +447,33 @@ def main():
         for m in l["members"]:
             if not m["is_redirect"] and (m["eb"] not in main or m["chars"] > main[m["eb"]]["chars"]):
                 main[m["eb"]] = m
-        rows_html, prev = [], None
+        # thread the substantive members: same-name topics run in parallel
+        # (ABERNETHY the minister / the surgeon / the Perthshire town) —
+        # cluster by text overlap so verdicts compare like with like instead
+        # of calling the minister→surgeon transition "rewritten · J 0.00"
+        subs = sorted((m for m in l["members"] if not m["is_redirect"]),
+                      key=lambda m: (ORD[m["eb"]], -m["chars"]))
+        threads, thread_of = [], {}
+        for m in subs:
+            best, bj = None, 0.15   # below this overlap = a different topic
+            for ti, t in enumerate(threads):
+                if any(x["eb"] == m["eb"] for x in t):
+                    continue   # coexisting same-edition entries never share
+                j = jaccard(sketches.get(t[-1]["ref"], b""),
+                            sketches.get(m["ref"], b""))
+                if j is not None and j > bj:
+                    best, bj = ti, j
+            if best is None:
+                threads.append([m])
+                best = len(threads) - 1
+            else:
+                threads[best].append(m)
+            thread_of[m["ref"]] = best
+        multi = len(threads) > 1
+        rows_html = []
         min_j = None
         vclass_by_ed = {}
+        prev_by_thread = {}
         for eb in EDITION_ORDER:
             ms = [m for m in l["members"] if m["eb"] == eb]
             if not ms:
@@ -407,29 +482,40 @@ def main():
                 url = article_url(eb, ident_of(m["ref"]), m["ref"].split(":")[1], 2)
                 note = "cross-reference" if m["is_redirect"] else esc(m["type"])
                 jtxt = ""
+                ti = thread_of.get(m["ref"])
                 # verdicts compare consecutive MAIN editions only — a supplement
                 # is a different work; comparing the 4th ed. against the 1801
                 # Supplement would call every treatise "rewritten".
-                if m is main.get(eb) and eb in MAIN_EDITIONS and prev is not None:
-                    j = jaccard(sketches.get(prev["ref"], b""), sketches.get(m["ref"], b""))
-                    if j is not None:
-                        v = verdict(j)
-                        vclass_by_ed[eb] = VCLASS[v]
-                        jtxt = f'<span class="verdict {VCLASS[v]}">{v} · J {j:.2f}</span>'
-                        min_j = j if min_j is None else min(min_j, j)
+                if ti is not None and eb in MAIN_EDITIONS:
+                    pv = prev_by_thread.get(ti)
+                    if pv is not None:
+                        j = jaccard(sketches.get(pv["ref"], b""),
+                                    sketches.get(m["ref"], b""))
+                        if j is not None:
+                            v = verdict(j)
+                            jtxt = f'<span class="verdict {VCLASS[v]}">{v} · J {j:.2f}</span>'
+                            if m is main.get(eb):
+                                vclass_by_ed[eb] = VCLASS[v]
+                                min_j = j if min_j is None else min(min_j, j)
+                    prev_by_thread[ti] = m
+                chip = (f'<span class="tchip">{chr(0x2460 + ti) if ti < 20 else ti + 1}</span> '
+                        if multi and ti is not None else "")
                 rows_html.append(
                     f'<tr><td>{EDITION_LABEL.get(eb, eb)}</td>'
-                    f'<td><a href="{url}">{esc(m["headword"][:60])}</a></td>'
+                    f'<td>{chip}<a href="{url}">{esc(m["headword"][:60])}</a></td>'
                     f'<td>{note}</td><td class="num">{m["chars"]:,}</td>'
                     f'<td>vol. {m["vol"]}, p. {m["page"]}</td><td>{jtxt}</td></tr>')
-                if m is main.get(eb) and eb in MAIN_EDITIONS:
-                    prev = m
         redirect_eds = set(l.get("editions_redirect") or [])
         strips_small[key] = strip_html(l["chars_by_edition"], vclass_by_ed,
                                        redirect_eds, small=True)
         if key == "ELECTRICITY":   # front-page specimen
             strips_big[key] = strip_html(l["chars_by_edition"], vclass_by_ed, redirect_eds)
         glosses = []
+        if multi:
+            glosses.append(
+                f'<div class="gloss"><span class="mono">SAME NAME · '
+                f'{len(threads)} TOPICS</span>Distinct topics share this '
+                'headword; rows are marked ① ② … by text-overlap thread.</div>')
         for e in l["events"]:
             label = e["event"].replace("_", " ")
             tgt = e.get("target")
@@ -513,9 +599,11 @@ def main():
 
     # ---------- map (from places.jsonl: the corpus's own printed coordinates) ----------
     map_link = ""
+    n_places = 0
     places_path = Path("places.jsonl")
     if places_path.exists():
         pts = [json.loads(l) for l in places_path.open()]
+        n_places = len(pts)
         data = [[p["lat"], p["lon"], p["headword"][:40], p["eb"],
                  ident_of(p["ref"]), int(p["ref"].split(":")[1]),
                  p.get("verdict") or p.get("w", ""),
@@ -580,6 +668,70 @@ def main():
         (out / "map.html").write_text(
             page("The Encyclopædia’s World — map", map_body, 0))
         map_link = '<a href="map.html">Map of the encyclopædia’s world</a> · '
+
+    # ---------- about & method ----------
+    about = (
+        '<div class="eyebrow">About this project</div>'
+        '<h1 class="headword">About &amp; Method</h1>'
+        '<p class="meta">A navigable edition of the Encyclopædia Britannica as '
+        'printed in Edinburgh, 1771–1860: ten edition-units, 163 volumes, '
+        f'roughly 127,000 pages — {n_pages:,} article pages in '
+        f'{len(lineages):,} topic lineages.</p>'
+        '<h2>The corpus</h2>'
+        '<p>Page images come from the National Library of Scotland’s '
+        '<a href="https://data.nls.uk/data/digitised-collections/encyclopaedia-britannica/">'
+        'Data Foundry</a>, which digitised the early Britannica and released it '
+        'openly. This project uses one copy of each edition: the 1st (1771), '
+        '2nd (1778–83), 3rd (1797), Supplement to the 3rd (1801), 4th (1810), '
+        '5th (1815), 6th (1823), Supplement to the 4th–6th (1824), 7th (1842) '
+        'and 8th (1853–60).</p>'
+        '<h2>Text extraction</h2>'
+        '<p>The NLS released OCR text with its scans, made with the best '
+        'technology of the day; eighteenth-century print — the long s, dense '
+        'double columns, worn stereotype plates — held it back. The corpus was '
+        're-read for this project with Chandra 2, a vision-language OCR model, '
+        'on H100 GPUs (Digital Research Alliance of Canada). The page stream '
+        'was then segmented into individual articles and cross-references by a '
+        'rule-based parser, with repair passes for entries the compositors or '
+        'the OCR welded together and for headwords swallowed by column banners.</p>'
+        '<h2>Lineages</h2>'
+        '<p>Articles are grouped across editions by normalised headword into '
+        'topic lineages. Consecutive versions are compared with bottom-k '
+        'sketches of 3-gram word shingles (Jaccard similarity): J ≥ 0.9 reads '
+        'as a reprint, ≥ 0.6 revised, ≥ 0.2 substantially revised, below that '
+        'rewritten. The corpus is strongly bimodal — articles were mostly '
+        'reprinted or torn up, rarely half-revised — which is itself a finding '
+        'about how the Britannica was made. Verdicts compare consecutive main '
+        'editions only; the supplements are separate works. Where distinct '
+        'topics share one headword (ABERNETHY the minister, the surgeon, and '
+        'the Perthshire town), members are threaded by text overlap and '
+        'marked ① ② on the lineage page.</p>'
+        '<h2>The map</h2>'
+        '<p>Gazetteer entries close with printed coordinates '
+        '(“W. Long. 69. 48. N. Lat. 46. 55.”). These were extracted for '
+        f'{n_places:,} places and plotted as printed — the world as the '
+        'Britannica measured it, not as we do. Suspect coordinates (editions '
+        'disagreeing with each other, or with the place itself) were '
+        'adjudicated against Wikidata: verified misprints are plotted at their '
+        'true position with the printed figure preserved in the popup, while '
+        'period-typical offsets and colonial homonyms stay where the '
+        'compositor put them.</p>'
+        '<h2>Tools</h2>'
+        '<p>The site is static HTML built with Python; search is '
+        '<a href="https://pagefind.app/">Pagefind</a>, the map '
+        '<a href="https://leafletjs.com/">Leaflet</a>. Large-scale passes — '
+        'OCR repair, coordinate adjudication, entity grounding — were run '
+        'with Anthropic’s Claude models, as fleets of agents checking suspect '
+        'data against Wikidata. Errors that remain are this project’s own: '
+        'OCR noise survives in the text and segmentation is imperfect. '
+        'Corrections are welcome — '
+        '<a href="https://github.com/jburnford/britannica-wiki/issues">file '
+        'an issue</a>.</p>'
+        '<h2>Credits</h2>'
+        '<p>Page images digitised by the National Library of Scotland. Text '
+        'extraction, article segmentation, lineage analysis, and the map are '
+        'this project’s own. Jim Clifford, 2026.</p>')
+    (out / "about.html").write_text(page("About & method", about, 0))
 
     # headword typeahead index: [key, display, n_editions, peak_chars]
     # + one row per redirect variant name pointing at its target lineage

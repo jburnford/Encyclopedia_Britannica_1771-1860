@@ -21,7 +21,7 @@ echo "== staging split =="
 rm -rf "$STAGE"
 mkdir -p "$STAGE/britannica-wiki"
 for d in $ART_REPOS; do mkdir -p "$STAGE/$d/a"; done
-mv wiki/index.html wiki/style.css wiki/l wiki/ix \
+mv wiki/index.html wiki/about.html wiki/style.css wiki/l wiki/ix \
    wiki/map.html wiki/places.json wiki/topics.json wiki/fonts \
    "$STAGE/britannica-wiki/"
 for eb in $G1; do mv "wiki/a/$eb" "$STAGE/britannica-articles-1/a/"; done
