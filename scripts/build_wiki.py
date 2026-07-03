@@ -431,6 +431,14 @@ def main():
                 prov.append("cross-reference")
             if lin:
                 prov.append(f'<a href="{lineage_url(key,3,True)}">lineage ↗</a>')
+            # deep link to the page scan in the NLS viewer (cv is the 0-based
+            # IIIF canvas index; image_page_start is 1-based METS order).
+            # Plain links only — no tile/manifest embedding, out of respect
+            # for the library's infrastructure and bot defences.
+            if r.get("image_page_start") and r.get("identifier"):
+                nls = ("https://digital.nls.uk/encyclopaedia-britannica/archive/"
+                       f'{r["identifier"]}#?c=0&m=0&s=0&cv={int(r["image_page_start"]) - 1}')
+                prov.append(f'<a href="{nls}">page image at NLS ↗</a>')
             xr = ""
             if r.get("cross_refs"):
                 links = []
@@ -731,7 +739,9 @@ def main():
         'on H100 GPUs (Digital Research Alliance of Canada). The page stream '
         'was then segmented into individual articles and cross-references by a '
         'rule-based parser, with repair passes for entries the compositors or '
-        'the OCR welded together and for headwords swallowed by column banners.</p>'
+        'the OCR welded together and for headwords swallowed by column banners. '
+        'Every article page links back to its page scan in the NLS viewer, so '
+        'any reading here can be checked against the print.</p>'
         '<h2>Lineages</h2>'
         '<p>Articles are grouped across editions by normalised headword into '
         'topic lineages. Consecutive versions are compared with bottom-k '
