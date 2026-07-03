@@ -42,6 +42,9 @@ for d in $ALL_REPOS; do
   npx --yes pagefind --site "$STAGE/$d" 2>&1 | tail -2
 done
 
+echo "== sitemaps =="
+python3 scripts/make_sitemaps.py
+
 echo "== site sizes (Pages fails >1GB) =="
 du -sh --exclude=.git "$STAGE"/*
 
