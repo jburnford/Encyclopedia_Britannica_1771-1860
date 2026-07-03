@@ -29,6 +29,65 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from parse_articles import extract_cross_refs, is_cross_reference  # noqa: E402
 from apply_absorbed_splits import seg_html                          # noqa: E402
 
+import html as html_mod
+
+_ENT_OR_CHAR = re.compile(r"&[A-Za-z]+;|&#\d+;|.", re.S)
+
+
+def _letters(s):
+    return len(re.sub(r"[^A-Za-z]", "", html_mod.unescape(s)))
+
+
+def split_body_html(body_html, offsets, body_text):
+    """Split parser body_html (escaped HTML with <p>/<i>/<table>/<math>) at
+    the positions matching body_text offsets, so recovered articles keep the
+    print's paragraphs and tables instead of collapsing to one flat <p>.
+    Alignment is by letters-only prefix count (entities count as their
+    unescaped character); tags are closed/reopened across each cut. Returns
+    len(offsets)+1 segments, or None when text and html disagree (caller
+    falls back to seg_html)."""
+    targets = [_letters(body_text[:o]) for o in offsets]
+    if targets != sorted(targets):
+        return None
+    parts = re.split(r"(<[^>]+>)", body_html)
+    VOID = {"br", "hr", "img", "wbr"}
+    segs, cur, stack = [], [], []
+    count, ti = 0, 0
+    for part in parts:
+        if part.startswith("<"):
+            tag = part[1:-1].split()[0].lower()
+            if tag.startswith("/"):
+                if stack and stack[-1] == tag[1:]:
+                    stack.pop()
+            elif not part.endswith("/>") and tag not in VOID:
+                stack.append(tag)
+            cur.append(part)
+            continue
+        text = part
+        while ti < len(targets) and count + _letters(text) >= targets[ti]:
+            need = targets[ti] - count
+            n = pos = 0
+            for m in _ENT_OR_CHAR.finditer(text):
+                tok = m.group(0)
+                ch = html_mod.unescape(tok) if tok.startswith("&") else tok
+                if ch.isalpha():
+                    n += 1
+                    if n > need:          # first letter of the next headword
+                        pos = m.start()
+                        break
+            else:
+                pos = len(text)
+            head, text = text[:pos], text[pos:]
+            cur.append(head)
+            count += _letters(head)
+            segs.append("".join(cur) + "".join(f"</{t}>" for t in reversed(stack)))
+            cur = ["".join(f"<{t}>" for t in stack)]
+            ti += 1
+        cur.append(text)
+        count += _letters(text)
+    segs.append("".join(cur))
+    return segs if len(segs) == len(offsets) + 1 else None
+
 # The detector's alphabetical-neighbour gate (same first letter + forward) already
 # removes the cross-topic / enumeration false positives (FRUITS, ECHINUS, ACRE,
 # ETYMOLOGY, LIGHT, ...), so no manual excludes are needed here.
@@ -118,10 +177,20 @@ def main():
             if relabel:
                 pieces = pieces[1:]
 
+            # split body_html at the same points so every piece keeps the
+            # print's structure; None (text/html divergence) falls back flat
+            cut_offs = [p[0] for p in pieces if p[0] > 0]
+            hsegs = split_body_html(r.get("body_html") or "", cut_offs, body)
+            if hsegs is not None and len(pieces) < len(hsegs) + 1:
+                # hsegs[0] covers [0, first cut) — dropped under relabel
+                hsegs = hsegs[len(hsegs) - len(pieces):]
+            else:
+                hsegs = None
+
             s0, e0, hw0, base0, c0 = pieces[0]
             seg0 = body[s0:e0].strip()
             r["body_text"] = seg0
-            r["body_html"] = seg_html(seg0)
+            r["body_html"] = hsegs[0].strip() if hsegs else seg_html(seg0)
             r["char_count"] = len(seg0)
             if relabel:
                 r["headword"], r["base_headword"] = hw0, base0
@@ -138,8 +207,9 @@ def main():
             out.append(r)
 
             rec_hws = []
-            for s, e, hw, base, c in pieces[1:]:
+            for k, (s, e, hw, base, c) in enumerate(pieces[1:]):
                 seg = body[s:e].strip()
+                seg_h = hsegs[k + 1].strip() if hsegs else seg_html(seg)
                 out.append({
                     "headword": hw, "base_headword": base, "qualifier": None,
                     "type": "article", "detected_by": "absorption-split",
@@ -150,7 +220,7 @@ def main():
                     "printed_page_end": r["printed_page_end"],
                     "image_page_start": r["image_page_start"],
                     "image_page_end": r["image_page_end"],
-                    "body_text": seg, "body_html": seg_html(seg),
+                    "body_text": seg, "body_html": seg_h,
                     "cross_refs": extract_cross_refs(seg)[:50], "char_count": len(seg),
                     "provenance": {"split_from": orig_hw,
                                    "source": "cross-edition-pattern",

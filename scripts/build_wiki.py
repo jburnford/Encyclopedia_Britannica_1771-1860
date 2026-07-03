@@ -158,7 +158,7 @@ if Path("link_tokens.json").exists():
 TOKRE = re.compile(r"[A-Z][A-Za-zÀ-ÿ-]{3,}")
 
 
-def link_body(text, self_key, seen, lead=0):
+def _link_text(text, self_key, seen, lead, escfn):
     """Link first occurrences of linkable proper names to their lineage pages.
     Runs of consecutive capitalized words are tried longest-suffix-first
     against the display-name alias map, so 'See NOVA SCOTIA' links the whole
@@ -194,10 +194,38 @@ def link_body(text, self_key, seen, lead=0):
             continue
         seen.add(key)
         s, e = ch[j].start(), ch[-1].end()
-        out.append(esc(text[last:s]))
-        out.append(f'<a href="{lineage_url(key, 3, True)}">{esc(text[s:e])}</a>')
+        out.append(escfn(text[last:s]))
+        out.append(f'<a href="{lineage_url(key, 3, True)}">{escfn(text[s:e])}</a>')
         last = e
-    out.append(esc(text[last:]))
+    out.append(escfn(text[last:]))
+    return "".join(out)
+
+
+def link_body(text, self_key, seen, lead=0):
+    return _link_text(text, self_key, seen, lead, esc)
+
+
+def link_html(html_body, self_key, seen, lead=0):
+    """Run proper-name linking over the text nodes of parser body_html
+    (already-escaped HTML with <p>/<i>/<table>/<math> structure). Tags pass
+    through untouched; MathML content is never linked."""
+    parts = re.split(r"(<[^>]+>)", html_body)
+    out, tpos, in_math = [], 0, 0
+    for part in parts:
+        if part.startswith("<"):
+            tag = part[1:-1].split()[0].lower().rstrip("/")
+            if tag == "math":
+                in_math += 1
+            elif tag == "/math":
+                in_math = max(0, in_math - 1)
+            out.append(part)
+            continue
+        if in_math:
+            out.append(part)
+        else:
+            out.append(_link_text(part, self_key, seen,
+                                  max(0, lead - tpos), lambda s: s))
+        tpos += len(part)
     return "".join(out)
 
 
@@ -223,6 +251,9 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--prussian);outline-offset:2px}
 .mono{font-family:"IBM Plex Mono",monospace}
 .tchip{font-family:"IBM Plex Mono",monospace;color:var(--ink-soft);font-size:.85em}
+.article-body table{border-collapse:collapse;margin:1.2rem 0;font-size:.9em;display:block;overflow-x:auto;max-width:100%}
+.article-body td,.article-body th{border:1px solid var(--hairline);padding:.18rem .55rem;vertical-align:top}
+.article-body math{font-size:1.05em}
 .wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
 .crumb{padding:1.1rem 0 .7rem;border-bottom:1px solid var(--ink);margin-bottom:1.8rem}
 .crumb a{font-family:"Libre Caslon Text",serif;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;color:var(--ink)}
@@ -414,10 +445,17 @@ def main():
             # a redirect stub's "See X" names its own lineage — the one page
             # where a self-link is the point, not noise
             body_self = None if r["is_cross_reference"] else key
-            paras = "".join(
-                f'<p>{link_body(p, body_self, seen_links, lead=(len(r["headword"]) + 2 if pi == 0 else 0))}</p>'
-                for pi, p in enumerate(p for p in r["body_text"].split("\n")
-                                       if p.strip()))
+            bh = r.get("body_html") or ""
+            if "<" in bh:
+                # parser HTML keeps the print's paragraphs, italics, tables,
+                # and MathML — link its text nodes and render it directly
+                paras = link_html(bh, body_self, seen_links,
+                                  lead=len(r["headword"]) + 2)
+            else:
+                paras = "".join(
+                    f'<p>{link_body(p, body_self, seen_links, lead=(len(r["headword"]) + 2 if pi == 0 else 0))}</p>'
+                    for pi, p in enumerate(p for p in r["body_text"].split("\n")
+                                           if p.strip()))
             hw = r["headword"]
             # letter-spacing (with the banner's closing period) suits only the
             # bare treatise-style headword, not qualified forms ('BURNS, ROBERT')
