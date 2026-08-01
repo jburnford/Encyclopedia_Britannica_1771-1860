@@ -1,0 +1,602 @@
+[
+ {
+  "id": 1000,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Latin-law text on funeral solemnity/anniversary office; OBITU is an OCR variant of OBIT."
+ },
+ {
+  "id": 1001,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "OBLATION is a sacrifice offered to God, OBLIGATION is a legal bond to another person; different concepts."
+ },
+ {
+  "id": 1002,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Spanish fort on the bay of Honduras at identical coordinates; OMOIA is an OCR variant."
+ },
+ {
+  "id": 1003,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the same chemical class of oxygen-base compounds below acid proportion; spelling variant OXYD/OXYDE."
+ },
+ {
+  "id": 1004,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the ancient country between 34-36 N bounded by Syria, Judaea and the Mediterranean; PHÆ/PHOE ligature variant."
+ },
+ {
+  "id": 1005,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of persons subject to strong fancies of imagination; spelling variant."
+ },
+ {
+  "id": 1006,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the city Pingliang in Shensi province of China (Ping-leang fou = Ping-liang fu); differing edition rewrites of the same place."
+ },
+ {
+  "id": 1007,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same garbled Latin phrase; PRAUDENTE INGENTI is an OCR variant of the identical string."
+ },
+ {
+  "id": 1008,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Polish gentry militia; POSPLITTE is an OCR variant of POSPOLITE."
+ },
+ {
+  "id": 1009,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same description of the Polish militia of the gentry summoned by the king; OCR variant."
+ },
+ {
+  "id": 1010,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Polish militia text nearly verbatim; POSPOLETE is an OCR variant."
+ },
+ {
+  "id": 1011,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical astronomy text on the diurnal revolution and celestial poles; both misspellings of PRECESSION."
+ },
+ {
+  "id": 1012,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both a monandria botany genus ranking among the doubtful orders (Pollichia, species campestris); same genus."
+ },
+ {
+  "id": 1013,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical logic definition of the first two propositions of a syllogism."
+ },
+ {
+  "id": 1014,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of Linnaeus's 25th natural order from putamen 'a shell'."
+ },
+ {
+  "id": 1015,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical syngenesia/Compositae genus entry; RULBECKIA is an OCR variant of RUDBECKIA."
+ },
+ {
+  "id": 1016,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "RIVA is an Austrian city on Lake Garda, RIVAL is the common noun for a competitor; different topics."
+ },
+ {
+  "id": 1017,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical shipbuilding definition of rung-heads directing the sweep of the futtocks."
+ },
+ {
+  "id": 1018,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both defined identically as a disease in the feet of horses (thrush); RUNNING-THROUGH is a misprint of RUNNING-THRUSH."
+ },
+ {
+  "id": 1019,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same French province bounded by Angoumois, Poitou and the ocean, traversed by the Charente."
+ },
+ {
+  "id": 1020,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ichthyology genus of the thoracici with three species; SCORPIENA is an OCR variant of SCORPÆNA."
+ },
+ {
+  "id": 1021,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same fossil class of filaments in thin flakes forming rhomboid figures (selenite/moon-stone)."
+ },
+ {
+  "id": 1022,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of a person with obstruction of the spleen; OCR variant."
+ },
+ {
+  "id": 1023,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "SEDR is the Persian high-priest of the sect of Ali; SEDRE PASSAGE is a channel off Sumatra; different topics."
+ },
+ {
+  "id": 1024,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the heretics who abhorred the left hand."
+ },
+ {
+  "id": 1025,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the botanical under-shrub (suffrutex) exemplified by lavender."
+ },
+ {
+  "id": 1026,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical diandria/monogynia genus entry (Thouinia); OCR variants."
+ },
+ {
+  "id": 1027,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the small Roman brass coin worth a quarter of the as."
+ },
+ {
+  "id": 1028,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "TOLL is a tax for market liberty or road repair; TOLLO is a bay on Celebes; different topics."
+ },
+ {
+  "id": 1029,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the legal term for goods waived by a fleeing thief and forfeited to the king; singular/plural of the same entry."
+ },
+ {
+  "id": 1030,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "WAVE is the physical phenomenon in fluids; WAVRE is a Belgian town on the Dyle; different topics."
+ },
+ {
+  "id": 1031,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the stone used for whetting edge tools; WHEISTONE is an OCR variant."
+ },
+ {
+  "id": 1032,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the grandfather of Mahomet, son of Hashem; transliteration variants."
+ },
+ {
+  "id": 1033,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar definition of using one letter for another (antistoechon)."
+ },
+ {
+  "id": 1034,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same grammar term for substituting one letter for another; spelling variant."
+ },
+ {
+  "id": 1035,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same subject: the knowledge of books and judging of ancient manuscripts; BIBLIOGRAPHY text explicitly restates the BIBLIOGRAPHIA definition."
+ },
+ {
+  "id": 1036,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on powder barrels with leather purse-tops used by engineers; BUDDLE is a misprint of BUDGE."
+ },
+ {
+  "id": 1037,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical chemistry text on saline bodies attracting moisture from air; noun/adjective form of the same entry."
+ },
+ {
+  "id": 1038,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same account of the religion of Mahomet divided into faith and practice; transliteration variants."
+ },
+ {
+  "id": 1039,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical physiology text on conversion of wood and bones into stone; spelling variants of the same word."
+ },
+ {
+  "id": 1040,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Roman college of 15 magistrates interpreting the Sibyl's books; OCR variant."
+ },
+ {
+  "id": 1041,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the sand banks 20 leagues off the coast of Brazil; ABROLKOS is an OCR variant."
+ },
+ {
+  "id": 1042,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the person who accepts a bill of exchange; same term."
+ },
+ {
+  "id": 1043,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the ancient corn measure equal to a quarter; spelling variant."
+ },
+ {
+  "id": 1044,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the light swift Roman ships corresponding to brigantines; Latin ending variant."
+ },
+ {
+  "id": 1045,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical common-law text on the right to present to a vacant benefice; ADWOWSON is an OCR variant."
+ },
+ {
+  "id": 1046,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the Jesuit mathematician of Antwerp who died in 1617."
+ },
+ {
+  "id": 1047,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same small Guienne town trading in wines, brandy and hemp at the same longitude (Aiguillon)."
+ },
+ {
+  "id": 1048,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both biographies of Girolamo Aleandro the younger of Friuli, secretary to Cardinal Bandini, who died at Rome in Barberini's/papal service; same person despite nephew/grand-nephew wording."
+ },
+ {
+  "id": 1049,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical arithmetic definition with the same 7-and-16 example; ALIQVANT is a typographic variant."
+ },
+ {
+  "id": 1050,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Moriscoes' name for the Spanish language; ALJAMELA is an OCR variant."
+ },
+ {
+  "id": 1051,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Saxe-Weimar bailiwick and capital on the Rhone; spelling variant ALLSTADT/ALLSTEDT."
+ },
+ {
+  "id": 1052,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the second Abbasid caliph who succeeded Al Saffah in 753; transliteration variant."
+ },
+ {
+  "id": 1053,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both name the great Ceylon snake identified with the Boa Constrictor; OCR variant."
+ },
+ {
+  "id": 1054,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the island county of North Wales separated by the Menai strait; standard spelling variants."
+ },
+ {
+  "id": 1055,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ASTERISM is a small cluster of stars; ASTERIUS is a Roman consul of 449; different topics."
+ },
+ {
+  "id": 1056,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ACHILLA is an ancient town on the African coast; ACHILLÆA is the yarrow plant genus; different topics."
+ },
+ {
+  "id": 1057,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the grove by the Lacus Fucinus and Angitia sister of Medea."
+ },
+ {
+  "id": 1058,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ANTEROS is a Cupid in mythology; ANTEROTES is an ancient name for a species of amethyst; different topics."
+ },
+ {
+  "id": 1059,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Languedoc town with two fountains at the same coordinates; BACNOLAS is an OCR variant."
+ },
+ {
+  "id": 1060,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BATACALA is a kingdom on the Malabar coast of India; BATACALO is a fort on the east coast of Ceylon; different places."
+ },
+ {
+  "id": 1061,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the fort on the east coast of Ceylon (Batticaloa); spelling variant."
+ },
+ {
+  "id": 1062,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the valley east of Jerusalem infamous for child sacrifice at Tophet."
+ },
+ {
+  "id": 1063,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Benjamite town Beth-hagla near Eleutheropolis."
+ },
+ {
+  "id": 1064,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BICORNES is a Linnaean plant order; BICORNIS is an anatomical name for the os hyoides; different topics."
+ },
+ {
+  "id": 1065,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "BISNAGAR the kingdom is expressly named from its capital city Bisnagar (Vijayanagar); both entries treat the same-named entity, city and kingdom."
+ },
+ {
+  "id": 1066,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Tras-os-Montes capital on the Fervenca, origin of the royal house, pop. 5000; spelling variant."
+ },
+ {
+  "id": 1067,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the medieval cry to arms Via-fora; OCR variant."
+ },
+ {
+  "id": 1068,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Caribbee island near Porto Rico called Crab-island; spelling variant of Boriquen."
+ },
+ {
+  "id": 1069,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both biographies of St Charles Borromeo, son of the count of Arona, born 2 October 1538."
+ },
+ {
+  "id": 1070,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both one-line heraldry cross-references for the same term bourdonnee; ROMEE/POMER are OCR corruptions of the same referent (pommee)."
+ },
+ {
+  "id": 1071,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CALANDRE is a granary weevil insect; CALANORE is a town in the province of Lahore; different topics."
+ },
+ {
+  "id": 1072,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Ephesian inventor of elegiac verse flourishing 776 BC; CALDINUS is an OCR variant of CALLINUS."
+ },
+ {
+  "id": 1073,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CALENDERS are Mahometan friars of Santon Calenderi; CALENDS is the first day of the Roman month; different topics."
+ },
+ {
+  "id": 1074,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the fine white linen made at Cambray; singular/plural of the same entry."
+ },
+ {
+  "id": 1075,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Wurttemberg town on the Neckar near Stuttgart; spelling variant CANSTADT/CANSTATT."
+ },
+ {
+  "id": 1076,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the elastic resin from the syringe tree of Cayenne (India rubber)."
+ },
+ {
+  "id": 1077,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both treat the Guinea-pepper plant grown for pickling pods; CAPRICUM is a misprint of CAPSICUM."
+ },
+ {
+  "id": 1078,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the oval mountain-girt valley province of about 90 miles, formerly of Hindustan, later of Afghanistan; spelling variants of Kashmir."
+ },
+ {
+  "id": 1079,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both treat the fabulous half-man half-horse race of Thessaly, offspring of Ixion and a cloud; Latin/English plural."
+ },
+ {
+  "id": 1080,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Hebrew word for idol-priests clothed in black; OCR variant."
+ },
+ {
+  "id": 1081,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the light brown bastard ochre; OCR variant."
+ },
+ {
+  "id": 1082,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Linnaean class of flowers with a common calyx, as teasel and dandelion; Latin ending variant."
+ },
+ {
+  "id": 1083,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Text A is COUNTER-DRAWING, copying a painting through transparent cloth; B is COUNTER-ERMINE, a black field with white spots; different topics."
+ },
+ {
+  "id": 1084,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Jamaican foot ulcer with callous lips; TAWS is a misprint of YAWS."
+ },
+ {
+  "id": 1085,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the feasts of Ceres instituted by Triptolemus; OCR variant of CEREALIA."
+ },
+ {
+  "id": 1086,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "COMPONE is a heraldic bordure of chequers; COMPONITE is a zeolite mineral from Vesuvius; different topics."
+ },
+ {
+  "id": 1087,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "DAUPHINÉ is a French province; DAUPHINS/Delphins are the Louis XIV commentators on Latin authors; different topics."
+ },
+ {
+  "id": 1088,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Athenian arbitrators of two kinds, cleroti and diallacterii; DLETETÆ is an OCR variant."
+ },
+ {
+  "id": 1089,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both treat the ancient public register of magistrates and church names; Greek/English form of the same word."
+ },
+ {
+  "id": 1090,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the West Flanders town on the Yser famed for the best butter in Flanders; Flemish spelling variant."
+ },
+ {
+  "id": 1091,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both list the five celebrated printers Louis, Bonaventure, Abraham, Lewis and Daniel of Leyden; same family."
+ },
+ {
+  "id": 1092,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Rhine town in the duchy/circle of Cleves; spelling variant EMMERICK/EMMERICH."
+ },
+ {
+  "id": 1093,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on Greek marines serving aboard ships of war; Greek transliteration variant."
+ },
+ {
+  "id": 1094,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldry definition of the four-rayed cross star; typographic variant."
+ },
+ {
+  "id": 1095,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "EXPRESS means determinate terms or a courier; EXPRESSED OILS are oils obtained by pressing; different topics."
+ },
+ {
+  "id": 1096,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both a dioecia genus ranking under the 34th order Cucurbitaceae (Fevillea); FEVILDEA is an OCR variant."
+ },
+ {
+  "id": 1097,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the Florentine poet born 30 December 1642; I/J spelling variant."
+ },
+ {
+  "id": 1098,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the first-magnitude star in Aquarius (Fomalhaut); OCR variant."
+ },
+ {
+  "id": 1099,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Anglo-Saxon class of freed former slaves; OCR variant."
+ }
+]

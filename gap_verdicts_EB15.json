@@ -1,0 +1,37 @@
+{
+ "OLYMPIC": {
+  "display": "OLYMPIC GAMES",
+  "verdict": "present",
+  "note": "welded into OLYMPIAD; headword followed by 'were', no comma/period delimiter, mid-paragraph",
+  "by": "user",
+  "date": "2026-07-31"
+ },
+ "ANABLEPS": {
+  "display": "ANABLEPS",
+  "verdict": "absent",
+  "note": "80-char Linnaean genus stub; present in all 7 other editions",
+  "by": "user",
+  "date": "2026-07-31"
+ },
+ "PRINCIPATO": {
+  "display": "PRINCIPATO CITRA",
+  "verdict": "absent",
+  "note": "checked vol 18 PLA-QUI between PRINCIPAL RAY and PRINCIPLE; not present. 8th ed. reintroduces it split as CITRA + ULTRA",
+  "by": "user",
+  "date": "2026-07-31"
+ },
+ "MOVEMENT": {
+  "display": "MOVEMENT",
+  "verdict": "absent",
+  "note": "OCR page 594 runs MOUZILLON -> MOXA directly; no MOVEMENT headword",
+  "by": "user+ocr",
+  "date": "2026-07-31"
+ },
+ "PLATA": {
+  "display": "PLATA",
+  "verdict": "present",
+  "note": "first entry of vol 18 (PLA-QUI), printed 'PLATA, LA.' as a section header; user flagged the volume boundary",
+  "by": "user+ocr",
+  "date": "2026-07-31"
+ }
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "id": 400,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Persian venomous insect from Olearius/Boyle; pure OCR variant."
+ },
+ {
+  "id": 401,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the antiquity term for the place/hall where the ephebi exercised in the palestra; rewritten but same subject."
+ },
+ {
+  "id": 402,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Greek/Latin funeral poem (nenia, epitaph, Virgil examples)."
+ },
+ {
+  "id": 403,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the Stoic philosopher, slave of Epaphroditus, retired to Nicopolis."
+ },
+ {
+  "id": 404,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the sacrament of the Lord's supper with the same ancient-communion account."
+ },
+ {
+  "id": 405,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the fibrous fossil class; ligature variant \u00c6/E."
+ },
+ {
+  "id": 406,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Vincenzo da Filicaja, Italian poet born Florence 1642, died 1707."
+ },
+ {
+  "id": 407,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of bodily consistence; doubled-N misprint."
+ },
+ {
+  "id": 408,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Oberto Foglietta, Genoese priest and historian of Genoa."
+ },
+ {
+  "id": 409,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Camden passage on the Furness tract in Lancashire."
+ },
+ {
+  "id": 410,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of partition among brothers or coheirs."
+ },
+ {
+  "id": 411,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the sanctuary seat at Beverley and St Peter's York."
+ },
+ {
+  "id": 412,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical surgical definition of a boil; both cross-refer SURGERY."
+ },
+ {
+  "id": 413,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of a French mode of speech; single/double-L variant."
+ },
+ {
+  "id": 414,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Sigismund Gelenius of Prague, Frobenius's corrector."
+ },
+ {
+  "id": 415,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the botany genus of the diadelphia class, 32d order Papilionaceae; the shorter is the cross-reference form of the same article."
+ },
+ {
+  "id": 416,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of James Gronovius, son of the preceding, professor at Pisa/Leyden."
+ },
+ {
+  "id": 417,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Upper Hungary vitriol-mine town, same coordinates."
+ },
+ {
+  "id": 418,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the spiced-wine cordial hippocras."
+ },
+ {
+  "id": 419,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the sacrifice wholly consumed by fire, the scriptural burnt-offering; rewritten between editions."
+ },
+ {
+  "id": 420,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of an inn or monastery for travellers."
+ },
+ {
+  "id": 421,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same rhetorical figure of subjection with proposition-enumeration-conclusion structure."
+ },
+ {
+  "id": 422,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same grass genus, polygamia class, 4th order Gramina; short form cross-refers BOTANY."
+ },
+ {
+  "id": 423,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the French Revolution club meeting in the Jacobin friars' hall."
+ },
+ {
+  "id": 424,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical criminal-procedure article; standard spelling variant judg(e)ment."
+ },
+ {
+  "id": 425,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the pithy Lacedaemonian speech."
+ },
+ {
+  "id": 426,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography entry: Brigantine town, now Manchester."
+ },
+ {
+  "id": 427,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the metallic substance magnesia nigra / glass-makers soap."
+ },
+ {
+  "id": 428,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of ancient time-beating musicians with wooden clogs."
+ },
+ {
+  "id": 429,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the metrical foot of three long syllables."
+ },
+ {
+  "id": 430,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Syrian nation east of the Druses, sect of Ali; shorter text is the same opening."
+ },
+ {
+  "id": 431,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Weser town in Brunswick-Lunenburg, same coordinates."
+ },
+ {
+  "id": 432,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same plant genus, dodecandria class, order doubtful; long/short forms of one article."
+ },
+ {
+  "id": 433,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Greek husband-wife dialogue (Hector and Andromache)."
+ },
+ {
+  "id": 434,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Onofrio Panvinio, Augustinian of Verona, born 1529."
+ },
+ {
+  "id": 435,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the South Sea island (Tahiti), Wallis 1767, same coordinates."
+ },
+ {
+  "id": 436,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Grecian wrestling-house; one edition merely expands the article."
+ },
+ {
+  "id": 437,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same fortification stakes concept, singular/plural headword."
+ },
+ {
+  "id": 438,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the Stoic head of the Alexandrian school sent to the Indians."
+ },
+ {
+  "id": 439,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the episcopal capital of Perigord on the Isle; rewritten but same city."
+ },
+ {
+  "id": 440,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical anatomical definition; \u00c6/E ligature variant."
+ },
+ {
+  "id": 441,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of enchanted compositions, Medea's garment, moly."
+ },
+ {
+  "id": 442,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical etymology-of-coward article (Salmasius, Menage)."
+ },
+ {
+  "id": 443,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the author of the Stratagems dedicated to Antoninus and Verus."
+ },
+ {
+  "id": 444,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Livy/Plutarch account of the consecrated ground at city foundations."
+ },
+ {
+  "id": 445,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both identify the porphyry-shell as a species of MUREX via cross-reference."
+ },
+ {
+  "id": 446,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same cavalry exercise of Pyrrhichus; one text is the same opening sentence."
+ },
+ {
+  "id": 447,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Holstein frontier town and its Baltic canal."
+ },
+ {
+  "id": 448,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of an emperor's or pope's answer on a point of law."
+ },
+ {
+  "id": 449,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Limburg town at the Roer-Maas confluence (Ruremonde)."
+ },
+ {
+  "id": 450,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Zealand see town, 1658 treaty, royal tombs (Roskilde)."
+ },
+ {
+  "id": 451,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same fish genus of the order thoracici; short form cross-refers ICHTHYOLOGY."
+ },
+ {
+  "id": 452,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ichthyology article, three species, order thoracici."
+ },
+ {
+  "id": 453,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical legal article on manor or lordship, seignory in gross."
+ },
+ {
+  "id": 454,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are selenite/moon-stone: the older fossil-class description and the later crystallized-gypsum definition of the same mineral."
+ },
+ {
+  "id": 455,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Same mineral selenite: flaky moon-stone fossil class in the older edition, sulphate of lime in the later."
+ },
+ {
+  "id": 456,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of Linnaeus's hedge-plant order; 24th/44th is an OCR digit slip."
+ },
+ {
+  "id": 457,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the Sicilian dance/air in music; character described differently (sprightly vs slow) but the same Sicilian musical form."
+ },
+ {
+  "id": 458,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the sinecure benefice or office with revenue but no duty/cure of souls."
+ },
+ {
+  "id": 459,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the spinach genus, pentandria/dioecia, two species, culinary culture directions."
+ },
+ {
+  "id": 460,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical botanical definition of an under-shrub such as lavender."
+ },
+ {
+  "id": 461,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Canary island of Tenerife off Africa; the short entry is a cross-reference form of the same subject."
+ },
+ {
+  "id": 462,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Abbe Jean Terrasson, born Lyons 1669, author of Sethos."
+ },
+ {
+  "id": 463,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same fish genus (Tetraodon), same lineatus/Hasselquist Nile account."
+ },
+ {
+  "id": 464,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical architectural definition of an entrance before the hall."
+ },
+ {
+  "id": 465,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the pear-tree or box instrument for solar amplitude."
+ },
+ {
+  "id": 466,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldry definition of downward-tipped wings."
+ },
+ {
+  "id": 467,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ACERR\u00c6 text is the pots wherein incense was burnt, while ACCERR\u00c6 describes ancient towns in Campania and near Lodi \u2014 different subjects."
+ },
+ {
+  "id": 468,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the 10th-century ecclesiastic, monk of Abingdon."
+ },
+ {
+  "id": 469,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Brabant town on the Demur near Malines and Louvain."
+ },
+ {
+  "id": 470,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both body texts are the identical Aguilar del Campo entry (Old Castile marquisate, 15 leagues north of Burgos), though the keep display reads de la Frontera."
+ },
+ {
+  "id": 471,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical mythological entry on the mother of Hercules."
+ },
+ {
+  "id": 472,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Moorish vermicelli."
+ },
+ {
+  "id": 473,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the antimony emetic powder/oxide prepared by washing in water."
+ },
+ {
+  "id": 474,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Valencia sea-port city of Alicante with its rock castle."
+ },
+ {
+  "id": 475,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the East-Indies stuff of cotton or herbs."
+ },
+ {
+  "id": 476,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the scripture almug-tree wood of 1 Kings x. 11."
+ },
+ {
+  "id": 477,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the Portuguese capacity measure alquier(e); one edition gives its liquid (oil) use, the other its Lisbon dry-goods use of the same unit."
+ },
+ {
+  "id": 478,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Epirus city on the Aracthus (Ambracia)."
+ },
+ {
+  "id": 479,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same genus, tetrandria monogynia, three species; rewritten between editions."
+ },
+ {
+  "id": 480,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both Moses Amyraut, Protestant divine of Saumur consulted by Richelieu."
+ },
+ {
+  "id": 481,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Areopagus stool on which the accused was seated."
+ },
+ {
+  "id": 482,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the metrical foot, reverse of the dactyl."
+ },
+ {
+  "id": 483,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the grove by the Lacus Fucinus and Medea's sister Angitia."
+ },
+ {
+  "id": 484,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical geographical definition of same-meridian, opposite-latitude inhabitants."
+ },
+ {
+  "id": 485,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldry definition of the extended palm."
+ },
+ {
+  "id": 486,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the rhetorician of Sicca who wrote against the Gentiles."
+ },
+ {
+  "id": 487,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical farriery definition of mangy tumours on a horse's hinder legs."
+ },
+ {
+  "id": 488,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the primitive-church Christians devoted to abstinence and mortification."
+ },
+ {
+  "id": 489,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Derbyshire market town on the Dove; both give 2112 inhabitants in 1811."
+ },
+ {
+  "id": 490,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Assenede in East Flanders (near Eeklo, N.N.E. of Ghent); coordinates and province match despite rewritten text."
+ },
+ {
+  "id": 491,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antiquity article on public-games combatants; \u00c6/E variant."
+ },
+ {
+  "id": 492,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the French dukedom of the dukes of Richmond, registered 1777."
+ },
+ {
+  "id": 493,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Persian Gulf island at 50 E, 26 N (Bahrain); one text is the same opening."
+ },
+ {
+  "id": 494,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both Jean-Baptiste Monnoyer, flower painter born 1635, died 1699, son Anthony."
+ },
+ {
+  "id": 495,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Amsterdam professor and Latin poet, historian of Brazil."
+ },
+ {
+  "id": 496,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Suffolk town at the same coordinates."
+ },
+ {
+  "id": 497,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Athenian festival of Diana."
+ },
+ {
+  "id": 498,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BERGARA is the Guipuscoa town in Spain on the Deva, while BERGARAC is Bergerac in France on the Dordogne \u2014 different towns."
+ },
+ {
+  "id": 499,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the medieval hunters, bersare etymology, Hincmar."
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "iterations": 11,
+  "audited": 1100,
+  "clean": 1040,
+  "flagged": 60,
+  "by_category": {
+    "SWALLOWED_HEADWORD": 31,
+    "CROSSREF_MISCLASS": 15,
+    "OCR_GARBAGE_HEADWORD": 5,
+    "STUB_OR_FRAGMENT": 3,
+    "OTHER": 3,
+    "HEADWORD_MISMATCH": 1,
+    "WRONG_BOUNDARY_START": 1,
+    "MEGA_RECORD": 1
+  },
+  "by_severity": {
+    "high": 2,
+    "med": 30,
+    "low": 28
+  },
+  "by_edition": {
+    "EB.1": 2,
+    "EB.4": 6,
+    "EB.5": 8,
+    "EB.7": 3,
+    "EB.9": 9,
+    "EB.10": 6,
+    "EB.11": 8,
+    "EB.15": 6,
+    "EB.16": 12
+  }
+}

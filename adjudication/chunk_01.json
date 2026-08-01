@@ -1,0 +1,2643 @@
+[
+ {
+  "id": 0,
+  "keep_key": "ACKNOWLEDGMENTMONEY",
+  "drop_key": "ACKNOWLEDGEMENTMONEY",
+  "keep_display": "ACKNOWLEDGMENT-MONEY",
+  "drop_display": "ACKNOWLEDGEMENT-MONEY",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.974,
+  "content_jaccard": 0.913,
+  "text_a": {
+   "headword": "ACKNOWLEDGEMENT-MONEY",
+   "snippet": "ACKNOWLEDGEMENT-MONEY, a certain sum paid by tenants, in several parts of England, on the death of their landlords, as an acknowledgement of their new lords."
+  },
+  "text_b": {
+   "headword": "ACKNOWLEDGMENT-MONEY",
+   "snippet": "ACKNOWLEDGMENT-MONEY, a certain sum paid by tenants in several parts of England, on the death of their landlords, as an acknowledgment of their new lords."
+  }
+ },
+ {
+  "id": 1,
+  "keep_key": "ACANTHOPTERYGIOUS",
+  "drop_key": "ACANTHROPTERYGIOUS",
+  "keep_display": "ACANTHOPTERYGIOUS FISHES",
+  "drop_display": "ACANTHROPTERYGIOUS FISHES",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.971,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ACANTHOPTERYGIOUS FISHES",
+   "snippet": "ACANTHOPTERYGIOUS FISHES, a term used by Linnaeus and others for those fishes whose back fins are hard, osseous, and prickly."
+  },
+  "text_b": {
+   "headword": "ACANTHROPTERYGIOUS FISHES",
+   "snippet": "ACANTHROPTERYGIOUS FISHES, a term used by Linnaeus and others for those fishes whose back fins are hard, osseous, and prickly."
+  }
+ },
+ {
+  "id": 2,
+  "keep_key": "NASSAUDILLENBURG",
+  "drop_key": "NASSAUDILLENBOURG",
+  "keep_display": "NASSAU-DILLENBURG",
+  "drop_display": "NASSAU-DILLENBOURG",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.97,
+  "content_jaccard": 0.913,
+  "text_a": {
+   "headword": "NASSAU-DILLENBOURG",
+   "snippet": "NASSAU-DILLENBOURG, a principality of Germany, situated near the former. It has not much arable land, but plenty of wood, good quarries of stone, some silver and vitriol, copper and lead, with store of iron, for the working and smelting of which there are many forges and foundries in the country; and by these, and the sale of their iron, the inhabitants chiefly subsist. Calvinism is the religion of the principality, which contains five towns and two boroughs, and belongs entirely to William V. prince of Orange, and hereditary stadtholder of the United Provinces, whose father succeeded to a par"
+  },
+  "text_b": {
+   "headword": "NASSAU-DILLENBURG",
+   "snippet": "NASSAU-DILLENBURG, a principality of Germany, situated near the former. It has not much arable land, but plenty of wood, good quarries of stone, some silver and vitriol, copper and lead, with store of iron, for the working and smelting of which there are many forges and foundries in the country; and by these, and the sale of their iron, the inhabitants chiefly subsist. Calvinism is the religion of the principality, which contains five towns and two boroughs, and belongs entirely to William V. prince of Orange, and hereditary stadtholder of the United Provinces, whose father succeeded to a part"
+  }
+ },
+ {
+  "id": 3,
+  "keep_key": "OMPHALOMEENTERIC",
+  "drop_key": "OMPHALOMESENTERIC",
+  "keep_display": "OMPHALO-MEENTERIC",
+  "drop_display": "OMPHALO-MESENTERIC",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.97,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "OMPHALO-MEENTERIC",
+   "snippet": "OMPHALO-MEENTERIC, in Anatomy. All foetuses are wrapped up in at least two coats or membranes; most of them have a third, called allantoides, or urinary. Some, as the dog, cat, hare, &c. have a fourth, which has two blood-vessels, viz. a vein and an artery, called omphalo-meenteric, because passing along the string to the navel, and terminating in the mesentery."
+  },
+  "text_b": {
+   "headword": "OMPHALO-MESENTERIC",
+   "snippet": "OMPHALO-MESENTERIC, in Anatomy. All feces are wrapped up in at least two coats or membranes; most of them have a third, called allantoides, or urinary. Some, as the dog, cat, hare, &c. have a fourth, which has two blood-vessels, viz. a vein and an artery, called omphalo-mesenterics, because passing along the string to the navel, and terminating in the mesentery."
+  }
+ },
+ {
+  "id": 4,
+  "keep_key": "BOURBONNELEBAINS",
+  "drop_key": "BOURBONELEBAINS",
+  "keep_display": "BOURBONNE-LE-BAINS",
+  "drop_display": "BOURBONE-LE-BAINS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.968,
+  "content_jaccard": 0.795,
+  "text_a": {
+   "headword": "BOURBONE-LE-BAINS",
+   "snippet": "BOURBONE-LE-BAINS, a town of France in Champagne, and in the Bassigni, famous for its hot baths. E. Long. 5. 45. N. Lat. 47. 54."
+  },
+  "text_b": {
+   "headword": "BOURBONNE-LE-BAINS",
+   "snippet": "BOURBONNE-LE-BAINS, a town of France, in Champagne, and in the Bassin, famous for its hot baths. E. Long. 5. 45. N. Lat. 47. 54."
+  }
+ },
+ {
+  "id": 5,
+  "keep_key": "GYNAECOCRATUMENI",
+  "drop_key": "GYNAEOCRATUMENI",
+  "keep_display": "GYN\u00c6COCRATUMENI",
+  "drop_display": "GYN\u00c6OCRATUMENI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.968,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "GYN\u00c6COCRATUMENI",
+   "snippet": "GYN\u00c6COCRATUMENI, an ancient people of Sarmatia Europ\u00e6a, inhabiting the eastern banks of the river Tanais, near its opening into the Palus M\u00e6otis; thus called, as authors relate, because they had no women among them; or rather because they were under the dominion of women. The word is formed of \u03b3\u03c5\u03bd\u03ae, woman, and \u03ba\u03c9\u03c4\u03c1\u03b5\u03bd\u03cd\u03bc\u03b7\u03c2, vanquished, of \u03ba\u03c9\u03c4\u03c1\u03b5\u03bd\u03cd\u03c2, I overcome, q. d. overcome by women. Fa. Hardouin, in his notes on Pliny, says, they were thus called, because, after a battle which they lost against the Amazons, on the banks of the Thermidon, they were obliged to have venereal commerce with them, i"
+  },
+  "text_b": {
+   "headword": "GYN\u00c6OCRATUMENI",
+   "snippet": "GYN\u00c6OCRATUMENI, an ancient people of Sarmatia Europ\u00e6a, inhabiting the eastern banks of the river Tanais, near its opening into the Palus M\u00e6otis; thus called, as authors relate, because they had no women among them; or rather because they were under the dominion of women. The word is formed of \u03b3\u03c5\u03bd, woman, and \u03ba\u03c4\u03b5\u03bf\u03bd\u03bf\u03bc\u03af\u03b1, vanquished, of \u03ba\u03c4\u03b5\u03af\u03bd\u03c9, I overcome, q. d. overcome by women. Fa. Hardouin, in his notes on Pliny, says, they were thus called, because, after a battle which they lost against the Amazons, on the banks of the Thermidon, they were obliged to have venereal commerce with them, in ord"
+  }
+ },
+ {
+  "id": 6,
+  "keep_key": "GYNAECOCRATUMENI",
+  "drop_key": "GYNECOCRATUMENI",
+  "keep_display": "GYN\u00c6COCRATUMENI",
+  "drop_display": "GYNECOCRATUMENI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.968,
+  "content_jaccard": 0.467,
+  "text_a": {
+   "headword": "GYN\u00c6COCRATUMENI",
+   "snippet": "GYN\u00c6COCRATUMENI, an ancient people of Sarmatia Europ\u00e6a, inhabiting the eastern banks of the river Tanais, near its opening into the Palus M\u00e6otis; thus called, as authors relate, because they had no women among them; or rather because they were under the dominion of women. The word is formed of \u03b3\u03c5\u03bd\u03ae, woman, and \u03ba\u03c9\u03c4\u03c1\u03b5\u03bd\u03cd\u03bc\u03b7\u03c2, vanquished, of \u03ba\u03c9\u03c4\u03c1\u03b5\u03bd\u03cd\u03c2, I overcome, q. d. overcome by women. Fa. Hardouin, in his notes on Pliny, says, they were thus called, because, after a battle which they lost against the Amazons, on the banks of the Thermidon, they were obliged to have venereal commerce with them, i"
+  },
+  "text_b": {
+   "headword": "GYNECOCRATUMENI",
+   "snippet": "GYNECOCRATUMENI, an ancient people of Sarmatia Europ\u00e6a, inhabiting the eastern banks of the river Tanais, near its opening into the Palus M\u00e6otis, and so called, because they had no women among them, or rather, perhaps, because they were under the dominion of women. The word is formed from \u03b3\u03c5\u03bd\u03ae, woman, and \u03ba\u03c1\u03b1\u03c4\u03bf\u03cd\u03bc\u03b5\u03bd\u03bf\u03b9, the participle of \u03ba\u03c1\u03b1\u03c4\u03c4\u03c9, I overcome."
+  }
+ },
+ {
+  "id": 7,
+  "keep_key": "HERMHARPOCRATES",
+  "drop_key": "HERMIHARPOCRATES",
+  "keep_display": "HERMHARPOCRATES",
+  "drop_display": "HERMIHARPOCRATES",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.968,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "HERMHARPOCRATES",
+   "snippet": "HERMHARPOCRATES, or HERMARPOCRATES, in antiquity, a deity, or figure of a deity, composed of Mercury, and Harpocrates the god of Silence. M. Spon gives us a hermharpocrates in his Rech. Cur. de l'Antiquit\u00e9, p. 98. fig. 15. having wings on his feet like Mercury, and laying his finger on his mouth like Harpocrates. It is probable they might mean, by this combination, that silence is sometimes eloquent."
+  },
+  "text_b": {
+   "headword": "HERMIHARPOCRATES",
+   "snippet": "HERMIHARPOCRATES, or HERMIHARPOCRATES, in antiquity, a deity, or figure of a deity, composed of Mercury, and Harpocrates the god of Silence. M. Spon gives us a hermiharpocrates in his Rec. Car. de l'Antiquit\u00e9, p. 98. fig. 15, having wings on his feet like Mercury, and laying his finger on his mouth like Harpocrates. It is probable they might mean, by this combination, that silence is sometimes eloquent. HERMIANI,"
+  }
+ },
+ {
+  "id": 8,
+  "keep_key": "MALACOPTERYGEUS",
+  "drop_key": "MALACOPTERYGEOUS",
+  "keep_display": "MALACOPTERYGEUS",
+  "drop_display": "MALACOPTERYGEOUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.968,
+  "content_jaccard": 0.828,
+  "text_a": {
+   "headword": "MALACOPTERYGEOUS",
+   "snippet": "MALACOPTERYGEOUS, among ichthyologists, an appellation given to such fishes as have the rays of their fins bony, but not pointed or sharp at the extremities like those of acanthopterygeous fishes."
+  },
+  "text_b": {
+   "headword": "MALACOPTERYGEUS",
+   "snippet": "MALACOPTERYGIOUS, among ichthyologists, an appellation given to such fishes as have the rays of their fins bony, but not pointed or sharp at the extremities, like those of acanthopterygious fishes."
+  }
+ },
+ {
+  "id": 9,
+  "keep_key": "ANTHROPOMORPHA",
+  "drop_key": "ANTHROPOMORPHIA",
+  "keep_display": "ANTHROPOMORPHA",
+  "drop_display": "ANTHROPOMORPHIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ANTHROPOMORPHA",
+   "snippet": "ANTHROPOMORPHA, a term formerly given to the primates, or that class of animals which have the greatest resemblance to the human kind. See NATURAL HISTORY."
+  },
+  "text_b": {
+   "headword": "ANTHROPOMORPHIA",
+   "snippet": "ANTHROPOMORPHIA, a term formerly given to the primates of that class of animals which have the greatest resemblance to the human kind."
+  }
+ },
+ {
+  "id": 10,
+  "keep_key": "EMPROSTHOTONOS",
+  "drop_key": "EMPROSTHOTOONOS",
+  "keep_display": "EMPROSTHOTONOS",
+  "drop_display": "EMPROSTHOTOONOS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "EMPROSTHOTONOS",
+   "snippet": "EMPROSTHOTONOS, a species of convulsion, wherein the head bends forward."
+  },
+  "text_b": {
+   "headword": "EMPROSTHOTOONOS",
+   "snippet": "EMPROSTHOTOONOS, a species of convulsion, wherein the head bends forward."
+  }
+ },
+ {
+  "id": 11,
+  "keep_key": "FIDELCOMMISSUM",
+  "drop_key": "FIDELICOMMISSUM",
+  "keep_display": "FIDEL-COMMISSUM",
+  "drop_display": "FIDELI-COMMISSUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.11"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 0.786,
+  "text_a": {
+   "headword": "FIDEL-COMMISSUM",
+   "snippet": "FIDEL-COMMISSUM, in the Civil Law, an estate left in trust with any person, for the use of another."
+  },
+  "text_b": {
+   "headword": "FIDELI-COMMISSUM",
+   "snippet": "FIDELI-COMMISSUM, in Roman antiquity, an estate left in trust with any person, for the use of another. See TRUSTEE."
+  }
+ },
+ {
+  "id": 12,
+  "keep_key": "MINCHINGHAMPTON",
+  "drop_key": "MINCHINHAMPTON",
+  "keep_display": "MINCHING-HAMPTON",
+  "drop_display": "MINCHINHAMPTON",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 0.465,
+  "text_a": {
+   "headword": "MINCHING-HAMPTON",
+   "snippet": "MINCHING-HAMPTON, a town of Gloucestershire, 20 miles from Bath and Bristol, and near 90 from London, with a market on Tuesdays, and two fairs. The parish is pretty large, being bounded on the north by the Stroud, and on the south by the brook Avon; and has 12 hamlets belonging to it, with a common called Amberley. Here is a good large rectory church, built in form of a cross. In 1811 the inhabitants amounted to 3246, many of whom are employed in the woollen manufacture. W. Long. 2. 14. N. Lat. 51. 38."
+  },
+  "text_b": {
+   "headword": "MINCHINHAMPTON",
+   "snippet": "MINCHINHAMPTON, of a town of the county of Gloucester, in the hundred of Longtree, a hundred miles from London. Some parts of the parish are very romantic, especially one called the Golden Vale. The clothing trade forms the chief occupation. Near to it are several elegant seats. The celebrated Roger Bacon was an inhabitant of the town. The population of the town amounted in 1801 to 3419, in 1811 to 3246, in 1821 to 4907, and in 1831 to 5114; but there are two hamlets within the parish, Rodborough and Nailsworth, and the number of the whole inhabitants appears by the last census to have been 72"
+  }
+ },
+ {
+  "id": 13,
+  "keep_key": "PAURAEDASTYLAE",
+  "drop_key": "PAURAEDRASTYLAE",
+  "keep_display": "PAUR\u00c6DASTYL\u00c6",
+  "drop_display": "PAURAEDRASTYL\u00c6",
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 0.4,
+  "text_a": {
+   "headword": "PAUR\u00c6DASTYL\u00c6",
+   "snippet": "PAUR\u00c6DASTYL\u00c6, in natural history, the name of a genus of perfect crystals with double pyramids, and no intermediate column, composed of 12 planes, or two hexangular pyramids joined base to base."
+  },
+  "text_b": {
+   "headword": "PAURAEDRASTYL\u00c6",
+   "snippet": "PAURAEDRASTYL\u00c6, in natural history, the name of a genus of perfect crystals, with double pyramids, and no intermediate column, composed of twelve planes, or two hexangular pyramids, joined base to base."
+  }
+ },
+ {
+  "id": 14,
+  "keep_key": "PERIPHANTERIUM",
+  "drop_key": "PERIPHRANTERIUM",
+  "keep_display": "PERIPHANTERIUM",
+  "drop_display": "PERIPHRANTERIUM",
+  "keep_eds": [
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 0.879,
+  "text_a": {
+   "headword": "PERIPHANTERIUM",
+   "snippet": "PERIPHANTERIUM, a vessel of stone or brass which was filled with holy water, and with which all those were sprinkled who were admitted by the ancients to their sacrifices. Beyond this vessel no profane person was allowed to pass. We are told by some, that it was placed in the adytum, or inmost recess of the temple; others say it was placed at the door, which indeed seems to be the most likely opinion. It was used both by Greeks and Romans, and has been evidently borrowed, like many other Pagan ceremonies, by the church of Rome. The Hebrews also had a vessel for purification. Periphanterium."
+  },
+  "text_b": {
+   "headword": "PERIPHRANTERIUM",
+   "snippet": "PERIPHRANTERIUM, a vessel of stone or brass which was filled with holy water, and with which all those were sprinkled who were admitted by the ancients to their sacrifices. Beyond this vessel no profane person was allowed to pass. We are told by some, that it was placed in the adytum, or innermost recess of the temple; others say it was placed at the door, which indeed seems to be the most likely opinion. It was used both by Greeks and Romans, and has been evidently borrowed, like many other Pagan ceremonies, by the church of Rome. The Hebrews also had a vessel for purification."
+  }
+ },
+ {
+  "id": 15,
+  "keep_key": "PONTOONCARRIAGE",
+  "drop_key": "PONTONCARRIAGE",
+  "keep_display": "PONTOON-CARRIAGE",
+  "drop_display": "PONTON-CARRIAGE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.966,
+  "content_jaccard": 0.844,
+  "text_a": {
+   "headword": "PONTON-CARRIAGE",
+   "snippet": "PONTON-CARRIAGE, is made with two wheels only, and two long side-pieces, whose fore ends are supported by a limber; and serves to carry the pontoon, boards, cross timbers, anchors, and every other thing necessary for making a bridge."
+  },
+  "text_b": {
+   "headword": "PONTOON-CARRIAGE",
+   "snippet": "PONTOON-CARRIAGE, is made with two wheels only, and two long side-pieces, whose fore-ends are supported by a timber; and serves to carry the pontoon, boards, cross-timbers, anchors, and every other thing necessary for making a bridge."
+  }
+ },
+ {
+  "id": 16,
+  "keep_key": "ADVERTISEMENT",
+  "drop_key": "ADVERTISEMENTS",
+  "keep_display": "ADVERTISEMENT",
+  "drop_display": "ADVERTISEMENTS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ADVERTISEMENT",
+   "snippet": "ADVERTISEMENT, in a general sense, denotes any information given to persons interested in an affair; and is more particularly used for a brief account of an affair inserted in the public papers, for the information of all concerned."
+  },
+  "text_b": {
+   "headword": "ADVERTISEMENTS",
+   "snippet": "ADVERTISEMENTS, in a general sense, denotes any information given to persons interested in an affair; and is more particularly used for a brief account of an affair inserted in the public papers, for the information of all concerned."
+  }
+ },
+ {
+  "id": 17,
+  "keep_key": "AENITHOLOGIUS",
+  "drop_key": "AENITHOLOGIOUS",
+  "keep_display": "\u00c6NITHOLOGIUS",
+  "drop_display": "\u00c6NITHOLOGIOUS",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.768,
+  "text_a": {
+   "headword": "\u00c6NITHOLOGIOUS",
+   "snippet": "\u00c6NITHOLOGIOUS, in Poetry, a verse of two dactyls and three trochees; as Pr\u00e6lia dura placent truci juvenis."
+  },
+  "text_b": {
+   "headword": "\u00c6NITHOLOGIUS",
+   "snippet": "\u00c6NITHOLOGIUS, in Poetry, a verse of two dactyls and three troch\u00e6i; as Pr\u00e6lia dira placent truci juvenet\u00e6."
+  }
+ },
+ {
+  "id": 18,
+  "keep_key": "AGROSTOGRAPHIA",
+  "drop_key": "AGROTOGRAPHIA",
+  "keep_display": "AGROSTOGRAPHIA",
+  "drop_display": "AGROTOGRAPHIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AGROSTOGRAPHIA",
+   "snippet": "AGROSTOGRAPHIA, signifies the history or description of grasses."
+  },
+  "text_b": {
+   "headword": "AGROTOGRAPHIA",
+   "snippet": "AGROTOGRAPHIA, signifies the history or description of grasses."
+  }
+ },
+ {
+  "id": 19,
+  "keep_key": "AMPHIARTHROSIS",
+  "drop_key": "AMPHIATHROSIS",
+  "keep_display": "AMPHIARTHROSIS",
+  "drop_display": "AMPHIATHROSIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AMPHIARTHROSIS",
+   "snippet": "AMPHIARTHROSIS, in anatomy, a term for such junctures of bones as have an evident motion, but different from the diarthrosis, &c. See DIARTHROSIS."
+  },
+  "text_b": {
+   "headword": "AMPHIATHROSIS",
+   "snippet": "AMPHIATHROSIS, in anatomy, a term for such junctures of bones as have an evident motion, but different from the diarthrosis, &c. See DIARTHROSIS."
+  }
+ },
+ {
+  "id": 20,
+  "keep_key": "AMPHIPROSTYLE",
+  "drop_key": "AMPHIPROSTYLES",
+  "keep_display": "AMPHIPROSTYLE",
+  "drop_display": "AMPHIPROSTYLES",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.935,
+  "text_a": {
+   "headword": "AMPHIPROSTYLE",
+   "snippet": "AMPHIPROSTYLE, in the architecture of the ancients, a temple which had four columns in the front, and as many in the aspect behind."
+  },
+  "text_b": {
+   "headword": "AMPHIPROSTYLES",
+   "snippet": "AMPHIPROSTYLES, in the architecture of the ancients, a temple which had four columns in the front, and as many in the aspect behind."
+  }
+ },
+ {
+  "id": 21,
+  "keep_key": "ARCHTREASURER",
+  "drop_key": "ARCHITREASURER",
+  "keep_display": "ARCHTREASURER",
+  "drop_display": "ARCHITREASURER",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.908,
+  "text_a": {
+   "headword": "ARCHITREASURER",
+   "snippet": "ARCHITREASURER, the great treasurer of the German empire. This office was created with the eighth electorate, in favour of the elector Palatine, who had lost his former electorate, which was given to the duke of Bavaria, by the emperor Ferdinand II. who took it away from Frederic V. elector Palatine, after the battle of Prague, where he was defeated in maintaining his election to the crown of Bohemia. The dignity of archtreasurer was contested between the elector of Brunswick, who claimed it in virtue of his descent from the elector Frederic, and the elector Palatine."
+  },
+  "text_b": {
+   "headword": "ARCHTREASURER",
+   "snippet": "ARCHTREASURER, the great treasurer of the German empire. This office was created with the eighth electorate, in favour of the elector Palatine, who had lost his former electorate, which was given to the duke of Bavaria, by the emperor Ferdinand II. who took it away from Frederic V. elector Palatine, after the battle of Prague, where he was defeated in maintaining his election to the crown of Bohemia. The dignity of archtreasurer was contested between * See the article Attica. Archon||Archtreasurer. Archilute||Arctic. tween the elector of Brunswick, who claimed it in virtue of his descent from "
+  }
+ },
+ {
+  "id": 22,
+  "keep_key": "BETHARAMPHITHA",
+  "drop_key": "BETHARAMPHTHA",
+  "keep_display": "BETHARAMPHITHA",
+  "drop_display": "BETHARAMPHTHA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BETHARAMPHITHA",
+   "snippet": "BETHARAMPHITHA, in Ancient Geography, a town of Galilee, (Ptolemy) of the Persea, (Josephus); which being walled round by Herod Antipas, was called Julias, after Julia, the daughter of Augustus, and consort of Tiberius: it stood to the north of the lake of Gencareth, at the influx of the Jordan into that lake; and here Dr Wells places Bethsaida."
+  },
+  "text_b": {
+   "headword": "BETHARAMPHTHA",
+   "snippet": "BETHARAMPHTHA, in Ancient Geography, a town of Galilee, (Ptolemy) of the Per\u00e6a, (Josephus); which being walled round by Herod Antipas, was called Julias, after Julia, the daughter of Augustus, and consort of Tiberius: it stood to the north of the lake of Genesareth, at the influx of the Jordan into that lake; and here Dr Wells places Bethsaida."
+  }
+ },
+ {
+  "id": 23,
+  "keep_key": "CHATEAUDULOIRE",
+  "drop_key": "CHATEAUDULOIR",
+  "keep_display": "CHATEAU-DU-LOIRE",
+  "drop_display": "CHATEAU-DU-LOIR",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CHATEAU-DU-LOIR",
+   "snippet": "CHATEAU-DU-LOIR, a town of France in the Maine, famous for sustaining a siege of seven years against the Count of Mans. It is seated on the river Loir, in E. Long. 0. 25. N. Lat. 47. 40."
+  },
+  "text_b": {
+   "headword": "CHATEAU-DU-LOIRE",
+   "snippet": "CHATEAU-DU-LOIRE, a town of France, in Maine, famous for sustaining a siege of seven years against the Count of Mans. It is seated on the river Loire, in E. Long. 0. 25. N. Lat. 47. 40."
+  }
+ },
+ {
+  "id": 24,
+  "keep_key": "COUNTERERMINE",
+  "drop_key": "COUNTERTERMINE",
+  "keep_display": "COUNTER-ERMINE",
+  "drop_display": "COUNTER-TERMINE",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.985,
+  "text_a": {
+   "headword": "COUNTER-ERMINE",
+   "snippet": "COUNTER-ERMINE, in heraldry, is the contrary of ermine, being a black field with white spots."
+  },
+  "text_b": {
+   "headword": "COUNTER-TERMINE",
+   "snippet": "COUNTER-TERMINE, in heraldry, is the contrary of ermine, being a black field with white spots. See Plate LXV. fig. 14."
+  }
+ },
+ {
+  "id": 25,
+  "keep_key": "DEPHLEGIMATION",
+  "drop_key": "DEPHLEGMATION",
+  "keep_display": "DEPHLEGIMATION",
+  "drop_display": "DEPHLEG-MATION",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10",
+   "EB.16"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.58,
+  "text_a": {
+   "headword": "DEPHLEGIMATION",
+   "snippet": "DEPHLEGIMATION, is an operation by which the superabundant water of a body is taken from it; and it is principally effected by evaporation or distillation. Dephlegmation is also called concentration, particularly when acids are the subject. See CONCENTRATION."
+  },
+  "text_b": {
+   "headword": "DEPHLEG-MATION",
+   "snippet": "DEPHLEG-MATION, is an operation by whichthe superabundant water of a body is taken from it; and it is principally effected by evaporation or distilla-tion. Dephlegmation is also called Concentration, par-ticularly when acids are the subject. See CONCEN-TRATION."
+  }
+ },
+ {
+  "id": 26,
+  "keep_key": "DISSEPIMENTUM",
+  "drop_key": "DISSEIPIMENTUM",
+  "keep_display": "DISSEPIMENTUM",
+  "drop_display": "DISSEIPIMENTUM",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DISSEIPIMENTUM",
+   "snippet": "DISSEIPIMENTUM, in Botany, the name by which Linnaeus denominates the partitions which in dry seed-vessels, as capsules and pods (siliqua), divide the fruit internally into cells."
+  },
+  "text_b": {
+   "headword": "DISSEPIMENTUM",
+   "snippet": "DISSEPIMENTUM, in Botany, the name by which Linnaeus denominates the partitions which in dry seed-vessels, as capsules and pods (siliqua), divide the fruit internally into cells."
+  }
+ },
+ {
+  "id": 27,
+  "keep_key": "HEMEROTROPHIS",
+  "drop_key": "HEMEROOTROPHIS",
+  "keep_display": "HEMEROTROPHIS",
+  "drop_display": "HEMEROOTROPHIS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.574,
+  "text_a": {
+   "headword": "HEMEROOTROPHIS",
+   "snippet": "HEMEROOTROPHIS, in antiquity, a measure of capacity, the same with the ch\u0153nix. It was so called from its holding one day's food. The word is compounded of \u1f21\u03bc\u03ad\u03c1\u03b1\u03bd, a day, and \u03c4\u03c1\u03bf\u03c6\u03ae, food."
+  },
+  "text_b": {
+   "headword": "HEMEROTROPHIS",
+   "snippet": "HEMEROTROPHIS, in antiquity, a measure of capacity, the same with the ch\u0153nix. It was so called from its holding one day's food. The word is compounded of hemera a day, and trope food."
+  }
+ },
+ {
+  "id": 28,
+  "keep_key": "HEPHTHEMIMERIS",
+  "drop_key": "HEPTHEMIMERIS",
+  "keep_display": "HEPHTHEMIMERIS",
+  "drop_display": "HEPTHEMIMERIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.481,
+  "text_a": {
+   "headword": "HEPHTHEMIMERIS",
+   "snippet": "HEPHTHEMIMERIS, or Hepthemimeres, is also a c\u00e6sur\u00e6 after the third foot; that is, on the seventh half-foot. It is a rule, that this syllable, though it be short in itself, must be made long on account of the c\u00e6sur\u00e6, or to make it an Hepthemimeris. As in that verse of Virgil, Et furtis agitatus amor, et conscia virtus. It may be added, that the c\u00e6sur\u00e6 is not to be on the fifth foot, as it is in the verse which Dr Harris gives us for an example: Ille latus niveum molli sultus Hyacintho. This is not a hepthemimeris c\u00e6sur\u00e6, but a henneameris, i. e. of nine half feet."
+  },
+  "text_b": {
+   "headword": "HEPTHEMIMERIS",
+   "snippet": "HEPTHEMIMERIS, or Hepthemimeres, is also a c\u00e6sur\u00e6 after the third foot; that is, on the seventh half-foot. It is a rule that this syllable, though it be short in itself, must be made long on account of the c\u00e6sur\u00e6, or to render it an hepthemimeris."
+  }
+ },
+ {
+  "id": 29,
+  "keep_key": "HYDROPHYLLACIA",
+  "drop_key": "HYDROPHYLACIA",
+  "keep_display": "HYDROPHYLLACIA",
+  "drop_display": "HYDROPHYLACIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.15"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.848,
+  "text_a": {
+   "headword": "HYDROPHYLACIA",
+   "snippet": "HYDROPHYLACIA, a word used by Kircher and some others who have written in the same system, to express those great reservoirs of water which lie places in the Alps and other mountains for the supply of rivers which run through the several lower countries. This he makes to be one of the great uses of mountains in the economy of the universe."
+  },
+  "text_b": {
+   "headword": "HYDROPHYLLACIA",
+   "snippet": "HYDROPHYLLACIA, a word used by Kircher and some others who have written in the same system, to express those great reservoirs of water which he places in the Alps and other mountains for the supply of rivers which run through the several lower countries. This he makes to be one of the great uses of mountains in the economy of the universe."
+  }
+ },
+ {
+  "id": 30,
+  "keep_key": "HYPOCHONDRIAC",
+  "drop_key": "HYPPOCHONDRIAC",
+  "keep_display": "HYPOCHONDRIAC PASSION",
+  "drop_display": "HYPPOCHONDRIAC PASSION",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.895,
+  "text_a": {
+   "headword": "HYPOCHONDRIAC PASSION",
+   "snippet": "HYPOCHONDRIAC PASSION, a disease in men, similar to the hysteric affection in women. See MEDICINE Index."
+  },
+  "text_b": {
+   "headword": "HYPPOCHONDRIAC PASSION",
+   "snippet": "HYPPOCHONDRIAC PASSION, a disease in men, similar to the hysteriac affection in women. See MEDICINE Index."
+  }
+ },
+ {
+  "id": 31,
+  "keep_key": "KEISERSLAUTERN",
+  "drop_key": "KEISERSLAUERN",
+  "keep_display": "KEISERSLAUTERN",
+  "drop_display": "KEISERSLAUERN",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.684,
+  "text_a": {
+   "headword": "KEISERSLAUERN",
+   "snippet": "KEISERSLAUERN, a town of Germany, in the Lower Palatinate, belonging to the elector Palatine; seated on the river Louer, in E. Long. 7. 51. N. Lat. 49. 22."
+  },
+  "text_b": {
+   "headword": "KEISERSLAUTERN",
+   "snippet": "KEISERSLAUTERN, a town of Germany, in the Lower Palatinate, belonging to the elector Palatine; seated on the river Louer, in E. Long. 7. 51. N. Lat. 49. 22."
+  }
+ },
+ {
+  "id": 32,
+  "keep_key": "PLATECCCCLXIII",
+  "drop_key": "PLATECCCLXIII",
+  "keep_display": "PLATE CCCCLXIII",
+  "drop_display": "PLATE CCCLXIII",
+  "keep_eds": [
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.91,
+  "text_a": {
+   "headword": "PLATE CCCCLXIII",
+   "snippet": "ROOFS. PLATE CCCCLXIII. Fig. 1. Fig. 2. Fig. 3. Fig. 4. Fig. 5. Fig. 6. Fig. 7. Fig. 8. Fig. 9. Fig. 10. Fig. 11. Fig. 13. Fig. 12. Fig. 14."
+  },
+  "text_b": {
+   "headword": "PLATE CCCLXIII",
+   "snippet": "ROOFS. PLATE CCCLXIII. Fig. 1. Fig. 2. Fig. 3. Fig. 4. Fig. 5. Fig. 6. Fig. 7. Fig. 8. Fig. 9. Fig. 10. Fig. 11. Fig. 13. Fig. 12. Fig. 14. This image shows a blank, aged page of paper. The paper has a light beige or cream color and a slightly textured surface. There are numerous small, brownish-yellow spots scattered across the page, which are characteristic of foxing, a form of paper degradation. In the upper portion of the page, there are some very faint, illegible markings that appear to be bleed-through from the reverse side of the paper. The overall appearance is that of an old, unused d"
+  }
+ },
+ {
+  "id": 33,
+  "keep_key": "RECUPERATORES",
+  "drop_key": "RECUPERATORIES",
+  "keep_display": "RECUPERATORES",
+  "drop_display": "RECUPERATORIES",
+  "keep_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "RECUPERATORES",
+   "snippet": "RECUPERATORES. among the Romans, were commissioners appointed to take cognizance of private matters in dispute, between the subjects of the state and foreigners, and to take care that the former had justice done them. It came at last to be used for commissioners, to whom the prector referred the determination of any affair between one subject and another."
+  },
+  "text_b": {
+   "headword": "RECUPERATORIES",
+   "snippet": "RECUPERATORIES, among the Romans, were commissioners appointed to take cognizance of private matters in dispute, between the subjects of the state and foreigners, and to take care that the former had justice done them. It came at last to be used for commissioners, to whom the praetor referred the determination of any affair between one subject and another."
+  }
+ },
+ {
+  "id": 34,
+  "keep_key": "SUOVETAURILIA",
+  "drop_key": "SUOVETRAURILIA",
+  "keep_display": "SUOVETAURILIA",
+  "drop_display": "SUOVETRAURILIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "SUOVETAURILIA",
+   "snippet": "SUOVETAURILIA, an ancient Roman sacrifice, so called because it consisted of a pig (sus), a sheep or rather ram (ovis), and a bull (taurus). They were all males, to denote the masculine courage of the Roman people. It was likewise called solinaurilia, because the animals offered up were always solida, whole or uncut."
+  },
+  "text_b": {
+   "headword": "SUOVETRAURILIA",
+   "snippet": "SUOVETRAURILIA, an ancient Roman sacrifice, so called because it consisted of a pig (sus), a sheep or rather ram (ovis), and a bull (taurus). They were all males, to denote the masculine courage of the Roman people. It was likewise called solidaurilia, because the animals offered up were always solida, whole or uncut."
+  }
+ },
+ {
+  "id": 35,
+  "keep_key": "SYNECOPHONESIS",
+  "drop_key": "SYNECPHONESIS",
+  "keep_display": "SYNECOPHONESIS",
+  "drop_display": "SYNECPHONESIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 0.714,
+  "text_a": {
+   "headword": "SYNECOPHONESIS",
+   "snippet": "SYNECOPHONESIS, in grammar, a coalition, whereby two syllables are pronounced as one; being much the same as SYNALOEPHIA and SYNERESIS."
+  },
+  "text_b": {
+   "headword": "SYNECPHONESIS",
+   "snippet": "SYNECPHONESIS, in Grammar, a coalition, whereby two syllables are pronounced as one; being much the same as SYNALOEPHA and SYNERESIS."
+  }
+ },
+ {
+  "id": 36,
+  "keep_key": "VENTRILLOQUISM",
+  "drop_key": "VENTRILOQUISM",
+  "keep_display": "VENTRILLOQUISM",
+  "drop_display": "VENTRILOQUISM",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "VENTRILLOQUISM",
+   "snippet": "VENTRILLOQUISM, an art by which certain persons can so modify their voice, as to make it appear to the audience to proceed from any distance, and in any direction. See PHYSIOLOGY Index."
+  },
+  "text_b": {
+   "headword": "VENTRILOQUISM",
+   "snippet": "VENTRILOQUISM, an art by which certain persons can so modify their voice, as to make it appear to the audience to proceed from any distance, and in any direction. See PHYSIOLOGY Index."
+  }
+ },
+ {
+  "id": 37,
+  "keep_key": "WHEELCARRIAGES",
+  "drop_key": "WHEELCARRIAGE",
+  "keep_display": "WHEEL-CARRIAGES",
+  "drop_display": "WHEEL-CARRIAGE",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.963,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "WHEEL-CARRIAGE",
+   "snippet": "WHEEL-CARRIAGE. See MECHANICS for an account of the general principles. No kind of wheel-carrriages are of more importance to a commercial and manufacturing country than stage coaches; and perhaps in no kingdom of Europe has the system of travelling in public vehicles been carried to greater perfection, as to comfort and speed, than in Britain. The danger, however, of travelling by these coaches makes considerable deduction from their accommodation otherwise: it is but too well known that this mode of travelling is liable to frequent and serious accidents. Every attempt therefore that promises"
+  },
+  "text_b": {
+   "headword": "WHEEL-CARRIAGES",
+   "snippet": "WHEEL-CARRIAGES. See MECHANICS for an account of the general principles. No kind of wheel-carrriages are of more importance to a commercial and manufacturing country than stage coaches; and perhaps in no kingdom of Europe has the system of travelling in public vehicles been carried to greater perfection, as to comfort and speed, than in Britain. The danger, however, of travelling by these coaches makes considerable deduction from their accommodation otherwise: it is but too well known that this mode of travelling is liable to frequent and serious accidents. Every attempt therefore that promise"
+  }
+ },
+ {
+  "id": 38,
+  "keep_key": "ADESSENARIANS",
+  "drop_key": "ADESENARIANS",
+  "keep_display": "ADESSENARIANS",
+  "drop_display": "ADESENARIANS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.778,
+  "text_a": {
+   "headword": "ADESENARIANS",
+   "snippet": "ADESENARIANS, ADESENARI, in Church History, a sect of Christians who hold the real presence of Christ's body in the eucharist, though not by way of transubstantiation. They differ considerably as to this presence; some holding that the body of Christ is in the bread; others, that it is about the bread; and others that it is under the bread."
+  },
+  "text_b": {
+   "headword": "ADESSENARIANS",
+   "snippet": "ADESSENARIANS, ADESSENARI, in church-history, a sect of Christians who hold the real presence of Christ's body in the eucharist, though not by way of transubstantiation. They differ considerably as to this presence; some holding that the body of Christ is in the bread; others that it is about the bread; and others that it is under the bread."
+  }
+ },
+ {
+  "id": 39,
+  "keep_key": "ANTECURSORES",
+  "drop_key": "ANTECOURSORES",
+  "keep_display": "ANTECURSORES",
+  "drop_display": "ANTECOURSORES",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ANTECOURSORES",
+   "snippet": "ANTECOURSORES, in the Roman armies, a party of horse detached before, partly to get intelligence, provisions, &c. and partly to chuse a proper place to encamp in. These were otherwise called antecessores, and by the Greeks prodromi."
+  },
+  "text_b": {
+   "headword": "ANTECURSORES",
+   "snippet": "ANTECURSORES, in the Roman armies, a party of horse detached before, partly to get intelligence, provisions, &c. and partly to chuse a proper place to encamp in. These were otherwise called antecessores, and by the Greeks prodromi."
+  }
+ },
+ {
+  "id": 40,
+  "keep_key": "APOCRISARIUS",
+  "drop_key": "APOCRISIARIUS",
+  "keep_display": "APOCRISARIUS",
+  "drop_display": "APOCRISIARIUS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.7,
+  "text_a": {
+   "headword": "APOCRISARIUS",
+   "snippet": "APOCRISARIUS, in ecclesiastical antiquity, a sort of resident in an imperial city, in the name of a foreign church or bishop, whose office was to negotiate, as proctor, at the emperor's court, in all ecclesiastical causes in which his principals might be concerned. The institution of the office seems to have been in the time of Constantine, or not long after, when, the emperors being become Christians, foreign churches had more occasions to promote their suits at court than formerly. However, we find it established by law in the time of Justinian. In imitation of this officer, almost every mon"
+  },
+  "text_b": {
+   "headword": "APOCRISIARIUS",
+   "snippet": "APOCRISIARIUS, in antiquity, an officer who delivered the messages of the emperor. He became afterwards chancellor, and kept the seals. It was also a title given to a bishop's resident at court, to the pope's deputy at Constantinople, and to the treasurer of a monastery."
+  }
+ },
+ {
+  "id": 41,
+  "keep_key": "ASCHAFFENBURG",
+  "drop_key": "ASCHAFENBURG",
+  "keep_display": "ASCHAFFENBURG",
+  "drop_display": "ASCHAFENBURG",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ASCHAFENBURG",
+   "snippet": "ASCHAFENBURG, a town of Germany, seated on the river Maine, in the circle of the lower Rhine, and territory of the elector of Mentz, who has a palace there. It is memorable for being the place where the king of Great Britain took up his quarters the night before Ascham, before the battle of Dettingen. E. Long. 9. 35. N. Lat. 50. 14."
+  },
+  "text_b": {
+   "headword": "ASCHAFFENBURG",
+   "snippet": "ASCHAFFENBURG, a city of Germany, situated on the river Mayne, in the circle of the Lower Rhine, about 20 miles east of Frankfort, in 9^{\\circ} E. long. and 50^{\\circ} 15' N. lat."
+  }
+ },
+ {
+  "id": 42,
+  "keep_key": "BELOOCHISTAN",
+  "drop_key": "BELLOOCHISTAN",
+  "keep_display": "BELOOCHISTAN",
+  "drop_display": "BELLOOCHISTAN",
+  "keep_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.338,
+  "text_a": {
+   "headword": "BELLOOCHISTAN",
+   "snippet": "BELLOOCHISTAN, a country of Asia, situate on the north-western coast of the Indian Peninsula. It is bounded on the N. by Afghanistan; on the E. by Sind; on the S. by the Persian Gulf and the Arabian Sea; and on the W. by Persia. It extends from Lat. 24. 50. to 30. 20., and from Long. 57. 56. to 68. 38.; its extreme length from E. to W. being 660 miles, and its breadth 370. The outline of the sea-coast is in general remarkably regular, running nearly due E. and W., a little N. of Lat. 24. 46. from Cape Monze, on the border of Sind, in Long. 66. 35., to Cape Zegin, in Long. 58. 4. It is for the "
+  },
+  "text_b": {
+   "headword": "BELOOCHISTAN",
+   "snippet": "BELOOCHISTAN, a country of Asia, situated on the north-western coast of the Indian peninsula. It is bounded on the north by Afghanistan and Seistan; on the west by the Persian provinces of Kirman and Laristan; on the south by the Indian Ocean; and on the east by a part of Sinde and Shikarpoor. In general, it may be said to comprehend all that space included within the 25th and 30th degrees of north latitude, and the 58th and 68th degrees of east longitude; and its whole superficial extent may be computed at 550 geographical miles in length, and 300 in breadth. Of the early history of this port"
+  }
+ },
+ {
+  "id": 43,
+  "keep_key": "BLENHEIMHOUSE",
+  "drop_key": "BLENHIMHOUSE",
+  "keep_display": "BLENHEIM-HOUSE",
+  "drop_display": "BLENHIM-HOUSE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.935,
+  "text_a": {
+   "headword": "BLENHEIM-HOUSE",
+   "snippet": "BLENHEIM-HOUSE, a noble and princely house erected in honour of the Duke of Marlborough at Woodstock near Oxford, which with the manor of Woodstock is settled on the Duke and his heirs, in consideration of the eminent services by him performed for the public; and for building of which house the sum of \u00a3500,000 was granted by parliament, &c.\u2014The tenure by which his Grace holds the manor of Woodstock is the presenting at the castle of Windsor annually on the day in which the battle of Blenheim was fought, a flag embroidered with flowers-de-lis; which flag is shown to all strangers who visit the "
+  },
+  "text_b": {
+   "headword": "BLENHIM-HOUSE",
+   "snippet": "BLENHIM-HOUSE, a noble and princely house erected in honour of the duke of Marlborough at Woodstock near Oxford, which with the manor of Woodstock is settled on the duke and his heirs, in consideration of the eminent services by him performed for the public; and for building of which house the sum of 500,000l. was granted by parliament, &c.\u2014The tenure by which his grace holds the manor of Woodstock is the presenting at the castle of Windsor annually on the day in which the battle of Blenheim was fought, a flag embroidered with flowers-de-lis; which flag is shown to all strangers who visit the "
+  }
+ },
+ {
+  "id": 44,
+  "keep_key": "BOWDERSTONES",
+  "drop_key": "BOWLDERSTONES",
+  "keep_display": "BOWDER-STONES",
+  "drop_display": "BOWLDER-STONES",
+  "keep_eds": [
+   "EB.4",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.316,
+  "text_a": {
+   "headword": "BOWDER-STONES",
+   "snippet": "BOWDER-STONES, small stones, of a roundish figure, and no determinate size, found on the sea-shore, and on banks or rather channels of rivers."
+  },
+  "text_b": {
+   "headword": "BOWLDER-STONES",
+   "snippet": "BOWLDER-STONES, small stones, of a roundish figure, and no determinate size, found on the sea-shore and banks or rather channels of rivers."
+  }
+ },
+ {
+  "id": 45,
+  "keep_key": "BUDGEBARRELS",
+  "drop_key": "BUUDGEBARRELS",
+  "keep_display": "BUDGE-BARRELS",
+  "drop_display": "BUUDGE-BARRELS",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BUDGE-BARRELS",
+   "snippet": "BUDGE-BARRELS, among engineers, small barrels well hooped, with only one head; on the other end is nailed a piece of leather, to draw together upon strings like a purse. Their use is for carrying powder along with a gun or mortar; being less dangerous, and easier carried, than whole barrels. They are likewise used upon a battery of mortars for holding meal-powder."
+  },
+  "text_b": {
+   "headword": "BUUDGE-BARRELS",
+   "snippet": "BUUDGE-BARRELS, among engineers, small barrels well hooped, with only one head; on the other end is nailed a piece of leather, to draw together upon strings like a purse. Their use is for carrying powder along with a gun or mortar; being less dangerous, and easier carried, than whole barrels. They are likewise used upon a battery of mortars for holding meal-powder."
+  }
+ },
+ {
+  "id": 46,
+  "keep_key": "CANCERIZANTE",
+  "drop_key": "CANCHERIZANTE",
+  "keep_display": "CANCERIZANTE",
+  "drop_display": "CANCHERIZANTE",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.364,
+  "text_a": {
+   "headword": "CANCERIZANTE",
+   "snippet": "CANCERIZANTE, or CANCERIZATO, in the Italian music, a term signifying a piece of music that begins at the end, being the retrograde motion from the end of a song, &c. to the beginning."
+  },
+  "text_b": {
+   "headword": "CANCHERIZANTE",
+   "snippet": "CANCHERIZANTE, or CANCHERIZATO, in the Italian music, a term signifying a piece of music that begins at the end, being the retrograde motion from the end of a song, &c. to the beginning."
+  }
+ },
+ {
+  "id": 47,
+  "keep_key": "CHURCHWARDENS",
+  "drop_key": "CHURCHWARDEN",
+  "keep_display": "CHURCH-WARDENS",
+  "drop_display": "CHURCH-WARDEN",
+  "keep_eds": [
+   "EB.5",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.867,
+  "text_a": {
+   "headword": "CHURCH-WARDEN",
+   "snippet": "CHURCH-WARDEN (ecclesiastici guardiani), in the English ecclesiastical polity, are the guardians or keepers of the church, and representatives of the body of the parish. They are sometimes appointed by the minister, sometimes by the parish, sometimes by both together, as custom directs. They are taken, in favour of the church, to be, for some purposes, a kind of corporation at the common law; that is, they are enabled, by that name, to have a property in goods and chattels, and to bring actions for them, for the use and profit of the parish. Yet they may not waste the church goods, but may be "
+  },
+  "text_b": {
+   "headword": "CHURCH-WARDENS",
+   "snippet": "CHURCH-WARDENS (ecclesia guardiani), in the English ecclesiastical polity, are the guardians or keepers of the church, and representatives of the body of the parish. They are sometimes appointed by the minister, sometimes by the parish, sometimes by both together, as custom directs. They are taken, in favour of the church, to be, for some purposes, a kind of corporation at the common law; that is, they are enabled, by that name, to have a property in goods and chattels, and to bring actions for them, for the use and profit of the parish. Yet they may not waste the church goods, but may be remo"
+  }
+ },
+ {
+  "id": 48,
+  "keep_key": "CONFARREATION",
+  "drop_key": "CONFARRATION",
+  "keep_display": "CONFARREATION",
+  "drop_display": "CONFARRATION",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.244,
+  "text_a": {
+   "headword": "CONFARRATION",
+   "snippet": "CONFARRATION, a ceremony among the ancient Romans, used in the marriage of persons whose children were destined for the honour of the priesthood. Confarration was the most sacred of the three modes of contracting marriage among that people; and consisted, according to Servius, in this, that the pontifex maximus and flamen dialis joined and contracted the man and woman, by making them eat of the same cake of salted bread; whence the term far, signifying meal or flour. Ulpian says, it consisted in the offering up of some pure wheaten bread; rehearsing, withal, a certain formula, in presence of t"
+  },
+  "text_b": {
+   "headword": "CONFARREATION",
+   "snippet": "CONFARREATION, a ceremony among the ancient Romans, used in the marriage of persons whose children were destined for the honour of the priesthood. Confarreation was the most sacred of the three modes of contracting marriage among that people; and consisted, according to Servius, in this, that the pontifex maximus and flamen dialis joined and contracted the man and woman, by making them eat of the same cake of salted bread: whence the term, far signifying meal or flour. Ulpian says, it consisted in the offering up of some pure wheaten bread; rehearsing, withal, a certain formula, in presence of"
+  }
+ },
+ {
+  "id": 49,
+  "keep_key": "CORRUPTICOLAE",
+  "drop_key": "CORRUPTICOLE",
+  "keep_display": "CORRUPTICOL\u00c6",
+  "drop_display": "CORRUPTICOLE",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.16"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CORRUPTICOL\u00c6",
+   "snippet": "CORRUPTICOL\u00c6, a sect who rose out of the Monophysites in Egypt about the year 519, under their chief Severus, the pretended patriarch of Alexandria. Their distinguishing doctrine, whence they derived their name, was, that the body of Jesus Christ was corruptible; that the fathers had owned it; and that to deny it was to deny the truth of our Saviour's passion. On the other hand, Julian of Halicarnassus, another Eutychian, a refugee, as well as Severus, in Alexandria, maintained that the body of Jesus Christ had been always incorruptible; that to say it was corruptible, was to make a distinctio"
+  },
+  "text_b": {
+   "headword": "CORRUPTICOLE",
+   "snippet": "CORRUPTICOLE, a sect who rose out of the Monophysites in Egypt about the year 519, under their chief Severus, the pretended patriarch of Alexandria. Their distinguishing doctrine, whence they derived their name, was, that the body of Jesus Christ was corruptible; that the fathers had owned it; and that to deny it was to deny the truth of our Saviour's passion. On the other hand, Julian of Haicarnassus, another Eutychian, a refugee, as well as Severus, in Alexandria, maintained that the body of Jesus Christ had been always incorruptible; that to say it was corruptible, was to make a distinction"
+  }
+ },
+ {
+  "id": 50,
+  "keep_key": "CYNOSCEPHALAE",
+  "drop_key": "CYNOCEPHALAE",
+  "keep_display": "CYNOSCEPHAL\u00c6",
+  "drop_display": "CYNOCEPHAL\u00c6",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CYNOCEPHAL\u00c6",
+   "snippet": "CYNOCEPHAL\u00c6, in Ancient Geography, a place in Theffaly near Scotussa; where the Romans, under Q. Flaminius, gained a great victory over Philip, son of Demetrius king of Macedon. These Cynosce- Cynossema phal\u00e6 are small tops of several equal eminences; named from their resemblance to dogs' heads, according to Plutarch."
+  },
+  "text_b": {
+   "headword": "CYNOSCEPHAL\u00c6",
+   "snippet": "CYNOSCEPHAL\u00c6, in Ancient Geography, a place in Theffaly near Scotussa; where the Romans, under Q. Flaminius, gained a great victory over Philip, son of Demetrius king of Macedon. These Cynoscephal\u00e6 phale are small tops of several equal eminences; named from their resemblance to dogs heads, according to Plutarch."
+  }
+ },
+ {
+  "id": 51,
+  "keep_key": "CYNOSCEPHALAE",
+  "drop_key": "CYNOSCEPHALE",
+  "keep_display": "CYNOSCEPHAL\u00c6",
+  "drop_display": "CYNOSCEPHALE",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.765,
+  "text_a": {
+   "headword": "CYNOSCEPHAL\u00c6",
+   "snippet": "CYNOSCEPHAL\u00c6, in Ancient Geography, a place in Thessaly near Scotussa; where the Romans, under Q. Flaminius, gained a great victory over Philip, son of Demetrius king of Macedon. These Cynosce- Cynasce. phal\u00e6 are small tops of several equal eminences; named phal\u00e6 Cyphonismo. from their resemblance to dogs heads, according to Plutarch."
+  },
+  "text_b": {
+   "headword": "CYNOSCEPHALE",
+   "snippet": "CYNOSCEPHALE, in Ancient Geography, a place in Thessaly, near Scotussa, where the Romans under Q. Flaminius gained a great victory over Philip, son of Demetrius, king of Macedon."
+  }
+ },
+ {
+  "id": 52,
+  "keep_key": "DEVONSHERING",
+  "drop_key": "DEVONSHEERING",
+  "keep_display": "DEVONSHERING",
+  "drop_display": "DEVON-SHEERING",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DEVON-SHEERING",
+   "snippet": "DEVON-SHEERING, a term used by the farmers to express the burning of land by way of manure: the method is to cut off the turf about four inches thick, and burn it in heaps, and then spread the ashes upon the land. The name is probably derived from its having been earliest practised in Devonshire."
+  },
+  "text_b": {
+   "headword": "DEVONSHERING",
+   "snippet": "DEVONSHERING, a term used by the farmers to express the burning of land by way of manure: the method is to cut off the turf about four inches thick, and burn it in heaps, and then spread the ashes upon the land. The name is probably derived from its having been earliest practiced in Devonshire."
+  }
+ },
+ {
+  "id": 53,
+  "keep_key": "EPISCOPALIAN",
+  "drop_key": "EPISCOPALIANS",
+  "keep_display": "EPISCOPALIAN",
+  "drop_display": "EPISCOPALIANS",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "EPISCOPALIAN",
+   "snippet": "EPISCOPALIAN, in church-history, an appellation given to those who prefer the episcopal government and discipline to all others. See Episcopacy. By the test act, none but Episcopalian, or members of the church of England, are qualified to enjoy any office civil or military."
+  },
+  "text_b": {
+   "headword": "EPISCOPALIANS",
+   "snippet": "EPISCOPALIANS, in church-history, an appellation given to those who prefer the episcopal government and discipline to all others. By the test act, none but episcopalian, or members of the church of England, are qualified to enjoy any office civil or military."
+  }
+ },
+ {
+  "id": 54,
+  "keep_key": "FIREGRAPPLING",
+  "drop_key": "FIREGRAPLING",
+  "keep_display": "FIRE-GRAPPLING",
+  "drop_display": "FIRE-GRAPLING",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FIRE-GRAPLING",
+   "snippet": "FIRE-GRAPLING, an instrument nearly resembling the former, but differing in the construction of its flukes, which are furnished with strong barbs at their points. These machines are usually fixed on the yard-arms of a ship, in order to grapple an adversary whom it is intended to board."
+  },
+  "text_b": {
+   "headword": "FIRE-GRAPPLING",
+   "snippet": "FIRE-GRAPLING, an instrument nearly resembling the former, but differing in the construction of its flukes, which are furnished with strong barbs on their points. These machines are usually fixed on the yard-arms of a ship, in order to grapple any adversary whom he intends to board. They are, however, more particularly useful in Fire Ships for the purposes described in that article."
+  }
+ },
+ {
+  "id": 55,
+  "keep_key": "GRIEFFENHAKEN",
+  "drop_key": "GRIEFENHAKEN",
+  "keep_display": "GRIEFFENHAKEN",
+  "drop_display": "GRIEFENHAKEN",
+  "keep_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.907,
+  "text_a": {
+   "headword": "GRIEFENHAKEN",
+   "snippet": "GRIEFENHAKEN, a town of Prussian Pomerania, in the duchy of Stetin, seated on the Oder, opposite to Gartz. E. Long. 14. 36. N. Lat. 53. 20."
+  },
+  "text_b": {
+   "headword": "GRIEFFENHAKEN",
+   "snippet": "GRIEFFENHAKEN, a town of Prussian Pomerania, in the duchy of Stetin, seated on the Oder, opposite to Gartz. E. Long. 14. 36. N. Lat. 53. 20."
+  }
+ },
+ {
+  "id": 56,
+  "keep_key": "HASSELQUISTA",
+  "drop_key": "HASSELQUISTIA",
+  "keep_display": "HASSELQUISTA",
+  "drop_display": "HASSELQUISTIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.945,
+  "text_a": {
+   "headword": "HASSELQUISTA",
+   "snippet": "HASSELQUISTA, a genus of plants belonging to the pentandria class, and in the natural method ranking under the 45th order, Umbellat\u00e6. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "HASSELQUISTIA",
+   "snippet": "HASSELQUISTIA, a genus of plants belonging to the pentandria class, and in the natural method ranking under the 45th order, Umbellat\u00e6. See BOTANY INDEX."
+  }
+ },
+ {
+  "id": 57,
+  "keep_key": "HYPOCHONDRIA",
+  "drop_key": "HYPPOCHONDRIA",
+  "keep_display": "HYPOCHONDRIA",
+  "drop_display": "HYPPOCHONDRIA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.731,
+  "text_a": {
+   "headword": "HYPOCHONDRIA",
+   "snippet": "HYPOCHONDRIA, in Anatomy, a space on each side the epigastric region, or upper part of the abdomen. See ANATOMY, No 88."
+  },
+  "text_b": {
+   "headword": "HYPPOCHONDRIA",
+   "snippet": "HYPPOCHONDRIA, in Anatomy, a space on each side the epigastric region, or upper part of the abdomen. See ANATOMY, No 88."
+  }
+ },
+ {
+  "id": 58,
+  "keep_key": "NOMENCLATORS",
+  "drop_key": "NOMENCLATORES",
+  "keep_display": "NOMENCLATORS",
+  "drop_display": "NOMENCLATORES",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "NOMENCLATORES",
+   "snippet": "NOMENCLATORES, among the botanical authors, are those who have employed their labours about settling and adjusting the right names, synonyms, and etymologies of names, in regard to the whole vegetable world."
+  },
+  "text_b": {
+   "headword": "NOMENCLATORS",
+   "snippet": "NOMENCLATORS, among the botanical authors, are those who have employed their labours about settling and adjusting the right names, synonyms, and etymologies of names, in regard to the whole vegetable world."
+  }
+ },
+ {
+  "id": 59,
+  "keep_key": "PONTOONBRIDGE",
+  "drop_key": "PONTONBRIDGE",
+  "keep_display": "PONTOON-BRIDGE",
+  "drop_display": "PONTON-BRIDGE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.816,
+  "text_a": {
+   "headword": "PONTON-BRIDGE",
+   "snippet": "PONTON-BRIDGE, is made of pontoons slipped into the water, and placed about five or six feet alander; each fastened with an anchor, when the river has a strong current; or to a strong rope that goes across the river, running through the rings of the pontoons. Each boat has an anchor, cable, baulks, and chests. The baulks are about five or six inches square, and 21 feet long. The chests are boards joined together by wooden bars, about three feet broad, and 12 feet long. The baulks are laid across the pontoons at some distance from one another, and the chests upon them joined close; which makes "
+  },
+  "text_b": {
+   "headword": "PONTOON-BRIDGE",
+   "snippet": "PONTOON-BRIDGE, is made of pontoons slipped into the water, and placed about five or six feet asunder; each fastened with an anchor, when the river has a strong current; or to a strong rope that goes across the river, running through the rings of the pontoons. Each boat has an anchor, cable, baulks, and chests. The baulks are about five or six inches square, and 21 feet long. The chests are boards joined together by wooden bars, about three feet broad and 12 feet long. The baulks are laid across the pontoons at some distance from one another, and the chests upon them joined close; which makes "
+  }
+ },
+ {
+  "id": 60,
+  "keep_key": "PROPITIATION",
+  "drop_key": "PROPIITIATION",
+  "keep_display": "PROPITIATION",
+  "drop_display": "PROPIITIATION",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.945,
+  "text_a": {
+   "headword": "PROPIITIATION",
+   "snippet": "PROPIITIATION, in theology, a sacrifice offered to God to allay his wrath and render him propitious. Among the Jews there were both ordinary and public sacrifices, as holocausts, &c. offered by way of thanksgiving; and extraordinary ones, offered by particular persons guilty of any crime, by way of propitiation. The Romish church believe the mass to be a sacrifice of propitiation for the living and the dead. The reformed churches allow of no propitiation but that one offered by Jesus Christ on the cross. See SACRIFICE."
+  },
+  "text_b": {
+   "headword": "PROPITIATION",
+   "snippet": "PROPITIATION, in Theology, a sacrifice offered to God to assuage his wrath and render him propitious. Among the Jews there were both ordinary and public sacrifices, as holocausts, &c. offered by way of thanksgiving; and extraordinary ones, offered by particular persons guilty of any crime, by way of propitiation. The Romish church believe the mass to be a sacrifice of propitiation for the living and the dead. The reformed churches allow of no propitiation but that one offered by Jesus Christ on the cross. See SACRIFICE."
+  }
+ },
+ {
+  "id": 61,
+  "keep_key": "PROPITIATORY",
+  "drop_key": "PROPIITIATORY",
+  "keep_display": "PROPITIATORY",
+  "drop_display": "PROPIITIATORY",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.916,
+  "text_a": {
+   "headword": "PROPIITIATORY",
+   "snippet": "PROPIITIATORY, any thing rendering God propitious; as we say propitiatory sacrifices, in contradistinction to sacrifices which were catabaristical. Among the Jews the propitiatory was the cover or lid of the ark of the covenant; which was lined both within and without with plates of gold, inasmuch that there was no wood to be seen. This propitiatory was a type or figure of Christ, whom St Paul calls the propitiatory ordained from all ages. See Ark of the Covenant."
+  },
+  "text_b": {
+   "headword": "PROPITIATORY",
+   "snippet": "PROPITIATORY, any thing rendering God propitious; as we say propitiatory sacrifices, in contradistinction to sacrifices which were eucharistical. Among the Jews the propitiatory was the cover or lid of the ark of the covenant; which was lined both within and without with plates of gold, inasmuch that there was no wood to be seen. This propitiatory was a type or figure of Christ, whom St Paul calls the propitiatory ordained from all ages. See ARK of the Covenant."
+  }
+ },
+ {
+  "id": 62,
+  "keep_key": "PROSERPINACA",
+  "drop_key": "PROSPERPINACA",
+  "keep_display": "PROSERPINACA",
+  "drop_display": "PROSPERPINACA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PROSERPINACA",
+   "snippet": "PROSERPINACA, in botany: A genus of the trigynia order, belonging to the triandria class of plants; and in the natural method ranking under the 15th order, Inundata. The calyx is tripartite superior; there is no corolla; there is one trilocular seed."
+  },
+  "text_b": {
+   "headword": "PROSPERPINACA",
+   "snippet": "PROSPERPINACA, in botany, a genus of the triandria trigynia class. The calix consists of three segments; it has no corolla, and but one seed. There is only one species, a native of Virginia."
+  }
+ },
+ {
+  "id": 63,
+  "keep_key": "SCHEUCHZERIA",
+  "drop_key": "SCHEUUCHZERIA",
+  "keep_display": "SCHEUCHZERIA",
+  "drop_display": "SCHEUUCHZERIA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SCHEUCHZERIA",
+   "snippet": "SCHEUCHZERIA, a genus of plants belonging to the hexandria class; and in the natural method ranking under the fifth order, Tripelatoideae. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "SCHEUUCHZERIA",
+   "snippet": "SCHEUUCHZERIA, in botany: A genus of the trigynia order, belonging to the hexandria class of plants; and in the natural method ranking under the fifth order, Tripelatoidea. The calyx is sexpartite; there is no corolla, nor are there any styles; there are three inflated and monospermous capsules."
+  }
+ },
+ {
+  "id": 64,
+  "keep_key": "SEMIFLOSCULUS",
+  "drop_key": "SEMIFOSCULUS",
+  "keep_display": "SEMI-FLOSCULUS",
+  "drop_display": "SEMI-FOSCULUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SEMI-FLOSCULUS",
+   "snippet": "SEMI-FLOSCULUS, in botany, a term used to express the flowers of the syngenesia class. These semiflosculi are petals, hollow in their lower part, but in their upper flat, and continued in the shape of a tongue."
+  },
+  "text_b": {
+   "headword": "SEMI-FOSCULUS",
+   "snippet": "SEMI-FOSCULUS, in Botany, a term used to express the flowers of the syngenesia class. These semi-fosculi are petals, hollow in their lower part, but in their upper flat, and continued in the shape of a tongue."
+  }
+ },
+ {
+  "id": 65,
+  "keep_key": "TEMPORALITIES",
+  "drop_key": "TEMPORALTIES",
+  "keep_display": "TEMPORALITIES of BISHOPS",
+  "drop_display": "TEMPORALTIES of BISHOPS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "TEMPORALITIES OF BISHOPS",
+   "snippet": "TEMPORALITIES OF BISHOPS, are the revenues, lands, tenements, and lay-fees, belonging to bishops, as they are barons and lords of parliament. The custody of the temporalities of bishops forms a branch of the king's ordinary revenues (see REVENUE. These, upon the vacancy of the bishopric, are immediately the right of the king, as a consequence of his prerogative in church matters; whereby he is considered as the founder of all archbishoprics and bishoprics, to whom, during the vacancy, they revert. And for the same reason, before the dissolution of abbeys, the king had the custody of the tempor"
+  },
+  "text_b": {
+   "headword": "TEMPORALTIES of BISHOPS",
+   "snippet": "TEMPORALTIES of BISHOPS, are the revenues, lands, tenements, and lay-fees, belonging to bishops, as they are barons and lords of parliament. The custody of the temporalities of bishops forms a branch of the king's ordinary revenues. (see REVENUE.)\u2014These, upon the vacancy of the bishopric, are immediately the right of the king, as a consequence of his prerogative in church matters; whereby he is considered as the founder of all archbishops and bishops, to whom, during the vacancy, they revert. And for the same reason, before the dissolution of abbeys, the king had the custody of the temporaliti"
+  }
+ },
+ {
+  "id": 66,
+  "keep_key": "TRANPOSITION",
+  "drop_key": "TRANSPOSITION",
+  "keep_display": "TRANPOSITION",
+  "drop_display": "TRANSPOSITION",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 0.914,
+  "text_a": {
+   "headword": "TRANPOSITION",
+   "snippet": "TRANPOSITION, in grammar, a disturbing or dislocating the words of a discourse, or a changing their natural order of construction, to please the ear by rendering the texture more smooth, easy, and harmonious."
+  },
+  "text_b": {
+   "headword": "TRANSPOSITION",
+   "snippet": "TRANSPOSITION, in grammar, a disturbing or disloeating the words of a discourse, or a changing their natural order of construction, to please the ear by rendering the contexture more smooth, easy, and harmonious."
+  }
+ },
+ {
+  "id": 67,
+  "keep_key": "UBIQUITARIANS",
+  "drop_key": "UBQUITARIANS",
+  "keep_display": "UBIQUITARIANS",
+  "drop_display": "UBQUITARIANS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.96,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "UBIQUITARIANS",
+   "snippet": "UBIQUITARIANS, formed from ubique, \"everywhere,\" in ecclesiastical history, a sect of Lutherans which rose and spread itself in Germany; and whose distinguishing doctrine was, that the body of Jesus Christ is everywhere, or in every place. Brentius, one of the earliest reformers, is said to have first broached this error, in 1560. Luther himself, in his controversy with Zwinglius, had thrown out some unguarded expressions, that seemed to imply a belief of the omnipresence of the body of Christ; but he became sensible afterwards, that this opinion was attended with great difficulties, and parti"
+  },
+  "text_b": {
+   "headword": "UBQUITARIANS",
+   "snippet": "UBQUITARIANS, formed from ubique, \"everywhere,\" in ecclesiastical history, a sect of Lutherans which rose and spread itself in Germany; and whose distinguishing doctrine was, that the body of Jesus Christ is everywhere, or in every place. Brentius, one of the earliest reformers, is said to have first broached this error, in 1560. Luther himself, in his controversy with Zwinglius, had thrown out some unguarded expressions, that seemed to imply a belief of the omnipresence of the body of Christ; but he became sensible afterwards, that this opinion was attended with great difficulties, and partic"
+  }
+ },
+ {
+  "id": 68,
+  "keep_key": "ADCRESCENTES",
+  "drop_key": "ADRESCENTES",
+  "keep_display": "ADCRESCENTES",
+  "drop_display": "ADRESCENTES",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ADCRESCENTES",
+   "snippet": "ADCRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  },
+  "text_b": {
+   "headword": "ADRESCENTES",
+   "snippet": "ADRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  }
+ },
+ {
+  "id": 69,
+  "keep_key": "ADGRESCENTES",
+  "drop_key": "ADRESCENTES",
+  "keep_display": "ADGRESCENTES",
+  "drop_display": "ADRESCENTES",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.857,
+  "text_a": {
+   "headword": "ADGRESCENTES",
+   "snippet": "ADGRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  },
+  "text_b": {
+   "headword": "ADRESCENTES",
+   "snippet": "ADRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  }
+ },
+ {
+  "id": 70,
+  "keep_key": "ADIRBEITSAN",
+  "drop_key": "ADVIRBEITSAN",
+  "keep_display": "ADIRBEITSAN",
+  "drop_display": "ADVIRBEITSAN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ADIRBEITSAN",
+   "snippet": "ADIRBEITSAN, in geogr. a province of Persia, in Asia, and part of the ancient Media. It is bounded on the N. by the province of Shirvan, on the S. by Irac-Agemi and Curdistan, on the E. by Gilan and the Caspian sea, and on the W. by Turcomania."
+  },
+  "text_b": {
+   "headword": "ADVIRBEITSAN",
+   "snippet": "ADVIRBEITSAN, in geography, a province of Persia, in Asia, and part of the ancient Media. It is bounded on the N. by the province of Shirvan, on the S. by Irac-Agemi and Curdistan, on the E. by Gilan and the Caspian sea, and on the W. by Turcomania."
+  }
+ },
+ {
+  "id": 71,
+  "keep_key": "ANTHECTICUM",
+  "drop_key": "ANTIHECTICUM",
+  "keep_display": "ANTHECTICUM POTERII",
+  "drop_display": "ANTIHECTICUM POTERII",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "ANTHECTICUM POTERII",
+   "snippet": "ANTHECTICUM POTERII, the name of a medicine formerly much celebrated, but now laid aside in common practice."
+  },
+  "text_b": {
+   "headword": "ANTIHECTICUM POTERII",
+   "snippet": "ANTIHECTICUM POTERII, the name of a medicine formerly much celebrated, but now laid aside in common practice."
+  }
+ },
+ {
+  "id": 72,
+  "keep_key": "ARBORIBONES",
+  "drop_key": "ARBORIBONZES",
+  "keep_display": "ARBORIBONES",
+  "drop_display": "ARBORIBONZES",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "ARBORIBONES",
+   "snippet": "ARBORIBONES, in Modern History, priests of Japan, who live an erratic life, and subsist on alms. They dwell in caverns, and cover their heads with bonnets made of the bark of trees."
+  },
+  "text_b": {
+   "headword": "ARBORIBONZES",
+   "snippet": "ARBORIBONZES, in modern history, priests of Japan, who live an erratic life, and subsist on alms. They dwell in caverns, and cover their heads with bonnets made of the bark of trees."
+  }
+ },
+ {
+  "id": 73,
+  "keep_key": "BANJARMASIN",
+  "drop_key": "BANJARMASSIN",
+  "keep_display": "BANJARMASIN",
+  "drop_display": "BANJARMASSIN",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.607,
+  "text_a": {
+   "headword": "BANJARMASIN",
+   "snippet": "BANJARMASIN, a town and district of Borneo, on the south-eastern coast, situated on a river of the same name, which has a shallow bar at the entrance. Many Chinese reside in this place, and carry on a considerable trade with China, exporting pepper, camphor, gold dust, wax, rattans, edible birds' nests, biche-de-mer, and spices, and importing opium, piece goods, coarse cutlery, gunpowder, and fire-arms. The Dutch for a long time maintained a factory here for the collection of pepper and rough diamonds. In 1700 the English also established a factory here; but the place was found to be extremely"
+  },
+  "text_b": {
+   "headword": "BANJARMASSIN",
+   "snippet": "BANJARMASSIN, a town and district of Borneo on the south-eastern coast, situated on a river of the same name, which has a shallow bar at the entrance. Lat. 3. S. Long. 114. 55. E. Many Chinese reside in this place, and carry on a considerable trade with China, exporting pepper, camphor, gold-dust, spices, wax, rattans, edible bird-nests, and biche-de-mer; and importing opium, piece-goods, coarse cutlery, gunpowder, and fire arms. In 1703 the English established a factory here; but the place was found to be extremely unhealthy, and the company's servants were finally attacked by the natives, wh"
+  }
+ },
+ {
+  "id": 74,
+  "keep_key": "BASARTSCHIK",
+  "drop_key": "BASARTSCHICK",
+  "keep_display": "BASARTSCHIK",
+  "drop_display": "BASARTSCHICK",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.725,
+  "text_a": {
+   "headword": "BASARTSCHICK",
+   "snippet": "BASARTSCHICK, a considerable town of Romania in Turkey of Europe. It is pretty well built, and hath clean and broad streets; has a great trade; and is situated on the river Meritz, in E. Long. 24. 30. N. Lat. 41. 49."
+  },
+  "text_b": {
+   "headword": "BASARTSCHIK",
+   "snippet": "BASARTSCHIK, a considerable town of Romania in Turkey of Europe. It is pretty well built, and hath clean and broad streets; has a great trade; and is situated on the river Meritz, in E. Long. 24. 30. N. Lat. 41. 49."
+  }
+ },
+ {
+  "id": 75,
+  "keep_key": "BENEDICTINES",
+  "drop_key": "BENEDICTINS",
+  "keep_display": "BENEDICTINES",
+  "drop_display": "BENEDICTINS",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.972,
+  "text_a": {
+   "headword": "BENEDICTINES",
+   "snippet": "BENEDICTINES, in church history, an order of monks, who profess to follow the rules of St Benedict. The Benedictines, being those only that are properly called monks, wear a loose black gown, with large wide sleeves, and a capuchon, or cowl, on their heads, ending in a point behind. In the canon law, they are styled black friars, from the colour of their habit. The rules of St Benedict, as observed by the English monks before the dissolution of the monasteries, were as follows: They were obliged to perform their devotions seven times in 24 hours, the whole circle of which devotions had a respe"
+  },
+  "text_b": {
+   "headword": "BENEDICTINS",
+   "snippet": "BENEDICTINS, in Church History, an order of monks, who profess to follow the rules of St Benedict. The Benedictins, being those only that are properly called monks, wear a loose black gown, with large wide sleeves, and a capuchon, or cowl, on their heads, ending in a point behind. In the canon law, they are styled black friars, from the colour of their habit. The rules of St Benedict, as observed by the English monks before the dissolution of the monasteries, were as follows: They were obliged to perform their devotions seven times in 24 hours, the whole circle of which devotions had a respect"
+  }
+ },
+ {
+  "id": 76,
+  "keep_key": "BLANCHFERME",
+  "drop_key": "BLANCHEFERME",
+  "keep_display": "BLANCH-FERME",
+  "drop_display": "BLANCHE-FERME",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.208,
+  "text_a": {
+   "headword": "BLANCHE-FERME",
+   "snippet": "BLANCHE-FERME, or Blank farm, means a farm, the rent of which is paid in silver, not in cattle. In ancient times the crown rents were often reserved to be paid in libris albis, called blanch firmes; in which case the buyer was holden dealbare firmam, that is, his base money, or coin below the standard, was melted down in the exchequer, and reduced to the fineness of standard silver, or, instead of this, he paid the king twelve pence in the pound by way of addition."
+  },
+  "text_b": {
+   "headword": "BLANCH-FERME",
+   "snippet": "BLANCH-FERME, or Blank farm, a white farm, that is, where the rent was to be paid in silver, not in cattle. In ancient times, the crown rents were many times reserved to be paid in libris albis, called blanch firmes: in which case the buyer was holden dealbare firmam, viz. his base money or coin, worse than standard, was melted down in the exchequer, and reduced to the fineness of standard silver; or instead thereof he paid to the king 12d. in the pound by way of addition."
+  }
+ },
+ {
+  "id": 77,
+  "keep_key": "BOURGIGNONS",
+  "drop_key": "BOURGUIGNONS",
+  "keep_display": "BOURGIGNONS",
+  "drop_display": "BOURGUIGNONS",
+  "keep_eds": [
+   "EB.4",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.925,
+  "text_a": {
+   "headword": "BOURGIGNONS, or BURGUNDIANS",
+   "snippet": "BOURGIGNONS, or BURGUNDIANS, one of the northern nations who over-ran the Roman empire, and settled in Gaul. They were of a great stature, and very warlike; for which reason the emperor Valentinian the Great engaged them in his service against the Germans. They lived in tents which were close to each other, that they might the more readily unite in arms on any unforeseen attack. These conjunctions of tents they called burgs; and they were to them what towns are to us. Sidonius Apollinaris tells us, that they wore long hair, took great pleasure in singing, and were fond of praise for their voca"
+  },
+  "text_b": {
+   "headword": "BOURGUIGNONS",
+   "snippet": "BOURGUIGNONS, or BURGUNDIANS, one of the northern nations who over-ran the Roman empire, and settled in Gaul. They were of a great stature, and very warlike; for which reason the emperor Valentinian the Great engaged them in his service against the Germans. They lived in tents which were close to each other, that they might the more readily unite in arms on any unforeseen attack. These conjunctions of tents they called burghs; and they were to them what towns are to us. Sidonius Apollinaris tells us, that they wore long hair, took great pleasure in singing, and were fond of praise for their vo"
+  }
+ },
+ {
+  "id": 78,
+  "keep_key": "BRACKETEARIA",
+  "drop_key": "BRACKTEARIA",
+  "keep_display": "BRACKETEARIA",
+  "drop_display": "BRACKTEARIA",
+  "keep_eds": [
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.857,
+  "text_a": {
+   "headword": "BRACKETEARIA",
+   "snippet": "BRACKETEARIA, in Natural History, a genus of tules, composed of small plates in form of spangles, each plate either being very thin, or fissile into very thin ones. Of this genus there are a great many species, called from their different colours, mica aurea, or gold-glimmer; and mica argentea, silver-glimmer, or cats-silver, &c."
+  },
+  "text_b": {
+   "headword": "BRACKTEARIA",
+   "snippet": "BRACKTEARIA, in natural history, a genus of scales, composed of small plates in form of spangles, each plate either being very thin, or fissile into very thin ones. Of this genus there are a great many species, called, from their different colours, mica aurea, or gold-glimmer; and mica argentea, silver-glimmer, or cats-silver, &c."
+  }
+ },
+ {
+  "id": 79,
+  "keep_key": "CARAVANSERA",
+  "drop_key": "CARAVANSERAI",
+  "keep_display": "CARAVANSERA",
+  "drop_display": "CARAVANSERAI",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.81,
+  "text_a": {
+   "headword": "CARAVANSERA",
+   "snippet": "CARAVANSERA, or KARAVANSERA, a place appointed for receiving and loading the caravans. It is commonly a large square building, in the middle of which there is a very spacious court; and under the arches or piazzas that surround it there runs a bank, raised some feet above the ground, where the merchants, and those who travel with them in any capacify, take up their lodgings as well as they can; the beasts of burden being tied to the foot of the bank. Over the gates that lead into the court, there are sometimes little rooms, which the keepers of the caravanseras let out at a very high price to "
+  },
+  "text_b": {
+   "headword": "CARAVANSERAI",
+   "snippet": "CARAVANSERAI, or KARAVANSERA, a place appointed for receiving and loading the caravans. It is commonly a large square building, in the middle of which there is a very spacious court; and under the arches or piazzas that surround it there runs a bank, raised some feet above the ground, where the merchants and those who travel with them in any capacity take up their lodgings as well as they can, the beasts of burden being fastened to the foot of the bank. Over the gates that lead into the court there are sometimes little rooms, which the keepers of the caravanserais let out at a very high price "
+  }
+ },
+ {
+  "id": 80,
+  "keep_key": "CARUCATURIUS",
+  "drop_key": "CARUCATURUS",
+  "keep_display": "CARUCATURIUS",
+  "drop_display": "CARUCATURUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.445,
+  "text_a": {
+   "headword": "CARUCATURIUS",
+   "snippet": "CARUCATURIUS, in ancient law-books, he who held land in soccage, or by plough tenure."
+  },
+  "text_b": {
+   "headword": "CARUCATURUS",
+   "snippet": "CARUCATURUS, in ancient law-books, he who held land in soccage, or by plough tenure."
+  }
+ },
+ {
+  "id": 81,
+  "keep_key": "CAULIFLOWERS",
+  "drop_key": "CAULIFLOWER",
+  "keep_display": "CAULIFLOWERS",
+  "drop_display": "CAULIFLOWER",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.291,
+  "text_a": {
+   "headword": "CAULIFLOWER",
+   "snippet": "CAULIFLOWER, a variety of cabbage. See HORTICULTURE."
+  },
+  "text_b": {
+   "headword": "CAULIFLOWERS",
+   "snippet": "CAULIFLOWERS, in Gardening, a much esteemed species of cabbage. See HORTICULTURE."
+  }
+ },
+ {
+  "id": 82,
+  "keep_key": "CHATELALLON",
+  "drop_key": "CHATELAILLON",
+  "keep_display": "CHATEL-ALLON",
+  "drop_display": "CHATEL-AILLON",
+  "keep_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.647,
+  "text_a": {
+   "headword": "CHATEL-AILLON",
+   "snippet": "CHATEL-AILLON, a maritime town of France, in Saintonge, five miles from Rochelle; formerly very considerable, but is now greatly decayed."
+  },
+  "text_b": {
+   "headword": "CHATEL-ALLON",
+   "snippet": "CHATEL-ALLON, a maritime town of France, in Saintonge, five miles from Rochelle; formerly very considerable, but now greatly decayed."
+  }
+ },
+ {
+  "id": 83,
+  "keep_key": "COMPARTMENT",
+  "drop_key": "COMPARTIMENT",
+  "keep_display": "COMPARTMENT",
+  "drop_display": "COMPARTIMENT",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "COMPARTIMENT",
+   "snippet": "COMPARTIMENT, in general, is a design composed of of several different figures, disposed with symmetry, to adorn a parterre, a ceiling, &c. A compartment of tiles, or bricks, is an arrangement of them, of different colours, and varnished, for the decoration of a building. Compartments, in gardening, are an assemblage of beds, plats, borders, walks, &c. disposed in the most advantageous manner that the ground will admit of. Compartments, in heraldry, are otherwise called partitions."
+  },
+  "text_b": {
+   "headword": "COMPARTMENT",
+   "snippet": "COMPARTMENT, in general, is a design composed of several different figures, disposed with symmetry, to adorn a parterre, a ceiling, &c. A compartment of tiles or bricks, is an arrangement of them, of different colours, and varnished, for the decoration of a building. Compartments in gardening, are an assemblage of beds, plats, borders, walks, &c. disposed in the most advantageous manner that the ground will admit of. Compartments in heraldry are otherwise called partitions."
+  }
+ },
+ {
+  "id": 84,
+  "keep_key": "CRENOPHYLAX",
+  "drop_key": "CRENOPHYLLAX",
+  "keep_display": "CRENOPHYLAX",
+  "drop_display": "CRENOPHYLLAX",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.414,
+  "text_a": {
+   "headword": "CRENOPHYLAX",
+   "snippet": "CRENOPHYLAX, in antiquity, a magistrate at Athens, who had the inspection of fountains."
+  },
+  "text_b": {
+   "headword": "CRENOPHYLLAX",
+   "snippet": "CRENOPHYLLAX, in antiquity, a magistrate of Athens, who had the inspection of fountains."
+  }
+ },
+ {
+  "id": 85,
+  "keep_key": "DEFLORATION",
+  "drop_key": "DEFLOURATION",
+  "keep_display": "DEFLORATION",
+  "drop_display": "DEFLOURATION, or DEFLOWERING",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DEFLORATION",
+   "snippet": "DEFLORATION, or DEFLOWERING, the act of violating or taking away a woman's virginity. See Defloration VIRGINITY.\u2014Death or marriage are decreed by the civil law in case of defloration. The ancients had so much respect for virgins, that they would not put them to death till they had first procured them to be deflowered. It is said, the natives of the coast of Malabar pay strangers to come and deflower their brides. In Scotland and the northern parts of England, it was a privilege of the lords of the manor, granted them by King Ewen, that they should have the first night's lodging with their tena"
+  },
+  "text_b": {
+   "headword": "DEFLOURATION, or DEFLOWERING",
+   "snippet": "DEFLOURATION, or DEFLOWERING, the act of violating or taking away a woman's virginity. See Defloration VIRGINITY.\u2014Death or marriage are decreed by the civil law in case of defloration. The ancients had so much respect for virgins, that they would not put them to death till they had first procured them to be deflowered. It is said, the natives of the coast of Malabar pay strangers to come and deflower their brides. In Scotland and the northern parts of England, it was a privilege of the lords of the manor, granted them by King Ewen, that they should have the first night's lodging with their ten"
+  }
+ },
+ {
+  "id": 86,
+  "keep_key": "DESSICCATIVE",
+  "drop_key": "DESSICATIVE",
+  "keep_display": "DESSICCATIVE",
+  "drop_display": "DESSICATIVE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DESSICATIVE",
+   "snippet": "DESSICATIVE, or DESICCATIVE, in Pharmacy, an epithet applied to such topical medicines as dry up the humours flowing to a wound or ulcer."
+  },
+  "text_b": {
+   "headword": "DESSICCATIVE",
+   "snippet": "DESSICCATIVE, or DESICCATIVE, in Pharmacy, an epithet applied to such topical medicines as dry up the humours flowing to a wound or ulcer."
+  }
+ },
+ {
+  "id": 87,
+  "keep_key": "DISCUTIENTS",
+  "drop_key": "DISCUITIENTS",
+  "keep_display": "DISCUTIENTS",
+  "drop_display": "DISCUITIENTS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DISCUITIENTS",
+   "snippet": "DISCUITIENTS, in Medicine, are such remedies, as, by their subtility, dissolve a stagnating or coagulated fluid, and dissipate the same without an external solution of continuity."
+  },
+  "text_b": {
+   "headword": "DISCUTIENTS",
+   "snippet": "DISCUTIENTS, in Medicine, are such remedies, as, by their subtility, dissolve a stagnating or coagulated fluid, and dissipate the same without an external solution of continuity."
+  }
+ },
+ {
+  "id": 88,
+  "keep_key": "ECCHELLENSIS",
+  "drop_key": "ECCELLENSIS",
+  "keep_display": "ECCHELLENSIS",
+  "drop_display": "ECCELLENSIS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ECCELLENSIS",
+   "snippet": "ECCELLENSIS, ABRAHAM, a learned Maronite, whom the president Le Jai employed in the edition of his Polyglott Bible. Gabriel Sionita, his countryman, drew him to Paris, in order to make him his fellow labourer in publishing that Bible. They fell out; Gabriel complained to the parliament, and cruelly defamed his associate; their quarrel made a great noise. The congregation de propaganda fide associated him, 1636, with those whom they employed in making an Arabic translation of the Scriptures. They recalled him from Paris, and he laboured in that translation at Rome in the year 1652. While he was"
+  },
+  "text_b": {
+   "headword": "ECCHELLENSIS",
+   "snippet": "ECCHELLENSIS, ABRAHAM, a learned Maronite, whom the president Le Jai employed in the edition of his Polyglott Bible. Gabriel Sionita, his countryman, drew him to Paris, in order to make him his fellow labourer in publishing that Bible. They fell out; Gabriel complained to the parliament, and cruelly defamed his associate; their quarrel made a great noise. The congregation de propaganda fide associated him, 1636, with those whom they employed in making an Arabic translation of the Scriptures. They recalled him from Paris, and he laboured in that translation at Rome in the year 1652. While he wa"
+  }
+ },
+ {
+  "id": 89,
+  "keep_key": "FLAGELLANTES",
+  "drop_key": "FLAGELLANTS",
+  "keep_display": "FLAGELLANTES",
+  "drop_display": "FLAGELLANTS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.765,
+  "text_a": {
+   "headword": "FLAGELLANTES",
+   "snippet": "FLAGELLANTES, a set of wild fanatics who chastised and disciplined themselves in public by means of the lash. The sect of the Flagellantes took its rise in Italy in the year 1260; its author was one Rainier, a hermit, and it was thence propagated throughout almost all the countries of Europe. The formation of this sect was in all probability merely the effect of an indiscreet zeal. A great number of persons of all ages and sexes made processions, walking two by two with their shoulders bare, which they whipped till the blood ran down, in order to obtain mercy from God, and appease his indignat"
+  },
+  "text_b": {
+   "headword": "FLAGELLANTS",
+   "snippet": "FLAGELLANTS, a sect of religious fanatics, one of the leading doctrines of whose creed was that by mortifying the flesh in every conceivable manner they propitiated the wrath and gained the favour of the Deity. The first recorded instances of self-flagellation are isolated cases which happened about the beginning of the fifth century of the Christian era. From this date the practice began to spread till the middle of the eleventh century, when, by the precepts and example of cardinal Peter Damian, it came to be regarded by many religious persons as a sort of duty. The custom was very warmly op"
+  }
+ },
+ {
+  "id": 90,
+  "keep_key": "FRONTISPICE",
+  "drop_key": "FRONTISPICEE",
+  "keep_display": "FRONTISPICE",
+  "drop_display": "FRONTISPICEE",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.755,
+  "text_a": {
+   "headword": "FRONTISPICE",
+   "snippet": "FRONTISPICE, in Architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q.d. frontis hominis inspectio. Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  },
+  "text_b": {
+   "headword": "FRONTISPICEE",
+   "snippet": "FRONTISPICEE, in architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q. d. frontis hominis inspectio.\u2014Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  }
+ },
+ {
+  "id": 91,
+  "keep_key": "FRONTISPICE",
+  "drop_key": "FRONTISPIECE",
+  "keep_display": "FRONTISPICE",
+  "drop_display": "FRONTISPIECE",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.16"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.824,
+  "text_a": {
+   "headword": "FRONTISPICE",
+   "snippet": "FRONTISPICE, in Architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q.d. frontis hominis inspectio. Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  },
+  "text_b": {
+   "headword": "FRONTISPIECE",
+   "snippet": "FRONTISPIECE, in Architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q. d. frontis hominis inspectio. Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  }
+ },
+ {
+  "id": 92,
+  "keep_key": "GALLOGRACIA",
+  "drop_key": "GALLOGRAECIA",
+  "keep_display": "GALLO-GRACIA",
+  "drop_display": "GALLO-GR\u00c6CIA",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.906,
+  "text_a": {
+   "headword": "GALLO-GRACIA",
+   "snippet": "GALLO-GRACIA, a country of Asia Minor, near Bithynia and Cappadocia. It was inhabited by a colony of Gauls, who assumed the name of Gallograci because a number of Greeks had accompanied them in their emigration. See GALATIA."
+  },
+  "text_b": {
+   "headword": "GALLO-GR\u00c6CIA",
+   "snippet": "GALLO-GR\u00c6CIA, a country of Asia Minor, near Bithynia and Cappadocia. It was inhabited by a colony of Gauls, who assumed the name of Gallogr\u00e6ci because a number of Greeks had accompanied them in their emigration. See GALATIA."
+  }
+ },
+ {
+  "id": 93,
+  "keep_key": "GELENHAUSEN",
+  "drop_key": "GELLENHAUSEN",
+  "keep_display": "GELENHAUSEN",
+  "drop_display": "GELLENHAUSEN",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.5,
+  "text_a": {
+   "headword": "GELENHAUSEN",
+   "snippet": "GELENHAUSEN, a small imperial town of Wetteravia in Germany, with a castle built by the emperor Frederic I. E. Long. 8. 13. N. Lat. 50. 20."
+  },
+  "text_b": {
+   "headword": "GELLENHAUSEN",
+   "snippet": "GELLENHAUSEN, a small imperial town of Wetteravia in Germany, with a castle built by the emperor Frederic I. E. Long. 8. 13. N. Lat. 50. 20."
+  }
+ },
+ {
+  "id": 94,
+  "keep_key": "GENEALOGICA",
+  "drop_key": "GENEALOGICAL",
+  "keep_display": "GENEALOGICA ARBOR",
+  "drop_display": "GENEALOGICAL ARBOR",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.877,
+  "text_a": {
+   "headword": "GENEALOGICA ARBOR",
+   "snippet": "GENEALOGICA ARBOR, or Tree of Consanguinity, signifies a genealogy or lineage drawn out under the figure of a tree, with its root, stock, branches, &c. The genealogical degrees are usually represented in circles, ranged over, under, and aside each other. This the Greeks called stemmata, a word signifying crown, garland, or the like. See the articles CONSANGUINITY and DESCENT, and the plates there referred to."
+  },
+  "text_b": {
+   "headword": "GENEALOGICAL ARBOR",
+   "snippet": "GENEALOGICAL ARBOR, or Tree of Consanguinity, signifies a genealogy or lineage drawn out under the figure of a tree, with its root, stock, branches, &c. The genealogical degrees are usually represented in circles, ranged over, under, and aside each other. This the Greeks called stemmata, a word signifying crown, garland, or the like. See the articles CONSANGUINITY and DESCENT, and the plates there referred to."
+  }
+ },
+ {
+  "id": 95,
+  "keep_key": "HAEMOPTYSIS",
+  "drop_key": "HAEMOPHTYSIS",
+  "keep_display": "H\u00c6MOPTYSIS",
+  "drop_display": "H\u00c6MOPHTYSIS, H\u00c6MARTYSIS, or H\u00e6moptie",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.66,
+  "text_a": {
+   "headword": "H\u00c6MOPHTYSIS, H\u00c6MARTYSIS, or H\u00e6moptie",
+   "snippet": "H\u00c6MOPHTYSIS, H\u00c6MARTYSIS, or H\u00e6moptie; a spitting of blood. See (Index subjoined to) MEDICINE."
+  },
+  "text_b": {
+   "headword": "H\u00c6MOPTYSIS",
+   "snippet": "H\u00c6MOPTYSIS, H\u00c6MATYSIS, or H\u00e6moptye; a spitting of blood. See (Index subjoined to) MEDICINE."
+  }
+ },
+ {
+  "id": 96,
+  "keep_key": "HECATOMBEON",
+  "drop_key": "HECATOMBOEON",
+  "keep_display": "HECATOMBEON",
+  "drop_display": "HECATOMBOEON",
+  "keep_eds": [
+   "EB.10",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.885,
+  "text_a": {
+   "headword": "HECATOMBEON",
+   "snippet": "HECATOMBEON was the first month of the Athenian year, consisting of 30 days; beginning on the first new moon after the summer solstice, and consequently answering to the latter part of our June and the beginning of July. It had its name from the great number of hecatombs sacrificed in it. See HECATOMBE."
+  },
+  "text_b": {
+   "headword": "HECATOMBOEON",
+   "snippet": "HECATOMBOEON was the first month of the Athenian year, consisting of 30 days; beginning on the first new moon after the summer solstice, and consequently answering to the latter part of our June and the beginning of July. It had its name from the great number of hecatombs sacrificed in it. See HECATOMB."
+  }
+ },
+ {
+  "id": 97,
+  "keep_key": "HELLENODICAE",
+  "drop_key": "HELLENODICE",
+  "keep_display": "HELLENODIC\u00c6",
+  "drop_display": "HELLENODICE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.595,
+  "text_a": {
+   "headword": "HELLENODIC\u00c6",
+   "snippet": "HELLENODIC\u00c6, \u1f19\u03bb\u03bb\u03b7\u03bd\u03bf\u03b4\u03b9\u03ba\u03b1\u03af, in antiquity, the directors of the Olympian games. At first there was only one, afterwards the number increased to two and to three, and at length to nine. They assembled in a place called \u1f19\u03bb\u03bb\u03b7\u03bd\u03bf\u03b4\u03b9\u03ba\u03b1\u03af, in the Eleian forum, where they were obliged to reside ten months before the celebration of the games, to take care that such as offered themselves to contend, performed their \u03c0\u03c1\u03bf\u03b3\u03c5\u03bc\u03bd\u03b1\u03c3\u03bc\u03ac\u03c4\u03b1, or preparatory exercises, and to be instructed in all the laws of games by certain men called \u03bd\u03bf\u03bc\u03bf\u03c6\u03cd\u03bb\u03b1\u03ba\u03b5\u03c2, i. e. \"keepers of the laws.\" And the better to prevent all unjust practice"
+  },
+  "text_b": {
+   "headword": "HELLENODICE",
+   "snippet": "HELLENODICE, \u1f19\u03bb\u03bb\u03b7\u03bd\u03cc\u03b4\u03b9\u03ba\u03b1\u03b9, in Antiquity, the directors of the Olympian games. At first there was only one, but afterwards the number was increased to two, to three, and at length to nine. They assembled in a place called \u1f19\u03bb\u03bb\u03b7\u03bd\u03cc\u03b4\u03b9\u03ba\u03b1\u03b9, in the Eleian forum, where they were obliged to reside ten months before the celebration of the games, to take care that such as offered themselves to contend performed their \u03c0\u03c1\u03bf\u03b3\u03c5\u03bc\u03bd\u03b1\u03c3\u03bc\u03ac\u03c4\u03b1, or preparatory exercises, and were instructed in all the laws of games by certain men called \u03bd\u03bf\u03bc\u03bf\u03c6\u03cd\u03bb\u03b1\u03ba\u03b5\u03c2, or keepers of the laws. And the better to prevent all unjust practices,"
+  }
+ },
+ {
+  "id": 98,
+  "keep_key": "HYPOCAUSTUM",
+  "drop_key": "HYPPOCAUSTUM",
+  "keep_display": "HYPOCAUSTUM",
+  "drop_display": "HYPPOCAUSTUM",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "HYPOCAUSTUM",
+   "snippet": "HYPOCAUSTUM, among the Greeks and Romans, a subterraneous place, where was a furnace to heat the baths. The word is Greek, formed of the preposition \u03c5\u03c0\u03bf, under; and the verb \u03ba\u03b1\u03c5\u03c9, to burn.\u2014Another sort of hypocaustum was a kind of kiln to heat their winter parlours. The remains of a Roman hypocaustum, or sweating-room, were discovered under ground at Lincoln in 1739. We have an account of these remains in the Philosophical Transactions, No 461 \u00a7 29.\u2014Among the moderns, the hypocaustum is that place where the fire is kept which warms a stove or hot-house."
+  },
+  "text_b": {
+   "headword": "HYPPOCAUSTUM",
+   "snippet": "HYPPOCAUSTUM, among the Greeks and Romans, a subterraneous place, where was a furnace to heat the baths. The word is Greek, formed of the preposition \u03c5\u03c0\u03bf, under; and the verb \u03ba\u03b1\u03c9, to burn.\u2014Another sort of hypocaustum was a kind of kiln to heat their winter parlours. The remains of a Roman hypocaustum, or sweating-room, were discovered under ground at Lincoln in 1739. We have an account of these remains in the Philosophical Transactions, No 461. \u00a7 29.\u2014Among the moderns, the hypocaustum is that place where the fire is kept which warms a stove or hot-house."
+  }
+ },
+ {
+  "id": 99,
+  "keep_key": "HYPOCHAERIS",
+  "drop_key": "HYPPOCHAERIS",
+  "keep_display": "HYPOCH\u00c6RIS",
+  "drop_display": "HYPPOCH\u00c6RIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.957,
+  "content_jaccard": 0.979,
+  "text_a": {
+   "headword": "HYPOCH\u00c6RIS",
+   "snippet": "HYPOCH\u00c6RIS, HAWK'S-EYE, a genus of plants belonging to the syngenesia class, and in the natural method ranking under the 49th order, Composite\u00e6. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "HYPPOCH\u00c6RIS",
+   "snippet": "HYPPOCH\u00c6RIS, HAWK'S-EYE, a genus of plants belonging to the syngenesia class, and in the natural method ranking under the 49th order, Composit\u00e6. See BOTANY Index."
+  }
+ }
+]

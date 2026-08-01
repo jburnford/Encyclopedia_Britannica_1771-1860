@@ -1,0 +1,2646 @@
+[
+ {
+  "id": 400,
+  "keep_key": "ENCURECK",
+  "drop_key": "ENCEURECK",
+  "keep_display": "ENCURECK",
+  "drop_display": "ENCEURECK",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ENCEURECK",
+   "snippet": "ENCEURECK, in Natural History, a venomous insect found in Persia, and said to be a kind of tarantula. According to Olearius, as quoted by Mr Boyle, it neither stings nor bites; but lets fall its venom like a drop of water, which causes insufferable pain in the part for a time, and afterwards so profound a sleep, that, as report says, nothing can awake the patient except crushing one of the creatures on the part affected. It is nevertheless said, that the sheep eat these insects without damage."
+  },
+  "text_b": {
+   "headword": "ENCURECK",
+   "snippet": "ENCURECK, in Natural History, a venomous insect found in Persia, and said to be a kind of tarantula. According to Olearius, as quoted by Mr Boyle, it neither stings nor bites; but lets fall its venom like a drop of water, which causes insufferable pain in the part for a time, and afterwards so profound a sleep, that, as report says, nothing can awake the patient except crushing one of the creatures on the part affected. It is nevertheless said, that the sheep eat these insects without damage."
+  }
+ },
+ {
+  "id": 401,
+  "keep_key": "EPHEBAEUM",
+  "drop_key": "EPHEBEUM",
+  "keep_display": "EPHEB\u00c6UM",
+  "drop_display": "EPHEBEUM",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.286,
+  "text_a": {
+   "headword": "EPHEB\u00c6UM",
+   "snippet": "EPHEB\u00c6UM, in Antiquity, the place where the ephibi or youth exercised; or, as some think, where those who designed to exercise met and agreed on the kind of exercise which they should contend in, and what should be the victor's reward."
+  },
+  "text_b": {
+   "headword": "EPHEBEUM",
+   "snippet": "EPHEBEUM, in Antiquity, a hall set apart for the youth in the palestra. See GYMNASIUM."
+  }
+ },
+ {
+  "id": 402,
+  "keep_key": "EPICEDION",
+  "drop_key": "EPICEDON",
+  "keep_display": "EPICEDION",
+  "drop_display": "EPICEDON",
+  "keep_eds": [
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.961,
+  "text_a": {
+   "headword": "EPICEDION",
+   "snippet": "EPICEDION (formed of \u1f10\u03c0\u1f76 \u03c5\u03c0\u1f78\u03bd, and \u03be\u03c5\u03b4\u1f78\u03c2 funeral), in the Greek and Latin poetry, a poem, or poetical composition, on the death of a person.\u2014At the obsequies of any man of figure, there were three kinds of discourses usually made; that rehearsed at his bustum or funeral pile, was called nenia; that engraven on his tomb, epitaph; and that spoken in the ceremony of his funeral, epicedion. We have two beautiful epicedions in Virgil, that of Euryalus and that of Pallas."
+  },
+  "text_b": {
+   "headword": "EPICEDON",
+   "snippet": "EPICEDON (formed of \u03b5\u03c0\u03b9 upon, and \u03ba\u03b5\u03b4\u03bf\u03bd funeral), in the Greek and Latin poetry, a poem, or poetical composition, on the death of a person.\u2014At the obsequies of any man of figure, there were three kinds of discourses usually made; that rehearsed at his epitafium or funeral pile, was called nenia; that engraven on his tomb, epitaph; and that spoken in the ceremony of his funeral, epicedon. We have two beautiful epicedons in Virgil, that of Euryalus and that of Pallas."
+  }
+ },
+ {
+  "id": 403,
+  "keep_key": "EPICTETUS",
+  "drop_key": "EPICETUS",
+  "keep_display": "EPICTETUS",
+  "drop_display": "EPICETUS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "EPICETUS",
+   "snippet": "EPICETUS, a celebrated Stoic philosopher, born at Hierapolis in Phrygia, in the first century, was the slave of Epaphroditus, a freedman and one of Nero's guard. Domitian banishing all philosophers from Rome, about the year 94, Epictetus retired to Nicopolis in Epirus, where he died in a very advanced age; and after his death, the earthen lamp he made use of sold for 3000 drachmas. He was a man of great modesty; which was eminent in his own practice, as well as in his recommendation to others: hence he used to say, \"That there is no need of adorning a man's house with rich hangings or painting"
+  },
+  "text_b": {
+   "headword": "EPICTETUS",
+   "snippet": "EPICTETUS, a celebrated Stoic philosopher, born at Hierapolis in Phrygia, in the first century, was the slave of Epaphroditus, a freedman and one of Nero's guard. Domitian banishing all philosophers from Rome, about the year 94, Epictetus retired to Nicopolis in Epirus, where he died in a very advanced age; and after his death, the earthen lamp he made use of sold for 3000 drachmas. He was a man of great modesty; which was eminent in his own practice, as well as in his recommendation to others: hence he used to say, \"That there is no need of adorning a man's house with rich hangings or paintin"
+  }
+ },
+ {
+  "id": 404,
+  "keep_key": "EUCHARIST",
+  "drop_key": "EUCARIST",
+  "keep_display": "EUCHARIST",
+  "drop_display": "EUCARIST",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.658,
+  "text_a": {
+   "headword": "EUCARIST",
+   "snippet": "EUCARIST, the sacrament of the Lord's supper, properly signifies giving thanks. This sacrament was instituted by Christ himself, and the participation of it called communion. As to the manner of celebrating the eucharist among the ancient Christians, after the customary oblations were made, the deacon brought water to the bishops and presbyters, standing round the table, to wash their hands, according to that of the psalmist, \"I will wash my hands in innocency, and so will I compass thy altar, O Lord.\" Then the deacon cried out aloud, \"Mutually embrace and kiss each other;\" which being done, t"
+  },
+  "text_b": {
+   "headword": "EUCHARIST",
+   "snippet": "EUCHARIST, the sacrament of the Lord's supper, properly signifies giving thanks.\u2014The word in its original Greek, Evxaristia, literally imports thanksgiving; being formed of eu, bene, \"well,\" and \u03c7\u03ac\u03c1\u03b7, gratia, \"thanks.\" This sacrament was instituted by Christ himself, and the participation of it is called communion. As to the manner of celebrating the eucharist among the ancient Christians, after the customary oblations were made, the deacon brought water to the bishops and presbyters, standing round the table, to wash their hands; according to that of the psalmist, \"I will wash my hands in inn"
+  }
+ },
+ {
+  "id": 405,
+  "keep_key": "FIBRARIAE",
+  "drop_key": "FIBRARIE",
+  "keep_display": "FIBRARI\u00c6",
+  "drop_display": "FIBRARIE",
+  "keep_eds": [
+   "EB.1",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FIBRARI\u00c6",
+   "snippet": "FIBRARI\u00c6, a class of fossils, naturally and essentially simple, not inflammable nor soluble in water, and composed of parallel fibres, some shorter, others longer; their external appearance being bright, and in some degree transparent: add to this, that they never give fire with steel, nor ferment with, or are soluble in acid menstrua."
+  },
+  "text_b": {
+   "headword": "FIBRARIE",
+   "snippet": "FIBRARIE, a class of fossils, naturally and essentially simple, not inflammable nor soluble in water; and composed of parallel fibres, some shorter, others longer; their external appearance being bright, and in some degree transparent: add to this, that they never give fire with steel, nor ferment with or are soluble in acid menstrua."
+  }
+ },
+ {
+  "id": 406,
+  "keep_key": "FILICACIA",
+  "drop_key": "FILICAIA",
+  "keep_display": "FILICACIA",
+  "drop_display": "FILICAIA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FILICACIA",
+   "snippet": "FILICACIA, VINCENT, a celebrated Italian poet, was born at Florence in 1642. He was a member of the Academy della Crusca and of that of the Arcadi, and became secretary to the duke of Tuscany. He died in 1707. His poems are much esteemed for the delicacy and nobleness of their sentiments. Scipio de Filicacia, his son, had them all printed together, under the title of Poesie Fosiano di Vicenzo da Filicacia, in 1707, 4to."
+  },
+  "text_b": {
+   "headword": "FILICAIA",
+   "snippet": "FILICAIA, VINCENZO DA, a celebrated Italian poet, descended of a noble family of Florence, was born in that city on the 30th of December 1642. He commenced his studies under the Jesuits at Florence, and completed them in the university of Pisa. Grecian and Roman antiquity, philosophy, theology, and jurisprudence, were successively the objects of his study; poetry served merely as a relaxation from severer pursuits. Like most young devotees of the muses, he began with amatory verses; but the lady whom he loved and celebrated having died in the flower of her age, he burned all the verses which h"
+  }
+ },
+ {
+  "id": 407,
+  "keep_key": "FIRMNESS",
+  "drop_key": "FIRMNNESS",
+  "keep_display": "FIRMNESS",
+  "drop_display": "FIRMNNESS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.935,
+  "text_a": {
+   "headword": "FIRMNESS",
+   "snippet": "FIRMNESS, denotes the consistence of a body, or that state wherein its sensible parts cohere in such a manner, that the motion of one part induces a motion in the rest."
+  },
+  "text_b": {
+   "headword": "FIRMNNESS",
+   "snippet": "FIRMNNESS, denotes the consistence of a body, or that state wherein its sensible parts cohere in such a manner, that the motion of one part induces a motion in the rest."
+  }
+ },
+ {
+  "id": 408,
+  "keep_key": "FOGLIETA",
+  "drop_key": "FOGLIETTA",
+  "keep_display": "FOGLIETA",
+  "drop_display": "FOGLIETTA",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FOGLIETA",
+   "snippet": "FOGLIETA (Oberto or Hubert), a Genoese priest, and one of the most learned writers of the 16th century. He had a share in the disturbances that were raised at Genoa; for which he was banished, and died at Rome in 1581, aged 63. He wrote a history of Genoa in Italian, which is highly esteemed; and many works in Latin."
+  },
+  "text_b": {
+   "headword": "FOGLIETTA",
+   "snippet": "FOGLIETTA (Oberto or Hubert), a Genoese priest, and one of the most learned writers of the 16th century. He had a share in the disturbances that were raised at Genoa, for which he was banished; and died at Rome in 1581, aged 63. He wrote a history of Genoa in Italian, which is highly esteemed; and many works in Latin."
+  }
+ },
+ {
+  "id": 409,
+  "keep_key": "FOURNESS",
+  "drop_key": "FOURNESSE",
+  "keep_display": "FOURNESS",
+  "drop_display": "FOURNESSE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.97,
+  "text_a": {
+   "headword": "FOURNESS",
+   "snippet": "FOURNESS, in Loynsdale, Lancashire, is a tract, between the Kent, Leven, and Dudden-fands, which runs north parallel with the west sides of Cumberland and Westmorland; and on the south runs out into the sea as a promontory. Here, as Mr Camden expresses it, \"the sea, as if enraged at it, lashes it more furiously, and in high tides has even devoured the shore, and made three large bays; viz. Kentland, into which the river Ken empties itself; Levenland and Duddenland, between which the land projects in such a manner that it has its name hence; Foreness and Foreland, signifying the same with us as"
+  },
+  "text_b": {
+   "headword": "FOURNESSE",
+   "snippet": "FOURNESSE, in Loynsdale, Lancashire, is a tract, between the Kent, Leven, and Dudden-fands, which runs north parallel with the west sides of Cumberland and Westmorland; and on the south runs out into VOL. IX. Part I. the sea as a promontory. Here, as Mr Camden expresses it, \"the sea, as if enraged at it, lashes it more furiously, and in high tides has even devoured the shore, and made three large bays; viz. Kentland, into which the river Ken empties itself; Levenland and Duddenland, between which the land projects in such a manner that it has its name hence; Foreness and Foreland, signifying t"
+  }
+ },
+ {
+  "id": 410,
+  "keep_key": "FRATRIAGE",
+  "drop_key": "FRATRAGE",
+  "keep_display": "FRATRIAGE",
+  "drop_display": "FRATRAGE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FRATRAGE",
+   "snippet": "FRATRAGE, the partition among brothers or coheirs, coming to the same inheritance or succession."
+  },
+  "text_b": {
+   "headword": "FRATRIAGE",
+   "snippet": "FRATRIAGE, the partition among brothers or coheirs, coming to the same inheritance or succession."
+  }
+ },
+ {
+  "id": 411,
+  "keep_key": "FRIDSTOL",
+  "drop_key": "FRIIDSTOL",
+  "keep_display": "FRIDSTOL",
+  "drop_display": "FRIIDSTOL",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.933,
+  "text_a": {
+   "headword": "FRIDSTOL",
+   "snippet": "FRIDSTOL, mentioned, in our ancient writers, among the immunities granted to churches, signifies a feat, chair, or place of peace and security, where criminals might find safety and protection: of these there were many in England; but the most famous were that at Beverly, and that in St Peter's church at York, granted by charter of king Henry I."
+  },
+  "text_b": {
+   "headword": "FRIIDSTOL",
+   "snippet": "FRIIDSTOL, mentioned, in our ancient writers, among the immunities granted to churches, signifies a seat, chair, or place of peace and security, where criminals might find safety and protection: of these there were many in England; but the most famous were that at Beverly, and that in St Peter's church at York, granted by charter of king Henry I."
+  }
+ },
+ {
+  "id": 412,
+  "keep_key": "FURUNCLE",
+  "drop_key": "FURUNCULE",
+  "keep_display": "FURUNCLE, or BOIL",
+  "drop_display": "FURUNCULE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FURUNCLE",
+   "snippet": "FURUNCLE, or BOIL, in surgery, a small resisting tumour, with inflammation, redness, and great pain, arising in the adipose membrane, under the skin. See SURGERY."
+  },
+  "text_b": {
+   "headword": "FURUNCULE",
+   "snippet": "FURUNCULE, or BOIL, in surgery, a small resisting tumor, with inflammation, redness, and great pain, arising in the adipose membrane, under the skin. See SURGERY."
+  }
+ },
+ {
+  "id": 413,
+  "keep_key": "GALLICISM",
+  "drop_key": "GALICISM",
+  "keep_display": "GALLICISM",
+  "drop_display": "GALICISM",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.261,
+  "text_a": {
+   "headword": "GALICISM",
+   "snippet": "GALICISM, a mode of speech peculiar to the French language, and contrary to the rules of grammar in other languages."
+  },
+  "text_b": {
+   "headword": "GALLICISM",
+   "snippet": "GALLICISM, a mode of speech peculiar to the French language, and contrary to the rules of grammar in other languages."
+  }
+ },
+ {
+  "id": 414,
+  "keep_key": "GELLENIUS",
+  "drop_key": "GELENIUS",
+  "keep_display": "GELLENIUS",
+  "drop_display": "GELENIUS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "GELENIUS",
+   "snippet": "GELENIUS (Sigismund), a learned and excellent man, born of a good family at Prague, about the year 1498. Erasmus conceiving an esteem for him at Basil, recommended him to John Frobenius as a corrector for his printing-house; which laborious charge he accepted, and had a great number of Hebrew, Greek, and Latin books to correct: he also translated many works himself from the Greek into Latin; and published a dictionary in four languages, Greek, Latin, German, and Selavonian. Profitable and honourable employments were offered him in other places, but nothing could tempt him to quit his peaceful "
+  },
+  "text_b": {
+   "headword": "GELLENIUS",
+   "snippet": "GELLENIUS, SIGISMUND, a learned and excellent man, born of a good family at Prague, about the year 1498. Erasmus conceiving an esteem for him at Basil, recommended him to John Frobenius as a corrector for his printing-house; which laborious charge he accepted, and had a great number of Hebrew, Greek, and Latin books to correct: he also translated many works himself from the Greek into Latin; and published a dictionary in four languages, Greek, Latin, German, and Selavonian. Profitable and honourable employments were offered him in other places; but nothing could tempt him to quit his peaceful "
+  }
+ },
+ {
+  "id": 415,
+  "keep_key": "GEOFFRAEA",
+  "drop_key": "GEOFRAEA",
+  "keep_display": "GEOFFRAEA",
+  "drop_display": "GEOFR\u00c6A",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "GEOFFRAEA",
+   "snippet": "GEOFFRAEA, in botany: A genus of the decandria order, belonging to the diadelphia class of plants; and in the natural method ranking under the 32d order, Papilionace\u00e6. The calyx is quinquefid, the fruit an oval plum; the kernel compressed. There is only one species, viz. the inermis, or cabbage-bark tree, which is a native of Brasil and Jamaica. The wood of this tree is used in building; but it is chiefly valued for its bark, which is administered as an anthelmintic medicine. From this medical property it is also called the worm-bark tree. This bark is of a grey colour externally, but black an"
+  },
+  "text_b": {
+   "headword": "GEOFR\u00c6A",
+   "snippet": "GEOFR\u00c6A, a genus of plants belonging to the diadelphia class, and in the natural method ranking under the 32d order, Papilionace\u00e6. See BOTANY and MATERIA MEDICA Index. GEOFFREY of MONMOUTH, bishop of St Asaph, called by our ancient biographers Gallofridus Monumentensis. Leland conjectures that he was educated in a Benedictine convent at Monmouth, where he was born; and that he became a monk of that order. Bale, and after him Pitts, call him archdeacon of Monmouth; and it is generally asserted that he was made bishop of St Asaph in the year 1151 or 1152, in the reign of King Stephen. His histor"
+  }
+ },
+ {
+  "id": 416,
+  "keep_key": "GRONOVUS",
+  "drop_key": "GRONOVIUS",
+  "keep_display": "GRONOVUS",
+  "drop_display": "GRONOVIUS",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.789,
+  "text_a": {
+   "headword": "GRONOVIUS",
+   "snippet": "GRONOVIUS (James), son of the preceding, and a very learned man, was educated first at Leyden, then went over to England, where he visited the universities, consulted the curious MSS. and formed an acquaintance with several learned men. He was chosen by the grand duke to be professor at Pisa, with a considerable stipend. He returned into Holland, after he had resided two years in Tuscany, and consulted the MSS. in the Medicean library. In 1679, he was invited by the curators of the university to a professorship; and his inaugural dissertation was so highly approved of, that the curators added "
+  },
+  "text_b": {
+   "headword": "GRONOVUS",
+   "snippet": "GRONOVUS, James, son of the preceding, and a very learned man, was educated first at Leyden, then went over to England, where he visited the universities, consulted the curious MSS. and formed an acquaintance with several learned men. He was chosen by the grand duke to be professor at Pisa, with a considerable stipend. He returned into Holland, after he had resided two years in Tuscany, and consulted the MSS. in the Medicean library. In 1679, he was invited by the curators of the university to a professorship; and his inaugural dissertation was so highly approved of, that the curators added 40"
+  }
+ },
+ {
+  "id": 417,
+  "keep_key": "HERGRUNDT",
+  "drop_key": "HERGUNDT",
+  "keep_display": "HERGRUNDT",
+  "drop_display": "HERGUNDT",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.742,
+  "text_a": {
+   "headword": "HERGRUNDT",
+   "snippet": "HERGRUNDT, a town of Upper Hungary, remarkable for its rich mines of vitriol. Those who work in the mines have built a subterranean town, which has a great number of inhabitants. E. Long. 18. 15. N. Lat. 48. 30."
+  },
+  "text_b": {
+   "headword": "HERGUNDT",
+   "snippet": "HERGUNDT, a town of Upper Hungary, remarkable for its rich mines of vitriol. Those who work in the mines have built a subterranean town, which has a great number of inhabitants. E. Long. 18. 15. N. Lat. 48. 30."
+  }
+ },
+ {
+  "id": 418,
+  "keep_key": "HIPOCRAS",
+  "drop_key": "HIPPOCRAS",
+  "keep_display": "HIPOCRAS",
+  "drop_display": "HIPPOCRAS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.866,
+  "text_a": {
+   "headword": "HIPOCRAS",
+   "snippet": "HIPOCRAS, a medicinal drink, composed of wine, with spices and other ingredients infused therein; much used among the French by way of a cordial dram after meals. There are various kinds of hippocras, according to the kind of wine and the other additional ingredients made use of; as white hippocras, red hippocras, claret-hippocras, strawberry hippocras, hippocras without wine, cyder hippocras, &c. That directed in the late London Dispensary, is to be made of cloves, ginger, cinnamon, and nutmegs, beat and infused in canary with sugar; to the infusion, milk, a lemon, and some slips of rosemary,"
+  },
+  "text_b": {
+   "headword": "HIPPOCRAS",
+   "snippet": "HIPPOCRAS, a medicinal drink, composed of wine, with spices and other ingredients infused therein; much used among the French by way of a cordial drink after meals. There are various kinds of hippocras, according to the kind of wine and the other additional ingredients made use of; as white hippocras, red hippocras, claret-hippocras, strawberry hippocras, hippocras without wine, eyder hippocras, &c. That directed in the late London Dispensary, is to be made of cloves, ginger, cinnamon, and nutmegs, beat and infused in canary with sugar; to the infusion, milk, a lemon, and some slips of rosemar"
+  }
+ },
+ {
+  "id": 419,
+  "keep_key": "HOLOCAUST",
+  "drop_key": "HOLCAUST",
+  "keep_display": "HOLOCAUST",
+  "drop_display": "HOLCAUST",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.744,
+  "text_a": {
+   "headword": "HOLCAUST",
+   "snippet": "HOLCAUST (formed from holos \"whole,\" and caus \"I consume with fire\"), a kind of sacrifice, wherein the whole offering is burnt or consumed by fire, as an acknowledgement that God, the creator, preserver, and lord of all, was worthy of all honour and worship, and as a token of mens giving themselves entirely up to him. It is called also in Scripture a burnt-offering.\u2014Sacrifices of this sort are often mentioned by the heathens as well as Jews; particularly by Xenophon, Cyropad. lib. viii. p. 464, ed. Hutchins. 1738, who speaks of sacrificing holocausts of oxen to Jupiter, and of horses to the su"
+  },
+  "text_b": {
+   "headword": "HOLOCAUST",
+   "snippet": "HOLOCAUST, a burnt-offering, or sacrifice, wholly consumed by fire: of this kind was the daily sacrifice in the Jewish church. This was done by way of acknowledgment, that the person offering and all that belonged to him were the effects of the divine bounty."
+  }
+ },
+ {
+  "id": 420,
+  "keep_key": "HOSPITUM",
+  "drop_key": "HOSPITIUM",
+  "keep_display": "HOSPITUM",
+  "drop_display": "HOSPITIUM",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.508,
+  "text_a": {
+   "headword": "HOSPITIUM",
+   "snippet": "HOSPITIUM, a term used in old writers either for an inn or a monastery, built for the reception of strangers and travellers."
+  },
+  "text_b": {
+   "headword": "HOSPITUM",
+   "snippet": "HOSPITUM, a term used in old writers either for an inn or a monastery, built for the reception of strangers and travellers. See INN and MONASTERY."
+  }
+ },
+ {
+  "id": 421,
+  "keep_key": "HYPOBOLE",
+  "drop_key": "HYPPOBOLE",
+  "keep_display": "HYPOBOLE",
+  "drop_display": "HYPPOBOLE",
+  "keep_eds": [
+   "EB.9",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.462,
+  "text_a": {
+   "headword": "HYPOBOLE",
+   "snippet": "HYPOBOLE, or SUBJECTION (from \u1f51\u03c0\u1f72\u03c1, and \u03b2\u03b1\u03bb\u03bb\u03bf, I cast), in Rhetoric, a figure which is so called because several things are mentioned which seem to make for the contrary side, and each of them is refuted in order. This figure, when complete, consists of three parts; a proposition, an enumeration of particulars with the answers to these, and a conclusion."
+  },
+  "text_b": {
+   "headword": "HYPPOBOLE",
+   "snippet": "HYPPOBOLE, or SUBJECTION, (from \u03c5\u03c0\u03bf, and \u03b2\u03b1\u03bb\u03bb\u03c9, I cast,) in Rhetoric, a figure, so called, when several things are mentioned, that seem to make for the contrary side, and each of them refuted in order. This figure, when complete, consists of three parts; a proposition, an enumeration of particulars with their answer, and a conclusion. Thus Cicero, upon his return from banishment, vindicates his conduct in withdrawing so quietly, and not opposing the faction that ejected him. See ORATORY, No 81."
+  }
+ },
+ {
+  "id": 422,
+  "keep_key": "ISCHAEUM",
+  "drop_key": "ISCHAEMUM",
+  "keep_display": "ISCH\u00c6UM",
+  "drop_display": "ISCH\u00c6MUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.444,
+  "text_a": {
+   "headword": "ISCH\u00c6MUM",
+   "snippet": "ISCH\u00c6MUM, in botany: A genus of the monoc\u00e6cia order, belonging to the polygamia class of plants; and in the natural method ranking under the 4th order, Gramina. The calyx of the hermaphrodite is a biflorous glume; the corolla bivalved; there are three stamens, two styles, and one seed. The calyx and corolla of the male as in the former with three stamens."
+  },
+  "text_b": {
+   "headword": "ISCH\u00c6UM",
+   "snippet": "ISCH\u00c6UM, a genus of plants belonging to the polygamia class; and in the natural method ranking under the 4th order, Gramina. See BOTANY INDEX."
+  }
+ },
+ {
+  "id": 423,
+  "keep_key": "JACOBINES",
+  "drop_key": "JACOBINS",
+  "keep_display": "JACOBINES",
+  "drop_display": "JACOBINS, THE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.75,
+  "text_a": {
+   "headword": "JACOBINES",
+   "snippet": "JACOBINES, the name assumed by a party or club at the beginning of the French revolution, composed of members of the national assembly. The club held its meetings in the hall belonging to the Jacobin friars, from which it derived its name. For an account of the views and influence of the Jacobin club in the French revolution, see FRANCE."
+  },
+  "text_b": {
+   "headword": "JACOBINS",
+   "snippet": "JACOBINS, the name assumed by a party or club at the beginning of the French revolution, composed of members of the National Assembly. The club held its meetings in the hall belonging to the Jacobin friars, and from the place of assemblage derived its name."
+  }
+ },
+ {
+  "id": 424,
+  "keep_key": "JUDGMENT",
+  "drop_key": "JUDGEMENT",
+  "keep_display": "JUDGMENT",
+  "drop_display": "JUDGEMENT",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.74,
+  "text_a": {
+   "headword": "JUDGEMENT",
+   "snippet": "JUDGEMENT, in criminal cases, is the next stage of prosecution, after TRIAL and CONVICTION are past, in such crimes and misdemeanors as are either too high or too low to be included within the benefit of clergy. For when, upon a capital charge, the jury have brought in their verdict guilty in the presence of the prisoner; he is either immediately, or at a convenient time soon after, asked by the court, if he has any thing to offer why judgement should not be awarded against him? And in case the defendant be found guilty of a misdemeanor (the trial of which may, and does usually, happen in his "
+  },
+  "text_b": {
+   "headword": "JUDGMENT",
+   "snippet": "JUDGMENT, in criminal cases, is the next stage of prosecution, after TRIAL and CONVICTION are past, in such crimes and misdemeanors as are either too high or too low to be included within the benefit of clergy. For when, upon a capital charge, the jury have brought in their verdict guilty in the presence of the prisoner; he is either immediately, or at a convenient time soon after, asked by the court, if he has any thing to offer why judgment should not be awarded against him. And in case the defendant be found guilty of a misdemeanor (the trial of which may, and does usually, happen in his ab"
+  }
+ },
+ {
+  "id": 425,
+  "keep_key": "LACONIUM",
+  "drop_key": "LACONICUM",
+  "keep_display": "LACONIUM",
+  "drop_display": "LACONICUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.84,
+  "text_a": {
+   "headword": "LACONICUM",
+   "snippet": "LACONICUM, (whence our term laconic), a short pithy sententious speech, such as the Laced\u00e6monians were remarkable for: Their way of delivering themselves was very concise, and much to the purpose. See the preceding article."
+  },
+  "text_b": {
+   "headword": "LACONIUM",
+   "snippet": "LACONIUM, (whence our term laconic), a short pithy sententious speech, such as the Laced\u00e6monians were remarkable for: Their way of delivering themselves was very concise, and much to the purpose. See the preceding article."
+  }
+ },
+ {
+  "id": 426,
+  "keep_key": "MANCUNIUM",
+  "drop_key": "MANCUNUM",
+  "keep_display": "MANCUNIUM",
+  "drop_display": "MANCUNUM",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.274,
+  "text_a": {
+   "headword": "MANCUNIUM",
+   "snippet": "MANCUNIUM, in Ancient Geography, a town of the Brigantines in Britain. Now Manchester in Lancashire. See MANCHESTER."
+  },
+  "text_b": {
+   "headword": "MANCUNUM",
+   "snippet": "MANCUNUM, in Ancient Geography, a town of the Brigantines in Britain. Now Manchester in Lancashire. See MANCHESTER."
+  }
+ },
+ {
+  "id": 427,
+  "keep_key": "MANGANES",
+  "drop_key": "MANGANESE",
+  "keep_display": "MANGANES",
+  "drop_display": "MANGANESE",
+  "keep_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.885,
+  "text_a": {
+   "headword": "MANGANES",
+   "snippet": "MANGANES, or MAGNESIA NIGRA, a metallic substance, the oxide of which has been long known by the name of glass-makers soap, from its property of rendering glass colourless. See CHEMISTRY and MINERALOGY Index."
+  },
+  "text_b": {
+   "headword": "MANGANESE",
+   "snippet": "MANGANESE, or MAGNESIA NIGRA, a metallic substance, the oxide of which has been long known by the name of glais-makers soap, from its property of rendering glass colourless. See CHEMISTRY and MINERALOGY Index."
+  }
+ },
+ {
+  "id": 428,
+  "keep_key": "MESOCHRI",
+  "drop_key": "MESOCHORI",
+  "keep_display": "MESOCHRI",
+  "drop_display": "MESOCHORI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.306,
+  "text_a": {
+   "headword": "MESOCHORI",
+   "snippet": "MESOCHORI, were musicians amongst the ancients, who presided in concerts, and by beating a wooden desk regularly with their feet, directed the measure of the music. For the purpose of beating time they wore wooden clogs, called by the ancients cruperia, which caused the sound to be better heard."
+  },
+  "text_b": {
+   "headword": "MESOCHRI",
+   "snippet": "MESOCHRI, were musicians among the ancients, who presided in concerts, and by beating a wooden desk regularly with their feet, directed the measure of the music. For the purpose of beating time, they wore wooden clogs, called by the ancients crupexia, which occasioned the sound to be better heard."
+  }
+ },
+ {
+  "id": 429,
+  "keep_key": "MOLOSSUS",
+  "drop_key": "MOLLOSSUS",
+  "keep_display": "MOLOSSUS",
+  "drop_display": "MOLLOSSUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.85,
+  "text_a": {
+   "headword": "MOLLOSSUS",
+   "snippet": "MOLLOSSUS, in the Greek and Latin poetry, a foot consisting of three long syllables. As audiri, cantabant, virtutem. It takes its name either from a dance in use among the people called Molossi or Epirotas; or from the temple of Jupiter Molossus, where odes were sung, in which this foot had a great share; or else because the march of the Molossi, when they went to the combat, was composed of these feet, or had the cadence thereof. The same foot was also called among the ancients, Vertumnus, extensipes, hippus, et caninus."
+  },
+  "text_b": {
+   "headword": "MOLOSSUS",
+   "snippet": "MOLOSSUS, in the Greek and Latin poetry, a foot consisting of three long syllables. As audiri, cantabant, virtutem. It takes its name either from a dance in use among the people called Molossi or Epirotes; or from the temple of Jupiter Molossus, where odes were sung, in which this foot had a great share; or else because the march of the Molossi, when they went to the combat, was composed of these feet, or had the cadence thereof. The same foot was also called among the ancients, Vertumnus, extensipes, hippus, et cannus."
+  }
+ },
+ {
+  "id": 430,
+  "keep_key": "MOTOUALIS",
+  "drop_key": "MOTUALIS",
+  "keep_display": "MOTOUALIS",
+  "drop_display": "MOTUALIS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.906,
+  "text_a": {
+   "headword": "MOTOUALIS",
+   "snippet": "MOTOUALIS, a small nation of Syria, inhabiting to the east of the country of the DRUSES, in the valley VOL. XIV. Part II. which separates their mountains from those of Damascus; of which the following account is given by Volney in his Travels, vol. ii. The characteristic distinction between them and the other inhabitants of Syria (says our author) is, that they, like the Persians, are of the sect of Ali, while all the Turks follow that of Omar or Moaouia. This distinction, occasioned by the schism which in the 36th year of the Hegira arose among the Arabs, respecting the successors of Mahomet,"
+  },
+  "text_b": {
+   "headword": "MOTUALIS",
+   "snippet": "MOTUALIS, a small nation of Syria, living to the east of the country of the Druses, in the valley which separates their mountains from those of Damascus."
+  }
+ },
+ {
+  "id": 431,
+  "keep_key": "NIENBURG",
+  "drop_key": "NIENBURGH",
+  "keep_display": "NIENBURG",
+  "drop_display": "NIENBURGH",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.804,
+  "text_a": {
+   "headword": "NIENBURG",
+   "snippet": "NIENBURG, a rich and strong town of Germany, in the duchy of Brunswick-Lunenburg, with a strong castle. It carries on a considerable trade in corn and wood, and is seated in a fertile soil on the river Weser. E. Long. 9. 26. N. Lat. 52. 44."
+  },
+  "text_b": {
+   "headword": "NIENBURGH",
+   "snippet": "NIENBURGH, a rich and strong town of Germany, in the duchy of Brunswick-Lunenburg, with a strong castle. It carries on a considerable trade in corn and wool, and is seated in a fertile soil on the river Weser. E. Long. 9. 26. N. Lat. 52. 44."
+  }
+ },
+ {
+  "id": 432,
+  "keep_key": "NITHRARIA",
+  "drop_key": "NITRARIA",
+  "keep_display": "NITHRARIA",
+  "drop_display": "NITRARIA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.96,
+  "text_a": {
+   "headword": "NITHRARIA",
+   "snippet": "NITHRARIA, a genus of plants belonging to the dodecandria class, and in the natural method ranking with those of which the order is doubtful. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "NITRARIA",
+   "snippet": "NITRARIA, in botany: A genus of the monogynia order, belonging to the dodecandria class of plants; and in the natural method ranking with those of which the order is doubtful. The corolla is pentapetalous, with the petals arched at the top; the calyx quinquefid; the stamens 15; the fruit a monospermous plum."
+  }
+ },
+ {
+  "id": 433,
+  "keep_key": "OARISTUS",
+  "drop_key": "OARISTHUS",
+  "keep_display": "OARISTUS",
+  "drop_display": "OARISTHUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.945,
+  "text_a": {
+   "headword": "OARISTHUS",
+   "snippet": "OARISTHUS, or OARISTYS, a term in the Greek poetry, signifying a dialogue between a husband and his wife; such as that in the sixth book of the Iliad between Hector and Andromache. Scaliger observes, that the oaristhus is not properly any particular little poem, or entire piece of poetry; but always a part of a great one. He adds, that the passage now cited in Homer is the only proper oaristhus extant in the ancient poets."
+  },
+  "text_b": {
+   "headword": "OARISTUS, or OARISTYS",
+   "snippet": "OARISTUS, or OARISTYS, a term in the Greek poetry, signifying a dialogue between a husband and his wife; such as that in the sixth book of the Iliad between Hector and Andromache. Scaliger observes, that the oaristus is not properly any particular little poem, or entire piece of poetry; but always a part of a great one. He adds, that the passage now cited in Homer is the only proper oaristus extant in the ancient poets."
+  }
+ },
+ {
+  "id": 434,
+  "keep_key": "ONUPHRIUS",
+  "drop_key": "ONUPHRUS",
+  "keep_display": "ONUPHRIUS PANVINUS",
+  "drop_display": "ONUPHRUS PANVINUS",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "ONUPHRIUS PANVINUS",
+   "snippet": "ONUPHRIUS PANVINUS, a learned Italian, of the order of hermits of St Augustine, was born of a noble family at Verona, in 1529; and, being trained to literature, became so indefatigable in his studies, that he spent whole days and nights in reading the ancients: which made Manutius style him Hellus Antiquitatis. His first performance was A Chronicle of Popes and Cardinals, which was printed without his knowledge at Venice in 1557; and some time after, more correctly by himself. He afterwards continued Platina's Lives of the Popes, from Sextus IV. to Pius V. and subjoined annotations to the live"
+  },
+  "text_b": {
+   "headword": "ONUPHRUS PANVINUS",
+   "snippet": "ONUPHRUS PANVINUS, a learned Italian, of the order of hermits of St. Augustine, was born of a noble family at Verona, in 1529; and, being trained to literature, became so indefatigable in his studies, that he spent whole days and nights in reading the ancients: which made Manutius style him Helluo Antiquitatis. His first performance was A Chronicle of Popes and Cardinals, which was printed without his knowledge at Venice in 1557; and some time after, more correctly by himself. He afterwards continued Platina's Lives of the Popes, from Sextus IV. to Pius V. and subjoined annotations to the live"
+  }
+ },
+ {
+  "id": 435,
+  "keep_key": "OTAHEITE",
+  "drop_key": "OTAHEITEE",
+  "keep_display": "OTAHEITE",
+  "drop_display": "OTAHEITEE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.636,
+  "text_a": {
+   "headword": "OTAHEITE",
+   "snippet": "OTAHITE, a celebrated island of the South sea, situated in W. Long. 149. 13. S. Lat. 17. 46. It was discovered by Captain Wallis in 1767; afterwards Mr Bougainville touched here; and it was visited by Captain Cook in 1773 and 1774, who had in 1769 sailed round the island in a boat to observe the transit of Venus. The island consists of two distinct kingdoms, which are united by a narrow neck of land; the larger being called by the natives Tiarrabou, or O-Tahitee Nue; the smaller one Oposouonou, or O-Tahitee-Ete. The circumference of both islands is about 42 leagues; the larger kingdom being di"
+  },
+  "text_b": {
+   "headword": "OTAHEITEE",
+   "snippet": "OTAHEITEE, a celebrated island of the South Sea, situated in W. Long. 149. 13. S. Lat. 17. 46. It was discovered by Captain Wallis in 1767; afterwards Mr Bougainville touched here; and it was visited by Captain Cook in 1773 and 1774, who had in 1769 sailed round the island in a boat to observe the transit of Venus. The island consists of two distinct kingdoms, which are united by a narrow neck of land; the larger being called by the natives Tiarrabou, or O-Tabeitee-Nue; the smaller one Opoureonou, or O-Tabeitee-Ete. The circumference of both islands is about 40 leagues; the larger kingdom bein"
+  }
+ },
+ {
+  "id": 436,
+  "keep_key": "PALAESTRA",
+  "drop_key": "PALESTRA",
+  "keep_display": "PAL\u00c6STRA",
+  "drop_display": "PALESTRA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PAL\u00c6STRA",
+   "snippet": "PAL\u00c6STRA, in Grecian antiquity, a public building, where the youth exercised themselves in wrestling, running, playing at quoits, &c."
+  },
+  "text_b": {
+   "headword": "PALESTRA",
+   "snippet": "PALESTRA, in Grecian antiquity, a public building where the youth exercised themselves in wrestling, running, playing at quoits, &c. To prevent the combatants from hurting themselves by falling, the bottom of the pal\u00e6stra was covered with dust or gravel. Some will have the pal\u00e6stra to be only a part of the gymnasium. Many authors imagine that the pal\u00e6stra was of two kinds; the one for the exercise of the body, the other for the cultivation of the mind: but the derivation of the word seems to confine it to bodily exercise. We have this account of the pal\u00e6str\u00e6 in Barthel\u00e6mi's Anacharsis: \"They a"
+  }
+ },
+ {
+  "id": 437,
+  "keep_key": "PALISADES",
+  "drop_key": "PALISADE",
+  "keep_display": "PALISADES",
+  "drop_display": "PALISADE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.562,
+  "text_a": {
+   "headword": "PALISADE",
+   "snippet": "PALISADE, in fortification, an inclosure of stakes or piles driven into the ground, each six or seven inches square, and eight feet long, three whereof are hid under ground."
+  },
+  "text_b": {
+   "headword": "PALISADES",
+   "snippet": "PALISADES, in fortification, stakes made of strong split wood, about nine feet long, six or seven inches square, three feet deep in the ground, in rows about two and an half or three inches asunder, placed in the covert way, at three feet from, and parallel to, the parapet or side of the glacis, to secure it from surprise. They are also used to fortify the avenues of open forts, gorges, half-moons, the bottoms of ditches, and in general all posts liable to surprise. They are usually fixed perpendicularly, though some make an angle inclining towards the ground next the enemy, that the ropes cas"
+  }
+ },
+ {
+  "id": 438,
+  "keep_key": "PANTAENUS",
+  "drop_key": "PANTENUS",
+  "keep_display": "PANT\u00c6NUS",
+  "drop_display": "PANTENUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PANT\u00c6NUS",
+   "snippet": "PANT\u00c6NUS, a Stoic philosopher, born in Sicily (though some have erroneously supposed him to be a Hebrew) about the beginning of the reign of Commodus. He presided over the celebrated school of Alexandria, where, from the time of St Mark, the founder of that church, they had always a divine that was eminent for his learning and piety, to explain the Holy Scriptures, and to instruct them in human learning. This employment he was obliged to leave; for when the Indians required of Demetrius bishop of Alexandria to send them one to instruct them in Christianity, he sent Pant\u00e6nus, who undertook the "
+  },
+  "text_b": {
+   "headword": "PANTENUS",
+   "snippet": "PANTENUS, a Stoic philosopher, born in Sicily (though some have erroneously supposed him to be a Hebrew) about the beginning of the reign of Commodus. He presided over the celebrated school of Alexandria, where from the time of St Mark, the founder of that church, they had always a divine that was eminent for his learning and piety, to explain the Holy Scriptures, and to instruct them in human learning. This employment he was obliged to leave; for when the Indians required of Demetrius bishop of Alexandria to send them one to instruct them in Christianity, he sent Pantenus, who undertook the m"
+  }
+ },
+ {
+  "id": 439,
+  "keep_key": "PERIGUEUX",
+  "drop_key": "PERIGEUX",
+  "keep_display": "PERIGUEUX",
+  "drop_display": "PERIGEUX",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.857,
+  "text_a": {
+   "headword": "PERIGEUX",
+   "snippet": "PERIGEUX, an ancient episcopal town of France, capital of the province of Perigord, seated on the river Isle, in E. Long. 0. 33. N. Lat. 45. 18. It is remarkable for the ruins of the temple of Venus, and an amphitheatre."
+  },
+  "text_b": {
+   "headword": "PERIGUEUX",
+   "snippet": "PERIGUEUX, a city of France, in the province of Guienne, capital of the territory of Perigord, situated on the river Lisse: in E. long. 25\u00b0, N. lat. 45\u00b0 15'."
+  }
+ },
+ {
+  "id": 440,
+  "keep_key": "PERINAEUM",
+  "drop_key": "PERINEUM",
+  "keep_display": "PERIN\u00c6UM",
+  "drop_display": "PERINEUM",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.2,
+  "text_a": {
+   "headword": "PERIN\u00c6UM",
+   "snippet": "PERIN\u00c6UM, or PERINEUM, in anatomy, the space between the anus and the parts of generation, divided into two equal lateral divisions by a very distinct line, which is longer in males than in females."
+  },
+  "text_b": {
+   "headword": "PERINEUM",
+   "snippet": "PERINEUM, or PERINEUM, in anatomy, the space between the anus and the parts of generation, divided into two equal lateral divisions, by a very distinct line, which is longer in males than in females."
+  }
+ },
+ {
+  "id": 441,
+  "keep_key": "PHARMACA",
+  "drop_key": "PHARMACIA",
+  "keep_display": "PHARMACA",
+  "drop_display": "PHARMACIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.965,
+  "text_a": {
+   "headword": "PHARMACA",
+   "snippet": "PHARMACA, among the ancients, meant medicated or enchanted compositions of herbs, minerals, &c. some of which, when taken inwardly, were supposed to cause blindness, madness, love, &c.: others infected by touch; such was the garment sent by Medea to Creusa, prepared secundum artem: and others operated upon persons at a distance. Pharmaca soteria were employed as antidotes against these mischievous compositions: Thus the herb moly preserved Ulysses from the magical influence of Circe. The laurel, the rhamnus, the flea-bane, the jasper-stone, were used for similar purposes. See Potter's Greek An"
+  },
+  "text_b": {
+   "headword": "PHARMACIA",
+   "snippet": "PHARMACIA, among the ancients, meant medicated or enchanted compositions of herbs, minerals, &c. some of which, when taken inwardly, were supposed to cause blindness, madness, love, &c.: others infected by touch; such was the garment sent by Medea to Creusa, prepared secundum artem: and others operated upon persons at a distance. Pharmacia soteria were employed as antidotes against these mischievous compositions: Thus the herb moly preserved Ulysses from the magical influence of Circe. The laurel, the rhamnus, the flea-bane, the jasper-stone, were used for similar purposes. See Potter's Gr\u00e6c. "
+  }
+ },
+ {
+  "id": 442,
+  "keep_key": "POLTROON",
+  "drop_key": "POLITROON",
+  "keep_display": "POLTROON",
+  "drop_display": "POLITROON",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.807,
+  "text_a": {
+   "headword": "POLITROON",
+   "snippet": "POLITROON, or POLTRON, a coward or dastard, wanting courage to perform any thing great or noble. The word is borrowed from the French, who according to Salmasius, derived it \u00e0 pollice truncato; because anciently those who would avoid going to the wars cut off their thumb. But Menage, with more probability, derives it from the Italian poltrone and that from poltro a \"bed;\" because timorous, pusillanimous people take pleasure in lying a-bed. Others derive the word from the Italian poltro, a \"colc;\" because of that creature's readiness to run away."
+  },
+  "text_b": {
+   "headword": "POLTROON",
+   "snippet": "POLTROON, or POLTRON, a coward or dastard, wanting courage to perform any thing great or noble. The word is borrowed from the French, who according to Salmasius, derived it \u00e0 pollice truncata; because anciently those who would avoid going to the wars cut off their thumb. But Menage, with more probability, derives it from the Italian poltrone and that from poltra a \"bed;\" because timorous, pusillanimous people take pleasure in lying a-bed. Others derive the word from the Italian poltro, a \"colt,\" because of that creature's readiness to run away."
+  }
+ },
+ {
+  "id": 443,
+  "keep_key": "POLYAENUS",
+  "drop_key": "POLYENUS",
+  "keep_display": "POLY\u00c6NUS",
+  "drop_display": "POLYENUS",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.841,
+  "text_a": {
+   "headword": "POLY\u00c6NUS",
+   "snippet": "POLY\u00c6NUS, the name of many famous men recorded in ancient writers. Among them was Julius Poly\u00e6nus, of whom we have some Greek epigrams extant. tant in the first book of the Anthologia. The Polygenus whom it most concerns us to know about, is the author of the eight books of the Stratagems of Illustrious Commanders in War. He was probably a Macedonian, and perhaps a soldier in the early part of his life; but of this there is no certainty. He was undoubtedly a rhetorician and a pleader of causes; and appears, from the dedication of his work to the emperors Antoninus and Verus, to have lived towa"
+  },
+  "text_b": {
+   "headword": "POLYENUS",
+   "snippet": "POLYGENUS, the name of many famous men recorded in ancient writers. Among them was Julius Polyenus, of whom we have some Greek epigrams extant. Polyenus tant in the first book of the Anthologia. The Poly\u00e6- Polyanthus nus whom it most concerns us to know about, is the author of the eight books of the Stratagems of Illustrious Commanders in War. He was probably a Macedonian, and perhaps a soldier in the early part of his life; but of this there is no certainty. He was undoubtedly a rhetorician and a pleader of causes; and appears, from the dedication of his work to the emperors Antoninus and Ver"
+  }
+ },
+ {
+  "id": 444,
+  "keep_key": "POMOERIUM",
+  "drop_key": "POMORIUM",
+  "keep_display": "POMOERIUM",
+  "drop_display": "POMORIUM",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.727,
+  "text_a": {
+   "headword": "POMOERIUM",
+   "snippet": "POMOERIUM, in Roman antiquity, was, according to Livy, that space of ground, both within and without the walls, which the augurs, at the first building of cities, solemnly consecrated, and on which no edifices were allowed to be raised. Plutarch gives this account of the ceremony of drawing the pomcerium: \"They dug a trench, and threw into it the first-fruits of all things, either good by custom, or necessary by nature; and every man taking a small turf of earth of the country from whence he came, they cast them in promiscuously. Then making this trench their centre, they described the city in"
+  },
+  "text_b": {
+   "headword": "POMORIUM",
+   "snippet": "POMORIUM, in Roman antiquity, was, according to Livy, that space of ground, both within and without the walls, which the augurs, at the first building of cities, solemnly consecrated, and on which no edifices were allowed to be raised. Plutarch gives this account of the ceremony of drawing the pomorium: \"They dug a trench, and threw into it the first fruits of all things, either good by custom, or necessary by nature; and every man taking a small turf of earth of the country from whence he came, they cast them in promiscuously. Then making this trench their centre, they described the city in a"
+  }
+ },
+ {
+  "id": 445,
+  "keep_key": "PORPHYRYS",
+  "drop_key": "PORPHYRS",
+  "keep_display": "PORPHYRY-Shell",
+  "drop_display": "PORPHYR-Shell",
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.66,
+  "text_a": {
+   "headword": "PORPHYR-Shell",
+   "snippet": "PORPHYR-Shell. See MUREX, CONCHOLGY INDEX.PORPITES, the HAIR-BUTTON STONE, in Natural History, a name given by some authors to a small species of fossil coral; which is usually of a rounded figure considerably flattened, and striated from the centre to the circumference. These are of different sizes and of different colours, as grayish, whitish, brownish, or bluish, and are usually found immersed in stone."
+  },
+  "text_b": {
+   "headword": "PORPHYRY-Shell",
+   "snippet": "PORPHYRY-Shell, a species of MUREX."
+  }
+ },
+ {
+  "id": 446,
+  "keep_key": "PYRRHICA",
+  "drop_key": "PYRRHICHA",
+  "keep_display": "PYRRHICA",
+  "drop_display": "PYRRHICHA",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.95,
+  "text_a": {
+   "headword": "PYRRHICA",
+   "snippet": "PYRRHICA, in Antiquity, a kind of exercise on horseback, or a feigned combat, for the exercise of the cavalry. It was so called from its inventor Pyrrhichus or Pyrrhus of Cydonia, who first taught the Cretans to march in measure and cadence to battle, and to observe the Pyrrhic pace. Others derive the name from Pyrrhus the son of Achilles, who instituted this exercise at the obsequies of his father; but Aristotle says that it was Achilles himself who invented it. The Romans called it ludus Trojanus, the Trojan games; and Aulus Gellius, de cursu. It is doubtless this exercise which we see repre"
+  },
+  "text_b": {
+   "headword": "PYRRHICHA",
+   "snippet": "PYRRHICHA, in antiquity, a kind of exercise on horseback, or a feigned combat, for the exercise of the cavalry."
+  }
+ },
+ {
+  "id": 447,
+  "keep_key": "RENDSBURG",
+  "drop_key": "RENSBURG",
+  "keep_display": "RENDSBURG",
+  "drop_display": "RENSBURG",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.231,
+  "text_a": {
+   "headword": "RENDSBURG",
+   "snippet": "RENDSBURG, the frontier town in Holstein, is regularly built, and better fortified than any in the Danish dominions. It is situated on a canal which runs from the Baltic. This is a work of considerable commercial consequence, and deserves to be particularly noticed. It has its source three miles north of Keil, forming the boundary of Holstein and Sleswick, and by means of it ships of 140 tons can come up from the Baltic. This canal was begun in 1777, and it is intended to make it stretch across the whole peninsula, the utility of which will be clearly perceived by all those who are acquainted "
+  },
+  "text_b": {
+   "headword": "RENSBURG",
+   "snippet": "RENSBURG, the frontier town in Holstein, is regularly built, and better fortified than any in the Danish dominions. It is situated on a canal which runs from the Baltic. This is a work of considerable commercial consequence, and deserves to be particularly noticed. It has its source three miles north of Keil, forming the boundary of Holstein and Sleswick, and by means of it ships of 140 tons can come up from the Baltic. This canal was begun in 1777, and it is intended to make it stretch across the whole peninsula, the utility of which will be clearly perceived by all those who are acquainted w"
+  }
+ },
+ {
+  "id": 448,
+  "keep_key": "RESCRIPT",
+  "drop_key": "RESSCRIPT",
+  "keep_display": "RESCRIPT",
+  "drop_display": "RESSCRIPT",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.938,
+  "text_a": {
+   "headword": "RESCRIPT",
+   "snippet": "RESCRIPT, an answer delivered by an emperor, or a pope, when consulted by particular persons on some difficult question or point of law, to serve as a decision thereof."
+  },
+  "text_b": {
+   "headword": "RESSCRIPT",
+   "snippet": "RESSCRIPT, an answer delivered by an emperor, or a pope, when consulted by particular persons on some difficult question or point of law, to serve as a decision thereof."
+  }
+ },
+ {
+  "id": 449,
+  "keep_key": "ROERMOND",
+  "drop_key": "ROERMONDE",
+  "keep_display": "ROERMOND",
+  "drop_display": "ROERMONDE",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.77,
+  "text_a": {
+   "headword": "ROERMOND",
+   "snippet": "ROERMOND, or RUREMONDE, one of the circles into which the province of Limburg is divided. It contains six cantons. The capital is the city of the same name, which stands on the left bank of the Maas, where the river Roer falls into it. It is fortified, but not strongly, and contains 4480 inhabitants, who make woollen cloths and carry on trade by the river. Long. 5. 53. 54. E. Lat. 51. 11. 48. N."
+  },
+  "text_b": {
+   "headword": "ROERMONDE",
+   "snippet": "ROERMONDE (Fr. Ruremonde), a strongly-fortified town in the Dutch province of Limburg, at the confluence of the Roer with the Maas or Meuse, 28 miles N. by E. of Maastricht. It has broad, regular streets, and a fine bridge across the Roer, leading to the suburb of St Jacob. The chief buildings are the cathedral in the Byzantine style, episcopal palace, spacious town-hall, convent, and hospital. There are here a college and several schools. Woollen cloth, silk, paper, leather, and beer are manufactured, and there are also bleach-fields, dye-works, flour-mills, &c. Pop. (1850) 7172."
+  }
+ },
+ {
+  "id": 450,
+  "keep_key": "ROSCCHILD",
+  "drop_key": "ROSCHILD",
+  "keep_display": "ROSCCHILD",
+  "drop_display": "ROSCHILD",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.562,
+  "text_a": {
+   "headword": "ROSCCHILD",
+   "snippet": "ROSCCHILD, a town of Denmark, in the isle of Zealand, with a bishop's see, and a small university. It is famous for a treaty concluded here in 1658; and in the great church there are several tombs of the kings of Denmark. It is seated at the bottom of a small bay, in E. Long. 12. 20. N. Lat. 55. 40."
+  },
+  "text_b": {
+   "headword": "ROSCHILD",
+   "snippet": "ROSCHILD, a town of Denmark, in the isle of Zealand, with a bishop's see and a small university. It is famous for a treaty concluded here in 1658; and in the great church there are several tombs of the kings of Denmark. It is seated at the bottom of a small bay, in E. Long. 12. 20. N. Lat. 55. 40."
+  }
+ },
+ {
+  "id": 451,
+  "keep_key": "SCORPAENA",
+  "drop_key": "SCORPENA",
+  "keep_display": "SCORP\u00c6NA",
+  "drop_display": "SCORPENA",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.867,
+  "text_a": {
+   "headword": "SCORP\u00c6NA",
+   "snippet": "SCORP\u00c6NA, a genus of fishes belonging to the order thoracici. See ICHTHYOLOGY Index."
+  },
+  "text_b": {
+   "headword": "SCORPENA",
+   "snippet": "SCORPENA, in ichthyology, a genus belonging to the order of thoracici. The head is large and sharp; the eyes are near each other; there are teeth in the jaws, palate, and fauces; and there are seven rays in the membrane of the gill. The species are three, viz. the porcus, serosa, and horruda. According to Mr Willoughby, the scorpana is a fish of the anguilliform kind, called by the people of Corawall father-losher. Scorpana is also the name of a fish caught in many parts of the Mediterranean. It seldom grows to more than a pound weight. Its body is long, but not flattened, and is moderately th"
+  }
+ },
+ {
+  "id": 452,
+  "keep_key": "SCORPENA",
+  "drop_key": "SCORPIENA",
+  "keep_display": "SCORPENA",
+  "drop_display": "SCORPIENA",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.867,
+  "text_a": {
+   "headword": "SCORPENA",
+   "snippet": "SCORPENA, in ichthyology, a genus belonging to the order of thoracici. The head is large and sharp; the eyes are near each other; there are teeth in the jaws, palate, and fauces; and there are seven rays in the membrane of the gill. The species are three, viz. the porcus, serosa, and horruda. According to Mr Willoughby, the scorpana is a fish of the anguilliform kind, called by the people of Corawall father-losher. Scorpana is also the name of a fish caught in many parts of the Mediterranean. It seldom grows to more than a pound weight. Its body is long, but not flattened, and is moderately th"
+  },
+  "text_b": {
+   "headword": "SCORPIENA",
+   "snippet": "SCORPIENA, in ichthyology, a genus belonging to the order of thoracii. The head is large and sharp; sharp; the eyes are near each other; there are teeth in the jaws, palate, and fauces; and there are seven rays in the membrane of the gill. The species are three."
+  }
+ },
+ {
+  "id": 453,
+  "keep_key": "SEIGNORY",
+  "drop_key": "SEIGNIORY",
+  "keep_display": "SEIGNORY",
+  "drop_display": "SEIGNIORY",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.658,
+  "text_a": {
+   "headword": "SEIGNIORY",
+   "snippet": "SEIGNIORY, is borrowed from the French seigneurie, i. e. dominatus, imperium, principatus; and signifies with us a manor or lordship, seignory de fohemans. Seignory in gross, seems to be the title of him who is not lord by means of any manor, but immediately in his own person; as tenure in capite, whereby one holds of the king as of his crown, is seignory in gross."
+  },
+  "text_b": {
+   "headword": "SEIGNORY",
+   "snippet": "SEIGNORY, is borrowed from the French seigneur, i. e. dominator, imperium, principatus; and signifies with us a manor or lordship, seignory de fokenant. Seignory in gross, seems to be the title of him who is not lord by means of any manor, but immediately in his own person; as tenure in capite, whereby one holds of the king as of his crown, is seignory in gross."
+  }
+ },
+ {
+  "id": 454,
+  "keep_key": "SELENITE",
+  "drop_key": "SELENITAE",
+  "keep_display": "SELENITE",
+  "drop_display": "SELENIT\u00c6",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.795,
+  "text_a": {
+   "headword": "SELENIT\u00c6",
+   "snippet": "SELENIT\u00c6, moon-stone, in natural history, a class of fossils, naturally and essentially simple; not inflammable, nor soluble in water; composed of slender filaments, ranged into fine and even thin flakes, and those disposed into regular figures, in the different genera, approaching to a rhomboide, a hexagonal column, or a rectangled inequilateral parallelogram; file-like the talcs, but that not only horizontally, but perpendicularly also; flexible in a small degree, but not at all elastic; not fermenting with acid menstrua, and readily calcining in the fire. Of this class Dr Hill makes seven o"
+  },
+  "text_b": {
+   "headword": "SELENITE",
+   "snippet": "SELENITE, in Mineralogy, the crystallized sulphate of lime or gypsum. See LIME, in MINERALOGY Index. Selenite literally signifies moon-stone, and is pensive of the colour and soft lustre of the mineral."
+  }
+ },
+ {
+  "id": 455,
+  "keep_key": "SELENITE",
+  "drop_key": "SELENITES",
+  "keep_display": "SELENITE",
+  "drop_display": "SELENITES",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.875,
+  "text_a": {
+   "headword": "SELENITE",
+   "snippet": "SELENITE, in Mineralogy, the crystallized sulphate of lime or gypsum. See LIME, in MINERALOGY Index. Selenite literally signifies moon-stone, and is pensive of the colour and soft lustre of the mineral."
+  },
+  "text_b": {
+   "headword": "SELENITES",
+   "snippet": "SELENITES, in natural history, the name of a large class of fossils, the characters of which are these: they are bodies composed of slender and scarce visible filaments, arranged into fine, even, and thin flakes; and those disposed into regular figures, in the several different genera, approaching to a rhomboide, or hexangular column, or a rectangled parallelogram; siffle, like the tales, but they not only lie in a horizontal, but also in a perpendicular direction: they are flexible in a small degree, but not at all elastic; they do not ferment with acid menstrua, but readily calcine in the fi"
+  }
+ },
+ {
+  "id": 456,
+  "keep_key": "SEPIARIA",
+  "drop_key": "SEPIARIAE",
+  "keep_display": "SEPIARIA",
+  "drop_display": "SEPIARI\u00c6",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.8,
+  "text_a": {
+   "headword": "SEPIARIA",
+   "snippet": "SEPIARIZE, (from sepes, \"a hedge\"), the name of the 24th order of Linnaeus's Fragments of a Natural Method, consisting of a beautiful collection of woody plants, some of which, from their size and elegance, are very proper furniture for hedges. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "SEPIARI\u00c6",
+   "snippet": "SEPIARI\u00c6, (from sep\u0113s, \"a hedge\"), the name of the 44th order of Linnaeus's Fragments of a Natural Method, consisting of a beautiful collection of woody plants, some of which, from their size and elegance, are very proper furniture for hedges. See BOTANY Index."
+  }
+ },
+ {
+  "id": 457,
+  "keep_key": "SICILIAN",
+  "drop_key": "SICILIANA",
+  "keep_display": "SICILIAN",
+  "drop_display": "SICILIANA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.25,
+  "text_a": {
+   "headword": "SICILIAN",
+   "snippet": "SICILIAN, in Music, denotes a kind of gay sprightly air, or dance, probably invented in Sicily, somewhat of the nature of an English jig; usually marked with the characters \\frac{6}{8}, or \\frac{12}{8}. It consists of two strains; the first of four, and the second of eight, bars or measures."
+  },
+  "text_b": {
+   "headword": "SICILIANA",
+   "snippet": "SICILIANA, the name of an ancient dance in 9 time, slow in movement, and simple and touching in its melody."
+  }
+ },
+ {
+  "id": 458,
+  "keep_key": "SINECURE",
+  "drop_key": "SINECURES",
+  "keep_display": "SINECURE",
+  "drop_display": "SINE-CURES",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.844,
+  "text_a": {
+   "headword": "SINECURE",
+   "snippet": "SINECURE, a nominal office, which has a revenue without any employment."
+  },
+  "text_b": {
+   "headword": "SINECURES",
+   "snippet": "SINECURES, ecclesiastical benefices without cure of souls."
+  }
+ },
+ {
+  "id": 459,
+  "keep_key": "SPINACIA",
+  "drop_key": "SPINACHIA",
+  "keep_display": "SPINACIA",
+  "drop_display": "SPINACHIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.839,
+  "text_a": {
+   "headword": "SPINACHIA",
+   "snippet": "SPINACHIA, SPINACH; a genus of the pentandra order, belonging to the dioecia class of plants. There are two species. The common species intended for winter use should be sown on an open spot of ground in the latter end of July; observing to do it if possible when the weather is rainy. When the young plants are come up, the weeds must be destroyed, and the plants left at about five inches asunder. The ground being kept clear of weeds, the spinach will be fit for use in October. The way of gathering it to advantage is only to take off the longest leaves, leaving those in the centre to grow bigge"
+  },
+  "text_b": {
+   "headword": "SPINACIA",
+   "snippet": "SPINACIA, SPINAGE, in botany: A genus of plants belonging to the class of dicot, and to the order of pentandria; and in the natural system arranged under the 12th order, Holocarpacea. The male calyx is quinquepartite; there is no corolla; the female calyx is quadrifid; no corolla; there are four styles, and one seed within the indurated calyx. There are only two species, the oleracea and fera. 1. The oleracea, common spinage, has sessile fruits and sagittated leaves. It has been cultivated in Britain since 1568, but it is not known from what country it was originally brought. When intended for"
+  }
+ },
+ {
+  "id": 460,
+  "keep_key": "SUFFRUTEX",
+  "drop_key": "SUFRUTEX",
+  "keep_display": "SUFFRUTEX",
+  "drop_display": "SUFRUTEX",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SUFFRUTEX",
+   "snippet": "SUFFRUTEX, among botanists, denotes an under-shrub, or the lowest kind of woody plants, as lavender."
+  },
+  "text_b": {
+   "headword": "SUFRUTEX",
+   "snippet": "SUFRUTEX, among botanists, denotes an under-shrub, or the low kind of woody plants, as lavender, rue, &c."
+  }
+ },
+ {
+  "id": 461,
+  "keep_key": "TENERIFF",
+  "drop_key": "TENERIFFE",
+  "keep_display": "TENERIFF",
+  "drop_display": "TENERIFFE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.163,
+  "text_a": {
+   "headword": "TENERIFF",
+   "snippet": "TENERIFF, an island of Africa, and one of the Canaries, being the most considerable for riches, trade, and extent. It lies to the south of the island of Salvages, to the west of the Grand Canary, to the north of the island of Gomera, and to the east of that of Palma. It is of a triangular form, being about 45 miles in length and 20 in breadth; and in the centre is the famous peak, called by the natives El Pico de Teyde, which in clear weather may be seen at the distance of 120 or even 140 miles, like a thin blue vapour very little darker than the sky. The most frequented harbour is called Sant"
+  },
+  "text_b": {
+   "headword": "TENERIFFE",
+   "snippet": "TENERIFFE, one of the Canary Islands, situated off the western coast of Africa. Long. 17. W. Lat. 28. 20. N. See CANARIES."
+  }
+ },
+ {
+  "id": 462,
+  "keep_key": "TERRASSON",
+  "drop_key": "TERRASON",
+  "keep_display": "TERRASSON",
+  "drop_display": "TERRASON",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.597,
+  "text_a": {
+   "headword": "TERRASON",
+   "snippet": "TERRASON, ABBE JOHN, a French writer, born at Lyons in 1669. He distinguished himself in the dispute concerning Homer, between La Motte and Madame Dacier, by writing a Dissertation contre l'iliade. He wrote a political and moral romance called Sethos, full of learning and philosophy; and another capital work of his is a French translation of Diodorus Siculus. He died in 1750."
+  },
+  "text_b": {
+   "headword": "TERRASSON",
+   "snippet": "TERRASSON (Abb\u00e9 John), a French writer born at Lyons in 1669. He distinguished himself in the dispute concerning Homer, between La Motte and Madam Dacier, by writing a Dissertation contre l' shade. He wrote a political and moral romance called Selhor, full of learning and philosophy; and another capital work of his is a French translation of Diogenes Siculus. He died in 1750."
+  }
+ },
+ {
+  "id": 463,
+  "keep_key": "TETRODON",
+  "drop_key": "TETRAODON",
+  "keep_display": "TETRODON",
+  "drop_display": "TETRAODON",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.595,
+  "text_a": {
+   "headword": "TETRAODON",
+   "snippet": "TETRAODON, a genus of fishes, belonging to the order of amphibians. The jaws are bony, stretched out, and cloven at the point: there is a linear aperture; no ventral fins. There are seven species; of which the most remarkable is the lineatus, called by Mr Haselquist sahaka, which is the Egyptian and Arabic name. It has of late been found in the Nile about Cairo, but was never known in former times. It is said to grow to a prodigious size. When just caught, it pricks the skin if it is taken in the bare hands, and produces small pustules in the same manner as nettles. The flesh is poisonous. Mr "
+  },
+  "text_b": {
+   "headword": "TETRODON",
+   "snippet": "TETRODON, in ichthyology; a genus of fishes arranged by Linnaeus under the class of amphibia, and order of nantes; but placed by Gmelin under the class of pisces, and order of branchiostei. The jaws are bony, stretched out, and cloven at the point; the aperture of the gills is linear; the body is muricated beneath, and there are no ventral fins. There are 13 species: of which the most remarkable is the lineatus, called by Mr Hasselquist fabaka, which is the Egyptian and Arabic name. It has of late been found in the Nile about Cairo, but was never known in former times. It is said to grow to a "
+  }
+ },
+ {
+  "id": 464,
+  "keep_key": "VESTIBLE",
+  "drop_key": "VESTIBULE",
+  "keep_display": "VESTIBLE",
+  "drop_display": "VESTIBULE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.821,
+  "text_a": {
+   "headword": "VESTIBLE",
+   "snippet": "VESTIBLE, or VESTIBULE, in Architecture, a kind of entrance into a large building; being an open place before the hall, or at the bottom of the staircase."
+  },
+  "text_b": {
+   "headword": "VESTIBULE",
+   "snippet": "VESTIBULE, in Architecture, a kind of entrance into a large building; being an open place before the hall, or at the bottom of the staircase."
+  }
+ },
+ {
+  "id": 465,
+  "keep_key": "ALMUCANTARISTAFF",
+  "drop_key": "ALMUCANTARSSTAFF",
+  "keep_display": "ALMUCANTARI-STAFF",
+  "drop_display": "ALMUCANTARS-STAFF",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.938,
+  "content_jaccard": 0.833,
+  "text_a": {
+   "headword": "ALMUCANTARI-STAFF",
+   "snippet": "ALMUCANTARI-STAFF, is an instrument usually made of pear-tree or box, having an arch of 15 degrees; used to take observations of the sun, about the time of its rising and setting; in order to find the amplitude, and consequently the variation of the compass."
+  },
+  "text_b": {
+   "headword": "ALMUCANTARS-STAFF",
+   "snippet": "ALMUCANTARS-STAFF, is an instrument usually made of pear-tree or box, having an arch of fifteen degrees; used to take observations of the sun, about the time of its rising and setting; in order to find the amplitude, and consequently the variation of the compass."
+  }
+ },
+ {
+  "id": 466,
+  "keep_key": "ABAISSED",
+  "drop_key": "ABAISED",
+  "keep_display": "ABAISSED",
+  "drop_display": "ABAISED",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ABAISED",
+   "snippet": "ABAISED, Abaisse, in heraldry, an epithet applied to the wings of eagles, &c. when the tip looks downwards to the point of the shield, or when the wings are shut, the natural way of bearing them being extended."
+  },
+  "text_b": {
+   "headword": "ABAISSED",
+   "snippet": "ABAISSED, Abaisse, in heraldry, an epithet applied to the wings of eagles, &c. when the tip looks downwards to the point of the shield, or when the wings are shut, the natural way of bearing them being extended."
+  }
+ },
+ {
+  "id": 467,
+  "keep_key": "ACERRAE",
+  "drop_key": "ACCERRAE",
+  "keep_display": "ACERR\u00c6",
+  "drop_display": "ACCERR\u00c6",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.5,
+  "text_a": {
+   "headword": "ACCERR\u00c6",
+   "snippet": "ACCERR\u00c6, the ancient name of a town on the Clauis, in Campania, not far from Naples, (Virgil;) now ACCERRA.\u2014The name also of another town, (Plutarch, Polybius,) now called la Girola, in the territory and to the south-east of Lodi, where the rivulet Serio falls into the Adda, to the west of Cremona and north of Placentia."
+  },
+  "text_b": {
+   "headword": "ACERR\u00c6",
+   "snippet": "ACERR\u00c6, the pots wherein incense was burnt."
+  }
+ },
+ {
+  "id": 468,
+  "keep_key": "AELFRIC",
+  "drop_key": "AELFERIC",
+  "keep_display": "\u00c6LFRIC",
+  "drop_display": "\u00c6LFERIC",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "\u00c6LFERIC",
+   "snippet": "\u00c6LFERIC, an eminent ecclesiastic of the 10th century, was the son of an earl of Kent, and a monk of the Benedictine order in the monastery of Abingdon. In 963, he was settled in the cathedral of Winchester, under Athelwold the bishop, and undertook the instruction of the youth of the diocese, for which purpose he compiled a Latin Saxon vocabulary, and some Latin colloquies. He also translated from the Latin into Saxon many of the historical books of the Old Testament. While he resided at Winchester he drew up Canons, which are a kind of charge to be delivered by the bishops to their clergy. He"
+  },
+  "text_b": {
+   "headword": "\u00c6LFRIC",
+   "snippet": "\u00c6LFRIC, an eminent ecclesiastic of the 10th century, was the son of an earl of Kent, and a monk of the Benedictine order in the monastery of Abingdon. In 963, he was settled in the cathedral of Winchester, under Athelwold the bishop, and undertook the instruction of the youth of the diocese, for which purpose he compiled a Latin Saxon vocabulary, and some Latin colloquies. He also translated from the Latin into Saxon many of the historical books of the Old Testament. While he resided at Winchester he drew up Canons, which are a kind of charge to be delivered by the bishops to their clergy. He "
+  }
+ },
+ {
+  "id": 469,
+  "keep_key": "AERSCHOT",
+  "drop_key": "AERSHOT",
+  "keep_display": "AERSCHOT",
+  "drop_display": "AERSHOT",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.225,
+  "text_a": {
+   "headword": "AERSCHOT",
+   "snippet": "AERSCHOT, a town of the Austrian Netherlands, in the duchy of Brabant, and capital of the duchy of Aerschot. It is seated on the river Demur, ten miles east of Malines or Mechlin, and eight north of Louvain. E. Long. 5. 44. N. Lat. 51."
+  },
+  "text_b": {
+   "headword": "AERSHOT",
+   "snippet": "AERSHOT, a town in the Netherlands, in the duchy of Brabant, and capital of the duchy of Aershot. It is seated on the river Demur, ten miles east of Malines or Mechlin, and eight north of Louvain. E. Long. 5. 4. N. Lat. 51. 15."
+  }
+ },
+ {
+  "id": 470,
+  "keep_key": "AGUILAR",
+  "drop_key": "AGUILLAR",
+  "keep_display": "AGUILAR de la Frontera",
+  "drop_display": "AGUILLAR Del Campo",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.867,
+  "text_a": {
+   "headword": "AGUILAR Del Campo",
+   "snippet": "AGUILAR Del Campo, a town of Old Castile, with the title of marquisate, about fifteen leagues north of the city of Burgos."
+  },
+  "text_b": {
+   "headword": "AGUILLAR Del Campo",
+   "snippet": "AGUILLAR Del Campo, a town of Old Castile, with the title of marquisate, about 15 leagues north of the city of Burgos."
+  }
+ },
+ {
+  "id": 471,
+  "keep_key": "ALCMENA",
+  "drop_key": "ALCMEENA",
+  "keep_display": "ALCMENA",
+  "drop_display": "ALCMEENA",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.11"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.775,
+  "text_a": {
+   "headword": "ALCMEENA",
+   "snippet": "ALCMEENA, the daughter of Electryo king of Myc\u00e6n\u00e6, and wife of Amphitryon. Jupiter putting on the shape of her husband while he was abroad in the wars, begot Hercules upon her: he made that night as long as three ordinary ones."
+  },
+  "text_b": {
+   "headword": "ALCMENA",
+   "snippet": "ALCMENA, the daughter of Electryo king of Mycen\u00e6, and wife of Amphitryon. Jupiter putting on the shape of her husband while he was abroad in the wars, begot Hercules upon her: he made that night as long as three ordinary ones."
+  }
+ },
+ {
+  "id": 472,
+  "keep_key": "ALFDOUCH",
+  "drop_key": "ALFOUCH",
+  "keep_display": "ALFDOUCH",
+  "drop_display": "ALFOUCH",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.9,
+  "text_a": {
+   "headword": "ALFDOUCH",
+   "snippet": "ALFDOUCH, a name given by the Moors to a sort of vermicelli, which they make of flour and water, and are very fond of in their entertainments."
+  },
+  "text_b": {
+   "headword": "ALFOUCH",
+   "snippet": "ALFOUCH, a name given by the Moors to a sort of vermicelli, which they make of flour and water, and are very fond of in their entertainments."
+  }
+ },
+ {
+  "id": 473,
+  "keep_key": "ALGAROTH",
+  "drop_key": "ALGAROT",
+  "keep_display": "ALGAROTH",
+  "drop_display": "ALGAROT",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.694,
+  "text_a": {
+   "headword": "ALGAROT",
+   "snippet": "ALGAROT, in chemistry, an Arabic term for an emetic powder, prepared from regulus of antimony, dissolved in acids, and separated by repeated lotions in warm water."
+  },
+  "text_b": {
+   "headword": "ALGAROTH",
+   "snippet": "ALGAROTH, in Chemistry, is a white oxide of antimony, which is obtained by washing the butter or oxyminate with pure water. See CHIMISTRY INDEX."
+  }
+ },
+ {
+  "id": 474,
+  "keep_key": "ALICANT",
+  "drop_key": "ALICANTE",
+  "keep_display": "ALICANT",
+  "drop_display": "ALICANTE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALICANT",
+   "snippet": "ALICANT, a large sea-port town in the province of Valencia, and territory of Segura. It is seated between the mountains and the sea, and has a castle deemed impregnable. The port is defended by three bastions furnished with artillery. To prevent the visits of the Algerine pirates, watch-towers were built to give notice of the approach of an enemy's ship. It was taken from the Moors in 1264. The castle was taken by the English in 1706, and held out a siege of two years before it was retaken by the French and Spaniards, and at last surrendered upon honourable terms, after part of the rock was bl"
+  },
+  "text_b": {
+   "headword": "ALICANTE",
+   "snippet": "ALICANTE, a city of Spain, in the province of Valencia, with a port on the Mediterranean Sea. The city forms a half-moon on the sea-shore, and is defended by a castle 1000 feet in height, built on a rock; and the bay in which vessels are anchored is well protected by various batteries. The commerce of this port is very considerable, and its exports are consigned to every port of the north of Europe. Two lakes on the coast furnish a large supply of salt made from evaporation, which is conveyed by English and Swedish ships. A fertile plain called the Luerta, near the city, which has been furnish"
+  }
+ },
+ {
+  "id": 475,
+  "keep_key": "ALLEGAS",
+  "drop_key": "ALLEGEAS",
+  "keep_display": "ALLEGAS",
+  "drop_display": "ALLEGEAS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALLEGAS",
+   "snippet": "ALLEGAS, or ALLEGIAS, a stuff manufactured in the East-Indies. There are two sorts of them; some are of cotton, and others of several kinds of herbs, which are spun like flax and hemp. Their length and breadth are of eight ells, by five, six, or seven eighths; and of twelve ells, by three-fourths, or five-eighths."
+  },
+  "text_b": {
+   "headword": "ALLEGEAS",
+   "snippet": "ALLEGEAS, or ALLEGIAS, a stuff manufactured in the East Indies. There are two sorts of them; some are of cotton, and others of several kinds of herbs, which are spun like flax and hemp. Their length and breadth are of eight ells, by five, six, or seven eighths; and of twelve ells, by three-fourths or five-eighths."
+  }
+ },
+ {
+  "id": 476,
+  "keep_key": "ALMUGGIM",
+  "drop_key": "ALMUGIM",
+  "keep_display": "ALMUGGIM",
+  "drop_display": "ALMUGIM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.684,
+  "text_a": {
+   "headword": "ALMUGGIM",
+   "snippet": "ALMUGGIM, ALMIGGIM, or ALMUG TREE, a certain kind of wood mentioned in the first book of Kings (x. 11.), which the Vulgate translates ligna thyna, and the Septuagint veroug wood. The Rabbits generally render it coral; others, ebony, brasil, or pine. But it is observed, that the almug tree can by no means be coral, because that is not fit for the purposes that the Scripture tells us the almug tree Almunecar was used, such as musical instruments, staircases, &c. The word thyinum is a name for the citron tree, known to the ancients, and very much esteemed for its sweet odour and great beauty. It "
+  },
+  "text_b": {
+   "headword": "ALMUGIM",
+   "snippet": "ALMUGIM, or ALMUG-TREE, a certain kind of wood mentioned in the first book of Kings, (x. 11.) which the vulgare translates ligna thyna, and the Septuagint wrought wood. The Rabbins generally render it coral; others, ebony, brasil, or pine. But it is observed, that the almug-tree can by no means be coral, because that wood is not fit for the purposes that the Scripture tells us the almug-tree was used, such as musical instruments, stair-cases, &c. The word thyinum is a name for the citron-tree, known to the ancients, and very much esteemed for its sweet odour and great beauty. It came from Maur"
+  }
+ },
+ {
+  "id": 477,
+  "keep_key": "ALQUIER",
+  "drop_key": "ALQUIERE",
+  "keep_display": "ALQUIER",
+  "drop_display": "ALQUIERE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.697,
+  "text_a": {
+   "headword": "ALQUIER",
+   "snippet": "ALQUIER, a liquid measure used in Portugal to measure oil, two of which make an almond."
+  },
+  "text_b": {
+   "headword": "ALQUIERE",
+   "snippet": "ALQUIERE, a measure used at Lisbon for dry goods, sixty of which equal a moye, or 23.03 English bushels."
+  }
+ },
+ {
+  "id": 478,
+  "keep_key": "AMBRACIA",
+  "drop_key": "AMBACIA",
+  "keep_display": "AMBRACIA",
+  "drop_display": "AMBACIA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.94,
+  "text_a": {
+   "headword": "AMBACIA",
+   "snippet": "AMBACIA, one of the most considerable cities of ancient Epirus, situated on the river Aracthus, at a small distance from the sea. At first it was a free city; but was afterwards reduced by the \u00c6acidae kings of Epirus, who chose it for the place of their residence. In process of time, the \u00c6tolians made themselves masters of it, and held it till the year before Christ 189, when it fell into the hands of the Romans. At this time Ambracia was a place of great strength. It was defended on one side by the river Aracthus, and on the other by steep and craggy hills; and surrounded with a high and thic"
+  },
+  "text_b": {
+   "headword": "AMBRACIA",
+   "snippet": "AMBRACIA, one of the most considerable cities of ancient Epirus, situated on the river Arachus, at a small distance from the sea. At first it was a free city; but was afterwards reduced by the \u00c6acidae kings of Epirus, who chose it for the place of their residence. In process of time, the \u00c6tolians made themselves masters of it, and held it till the year before Christ 189, when it fell into the hands of the Romans. At this time Ambracia was a place of great strength. It was defended on one side by the river Arachus, and on the other by steep and craggy hills; and surrounded with a high and thick"
+  }
+ },
+ {
+  "id": 479,
+  "keep_key": "AMMANIA",
+  "drop_key": "AMMANNIA",
+  "keep_display": "AMMANIA",
+  "drop_display": "AMMANNIA",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.412,
+  "text_a": {
+   "headword": "AMMANIA",
+   "snippet": "AMMANIA, a genus of the monogynia order belonging to the tetrandria class of plants.\u2014Of this genus there are three species enumerated; all of them natives of warm climates. They have no beauty or other remarkable property, and consequently merit no further description."
+  },
+  "text_b": {
+   "headword": "AMMANNIA",
+   "snippet": "AMMANNIA, in botany, a genus of the tetrandria monogynia class. The corolla consists of four petals inserted into the calix, which has eight teeth. The capsule has four cells. There are three species of ammannia, viz. the latifolia, and ramiflor, both natives of America; and the baccifera, a native of China."
+  }
+ },
+ {
+  "id": 480,
+  "keep_key": "AMYRAULT",
+  "drop_key": "AMYRAUT",
+  "keep_display": "AMYRAULT, MOSES",
+  "drop_display": "AMYRAUT",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.956,
+  "text_a": {
+   "headword": "AMYRAULT",
+   "snippet": "AMYRAULT, MOSES, an eminent French Protestant divine, born at Bourguignon in Touraine in 1566. He studied at Saumur, where he was chosen professor of theology; and his learned works gained him the esteem of Catholics as well as Protestants, particularly of Cardinal Richelieu, who consulted him on a plan of reuniting their churches, which, however, as may well be supposed, came to nothing. He published a piece in which he attempted to explain the mystery of predestination and grace, which occasioned a controversy between him and some other divines. He also wrote, An Apology for the Protestants;"
+  },
+  "text_b": {
+   "headword": "AMYRAUT",
+   "snippet": "AMYRAUT, Moses, an eminent French Protestant divine, born at Bourgueuil in Touraine in 1596. He studied at Saumur, where he was chosen professor of divinity; and his learned works gained him the esteem of Catholics as well as Protestants, particularly of Cardinal Richelieu, who consulted him on a plan of reuniting their churches, which, however, as may well be supposed, came to nothing. He published a piece, in which he attempted to explain the mystery of predestination and grace, which occasioned a controversy between him and some other divines. He also wrote An Apology for the Protestants, A"
+  }
+ },
+ {
+  "id": 481,
+  "keep_key": "ANAEDEIA",
+  "drop_key": "ANADEIA",
+  "keep_display": "AN\u00c6DEIA",
+  "drop_display": "ANADEIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.633,
+  "text_a": {
+   "headword": "ANADEIA",
+   "snippet": "ANADEIA, in antiquity, a denomination given to a silver stool placed in the Areopagus, on which the defendant, or person accused, was seated for examination. The word is Greek, Anadina, which imports impudence; but, according to Junius's correction, it should rather be Anadina, q. d. innocence. The plaintiff, or accuser, was placed on an opposite stool called hybris, or injury; here he proposed three questions to the party accused, to which positive answers were to be given. The first, Are you guilty of this fact? The second, How did you commit the fact? The third, Who were your accomplices?"
+  },
+  "text_b": {
+   "headword": "AN\u00c6DEIA",
+   "snippet": "AN\u00c6DEIA, in Grecian antiquity, a stool whereon the accused person was placed to make his defence."
+  }
+ },
+ {
+  "id": 482,
+  "keep_key": "ANAPAEST",
+  "drop_key": "ANAPEST",
+  "keep_display": "ANAP\u00c6ST",
+  "drop_display": "ANAPEST",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ANAP\u00c6ST",
+   "snippet": "ANAP\u00c6ST, in ancient poetry, a foot consisting of two short syllables and one long: Such is the word sc\u014dpilos. It is just the reverse of the dactyl."
+  },
+  "text_b": {
+   "headword": "ANAPEST",
+   "snippet": "ANAPEST, in ancient poetry, a foot consisting of two short syllables, and one long: Such is the word sc\u014dp\u016bl\u014ds. It is just the reverse of the dactyl."
+  }
+ },
+ {
+  "id": 483,
+  "keep_key": "ANGITIA",
+  "drop_key": "ANGITIAE",
+  "keep_display": "ANGITIA",
+  "drop_display": "ANGITIAE LUCUS",
+  "keep_eds": [
+   "EB.9",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.756,
+  "text_a": {
+   "headword": "ANGITIA",
+   "snippet": "ANGITIA, LUCUS or NAMUS, (Virg.) situated on the west side of the Lacus Fucinus. The inhabitants are called Lucenses, by Pliny. Angitia was sister of Medea, who taught antidotes against poison and serpents, according to Sil. Italicus. But Servius on Virgil says, that the inhabitants called Medea by this name for the same reason. The town is now called Laco."
+  },
+  "text_b": {
+   "headword": "ANGITIAE LUCUS",
+   "snippet": "ANGITIAE LUCUS or NEMUS, (Virg.), situated on the west side of the Lacus Fucinus. The inhabitants are called Lucenses, by Pliny. Angitia was sister of Medea, who taught antidotes against poison and serpents, according to Sil. Italicus. But Servius on Virgil says, that the inhabitants called Medea by this name for the same reason. The town is now called Luco."
+  }
+ },
+ {
+  "id": 484,
+  "keep_key": "ANTOEICI",
+  "drop_key": "ANTOECI",
+  "keep_display": "ANTOEICI",
+  "drop_display": "ANTOECI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ANTOECI",
+   "snippet": "ANTOECI, in geography, those inhabitants of the earth who live under the same meridian, and at the same distance from the equator; the one toward the north, and the other toward the south. Hence they have the same longitude; and their latitude is also the same, but of a different denomination. They are in the same semicircle of the meridian, but opposite in parallels. They have precisely the same hours of the day and night, but opposite seasons; and the night of the one is always equal to the day of the other."
+  },
+  "text_b": {
+   "headword": "ANTOEICI",
+   "snippet": "ANTOEICI, in geography, those inhabitants of the earth who live under the same meridian, and at the same distance from the equator; the one toward the north, and the other toward the south. Hence they have the same longitude; and their latitude is also the same, but of a different denomination. They are in the same semicircle of the meridian, but opposite in parallels. They have precisely the same hours of the day and night, but opposite seasons; and the night of the one is always equal to the day of the other."
+  }
+ },
+ {
+  "id": 485,
+  "keep_key": "APAUMEE",
+  "drop_key": "APPAUMEE",
+  "keep_display": "APAUMEE",
+  "drop_display": "APPAUMEE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.15"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.886,
+  "text_a": {
+   "headword": "APAUMEE",
+   "snippet": "APAUMEE, in Heraldry, denotes one hand extended, with the full palm appearing, and the thumb and fingers at full length."
+  },
+  "text_b": {
+   "headword": "APPAUMEE",
+   "snippet": "APPAUMEE, in heraldry, denotes one hand extended, with the full palm appearing, and the thumb and fingers at full length."
+  }
+ },
+ {
+  "id": 486,
+  "keep_key": "ARNOBIUS",
+  "drop_key": "ARNOBUS",
+  "keep_display": "ARNOBIUS",
+  "drop_display": "ARNOBUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.916,
+  "text_a": {
+   "headword": "ARNOBIUS",
+   "snippet": "ARNOBIUS, professor of rhetoric at Sicca, in Numidia, towards the end of the third century. It was owing to certain dreams which he had that he became desirous of embracing Christianity. For this purpose he applied to the bishops to be admitted into the church. But they remembering the violence with which he had always opposed the true faith, had some distrust of him; and before they would admit him, insisted on some proofs of his sincerity. In compliance with this demand, he wrote against the Gentiles; wherein he has refuted the absurdities of their religion, and ridiculed their false gods. I"
+  },
+  "text_b": {
+   "headword": "ARNOBUS",
+   "snippet": "ARNOBUS, professor of rhetoric at Sicca, in Numidia, towards the end of the third century. It was owing to certain dreams which he had, that he became desirous of embracing Christianity. For this purpose he applied to the bishops, to be admitted into the church. But they, remembering the violence with which he had always opposed the true faith, had some distrust of him; and, before they would admit him, insisted on some proofs of his sincerity. In compliance with this demand, he wrote against the Gentiles; wherein he has refuted the absurdities of their religion, and ridiculed their false gods"
+  }
+ },
+ {
+  "id": 487,
+  "keep_key": "ARRESTS",
+  "drop_key": "ARRESTIS",
+  "keep_display": "ARRESTS",
+  "drop_display": "ARRESTIS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.2,
+  "text_a": {
+   "headword": "ARRESTIS",
+   "snippet": "ARRESTIS, in farriery, mangy tumours upon a horse's hinder legs, between the ham and the patten."
+  },
+  "text_b": {
+   "headword": "ARRESTS",
+   "snippet": "ARRESTS, in farriery, mangy tumours upon a horse's hinder-legs, between the ham and the pattern."
+  }
+ },
+ {
+  "id": 488,
+  "keep_key": "ASCETIC",
+  "drop_key": "ASCETICS",
+  "keep_display": "ASCETIC",
+  "drop_display": "ASCETICS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.867,
+  "text_a": {
+   "headword": "ASCETIC",
+   "snippet": "ASCETIC, an ancient appellation given to such persons as, in the primitive times, devoted themselves more immediately to the exercises of piety and virtue, in a retired life; and particularly to prayer, abstinence, and mortification. The word is derived from \u03b1\u03c3\u03ba\u03c9\u03c3\u03b9\u03c2, exercitio, \"I exercise.\" Afterwards, when the monks came in fashion, this title was bestowed upon them; especially upon such of them as lived in solitude."
+  },
+  "text_b": {
+   "headword": "ASCETICS",
+   "snippet": "ASCETICS, in church-history, such Christians in the primitive church as enured themselves to great degrees of abstinence and fasting, in order to subdue their passions."
+  }
+ },
+ {
+  "id": 489,
+  "keep_key": "ASHBORN",
+  "drop_key": "ASHBOURN",
+  "keep_display": "ASHBORN",
+  "drop_display": "ASHBOURN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.935,
+  "text_a": {
+   "headword": "ASHBORN",
+   "snippet": "ASHBORN, a town in Derbyshire, seated between the rivers Dove and Compton, over which there is a stone bridge, in a rich soil. It is a pretty large town, and contained 2112 inhabitants in 1811. W. Long. 1. 35. N. Lat. 53. 0."
+  },
+  "text_b": {
+   "headword": "ASHBOURN",
+   "snippet": "ASHBOURN, a market-town in the hundred of Wirksworth, and county of Derby. It is 139 miles from London, on the high road to the north-west part of the island. It stands on the small beautiful river Dove, by which Ashburton stream some mills for spinning cotton are turned. There is a good corn market held every Saturday. The population was, in 1801, 2006; in 1811, 2112; and in 1821, 2188; but the parish of Ashbourn is more extensive than the town, and at the last census contained 4708 inhabitants."
+  }
+ },
+ {
+  "id": 490,
+  "keep_key": "ASSENDE",
+  "drop_key": "ASSENEDE",
+  "keep_display": "ASSENDE",
+  "drop_display": "ASSENEDE",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.214,
+  "text_a": {
+   "headword": "ASSENDE",
+   "snippet": "ASSENDE, a market-town, with 3314 inhabitants, in the circle of Ceclo and province of East Flanders. It is in long. 3. 59. 22. E. and lat. 51. 13. 49. N."
+  },
+  "text_b": {
+   "headword": "ASSENEDE",
+   "snippet": "ASSENEDE. a town of Belgium, province of East Flanders, 12 miles N.N.E. of Ghent. It has some woollen and cotton manufactures, soap-works, &c. Pop. in 1851, 4131."
+  }
+ },
+ {
+  "id": 491,
+  "keep_key": "ATHLETAE",
+  "drop_key": "ATHLETE",
+  "keep_display": "ATHLET\u00c6",
+  "drop_display": "ATHLETE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.927,
+  "text_a": {
+   "headword": "ATHLET\u00c6",
+   "snippet": "ATHLET\u00c6, in antiquity, persons of strength and agility, disciplined to perform in the public games. The word is originally Greek, \u1f00\u03b8\u03bb\u03b7\u03c4\u03ae\u03c2; formed from \u1f00\u03b8\u03bb\u03cc\u03c2, cortamen, \"combat;\" whence also \u1f00\u03b8\u03bb\u03cc\u03c2, the prize or reward adjudged the victor.\u2014Under Athlet\u00e6 were comprehended wrestlers, boxers, runners, leapers, throwers of the disk, and those practised in other exercises exhibited in the Olympic, Pythian, and other solemn sports; for the conquerors wherein there were established prizes."
+  },
+  "text_b": {
+   "headword": "ATHLETE",
+   "snippet": "ATHLETE, in Antiquity, persons of strength and agility, disciplined to perform in the public games. The word is originally Greek, \u1f00\u03b8\u03bb\u1fc6\u03c2: formed from \u1f00\u03b8\u03bb\u1fc6, certain, \"combat;\" whence also \u1f00\u03b8\u03bb\u1fc6\u03c2, the prize or reward adjudged the victor.\u2014Under athletes were comprehended wrestlers, boxers, runners, leapers, throwers. throwers of the disk, and those practised in other exercises exhibited in the Olympic, Pythian, and other solemn sports; for the conquerors wherein there were established prizes."
+  }
+ },
+ {
+  "id": 492,
+  "keep_key": "AUBIGNY",
+  "drop_key": "AUBIGNEY",
+  "keep_display": "AUBIGNY",
+  "drop_display": "AUBIGNEY",
+  "keep_eds": [
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.578,
+  "text_a": {
+   "headword": "AUBIGNEY",
+   "snippet": "AUBIGNEY, a dukedom in France belonging to the dukes of Richmond in England; confirmed to the present duke, and registered in the parliament of Paris 1777."
+  },
+  "text_b": {
+   "headword": "AUBIGNY",
+   "snippet": "AUBIGIZNY, a dukedom in France belonging to the Dukes of Richmond in England; confirmed to the present duke, and registered in the parliament of Paris 1777."
+  }
+ },
+ {
+  "id": 493,
+  "keep_key": "BAHAREN",
+  "drop_key": "BACHAREN",
+  "keep_display": "BAHAREN",
+  "drop_display": "BACHAREN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.548,
+  "text_a": {
+   "headword": "BACHAREN",
+   "snippet": "BACHAREN, an island in the Persian gulf, in 50\u00b0 E. long. and 26\u00b0 N. lat."
+  },
+  "text_b": {
+   "headword": "BAHAREN",
+   "snippet": "BAHAREN, an island in the Persian gulf, situated in E. Long. 50. 0. N. Lat. 26. 0. This island is chiefly remarkable for its pearl-fishery, and has often changed its masters. It fell with Ormus under the dominion of the Portuguese, was again restored to Persia by Thamas Khoulou Kan; and after his death the confusion into which his empire was thrown, gave an opportunity to an enterprising and ambitious Arab of taking possession of the island, where he still maintains his authority. Baharen was famous for its pearl-fishery even at the time when pearls were found at Ormus, Karek, Kasly, and other"
+  }
+ },
+ {
+  "id": 494,
+  "keep_key": "BAPTIST",
+  "drop_key": "BAPTISTE",
+  "keep_display": "BAPTIST, JOHN MONNOYER",
+  "drop_display": "BAPTISTE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BAPTIST",
+   "snippet": "BAPTIST, JOHN MONNOYER, a painter of flowers and fruit, was born at Lisle in 1635, and educated at Antwerp, where he perfected himself in the knowledge of his art, and in his first years was intended for a painter of history; but having soon found that his genius more strongly inclined him to the painting of flowers, he applied his talents to those subjects, and in that style became one of the greatest masters. His pictures are not so exquisitely finished as those of Van Huysum, but his composition and colouring are in a bolder style. He died in 1699, leaving a son, Anthony, who followed his f"
+  },
+  "text_b": {
+   "headword": "BAPTISTE",
+   "snippet": "BAPTISTE, or JEAN BAPTISTE MONNOYER, a painter of flowers and fruit, was born at Li\u00e8ge in 1635, and educated at Antwerp. It was his first intention to become a painter of history; but finding that his genius more strongly inclined him to the painting of flowers, he applied his talents to those subjects, and in that style became one of the greatest masters. His pictures are not so exquisitely finished as those of Van Huysum, but his composition and colouring are in a bolder style. He was employed by William III. to decorate Kensington Palace. He died in 1699, leaving a son, Anthony, who followe"
+  }
+ },
+ {
+  "id": 495,
+  "keep_key": "BARLAEUS",
+  "drop_key": "BARLEUS",
+  "keep_display": "BARL\u00c6US, GASPAR",
+  "drop_display": "BARLEUS, GASPAR",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.11"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.75,
+  "text_a": {
+   "headword": "BARL\u00c6US",
+   "snippet": "BARL\u00c6US (Gaspar), professor of philosophy at Amsterdam, and one of the best Latin poets of the 17th century. There was scarce any thing great that happened in the world while he lived, but he made a pompous elegy upon it, when reasons of state were no obstacle to it. He was a great defender of Arminius; and threw his abilities in history by his relation of what passed in Brasil during the government of count Maurice of Nassau, published 1647. He died the year after."
+  },
+  "text_b": {
+   "headword": "BARLEUS (Gaspar)",
+   "snippet": "BARLEUS (Gaspar), professor of philosophy at Amsterdam, and one of the best Latin poets of the 17th century. There was scarce any thing great that happened in the world while he lived, but he made a pompous elegy upon it, when reasons of state were no obstacle to it. He was a great defender of Arminius; and showed his abilities in history by his relation of what passed in Brazil during the government of count Maurice of Nassau, published 1647. He died the year after."
+  }
+ },
+ {
+  "id": 496,
+  "keep_key": "BECCLIES",
+  "drop_key": "BECCLES",
+  "keep_display": "BECCLIES",
+  "drop_display": "BECCLES",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.5,
+  "text_a": {
+   "headword": "BECCLES",
+   "snippet": "BECCLES, a large town of Suffolk in England, in E. Long. 1. 30. N. Lat. 52. 38. Becket."
+  },
+  "text_b": {
+   "headword": "BECCLIES",
+   "snippet": "BECCLIES, a large town of Suffolk in England, in E. Long. 1. 30. N. Lat. 52. 38."
+  }
+ },
+ {
+  "id": 497,
+  "keep_key": "BENDIDA",
+  "drop_key": "BENDIDIA",
+  "keep_display": "BENDIDA",
+  "drop_display": "BENDIDIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BENDIDA",
+   "snippet": "BENDIDA, in antiquity, a festival, not unlike the Bacchanalia, celebrated by the Athenians in honour of Diana."
+  },
+  "text_b": {
+   "headword": "BENDIDIA",
+   "snippet": "BENDIDIA, in antiquity, a festival, not unlike the Bacchanalia, celebrated by the Athenians in honour of Diana."
+  }
+ },
+ {
+  "id": 498,
+  "keep_key": "BERGARAC",
+  "drop_key": "BERGARA",
+  "keep_display": "BERGARAC",
+  "drop_display": "BERGARA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.403,
+  "text_a": {
+   "headword": "BERGARA",
+   "snippet": "BERGARA, a city of the province of Guipuscoa, in Spain, on the river Deva. It is the seat of a school for mineralogy, and of a college for the nobles only. The population is 4200. Long. 2. 53. W. Lat. 43. 5. 27. N."
+  },
+  "text_b": {
+   "headword": "BERGARAC",
+   "snippet": "BERGARAC, a very rich, populous, and trading town of France, seated on the river Dordogne, in E. Long. 0. 37. N. Lat. 50. 57."
+  }
+ },
+ {
+  "id": 499,
+  "keep_key": "BERSARII",
+  "drop_key": "BERSARI",
+  "keep_display": "BERSARII",
+  "drop_display": "BERSARI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.933,
+  "content_jaccard": 0.804,
+  "text_a": {
+   "headword": "BERSARI",
+   "snippet": "BERSARI, in writers of the middle age, a kind of hunters, or sportsmen, who pursued wild beasts in forests and chases. The word seems derived from the barbarous Latin bersare, \"to shoot with a bow;\" on which principle it should properly denote archers only, or bowmen. Or it might be derived from berfa, \"the fence or pales of a park;\" in which view, it should primarily import those who hunt or poach in parks or forests. Hincmar speaks of a kind of inferior officers in the court of Charlemagne, under the denomination of bersarii, velararii, and beverarii. Spelman takes the first to denote those "
+  },
+  "text_b": {
+   "headword": "BERSARII",
+   "snippet": "BERSARII, in writers of the middle age, a kind of hunters, or sportsmen, who pursued wild beasts in forests and chases. The word seems derived from the barbarous Latin bersare, \"to shoot with a bow;\" on which principle it should properly denote archers only, or bowmen. Or it might be derived from berfa, \"the fence or pales of a park;\" in which view, it should primarily import those who hunt or poach in parks or forests. Hincmar speaks of a kind of inferior officers in the court of Charlemagne, under the denomination of bersarii, velstrarii, and beverarii. Spelman takes the first to denote thos"
+  }
+ }
+]

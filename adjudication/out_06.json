@@ -1,0 +1,602 @@
+[
+ {
+  "id": 500,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the identical law writ concerning a great-grandfather seised in fee; pure spelling variant."
+ },
+ {
+  "id": 501,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the tabernacle artificers Beseleel and Ooliab, 1490 B.C.; same biblical figures."
+ },
+ {
+  "id": 502,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the market/borough town in the parish of Ribbesford, Worcestershire, on the Severn; rewritten but same town."
+ },
+ {
+  "id": 503,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the middle-age alarm cry 'Via-fora'; OCR ligature variant."
+ },
+ {
+  "id": 504,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Luxemburg town with identical coordinates E. 6.43, N. 50.0."
+ },
+ {
+  "id": 505,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the conchology/botany term for two-valved shells and seed-pods; singular/plural of same concept."
+ },
+ {
+  "id": 506,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Lower Limousin town on the Coreze with two bridges; la/le article variant."
+ },
+ {
+  "id": 507,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are John 'Velvet' Breughel, son of Peter, born c.1575, flower and landscape painter."
+ },
+ {
+  "id": 508,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Lorraine town in Vosges with a provostship, identical coordinates."
+ },
+ {
+  "id": 509,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are John Francis Buddeus, Lutheran divine born 1667 at Anclam, professor at Jena."
+ },
+ {
+  "id": 510,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Abraham Bzovius, Polish Dominican continuator of Baronius's Annals lodged in the Vatican."
+ },
+ {
+  "id": 511,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same high-priest who condemned Christ and was deposed by Vitellius."
+ },
+ {
+  "id": 512,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same monodelphia botanical genus with one species, the japonica of China and Japan."
+ },
+ {
+  "id": 513,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Marcus Furius Camillus, four triumphs, five times dictator, second founder of Rome."
+ },
+ {
+  "id": 514,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Malabar coast port taken from the Portuguese by the Dutch and natives in 1683."
+ },
+ {
+  "id": 515,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of water-filled glass bubbles burst in a candle flame."
+ },
+ {
+  "id": 516,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Turkish grand-master of the seraglio gates, first dignity of the white eunuchs."
+ },
+ {
+  "id": 517,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both define the British-antiquity cairn of covenant stones citing Gen. xxxi. 46; singular/plural of same term."
+ },
+ {
+  "id": 518,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical festival of Diana Caryatis at Caryum in Laconia with the virgins' dance."
+ },
+ {
+  "id": 519,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical disease rendering the patient immovable as a statue; see MEDICINE Index."
+ },
+ {
+  "id": 520,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same episcopal Champagne town trading in shalloons on the Marne, Mau and Nau."
+ },
+ {
+  "id": 521,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Burgundy capital of the Chalonnois on the Saone with citadel and bishop's see."
+ },
+ {
+  "id": 522,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the High Peak market-town near Buxton, Derbyshire; la/le variant of the same place."
+ },
+ {
+  "id": 523,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same feasts of Ceres instituted by Triptolemus, with Eleusinia and Thesmophoria."
+ },
+ {
+  "id": 524,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the endowed chapel maintaining priests to say mass for donors' souls; each cites the other spelling."
+ },
+ {
+  "id": 525,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the history of chaos, citing Orpheus and Dr Burnet."
+ },
+ {
+  "id": 526,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical lark-catching net used with the looking-glass; singular/plural."
+ },
+ {
+  "id": 527,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same soft, dull, opaque gypsum genus; same fossil."
+ },
+ {
+  "id": 528,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Bohemian town in the circle of Saltz stormed in 1421 with inhabitants put to the sword."
+ },
+ {
+  "id": 529,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "One body is the French territorial division corresponding to a parish; the other is a Linnaean botanical class of aggregate flowers \u2014 unrelated topics."
+ },
+ {
+  "id": 530,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fortification baskets filled with earth set on the parapet."
+ },
+ {
+  "id": 531,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same famous pharos at the mouth of the Girond in Guienne, identical coordinates."
+ },
+ {
+  "id": 532,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Galician port (the Groyne) 32 miles north of Compostella."
+ },
+ {
+  "id": 533,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical refuse-wool term citing 13 Rich. II. stat. 1. c. 9."
+ },
+ {
+  "id": 534,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the samphire genus Crithmum, pentandria, order Umbellatae."
+ },
+ {
+  "id": 535,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Venetian glass-making pebble stone; OCR variants of the name and river."
+ },
+ {
+  "id": 536,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical defensive armour covering neck to girdle, with the same cuore/cuir etymology."
+ },
+ {
+  "id": 537,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the tradesman who dresses and colours leather after tanning."
+ },
+ {
+  "id": 538,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the lord-chancellor's determinations in Chancery."
+ },
+ {
+  "id": 539,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both define the metrical foot composed of two iambics; same prosodic term."
+ },
+ {
+  "id": 540,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both concern Diarbekir answering to ancient Mesopotamia; one edition treats the capital, the other the province of the same name \u2014 same toponym lineage."
+ },
+ {
+  "id": 541,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same royal borough in Ross on the Cromarty firth, with the Ormond barony forfeited in 1715."
+ },
+ {
+  "id": 542,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Spanish/Portuguese coin worth double a pistole."
+ },
+ {
+  "id": 543,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the botanical genus Dracaena (dragon-tree) of the hexandria class."
+ },
+ {
+  "id": 544,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define difficulty of breathing usually called asthma."
+ },
+ {
+  "id": 545,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same botanical genus of the pentandria class; OCR doubling of the r."
+ },
+ {
+  "id": 546,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical disorder of purulent matter in the thorax after inflammation of the lungs and pleura."
+ },
+ {
+  "id": 547,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same three Jewish dedication feasts of the temple, also used for church dedications."
+ },
+ {
+  "id": 548,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Greek marines serving aboard ships of war; Greek case-ending variant."
+ },
+ {
+  "id": 549,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar term for nouns marking male and female indifferently, with aquila/vespertilio examples."
+ },
+ {
+  "id": 550,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldic cross of four long rays broad in the centre."
+ },
+ {
+  "id": 551,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldic star-cross definition; apostrophe/OCR variants of estoilee."
+ },
+ {
+  "id": 552,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical law definition of recovery of lands or tenements."
+ },
+ {
+  "id": 553,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are Sir John Fastolf, English officer born in Norfolk in 1377 serving in France; rewritten but same man."
+ },
+ {
+  "id": 554,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both denote the class of fibrous, non-inflammable minerals; one is a compressed definition of the same fossil class."
+ },
+ {
+  "id": 555,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the consistence of a body whose parts cohere."
+ },
+ {
+  "id": 556,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are Theophilus Folengo of Mantua, alias Merlin Cocaio, the macaronic poet."
+ },
+ {
+  "id": 557,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same rich mining town of Misnia, burying place of the house of Saxony, on the Mulda."
+ },
+ {
+  "id": 558,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the sea-nymph daughter of Nereus and Doris, loved by Polyphemus, who crushed Acis."
+ },
+ {
+  "id": 559,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Joseph Glanvill, born Plymouth 1636, author of The Vanity of Dogmatizing."
+ },
+ {
+  "id": 560,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both describe the Saxon manufacturing town on the Mulde (Erzgebirge/Zwickau circle); same Glauchau at different dates."
+ },
+ {
+  "id": 561,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Sarmatian people on the Tanais said to be governed by women, with the same Greek etymology."
+ },
+ {
+  "id": 562,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same didynamia botanical genus of the 40th order; OCR variant."
+ },
+ {
+  "id": 563,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical iron clamps on the stern-post whereon to hang the rudder."
+ },
+ {
+  "id": 564,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Abraham Gorlaeus of Antwerp, collector of rings and seals, author of the Dactyliotheca (1601)."
+ },
+ {
+  "id": 565,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the small four-clawed anchor used by boats."
+ },
+ {
+  "id": 566,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Upper Saxony town in Schwarzburg, 16 miles north of Erfurt."
+ },
+ {
+  "id": 567,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Fribourg town with a castle famous for its cheese."
+ },
+ {
+  "id": 568,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Lower Seine town taken by the English in 1415, near Havre de Grace."
+ },
+ {
+  "id": 569,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Society Island discovered by Cook in 1769, S. Lat. 16.43, W. Long. 150.52."
+ },
+ {
+  "id": 570,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical passage (Hudibras, Canto II, on erroneous promises); OCR variant of the same excerpt."
+ },
+ {
+  "id": 571,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical rhetorical figure of subjection with the Cicero example."
+ },
+ {
+  "id": 572,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same doubtful-order botanical genus Illicium; OCR letter duplication."
+ },
+ {
+  "id": 573,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Illicium genus entry of the decandria class."
+ },
+ {
+  "id": 574,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Roman sacrifices to the Di Manes of honey, water, wine, and milk."
+ },
+ {
+  "id": 575,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are St Irenaeus, bishop of Lyons, born in Greece c.120, disciple of Polycarp."
+ },
+ {
+  "id": 576,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both state the order is the same with the Dominicans."
+ },
+ {
+  "id": 577,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Calabrian promontory, also Salentinum, now Capo di S. Maria di Leuca."
+ },
+ {
+  "id": 578,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Matthias Knutzen of Holstein, the professed atheist with 1000 disciples."
+ },
+ {
+  "id": 579,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Carpetani town seven miles from the head of the Anas, now Montiel."
+ },
+ {
+  "id": 580,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical didynamia genus of the 40th order, Personatae."
+ },
+ {
+  "id": 581,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Herefordshire clothiers' town on a rich clay soil."
+ },
+ {
+  "id": 582,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Polish palatinate capital in a morass on the Bzura where the nobility hold their diet."
+ },
+ {
+  "id": 583,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Kerry town, anciently Lis Tuathal, taken by Sir Charles Wilmot in 1600."
+ },
+ {
+  "id": 584,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical pharmacy ley obtained by pouring liquor upon plant ashes."
+ },
+ {
+  "id": 585,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Ethiopian people celebrated for justice, living to 120, named from long life."
+ },
+ {
+  "id": 586,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both describe the same large Philippine island; rewritten between editions but same place."
+ },
+ {
+  "id": 587,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same people of Epirus named from King Molossus, famous for their dogs, capital Dodona."
+ },
+ {
+  "id": 588,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same 21st class in Linnaeus's sexual method, from monos and oikia."
+ },
+ {
+  "id": 589,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Saxon bell used to call people together to the court."
+ },
+ {
+  "id": 590,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both entries are the Mustard-Seed medical head \u2014 one describes the diuretic uses the other refers to the Materia Medica for."
+ },
+ {
+  "id": 591,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical chemical definition of salts compounded of an acid with a saturating substance."
+ },
+ {
+  "id": 592,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Brazilian diuretic root of the materia medica (pareira brava); OCR variants only."
+ },
+ {
+  "id": 593,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the Banat frontier city on the Temes at its junction with the Danube near Belgrade; same Pancsova."
+ },
+ {
+  "id": 594,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the thin film or fragment of a membrane; the longer adds the chemists' sense."
+ },
+ {
+  "id": 595,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the mythological son of Helios/Phoebus and Clymene who drove the chariot of the sun."
+ },
+ {
+  "id": 596,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Bastard Alaternus genus with six species, three kept in gardens."
+ },
+ {
+  "id": 597,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical architectural roof terminating in a point, appropriated to temples."
+ },
+ {
+  "id": 598,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical gladiatorial thumb signals of life or death."
+ },
+ {
+  "id": 599,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Rene Antoine Ferchault de Reaumur, born at Rochelle in 1683."
+ }
+]

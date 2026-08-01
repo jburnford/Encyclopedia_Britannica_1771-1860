@@ -1,0 +1,2645 @@
+[
+ {
+  "id": 300,
+  "keep_key": "OBSIDIANUS",
+  "drop_key": "OBSDIANUS",
+  "keep_display": "OBSIDIANUS LAPIS",
+  "drop_display": "OBSDIANUS LAPIS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.645,
+  "text_a": {
+   "headword": "OBSDIANUS LAPIS",
+   "snippet": "OBSDIANUS LAPIS, or OBSIDIAN, a mineral substance. See MINERALOGY Index."
+  },
+  "text_b": {
+   "headword": "OBSIDIANUS LAPIS",
+   "snippet": "OBSIDIANUS LAPIS, in the natural history of the ancients, the name of a stone which they have also described under the name of the Chilian marble. It is a very smooth and hard marble, extremely difficult to cut, but capable of a fine polish; and was used among the ancient Greeks for the purpose of making reflecting mirrors. The later writers have supposed the name obsidianus to be derived from somebody called Obsidius, who was the inventor of this use of it; but it seems only a false spelling of the word obsianus, obsidius, from seeing the images of things in it. See GALLINACEUS Lapis."
+  }
+ },
+ {
+  "id": 301,
+  "keep_key": "OBSTETRICS",
+  "drop_key": "OBTETRICS",
+  "keep_display": "OBSTETRICS, or the OBSTETRIC ART",
+  "drop_display": "OBTETRICS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "OBSTETRICS",
+   "snippet": "OBSTETRICS, or the OBSTETRIC ART, the same with MIDWIFERY."
+  },
+  "text_b": {
+   "headword": "OBTETRICS",
+   "snippet": "OBTETRICS, or the OBTETRIC ART, the same with MIDWIFERY."
+  }
+ },
+ {
+  "id": 302,
+  "keep_key": "OPPILATION",
+  "drop_key": "OPPIATION",
+  "keep_display": "OPPILATION",
+  "drop_display": "OPPIATION",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.764,
+  "text_a": {
+   "headword": "OPPIATION",
+   "snippet": "OPPIATION, in medicine, the act of obstru-cting or stopping up the passage of the body, by redundant or peccant humours. This word is chiefly used for obstructions in the lower belly."
+  },
+  "text_b": {
+   "headword": "OPPILATION",
+   "snippet": "OPPILATION, in medicine, the act of obstructing or stopping up the passages of the body, by redundant Optive. dundant or peccant humours. This word is chiefly used for obstructions in the lower belly."
+  }
+ },
+ {
+  "id": 303,
+  "keep_key": "ORNITHIAE",
+  "drop_key": "ORNITHILAE",
+  "keep_display": "ORNITHIAE",
+  "drop_display": "ORNITHIL\u00c6",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.965,
+  "text_a": {
+   "headword": "ORNITHIAE",
+   "snippet": "ORNITHIAE, a name given by the ancients to certain winds, which usually blew in the spring, at the time when the birds of passage came over to them. Pliny says, that these winds blew from the west, and that by some the Etesian winds were called by this name. Others suppose that they blew from the north, or north-west."
+  },
+  "text_b": {
+   "headword": "ORNITHIL\u00c6",
+   "snippet": "ORNITHIL\u00c6, a name given by the ancients to certain winds, which usually blew in the spring, at the time when the birds of passage came over to them. Pliny says, that these winds blew from the west, and that by some the Etesian winds were called by this name. Others suppose that they blew from the north, or north-west."
+  }
+ },
+ {
+  "id": 304,
+  "keep_key": "OSTEOCOLLA",
+  "drop_key": "OSTECOLLA",
+  "keep_display": "OSTEOCOLLA",
+  "drop_display": "OSTECOLLA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.3,
+  "text_a": {
+   "headword": "OSTECOLLA",
+   "snippet": "OSTECOLLA, OSTECOLLA, in natural history, a white or ash-coloured sparry substance, in shape like a bone, and by some supposed to have the quality of uniting broken bones, on which account it is ordered in some plasters; a supposition we fear which is not warranted by experience. It is found in long, thick, and irregularly cylindric pieces, which are in general hollow, but are sometimes filled up with a marly earth, and sometimes contain within them the remains of a stick, round which the osteocolla had been formed; but though it is plain from thence that many pieces of osteocolla have been fo"
+  },
+  "text_b": {
+   "headword": "OSTEOCOLLA",
+   "snippet": "OSTEOCOLLA, in natural history, though supposed by many to be an earth, is truly a crustated kind of spar debased by earth, and therefore not transparent. It is usually found coating over vegetables, or other bodies, in form of incrustations; so that the true osteocolla is a tubular crustaceous spar of a very foul and coarse texture; and carries with it much more the appearance of a marl than of a species of spar. The masses of osteocolla, though regularly of the same figure, are very different in size; some of them not being thicker than a crow quill, while others are five and six inches in d"
+  }
+ },
+ {
+  "id": 305,
+  "keep_key": "PAEDEROTA",
+  "drop_key": "PAEDEROTIA",
+  "keep_display": "P\u00c6DEROTA",
+  "drop_display": "P\u00c6DEROTIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.786,
+  "text_a": {
+   "headword": "P\u00c6DEROTA",
+   "snippet": "P\u00c6DEROTA, a genus of plants belonging to the pentandria class, and in the natural method ranking under the 30th order, Contortae. See BOTANY Index. P\u00c6DO BAPTISM: infant baptism, or that conferred on children; from was infant, and baptus baptisim. This has been the subject of great controversy in the church. See ANABAPTISTS, BAPTISTS, &c."
+  },
+  "text_b": {
+   "headword": "P\u00c6DEROTIA",
+   "snippet": "P\u00c6DEROTIA, in botany: A genus of the monogynia order, belonging to the pentandria class of plants; and in the natural method ranking under the 30th order, Contorta. The berry is empty, brittle, and disperseous; the style bifid. P\u00c6DO BAPTISM; infant-baptism, or that conferred on children; from pa\u00efs infant, and baptismus baptisma. This has been the subject of great controversy in the church. See ANABAPTISTS, BAPTISTS, &c."
+  }
+ },
+ {
+  "id": 306,
+  "keep_key": "PARAGAUDAE",
+  "drop_key": "PARAGAUDE",
+  "keep_display": "PARAGAUD\u00c6",
+  "drop_display": "PARAGAUD\u00c9",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.444,
+  "text_a": {
+   "headword": "PARAGAUD\u00c6",
+   "snippet": "PARAGAUD\u00c6, among the Romans, were wreaths of gold, or silk and gold, interwoven in, not sewed to their garments. The garment was sometimes of one colour with one paragaud\u00e6; sometimes of two colours, with two paragaud\u00e6; of three colours, with three paragaud\u00e6, &c. They were worn both by men and women."
+  },
+  "text_b": {
+   "headword": "PARAGAUD\u00c9",
+   "snippet": "PARAGAUD\u00c9, amongst the Romans, were wreaths of gold, or of silk and gold, interwoven in, not sewed to, their garments."
+  }
+ },
+ {
+  "id": 307,
+  "keep_key": "PELLETIER",
+  "drop_key": "PELLIETIER",
+  "keep_display": "PELLETIER",
+  "drop_display": "PELLIETIER, BERTRAND",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.86,
+  "text_a": {
+   "headword": "PELLETIER",
+   "snippet": "PELLETIER (James), a doctor of physic, and an eminent mathematician, was born at Mans in 1517, and died at Paris in 1582. He was an excellent Latin and French poet, a good orator, physician, and grammarian. He wrote Oeuvres Po\u00e9tiques, Commentaires Latins sur Euclide, &c."
+  },
+  "text_b": {
+   "headword": "PELLIETIER, BERTRAND",
+   "snippet": "PELLIETIER, BERTRAND, a celebrated chemical philosopher, was born at Bayonne in 1761, and very soon discovered a strong predilection for the sciences, to cherish which he had every thing in his father's house that could be reasonably desired, and here he acquired the elements of that art for which he was afterwards so famous. His subsequent progress he made under Darcet, who admitted him among the pupils attached to the chemical laboratory of France. Five years intense application under such a master, gave him a stock of knowledge very uncommon at his years. As a convincing proof of this, he p"
+  }
+ },
+ {
+  "id": 308,
+  "keep_key": "PERIPETIA",
+  "drop_key": "PERIPETEIA",
+  "keep_display": "PERIPETIA",
+  "drop_display": "PERIPETEIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.762,
+  "text_a": {
+   "headword": "PERIPETEIA",
+   "snippet": "PERIPETEIA, in the drama, is that part of a tragedy in which the action is turned, the plot unravelled, and the whole concludes."
+  },
+  "text_b": {
+   "headword": "PERIPETIA",
+   "snippet": "PERIPETIA, in the drama, that part of a tragedy wherein the action is turned, the plot unravelled, and the whole concludes. See CATASTROPHE."
+  }
+ },
+ {
+  "id": 309,
+  "keep_key": "PHILISTEA",
+  "drop_key": "PHILISTAEA",
+  "keep_display": "PHILISTEA",
+  "drop_display": "PHILIST\u00c6A",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.633,
+  "text_a": {
+   "headword": "PHILIST\u00c6A",
+   "snippet": "PHILIST\u00c6A, in Ancient Geography, the country Philist\u00e6a,of the Philistines (Bible); which lay along the Medi- Philist\u00e6a.terranean, from Joppa to the boundary of Egypt, andextending to inland places not far from the coast. Pa-lestin, the people; Palestina, the country (Josephus):Afterwards applied to the whole of the Holy Land andits inhabitants. Philist\u00e6i, the people (Septuagint);Philistini (Vulgate); the Caphorim and Philistim, ori-ginally from Egypt, and descendants of Cham (Moses).Expelled and destroyed the Hivites the ancient inhabi-tants, and occupied their country; that is, the regionwhic"
+  },
+  "text_b": {
+   "headword": "PHILISTEA",
+   "snippet": "PHILISTEA (anc. geog.), the country of the Philistines (Bible); which lay along the Mediterranean, from Joppa to the boundary of Egypt, and extending to inland places not far from the coast. Pal\u00e6fini, the people; Pal\u00e6fina, the country (Josephus): Afterwards applied to the whole of the Holy Land and its inhabitants. Philistei, the people (Septuagint); Philistini (Vulgate); the Capthorim and Philistim, originally from Egypt, and descendants of Cham (Moses). Expelled and destroyed the Hivites the ancient inhabitants, and occupied their country; that is, the region which retained the name of Phili"
+  }
+ },
+ {
+  "id": 310,
+  "keep_key": "PHOCILIDES",
+  "drop_key": "PHOCLIDES",
+  "keep_display": "PHOCILIDES",
+  "drop_display": "PHOCLIDES",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.95,
+  "text_a": {
+   "headword": "PHOCILIDES",
+   "snippet": "PHOCILIDES, a Greek poet and philosopher of Miletus, flourished about 540 years before the Christian era. The poetical piece now extant, attributed to him, is not of his composition, but of another poet who lived in the reign of Adrian."
+  },
+  "text_b": {
+   "headword": "PHOCLIDES",
+   "snippet": "PHOCLIDES, a Greek poet and philosopher of Miletus, flourished about 540 years before the Christian era. The poetical piece now extant, attributed to him, is not of his composition, but of another poet who lived in the reign of Adrian. PHOCION was a distinguished Athenian general and orator in the time of Philip II. of Macedon. His character is thus described in the Ancient Universal History. \"He was too modest to solicit command, nor did he promote wars that he might raise his authority by them; though, taken either as a soldier, orator, statesman, or general, he was by far the most eminent A"
+  }
+ },
+ {
+  "id": 311,
+  "keep_key": "PHOTINIANS",
+  "drop_key": "PHOTINIAN",
+  "keep_display": "PHOTINIANS",
+  "drop_display": "PHOTINIAN",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PHOTINIAN",
+   "snippet": "PHOTINIAN, in ecclesiastical history, were a sect of heretics in the fourth century who denied the divinity of our Lord. They derive their name from Photinus their founder, who was bishop of Sirmium, and a disciple of Marcellus. Photinus published in the year 343 his notions respecting the Deity, which were repugnant both to the orthodox and Arian systems. He asserted, that Jesus Christ was born of the Holy Ghost and the Virgin Mary: that a certain divine emanation, which he called the Word, descended upon him; and that because of the union of the divine word with his human nature, He was call"
+  },
+  "text_b": {
+   "headword": "PHOTINIANS",
+   "snippet": "PHOTINIANS, in ecclesiastical history, were a sect of heretics in the fourth century who denied the divinity of our Lord. They derive their name from Photinus their founder, who was bishop of Sirmium, and a disciple of Marcellus. Photinus published in the year 343 his notions respecting the Deity, which were repugnant both to the orthodox and Arian systems. He asserted, that Jesus Christ was born of the Holy Ghost and the Virgin Mary: that a certain divine emanation, which he called the Word, descended upon Him; and that because of the union of the divine word with his human nature, He was cal"
+  }
+ },
+ {
+  "id": 312,
+  "keep_key": "PISSELAEUM",
+  "drop_key": "PISELAEUM",
+  "keep_display": "PISS\u00c9L\u00c6UM INDICUM",
+  "drop_display": "PISEL\u00c6UM INDICUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.635,
+  "text_a": {
+   "headword": "PISEL\u00c6UM INDICUM",
+   "snippet": "PISEL\u00c6UM INDICUM, Barbadoes Tar; a mineral fluid of the nature of the thicker bitumens, and of all others the most approaching, in appearance, colour, and consistence, to the true pissasphaltum, but differing from it in other respects. It is very frequent in many parts of America, where it is found trickling down the sides of mountains in large quantities, and sometimes floating on the surface of the waters. It has been greatly recommended internally in coughs and other disorders of the breast and lungs."
+  },
+  "text_b": {
+   "headword": "PISS\u00c9L\u00c6UM INDICUM",
+   "snippet": "PISS\u00c9L\u00c6UM INDICUM, Barbadoes Tar; a mineral fluid of the nature of the thicker bitumens, and of all others the most approaching, in appearance, colour, and consistency, to the true pissasphaltum, but differing from it in other respects. It is very frequent in many parts of America, where it is found trickling down the sides of mountains in large quantities, and sometimes floating on the surface of the waters. It has been greatly recommended internally in coughs and other disorders of the breast and lungs."
+  }
+ },
+ {
+  "id": 313,
+  "keep_key": "PLENITUDE",
+  "drop_key": "PLENTITUDE",
+  "keep_display": "PLENITUDE",
+  "drop_display": "PLENTITUDE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.75,
+  "text_a": {
+   "headword": "PLENITUDE",
+   "snippet": "PLENITUDE, the quality of a thing that is full, or that fills another. In medicine, it chiefly denotes a redundancy of blood and humours."
+  },
+  "text_b": {
+   "headword": "PLENTITUDE",
+   "snippet": "PLENTITUDE, the quality of a thing that is full, or that fills another. In medicine, it chiefly denotes a redundancy of blood and humours."
+  }
+ },
+ {
+  "id": 314,
+  "keep_key": "PRECESSION",
+  "drop_key": "PRECESION",
+  "keep_display": "PRECESSION",
+  "drop_display": "PRECESION OF THE EQUINOXES",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PRECESION OF THE EQUINOXES",
+   "snippet": "PRECESION OF THE EQUINOXES. The most obvious of all the celestial motions is the diurnal revolution of the starry heavens. The whole appears to turn round an imaginary AXIS, which passes through two opposite points of the heavens, called the poles. One of these is in our sight, being very near the star and in the tail of the little bear. The great circle which is equidistant from both poles divides the heavens into the northern and southern hemispheres, which are equal. It is called the equator, and it cuts the horizon in the east and west points, and every star in it is 12 fiducial hours abov"
+  },
+  "text_b": {
+   "headword": "PRECESSION OF THE EQUINOXES",
+   "snippet": "PRECESSION OF THE EQUINOXES. The most obvious of all the celestial motions is the diurnal revolution of the starry heavens. The whole appears to the starry turn round an imaginary axis, which passes through two opposite points of the heavens, called the poles. One of these is in our sight, being very near the star \\alpha in the tail of the Little Bear. The great circle which is equidistant from both poles divides the heavens into the northern and southern hemispheres, which are equal. It is called the equator, and it cuts the horizon in the east and west points, and every star in it is 12 side"
+  }
+ },
+ {
+  "id": 315,
+  "keep_key": "PRECESSION",
+  "drop_key": "PRECSSION",
+  "keep_display": "PRECESSION",
+  "drop_display": "PRECSSION OF THE EQUINOXES",
+  "keep_eds": [
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PRECESSION OF THE EQUINOXES",
+   "snippet": "PRECESSION OF THE EQUINOXES. The most obvious of all the celestial motions is the diurnal revolution of the starry heavens. The whole appears to the starry turn round an imaginary axis, which passes through two opposite points of the heavens, called the poles. One of these is in our sight, being very near the star \\alpha in the tail of the Little Bear. The great circle which is equidistant from both poles divides the heavens into the northern and southern hemispheres, which are equal. It is called the equator, and it cuts the horizon in the east and west points, and every star in it is 12 side"
+  },
+  "text_b": {
+   "headword": "PRECSSION OF THE EQUINOXES",
+   "snippet": "PRECSSION OF THE EQUINOXES. The most obvious of all the celestial motions is the diurnal revolution of the starry heavens. The whole appears to turn round an imaginary AXIS, which passes through two opposite points of the heavens, called the poles. One of these is in our sight, being very near the star \\alpha in the tail of the Little Bear. The great circle which is equidistant from both poles divides the heavens into the northern and southern hemispheres, which are equal. It is called the equator, and it cuts the horizon in the east and west points, and every star in it is 12 sidereal hours a"
+  }
+ },
+ {
+  "id": 316,
+  "keep_key": "PRIMIPILUS",
+  "drop_key": "PRIMPILUS",
+  "keep_display": "PRIMIPILUS",
+  "drop_display": "PRIMPILUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PRIMIPILUS",
+   "snippet": "PRIMIPILUS, in antiquity, the centurion of the first cohort of a legion, who had the charge of the Roman eagle."
+  },
+  "text_b": {
+   "headword": "PRIMPILUS",
+   "snippet": "PRIMPILUS, in antiquity, the centurion of the first cohort of a legion, who had the charge of the Roman eagle."
+  }
+ },
+ {
+  "id": 317,
+  "keep_key": "RECIPROCAL",
+  "drop_key": "RECIROCAL",
+  "keep_display": "RECIPROCAL Proportion",
+  "drop_display": "RECIROCAL Proportion",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.938,
+  "text_a": {
+   "headword": "RECIPROCAL Proportion",
+   "snippet": "RECIPROCAL Proportion, is when in four numbers the fourth is less than the second by so much as the third is greater than the first, and vice versa. See PROPORTION and ARITHMETIC, chap. vi. Great use is made of this reciprocal proportion by Sir Isaac Newton and others, in demonstrating the laws of motion."
+  },
+  "text_b": {
+   "headword": "RECIROCAL Proportion",
+   "snippet": "RECIROCAL Proportion is when, in four numbers, the fourth is less than the second by as much as the third is greater than the first, and vice versa. Great use is made of this reciprocal proportion by Sir Isaac Newton and others, in demonstrating the laws of motion."
+  }
+ },
+ {
+  "id": 318,
+  "keep_key": "ROUSSILLON",
+  "drop_key": "ROUSILLON",
+  "keep_display": "ROUSSILLON",
+  "drop_display": "ROUSILLON",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.844,
+  "text_a": {
+   "headword": "ROUSILLON",
+   "snippet": "ROUSILLON, formerly a province of Spain, now united to France, is bounded by Languedoc on the north, by the Mediterranean sea on the east, by Catalonia on the south, and by the Pyrenean mountains on the west, being about fifty-five miles long, and thirty-six broad."
+  },
+  "text_b": {
+   "headword": "ROUSSILLON",
+   "snippet": "ROUSSILLON, a province of France, in the Pyrenees, bounded on the east by the Mediterranean Sea, on the west by Cerdagne, on the north by Lower Languedoc, and on the south by Catalonia, from which it is separated by the Pyrenees. It is a fertile country, about 50 miles in length and 25 in breadth, and remarkable for its great number of olive-trees. Perpignan is the capital town."
+  }
+ },
+ {
+  "id": 319,
+  "keep_key": "SCHAEFFERA",
+  "drop_key": "SCHAFFERA",
+  "keep_display": "SCH\u00c6FFERA",
+  "drop_display": "SCH\u00c4FFERA",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.97,
+  "text_a": {
+   "headword": "SCH\u00c6FFERA",
+   "snippet": "SCH\u00c6FFERA, a genus of plants belonging to the di\u0153cia class; and in the natural method ranking with those that are doubtful. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "SCH\u00c4FFERA",
+   "snippet": "SCH\u00c4FFERA, a genus of plants belonging to the dicotyl class; and in the natural method ranking with those that are doubtful. See BOTANY Index."
+  }
+ },
+ {
+  "id": 320,
+  "keep_key": "SCULPONEAE",
+  "drop_key": "SCULPONEA",
+  "keep_display": "SCULPONE\u00c6",
+  "drop_display": "SCULPONEA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.885,
+  "text_a": {
+   "headword": "SCULPONEA",
+   "snippet": "SCULPONEA, among the Romans, a kind of shoes worn by slaves of both sexes. These shoes were only blocks of wood made hollow, like the French fabots."
+  },
+  "text_b": {
+   "headword": "SCULPONE\u00c6",
+   "snippet": "SCULPONE\u00c6, among the Romans, a kind of shoes worn by slaves of both sexes. These shoes were Sculpnone only blocks of wood made hollow, like the French sabot."
+  }
+ },
+ {
+  "id": 321,
+  "keep_key": "SEMIARIANS",
+  "drop_key": "SEMIARIAN",
+  "keep_display": "SEMI-ARIANS",
+  "drop_display": "SEMI-ARIAN",
+  "keep_eds": [
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SEMI-ARIAN",
+   "snippet": "SEMI-ARIAN, in ecclesiastical history, a branch of the ancient Arians, consisting, according to Epiphanius, of such as, in appearance, condemned the errors of that hereafter, but yet acquiesced in some of the principles thereof, only palliating and hiding them under softer and more moderate terms. Though they separated from the Arian faction (see ARIANS), they could never be brought to acknowledge that the Son was homoousios, that is, consubstantial, or of the same substance with the Father; they would only allow him to be homoousios, that is, of a like substance with the Father, or similar to"
+  },
+  "text_b": {
+   "headword": "SEMI-ARIANS",
+   "snippet": "SEMI-ARIANS, in ecclesiastical history, a branch of the ancient Arians, consisting, according to Epiphanius, of such as, in appearance, condemned the errors of that heresy, but yet acquiesced in some of the principles thereof, only palliating and hiding them under softer and more moderate terms. Though they separated from the Arian faction (see ARIANS), they could never be brought to acknowledge that the Son was homoousios, that is, consubstantial, or of the same substance with the Father; they would only allow him to be homoiousios, that is, of a like substance with the Father, or similar to "
+  }
+ },
+ {
+  "id": 322,
+  "keep_key": "SEMICUBUM",
+  "drop_key": "SEMICUBIUM",
+  "keep_display": "SEMICUBUM",
+  "drop_display": "SEMICUBIUM",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.795,
+  "text_a": {
+   "headword": "SEMICUBIUM",
+   "snippet": "SEMICUBIUM, in Medicine, an half-bath, wherein the patient is only placed up to the navel."
+  },
+  "text_b": {
+   "headword": "SEMICUBUM",
+   "snippet": "SEMICUBUM, in Medicine, an half-bath, wherein the patient is only placed up to the navel."
+  }
+ },
+ {
+  "id": 323,
+  "keep_key": "SERTULARIA",
+  "drop_key": "SERULARIA",
+  "keep_display": "SERTULARIA",
+  "drop_display": "SERULARIA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SERTULARIA",
+   "snippet": "SERTULARIA, a genus belonging to the class of vermes, and to the order of zoophyta. See HELMINTHOLOGY Index."
+  },
+  "text_b": {
+   "headword": "SERULARIA",
+   "snippet": "SERULARIA, in natural history, a genus belonging to the class of vermes, and to the order of zoophyta. The stem is radicated, fibrous, naked, and jointed; the florets are hydrous, and there is one at each joint. This genus comprehends 42 species of corallines."
+  }
+ },
+ {
+  "id": 324,
+  "keep_key": "SHEWBREAD",
+  "drop_key": "SHREWBREAD",
+  "keep_display": "SHEWBREAD",
+  "drop_display": "SHREW-BREAD",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.895,
+  "text_a": {
+   "headword": "SHEWBREAD",
+   "snippet": "SHEWBREAD, the loaves of bread which the priest of the week put every Sabbath-day upon the golden-table in the sanctuary, before the Lord, in the temple of the Jews. They were twelve in number, and were offered to God in the name of the twelve tribes of Israel. They were shaped like a brick, were ten palms long and five broad, weighing about eight pounds each. They were unleavened, and made of fine flour by the Levites. The priests set them on the table in two rows, six in a row, and put frankincense upon them to preserve them from moulding. They were changed every Sabbath, and the old ones be"
+  },
+  "text_b": {
+   "headword": "SHREW-BREAD",
+   "snippet": "SHREW-BREAD, the loaves of bread which the priest of the week put every Sabbath-day upon the golden-table in the sanctuary, before the Lord, in the temple of the Jews. They were twelve in number, and were offered to God in the name of the twelve tribes of Israel. They were shaped like a brick, were ten palms long and five broad, weighing about eight pounds each. They were unleavened, and made of fine flour by the Levites. The priests set them on the table in two rows, six in a row, and put frankincense upon them to preserve them from moulding. They were changed every Sabbath, and the old ones "
+  }
+ },
+ {
+  "id": 325,
+  "keep_key": "SPARGANIUM",
+  "drop_key": "SPARGANUM",
+  "keep_display": "SPARGANIUM",
+  "drop_display": "SPARGANUM",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.875,
+  "text_a": {
+   "headword": "SPARGANIUM",
+   "snippet": "SPARGANIUM, BUR-REED, a genus of plants belonging to the class of monocotyledons, and to the order of triandria; and in the natural system ranged under the 3d order, Calamarie. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "SPARGANUM",
+   "snippet": "SPARGANUM, BUR-REED, a genus of plants belonging to the class of monocotylia, and to the order of triandria; and in the natural system ranged under the 3d order, Calamaris. See BOTANY Index. Sparling||Sparta."
+  }
+ },
+ {
+  "id": 326,
+  "keep_key": "STAEHELINA",
+  "drop_key": "STAHELINA",
+  "keep_display": "ST\u00c6HELINA",
+  "drop_display": "ST\u00c4HELINA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.64,
+  "text_a": {
+   "headword": "ST\u00c6HELINA",
+   "snippet": "ST\u00c6HELINA, a genus of plants belonging to the class of syngenesia, and order of polygamia \u00e6qualis; and in the natural system arranged under the 49th order, Composit\u00e6. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "ST\u00c4HELINA",
+   "snippet": "ST\u00c4HELINA, in botany: A genus of plants belonging to the class of syngenesia, and order of polycardia aequalis; and in the natural system arranged under the 49th order, Compositae. The receptacle is paleaceous, the chaff being very short; the pappus is branchy, and the anther caudated. There are eight species, the gnaphaloides, dubia, arborescens, fruticosa, ilicifolia, corymbosa, cham\u00e6peuce, and imbricata."
+  }
+ },
+ {
+  "id": 327,
+  "keep_key": "STANISLAUS",
+  "drop_key": "STANISLAS",
+  "keep_display": "STANISLAUS LECZINSKI",
+  "drop_display": "STANISLAS LESZCZYNSKI",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.76,
+  "text_a": {
+   "headword": "STANISLAS LECZINSKI",
+   "snippet": "STANISLAS LECZINSKI, king of Poland, was born at Stanislas. Lemberg, the capital of Red Russia, on the 20th of October 1677. His father was a Polish nobleman, distinguished by his rank and the important offices which he held, but still more by his firmness and courage. In 1704 Stanislas was sent ambassador, by the Assembly of Warsaw, to Charles XII. of Sweden, who had conquered Poland. He was at that time twenty-seven years old, was general of Great Poland, and had been ambassador extraordinary to the Grand Signior in 1699. Charles was so delighted with the frankness and sincerity of his depor"
+  },
+  "text_b": {
+   "headword": "STANISLAUS LEGZINSKI",
+   "snippet": "STANISLAUS LEGZINSKI, king of Poland, was born at Leopold the 20th of October 1677. His father was a Polish nobleman, distinguished by his rank and the important offices which he held, but still more by his firmness and courage. Stanislaus was sent ambassador in 1704 by the assembly of Warsaw to Charles XII. of Sweden, who had conquered Poland. He was at that time 27 years old, was general of Great Poland, and had been ambassador extraordinary to the Grand Signior in 1699. Charles was so delighted with the frankness and sincerity of his deportment, and with the firmness and sweetness which app"
+  }
+ },
+ {
+  "id": 328,
+  "keep_key": "STRASBURG",
+  "drop_key": "STRASBOURG",
+  "keep_display": "STRASBURG",
+  "drop_display": "STRASBOURG",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.758,
+  "text_a": {
+   "headword": "STRASBOURG",
+   "snippet": "STRASBOURG, an arrondissement of the department of the Lower Rhine, in France. It is a rich district, extending over 523 square miles, is divided into 12 cantons, and these into 162 communes, with a population of 218,839 persons. The chief city, of the same name, is also the capital of the department. It is the see of a bishop, the seat of the Lutheran consistory, and of the courts of law. The city stands in a highly cultivated plain, at the distance of about one mile from the river Rhine, on the river Ill, a small but navigable river. Its waters are distributed in various small canals through"
+  },
+  "text_b": {
+   "headword": "STRASBURG",
+   "snippet": "STRASBURG, an ancient, large, handsome, and strong city of France, which contained 50,000 inhabitants in 1817. It contains about 200 streets, part of which are very narrow, and most of the houses are built after the ancient taste. However, there are a great number of handsome buildings, such as the hotel of the marshal of France, who is commander of the city; the hotel of the cardinal of Rouen, the bishop's palace, the Jesuits college, the royal hospital, the hotel of Hesse-Darmstadt, the arsenal, the town-house, and the cathedral. It has a wooden bridge over the Rhine, which is thought to be "
+  }
+ },
+ {
+  "id": 329,
+  "keep_key": "SUFFRUTEX",
+  "drop_key": "SUFFERUTEX",
+  "keep_display": "SUFFRUTEX",
+  "drop_display": "SUFFERUTEX",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SUFFERUTEX",
+   "snippet": "SUFFERUTEX, among botanists, denotes an under-shrub, or the lowest kind of woody plants, as lavender."
+  },
+  "text_b": {
+   "headword": "SUFFRUTEX",
+   "snippet": "SUFFRUTEX, among botanists, denotes an under-shrub, or the lowest kind of woody plants, as lavender."
+  }
+ },
+ {
+  "id": 330,
+  "keep_key": "SULPICIUS",
+  "drop_key": "SULPICIOUS",
+  "keep_display": "SULPICIUS, SEVERUS",
+  "drop_display": "SULPICIOUS SEVERUS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SULPICIOUS SEVERUS",
+   "snippet": "SULPICIOUS SEVERUS, an ecclesiastical writer who flourished about the beginning of the 5th century, and was contemporary with Rufinus and St Jerome. He was the disciple of St Martin of Tours, whose life he has written; and the friend of Paulinus bishop of Nola, with whom he held an intimate correspondence. The principal of his works is his Historia Sacra, from the creation of the world to the consulate of Stilicho and Aurelian, about the year 400; in which his style is elegant beyond the age he lived in."
+  },
+  "text_b": {
+   "headword": "SULPICIUS",
+   "snippet": "SULPICIUS (Severus), an ecclesiastical writer who flourished about the beginning of the 5th century, and was contemporary with Rufinus and St. Jerome. He was the disciple of St. Martin of Tours, whose life he has written; and the friend of Paulinus bishop of Nola, with whom he held an intimate correspondence. The principal of his works is his Historia Sacra, from the creation of the world to the consulate of Stilicho and Aurelian, about the year 400; in which his style is elegant beyond the age he lived in."
+  }
+ },
+ {
+  "id": 331,
+  "keep_key": "TEWKESBURY",
+  "drop_key": "TEWKSBURY",
+  "keep_display": "TEWKESBURY",
+  "drop_display": "TEWKSBURY",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.855,
+  "text_a": {
+   "headword": "TEWKESBURY",
+   "snippet": "TEWKESBURY, a town in Gloucestershire, formerly noted for its monastery. It is now a large handsome corporation, containing about 500 houses, with a magnificent church. It is seated at the confluence of the rivers Severn and Avon, has a cotton manufactory, and sends two members to parliament. W. Long. 2. 13. N. Lat. 52. 0."
+  },
+  "text_b": {
+   "headword": "TEWKSBURY",
+   "snippet": "TEWKSBURY, a town in Gloucestershire, formerly noted for its monastery. It is now a large handsome corporation, containing about 500 houses, with a magnificent church. It is seated at the confluence of the rivers Severn and Avon, has a cotton manufactory, and sends two members to parliament. W. Long. 2. 15. N. Lat. 52. 0."
+  }
+ },
+ {
+  "id": 332,
+  "keep_key": "TICHEFIELD",
+  "drop_key": "TICHFIELD",
+  "keep_display": "TICHEFIELD",
+  "drop_display": "TICHFIELD",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.771,
+  "text_a": {
+   "headword": "TICHEFIELD",
+   "snippet": "TICHEFIELD, a town of the hundred of that name, in the division of Portsmouth, in Hampshire, seventy-eight miles from London. The parish is very extensive, and includes a good roadstead for vessels in the bay of that name, near the mouth of Southampton water. Near to it are the remains of a Cistercian abbey. There is a market on Saturday. The inhabitants amounted in 1821 to 3528, and in 1831 to 3712."
+  },
+  "text_b": {
+   "headword": "TICHFIELD",
+   "snippet": "TICHFIELD, or TITCHFIELD, a market-town of England, Hampshire, in a pleasant valley on the Aire, 8 miles S.E. of Southampton. It is an old and generally well-built town, containing an interesting parish church, in a variety of styles, Saxon, Norman, and Gothic, with some ancient monuments, an independent chapel, national schools, breweries, flour-mills, and manufactories of bricks and parchment. Markets for corn are held here weekly. In the vicinity are the ruins of Tichfield House, where Charles I. took refuge when pursued by Cromwell in 1647. Pop. of the parish, 3956."
+  }
+ },
+ {
+  "id": 333,
+  "keep_key": "UMBELLATAE",
+  "drop_key": "UMBELLATE",
+  "keep_display": "UMBELLAT\u00c6",
+  "drop_display": "UMBELLATE",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 0.289,
+  "text_a": {
+   "headword": "UMBELLAT\u00c6",
+   "snippet": "UMBELLAT\u00c6, the name of a class in Ray's and Tournefort's methods, consisting of plants whose flowers grow in umbels, with five petals that are often unequal, and two naked seeds that are joined at top and separated below. The same plants constitute the 45th order of Linnaeus's Fragments of a Natural Method. See BOTANY, p. 1315."
+  },
+  "text_b": {
+   "headword": "UMBELLATE",
+   "snippet": "UMBELLATE, the name of a class in Ray's and Tournefort's methods, consisting of plants whose flowers grow in umbels, with five petals that are often unequal, and two naked seeds that are joined at top and separated below. The same plants constitute the 45th order of Linnaeus's Fragmenta of a Natural Method. See BOTANY."
+  }
+ },
+ {
+  "id": 334,
+  "keep_key": "VENTILATOR",
+  "drop_key": "VENILATOR",
+  "keep_display": "VENTILATOR",
+  "drop_display": "VENILATOR",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.947,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "VENILATOR",
+   "snippet": "VENILATOR, a machine by which the noxious air of any close place, as an hospital, gaol, ship, chamber, &c. may be discharged and changed for fresh. The noxious qualities of bad air have been long known; and no one has taken greater pains to set the mischiefs arising from foul air in a just light than Dr Hales; who has also proposed an easy and effectual remedy by the use of his ventilators; his account of which was read to the Royal Society in May 1741. In the November following M. Tricwald, military architect to the king of Sweden, informed Dr Mortimer secretary to the Royal Society, that he "
+  },
+  "text_b": {
+   "headword": "VENTILATOR",
+   "snippet": "VENTILATOR, a well known machine, by which the noxious air of any confined place, as an hospital, goal, ship, chamber, &c. may be changed for fresh air."
+  }
+ },
+ {
+  "id": 335,
+  "keep_key": "ABACAENUM",
+  "drop_key": "ABACENUM",
+  "keep_display": "ABAC\u00c6NUM",
+  "drop_display": "ABACENUM",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.357,
+  "text_a": {
+   "headword": "ABAC\u00c6NUM",
+   "snippet": "ABAC\u00c6NUM (anc. geog.), a town of Sicily, whose ruins are supposed to be those lying near Trippi, a citadel on an high and steep mountain not far from Messina. The inhabitants were called Abacenini."
+  },
+  "text_b": {
+   "headword": "ABACENUM",
+   "snippet": "ABACENUM, in Ancient Geography, a town of Sicily, whose ruins are supposed to be those lying near Trippi, a citadel on a high and steep mountain not far from Messina. The inhabitants were called Abacemini."
+  }
+ },
+ {
+  "id": 336,
+  "keep_key": "ABACTORS",
+  "drop_key": "ABACTORES",
+  "keep_display": "ABACTORS",
+  "drop_display": "ABACTORES",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ABACTORES",
+   "snippet": "ABACTORES, or ABACTORS, a term for such as carry off or drive away a whole herd of cattle by stealth."
+  },
+  "text_b": {
+   "headword": "ABACTORS",
+   "snippet": "ABACTORS, or ABACTORES, a name given to those who drive away, or rather steal, cattle by herds,"
+  }
+ },
+ {
+  "id": 337,
+  "keep_key": "ADEMPTION",
+  "drop_key": "ADEPTION",
+  "keep_display": "ADEMPTION",
+  "drop_display": "ADEPTION",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.725,
+  "text_a": {
+   "headword": "ADEMPTION",
+   "snippet": "ADEMPTION, in the Civil Law, implies the revocation of a grant, donation, or the like."
+  },
+  "text_b": {
+   "headword": "ADEPTION",
+   "snippet": "ADEPTION, in the Civil Law, implies the revocation of a grant, donation, or the like."
+  }
+ },
+ {
+  "id": 338,
+  "keep_key": "ADENOIDES",
+  "drop_key": "ADENOIDS",
+  "keep_display": "ADENOIDES",
+  "drop_display": "ADENOIDS",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.889,
+  "text_a": {
+   "headword": "ADENOIDES",
+   "snippet": "ADENOIDES, glandulous, or of a glandular form; an epithet applied to the prostate \u2020."
+  },
+  "text_b": {
+   "headword": "ADENOIDS",
+   "snippet": "ADENOIDS, glandulous, or of a glandular form; an epithet applied to the PROSTATE."
+  }
+ },
+ {
+  "id": 339,
+  "keep_key": "ADIANTUM",
+  "drop_key": "ADIANTHUM",
+  "keep_display": "ADIANTUM",
+  "drop_display": "ADIANTHUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.652,
+  "text_a": {
+   "headword": "ADIANTHUM",
+   "snippet": "ADIANTHUM, MAIDEN-HAIR; a genus of the order of filices, belonging to the cryptogamia class of plants. The fructifications are collected in oval spots under the reflected tops of the fronds. Species. Of this genus botanical writers enumerate fifteen species; the most remarkable are the following: 1. The capillus veneris, or true maiden-hair, is a native of the southern parts of France, from whence it is brought to Britain; though it is likewise said to grow plentifully in Cornwall, and the Trichomanes has been almost universally substituted for it. 2. The pedatum, or American maiden-hair, is a"
+  },
+  "text_b": {
+   "headword": "ADIANTUM",
+   "snippet": "ADIANTUM, MAIDEN-HAIR; in Botany. See Botany Index."
+  }
+ },
+ {
+  "id": 340,
+  "keep_key": "AFFERERS",
+  "drop_key": "AFFEERERS",
+  "keep_display": "AFFERERS",
+  "drop_display": "AFFEERERS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.529,
+  "text_a": {
+   "headword": "AFFEERERS",
+   "snippet": "AFFEERERS, or AFFEERORS, in law, persons appointed in court-leets, courts-baron, &c. to settle, upon oath, the fines to be imposed upon those who have been guilty of faults arbitrarily punishable."
+  },
+  "text_b": {
+   "headword": "AFFERERS",
+   "snippet": "AFFERERS, or AFFERORS, in law, persons appointed in court-leets, courts-baron, &c. to settle, upon oath, the fines to be imposed upon those who have been guilty of faults arbitrarily punishable."
+  }
+ },
+ {
+  "id": 341,
+  "keep_key": "AICHSTAT",
+  "drop_key": "AICHSTADT",
+  "keep_display": "AICHSTAT",
+  "drop_display": "AICHSTADT",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.654,
+  "text_a": {
+   "headword": "AICHSTADT",
+   "snippet": "AICHSTADT, a town of Germany, in Franconia, and capital of a bishopric of the same name. It is remarkable for a curious piece of workmanship, called the Sun of the Holy Sacrament, which is in the church. It is of massy gold, of great weight, and is enriched with 350 diamonds, 1400 pearls, 250 rubies, and other precious stones. This place is moderately large, and seated in a valley on the river Altmuhl, 10 miles north of Nienburg, and 37 south of Nuremberg. Long. 11. 10. E. Lat. 49. N. The bishopric is 45 miles in length and 17 in breadth; and the bishop is chancellor of the church of Mayence o"
+  },
+  "text_b": {
+   "headword": "AICHSTAT",
+   "snippet": "AICHSTAT, a town of Germany, in Franconia, and capital of a bishopric of the same name. It is remarkable for a curious piece of workmanship, called the Sun of the Holy Sacrament, which is in the church. It is of massy gold, of great weight; and is enriched with 350 diamonds, 1400 pearls, 250 rubies, and other precious stones. This place is moderately large, and seated in a valley on the river Altmul, 10 miles north of Nienburg, and 37 south of Nuremberg. E. Long. 11. 10. N. Lat. 49. 0. The bishopric is 45 miles in length and 17 in breadth; and the bishop is chancellor of the church of Mayence "
+  }
+ },
+ {
+  "id": 342,
+  "keep_key": "AIGUILLON",
+  "drop_key": "AIGUILLO",
+  "keep_display": "AIGUILLON",
+  "drop_display": "AIGUILLO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AIGUILLO",
+   "snippet": "AIGUILLO, a small town of France in the province of Guienne, situated at the conflux of the rivers Garonne and Lot."
+  },
+  "text_b": {
+   "headword": "AIGUILLON",
+   "snippet": "AIGUILLOU, a small town of France in the province of Guienne, situated at the conflux of the rivers Garonne and Lot."
+  }
+ },
+ {
+  "id": 343,
+  "keep_key": "ALEMANIA",
+  "drop_key": "ALEMANNIA",
+  "keep_display": "ALEMANIA",
+  "drop_display": "ALEMANNIA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALEMANIA",
+   "snippet": "ALEMANIA, or ALLEMANIA, in Ancient Geography, a name of Germany, but not known before the time of the Antonines, and then used only for a part. After the Marcomanni and their allies had removed from the Rhine, a rabble, or collection of people from all parts of Gaul, as the term Alemanni denotes, prompted either by levity or poverty, occupied the lands, called Decumates by Tacitus, because they held them on a tithe; now supposed to be the duchy of Wirttemberg. Such appear to have been the small beginnings of Alemannia, which was in after-times greatly enlarged: but still it was considered as a"
+  },
+  "text_b": {
+   "headword": "ALEMANNIA",
+   "snippet": "ALEMANNIA, or ALLEMANIA, in Ancient Geography, a name of Germany, but not known before the time of the Antonines, and then used only for a part. After the Marcomanni and their allies had removed from the Rhine, a rabble or collection of people from all parts of Gaul, as the term Alemanni denotes, prompted either by levity or poverty, occupied the lands, called Documates by Tacitus, because they held them on a tithe; now supposed to be the duchy of Wirtemberg. Such appear to have been the small beginnings of Alemannia, which was in after-times greatly enlarged; but still it was considered as a "
+  }
+ },
+ {
+  "id": 344,
+  "keep_key": "ALKADARI",
+  "drop_key": "ALKADARIJ",
+  "keep_display": "ALKADARI",
+  "drop_display": "ALKADARIJ",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.688,
+  "text_a": {
+   "headword": "ALKADARI",
+   "snippet": "ALKADARI, a sect among the Mahometans who deny any eternal, fixed, divine decrees, and are assertors of free-will. The word is formed from the Arabic alkadar, which signifies \"decreed.\" The Alkadari are a branch of Motazalites, and stand opposed to the Algiabari. See ALGIABARI."
+  },
+  "text_b": {
+   "headword": "ALKADARIJ",
+   "snippet": "ALKADARIJ, a sect among the Mahometans who deny any eternal, fixed, divine decrees, and are assertors of free-will. The word is formed from the Arabic alkadar, which signifies \"decrees.\" The Alkadarij are a branch of Motazalites, and stand opposed to the Algiabarij. See ALGIABARIJ."
+  }
+ },
+ {
+  "id": 345,
+  "keep_key": "ALLOTING",
+  "drop_key": "ALLOTTING",
+  "keep_display": "ALLOTING",
+  "drop_display": "ALLOTTING",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALLOTING",
+   "snippet": "ALLOTING, or ALLOTMENT of Goods, in matters of commerce, is when a ship's cargo is divided into several parts, bought by divers persons, whose names are written on as many pieces of paper, which are applied by an indifferent person to the several lots or parcels; by which means the goods are divided without partiality, every man having the parcel which the lot with his name appropriates."
+  },
+  "text_b": {
+   "headword": "ALLOTTING",
+   "snippet": "ALLOTTING, or ALLOTMENT of Goods, in matters of commerce, is when a ship's cargo is divided into several parts, bought by divers persons, whose names are written on as many pieces of paper, which are applied by an indifferent person to the several lots or parcels; by which means the goods are divided without partiality, every man having the parcel which the lot with his name appropriates."
+  }
+ },
+ {
+  "id": 346,
+  "keep_key": "ANCIENTY",
+  "drop_key": "ANCIENTLY",
+  "keep_display": "ANCIENTY",
+  "drop_display": "ANCIENTLY",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.95,
+  "text_a": {
+   "headword": "ANCIENTLY",
+   "snippet": "ANCIENTLY, in some ancient statutes, is used for eldership or seniority. The elder sister can demand no Sf more Ancillon. more than her other sisters, beside the chief messie, by reason of her ancestry. This word is used in the statute of Ireland, 14 Henry III."
+  },
+  "text_b": {
+   "headword": "ANCIENTY",
+   "snippet": "ANCIENTY, in some ancient statutes, is used for eldership or seniority. The elder sister can demand no Ancillon, more than her other sisters, beside the chief mesne, by reason of her ancienly. This word is used in the statute of Ireland, 14 Henry III."
+  }
+ },
+ {
+  "id": 347,
+  "keep_key": "ANGITIAE",
+  "drop_key": "ANGITILAE",
+  "keep_display": "ANGITIAE LUCUS",
+  "drop_display": "ANGITIL\u00c6 LUCUS or NEMUS",
+  "keep_eds": [
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.732,
+  "text_a": {
+   "headword": "ANGITIAE LUCUS",
+   "snippet": "ANGITIAE LUCUS or NEMUS, (Virg.), situated on the west side of the Lacus Fucinus. The inhabitants are called Lucenses, by Pliny. Angitia was sister of Medea, who taught antidotes against poison and serpents, according to Sil. Italicus. But Servius on Virgil says, that the inhabitants called Medea by this name for the same reason. The town is now called Luco."
+  },
+  "text_b": {
+   "headword": "ANGITIL\u00c6 LUCUS or NEMUS",
+   "snippet": "ANGITIL\u00c6 LUCUS or NEMUS, (Virg.), situated on the west side of the Lacus Fucinus. The inhabitants are called Lucenses, by Pliny. Angitia was sister of Medea, who taught antidotes against poison and serpents, according to Sil. Italicus. But Servius on Virgil says, that the inhabitants called Medea by this name for the same reason. The town is now called Lacus."
+  }
+ },
+ {
+  "id": 348,
+  "keep_key": "ANTAGOGUE",
+  "drop_key": "ANTAGOGE",
+  "keep_display": "ANTAGOGUE",
+  "drop_display": "ANTAGOGE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.706,
+  "text_a": {
+   "headword": "ANTAGOGE",
+   "snippet": "ANTAGOGE, in rhetoric, a figure by which, when the accusation of the adversary is unanswerable, we load him with the same or other crimes."
+  },
+  "text_b": {
+   "headword": "ANTAGOGUE",
+   "snippet": "ANTAGOGUE, in Rhetoric, a figure by which, when the accusation of the adversary is unanswerable, we load him with the same or other crimes."
+  }
+ },
+ {
+  "id": 349,
+  "keep_key": "APAEDUSIA",
+  "drop_key": "APEDUSIA",
+  "keep_display": "AP\u00c6DUSIA",
+  "drop_display": "APEDUSIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AP\u00c6DUSIA",
+   "snippet": "AP\u00c6DUSIA, denotes ignorance or unskillfulness in what relates to learning and the sciences. Hence also persons un instructed and illiterate are called ap\u00e6dute. The term ap\u00e6dute was particularly used among the French in the time of Huet; when the men of wit at Paris were divided into two factions, one called by way of reproach ap\u00e6dute, and the others eruditi. The ap\u00e6dute are represented by Huet, as persons who, finding themselves either incapable or unwilling to undergo a severe course of study in order to become truly learned, conspired to decry learning, and turn the knowledge of antiquity in"
+  },
+  "text_b": {
+   "headword": "APEDUSIA",
+   "snippet": "APEDUSIA, denotes ignorance or unskillfulness in what relates to learning and the sciences. Hence also persons un instructed and illiterate are called apedusie. The term apedusie was particularly used among the French in the time of Huet; when the men of wit at Paris were divided into two factions, one called by way of reproach apedusie, and the others eruditi. The apedusie are represented by Huet as persons who, finding themselves either incapable or unwilling to undergo a severe course of study in order to become truly learned, conspire to decry learning, and turn the knowledge of antiquity "
+  }
+ },
+ {
+  "id": 350,
+  "keep_key": "APOCYPHA",
+  "drop_key": "APOCYPHAL",
+  "keep_display": "APOCYPHA",
+  "drop_display": "APOCYPHAL",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "APOCYPHA, or APOCYPHAL BOOKS",
+   "snippet": "APOCYPHIA, or APOCYPHAL BOOKS, such books as are not admitted into the canon of scripture, being either not acknowledged as divine, or spurious. The word is Greek; and derived from \u03b1\u03c0\u03bf\u03ba\u03c1\u03cd\u03c0\u03c4\u03c9, to hide or conceal. When the Jews published their sacred books, they gave the appellations of canonical and divine only to such as they then made public: such as were still retained in their archives they called apocryphal, for no other reason but because they were not public; so that Apocrypha that they might be really sacred and divine, though not promulgated as such. Apocynum. Thus, in respect of the B"
+  },
+  "text_b": {
+   "headword": "APOCYPHAL",
+   "snippet": "APOCYPHAL, denotes something dubious, and is more particularly applied to such books as are not admitted into the canon of scripture, being either not acknowledged as divine, or rejected as heretical and spurious. The apocryphal books, according to the sixth article of the church of England, are to be read for example of life and instruction of manners; but it doth not apply them to establish any doctrine."
+  }
+ },
+ {
+  "id": 351,
+  "keep_key": "ASTAFFORT",
+  "drop_key": "ASTAFORT",
+  "keep_display": "ASTAFFORT",
+  "drop_display": "ASTAFORT",
+  "keep_eds": [
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.509,
+  "text_a": {
+   "headword": "ASTAFFORT",
+   "snippet": "ASTAFFORT, a town of France, capital of a canton in the department of Lot and Garonne, arrondissement of Agen. Pop. 1318."
+  },
+  "text_b": {
+   "headword": "ASTAFORT",
+   "snippet": "ASTAFORT, a town of France, in Gascony. It is the head of a canton in the department of the Lot and Garonne, arrondissement of Agen, and contains 4140 inhabitants."
+  }
+ },
+ {
+  "id": 352,
+  "keep_key": "ATTAINDER",
+  "drop_key": "ATTAINER",
+  "keep_display": "ATTAINDER",
+  "drop_display": "ATTAINER",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.889,
+  "text_a": {
+   "headword": "ATTAINDER",
+   "snippet": "ATTAINDER, in Law. When sentence of death, the most terrible and highest judgment in our laws, is pronounced, the immediate inseparable consequence by the common law is attainer. For when it is now clear beyond all dispute, that the criminal is no longer fit to live upon the earth, but is to be exterminated as a monster and a bane to human society, the law sets a note of infamy upon him, puts him out of its protection, and takes no further care of him than barely to see him executed. He is then called attaint, attainted, stained or blackened. He is no longer of any credit or reputation; he can"
+  },
+  "text_b": {
+   "headword": "ATTAINER",
+   "snippet": "ATTAINER, in Law. When sentence of death, the most terrible and highest judgment in our laws, is pronounced, the immediate inseparable consequence by the common law is attainder. For when it is now clear beyond all dispute, that the criminal is no longer fit to live upon the earth, but is to be exterminated as a monster and a bane to human society, the law sets a note of infamy upon him, puts him out of its protection, and takes no farther care of him than barely to see him executed. He is then called attaint, attinctus, stained or blackened. He is no longer of any credit or reputation; he can"
+  }
+ },
+ {
+  "id": 353,
+  "keep_key": "ATTAINTED",
+  "drop_key": "ATTAINED",
+  "keep_display": "ATTAINTED",
+  "drop_display": "ATTAINED",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.833,
+  "text_a": {
+   "headword": "ATTAINED",
+   "snippet": "ATTAINED, in law, is applied to a person's being under attainer. See ATTAINER."
+  },
+  "text_b": {
+   "headword": "ATTAINTED",
+   "snippet": "ATTAINTED, in law, is applied to a person's being found guilty of any crime or offence, especially treason or felony, by due course of law."
+  }
+ },
+ {
+  "id": 354,
+  "keep_key": "AUGSBURG",
+  "drop_key": "AUGSBURGH",
+  "keep_display": "AUGSBURG",
+  "drop_display": "AUGSBURGH",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AUGSBURG",
+   "snippet": "AUGSBURG, a city of Germany, capital of the circle of Suabia, seated near the confluence of the Ardech and Lech, in one of the most beautiful plains that can be imagined. It is one of the largest and handsomest cities of the empire; but the fortifications are after the old manner, and very irregular; the streets are broad and straight; the houses mostly of timber, plastered and whitened without, or adorned with paintings; the rest are of free-stone; the churches and fountains are generally ornamented with fine figures of brass. Many of the churches are stately, and adorned within with curious "
+  },
+  "text_b": {
+   "headword": "AUGSBURGH",
+   "snippet": "AUGSBURGH, a considerable city of Swabia, in Germany; situated in 11^{\\circ} E. long. and 48^{\\circ} 20' N. lat. It is an imperial city, and remarkable for being the place where the Lutherans presented their confession of faith to the emperor Charles V. at a diet of the empire held in 1550, from hence denominated the Augsburg confession."
+  }
+ },
+ {
+  "id": 355,
+  "keep_key": "AXIOPOLIS",
+  "drop_key": "AXIPOLIS",
+  "keep_display": "AXIOPOLIS",
+  "drop_display": "AXIPOLIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.587,
+  "text_a": {
+   "headword": "AXIOPOLIS",
+   "snippet": "AXIOPOLIS, a town of the Triballi in M\u00e6sia Inferior; now Axiopoli, in Bulgaria. E. Long. 34. 0. N. Lat. 45. 40."
+  },
+  "text_b": {
+   "headword": "AXIPOLIS",
+   "snippet": "AXIPOLIS, a town of the Triballi in M\u00e6sia Inferior; now Axipoli, in Bulgaria. E. Long. 34. 0. N. Lat. 45. 40."
+  }
+ },
+ {
+  "id": 356,
+  "keep_key": "BACMAKER",
+  "drop_key": "BACKMAKER",
+  "keep_display": "BAC-MAKER",
+  "drop_display": "BACK-MAKER",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.857,
+  "text_a": {
+   "headword": "BACK-MAKER",
+   "snippet": "BACK-MAKER, is one who makes liquor-backs, under-backs, coolers, mash-tuns, working-tuns, &c. for the brewers. The workmanship is partly carpentry, in a particular manner, for it must be tight enough to hold liquor; and partly cooperage, viz. the mash-tun, or vat, which is hooped. There are not many of this trade; and it requires chiefly strength, with a little art. A small stock of stuff, besides tools, will set a man up tolerably well; but, with 200l or 300l, he will make a good figure in business."
+  },
+  "text_b": {
+   "headword": "BAC-MAKER",
+   "snippet": "BAC-MAKER, is one who makes liquor-bacs, under-bacs, coolers, mash-tuns, working-tuns, &c. for the brewers. The workmanship is partly carpentry, in a particular manner, for it must be tight enough to hold liquor; and partly cooperage, viz. the mash-tun, or vat, which is hooped. There are not many of this trade; and it requires chiefly strength, with a little art. A small stock of stuff, besides tools, will set a man up tolerably well; but with 200l. or 300l. he will make a good figure in business."
+  }
+ },
+ {
+  "id": 357,
+  "keep_key": "BALANCER",
+  "drop_key": "BALLANCER",
+  "keep_display": "BALANCER",
+  "drop_display": "BALLANCER",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BALANCER",
+   "snippet": "BALANCER, in the history of insects, a style, or oblong body, ending in a protuberance or head, found under each wing of the two-winged flies; these serve to poise the body of the fly."
+  },
+  "text_b": {
+   "headword": "BALLANCER",
+   "snippet": "BALLANCER, in the history of insects, a style, or oblong body, ending in a protuberance or head, found under each wing of the two-winged flies; these serve to poise the body of the fly."
+  }
+ },
+ {
+  "id": 358,
+  "keep_key": "BALNEARI",
+  "drop_key": "BALNEARII",
+  "keep_display": "BALNEARI SERVI",
+  "drop_display": "BALNEARII SERVI",
+  "keep_eds": [
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.805,
+  "text_a": {
+   "headword": "BALNEARI SERVI",
+   "snippet": "BALNEARI SERVI, in Roman Antiquity, servants or attendants belonging to the baths. Some were appointed to heat them, called formacatores; others were denominated capsarii, who kept the clothes of those that went into them; others alipae and unctores, whose care it was to pull out the hairs and anoint and perfume the body."
+  },
+  "text_b": {
+   "headword": "BALNEARII SERVI",
+   "snippet": "BALNEARII SERVI, in Antiquity, servants or attendants belonging to the baths. Some were appointed to heat them, called fornicatores; others were denominated capsarii, who kept the clothes of those that went into them; others alipae, whose care it was to pull off the hair; others unctuarii, who anointed and perfumed the body."
+  }
+ },
+ {
+  "id": 359,
+  "keep_key": "BARSANTI",
+  "drop_key": "BARSAINTI",
+  "keep_display": "BARSANTI",
+  "drop_display": "BARSAINTI, FRANCISCO",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "BARSAINTI, FRANCISCO",
+   "snippet": "BARSAINTI, FRANCISCO, an eminent musical performer and composer, was born at Lucca about the year 1690. He studied the civil law in the university of Padua; but, after a short stay there, chose music for his profession. Accordingly he put himself under the tuition of some of the ablest masters in Italy; and having attained to a considerable degree of proficiency in the science of practical composition, took a resolution to settle in England, and came thither with Geminiani, who was also a Luccese, in the year 1714. He was a good performer on the hautboy, and also on the flute; in the former ca"
+  },
+  "text_b": {
+   "headword": "BARSANTI",
+   "snippet": "BARSANTI (Francisco), an eminent musical performer and composer, was born at Lucca about the year 1690. He studied the civil law in the university of Padua; but, after a short stay there, chose music for his profession. Accordingly he put himself under the tuition of some of the ablest masters in Italy; and having attained to a considerable degree of proficiency in the science of practical composition, took a resolution to settle in England, and came thither with Geminiani, who was also a Luccese, in the year 1714. He was a good performer on the hautboy, and also on the flute; in the former ca"
+  }
+ },
+ {
+  "id": 360,
+  "keep_key": "BATILLUS",
+  "drop_key": "BATHILLUS",
+  "keep_display": "BATILLUS",
+  "drop_display": "BATHILLUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.802,
+  "text_a": {
+   "headword": "BATHILLUS",
+   "snippet": "BATHILLUS, a musical instrument made of metal, in the form of a staff, furnished with metalline rings, which being struck, yielded a kind of harmonical sounds; used by the Armenians in their church-service."
+  },
+  "text_b": {
+   "headword": "BATILLUS",
+   "snippet": "BATILLUS, a musical instrument made of metal, in the form of a staff, furnished with metalline rings, which being struck, yielded a kind of harmonical sounds; used by the Armenians in their church-service."
+  }
+ },
+ {
+  "id": 361,
+  "keep_key": "BATTOLGY",
+  "drop_key": "BATTOLOGY",
+  "keep_display": "BATTOLGY",
+  "drop_display": "BATTOLOGY",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.846,
+  "text_a": {
+   "headword": "BATTOLGY",
+   "snippet": "BATTOLGY, in grammar, a superfluous repetition of some words or things."
+  },
+  "text_b": {
+   "headword": "BATTOLOGY",
+   "snippet": "BATTOLOGY, in grammar, a superfluous repetition of some words or things."
+  }
+ },
+ {
+  "id": 362,
+  "keep_key": "BEAUCAIRE",
+  "drop_key": "BEUCAIRE",
+  "keep_display": "BEAUCAIRE",
+  "drop_display": "BEUCAIRE",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.889,
+  "text_a": {
+   "headword": "BEAUCAIRE",
+   "snippet": "BEAUCOIRE, a town of Languedoc, situated on the western shore of the river Rhone, about seven miles north of Arles; in 4^{\\circ} 40' E. long. and 43^{\\circ} 40' N. lat."
+  },
+  "text_b": {
+   "headword": "BEUCAIRE",
+   "snippet": "BEUCAIRE, a town of Languedoc in France, situated on the banks of the river Rhone, in E. Long. 5. 49. N. Lat. 43. 39."
+  }
+ },
+ {
+  "id": 363,
+  "keep_key": "BECANGIL",
+  "drop_key": "BECSANGIL",
+  "keep_display": "BECANGIL",
+  "drop_display": "BECSANGIL",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BECANGIL",
+   "snippet": "BECANGIL, anciently Bithynia, a province of Natolia in Asia; bounded on the north, by the Black Sea; on the west, by the sea of Marmora; on the south, by Natolia Proper; and on the east, by the province of Bolli. The principal town is Bursa."
+  },
+  "text_b": {
+   "headword": "BECSANGIL",
+   "snippet": "BECSANGIL, anciently Bithynia, a province of Natolia in Asia; bounded on the north by the Black Sea; on the west, by the Sea of Marmora; on the south, by Natolia Proper; and on the east, by the province of Bolli. The principal town is Bursa."
+  }
+ },
+ {
+  "id": 364,
+  "keep_key": "BELCLARE",
+  "drop_key": "BELICLARE",
+  "keep_display": "BELCLARE",
+  "drop_display": "BELICLARE",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.714,
+  "text_a": {
+   "headword": "BELCLARE",
+   "snippet": "BELCLARE, a town of Ireland, in the province of Connaught, and county of Sligo. W. Long. 9. 5. N. Lat. 53. 56."
+  },
+  "text_b": {
+   "headword": "BELICLARE",
+   "snippet": "BELICLARE, a town of Ireland, in the province of Connaught, and county of Sligo. W. Long. 9. 5. N. Lat. 53. 56."
+  }
+ },
+ {
+  "id": 365,
+  "keep_key": "BENHINNOM",
+  "drop_key": "BENINNOM",
+  "keep_display": "BENHINNOM",
+  "drop_display": "BENINNOM",
+  "keep_eds": [
+   "EB.5",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.899,
+  "text_a": {
+   "headword": "BENHINNOM",
+   "snippet": "BENHINNOM (anc. geog.), a valley in the suburbs, and to the east of Jerusalem, either a part of or conjoined with the valley of Kidron, (Joshua); infamous for sacrificing children, or passing them through the fire. The place in the valley where the idol stood to which the sacrifice was made, was called Tophet, 2 Kings xxiii. 10. Jer. vii. 31, 32; and xix. 2.), from beating drums or tabours to drown the cries or shrieks of the children: called also Geenon or the Valley of Eennon: whence some derive Gehenna, the place of future punishment."
+  },
+  "text_b": {
+   "headword": "BENINNOM",
+   "snippet": "BENINNOM, in Ancient Geography, a valley in the suburbs, and to the east of Jerusalem, either a part of or conjoined with the valley of Kidron, (Joshua); infamous for sacrificing children, or passing them through the fire. The place in the valley where the idol stood to which the sacrifice was made, was called Tophet, (2 Kings xxiii. 10. Jer. vii. 31, 32, and xix. 2.), from beating drums or tabours to drown the cries or shrieks of the children: called also Geenon or the Valley of Ennon: whence some derive Gebenna, the place of future punishment."
+  }
+ },
+ {
+  "id": 366,
+  "keep_key": "BERCHETT",
+  "drop_key": "BERCHETTI",
+  "keep_display": "BERCHETT",
+  "drop_display": "BERCHETTI, PETER",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.985,
+  "text_a": {
+   "headword": "BERCHETT",
+   "snippet": "BERCHETT, \u0420\u0435\u0442\u0438\u043a, an eminent history painter, was born in France in 1659, and at the age of 18 was employed in the royal palaces. He came to England in 1681, to work under Rambour, a French painter of architecture; but, after staying a year, returned to Mari. He came again, and was sent by King William to the palace he was building at Loo, where he was employed 15 months; and then came a third time to England, where he had sufficient business. We are informed by Mr Walpole, that he then painted the ceiling of the chapel of Trinity college, Oxford, the staircase at the duke of Schomberg's in Pal"
+  },
+  "text_b": {
+   "headword": "BERCHETTI, PETER",
+   "snippet": "BERCHETTI, PETER, an eminent history painter, was born in France in 1659, and at the age of 18 was employed in the royal palaces. He came to England in 1681, to work under Rambour, a French painter of architecture; but, after staying a year, returned to Marli. He came again, and was sent by King William to the palace he was building at Loo, where he was employed 15 months; and then came a third time to England, where he had sufficient business. We are informed by Mr Walpole, that he then painted the ceiling of the chapel of Trinity college, Oxford, the staircase at the duke of Schomberg's in P"
+  }
+ },
+ {
+  "id": 367,
+  "keep_key": "BESTIARI",
+  "drop_key": "BESTIARII",
+  "keep_display": "BESTIARI",
+  "drop_display": "BESTIARII",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BESTIARI",
+   "snippet": "BESTIARI, in Roman antiquity, such as fought against beasts, or those who were exposed to them by sentence of the law. There were four kinds of bestiarii: the first were those who made a trade of it, and fought for money; the second were such young men as, to shew their strength and dexterity in managing their arms, fought against beasts; the third kind was, where several bestiarii were let loose at once, well armed, against a number of beasts; and the fourth kind were those condemned to the beasts, consisting either of enemies taken prisoners in war, or as being slaves, and guilty of some eno"
+  },
+  "text_b": {
+   "headword": "BESTIARII",
+   "snippet": "BESTIARII, in Roman antiquity, such as fought against beasts, or those who were exposed to them by sentence of the law. There were four kinds of bestiarii: the first were those who made a trade of it, and fought for money; the second were such young men as, to shew their strength and dexterity in managing their arms, fought against beasts; the third kind was, where several bestiarii were let loose at once, well armed, against a number of beasts; and the fourth kind were those condemned to the beasts, consisting either of enemies taken prisoners in war, or as being slaves, and guilty of some en"
+  }
+ },
+ {
+  "id": 368,
+  "keep_key": "BIAEFORA",
+  "drop_key": "BIAEAFORA",
+  "keep_display": "BI\u00c6FORA",
+  "drop_display": "BI\u00c6AFORA",
+  "keep_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.907,
+  "text_a": {
+   "headword": "BI\u00c6AFORA",
+   "snippet": "BI\u00c6AFORA, in the customs of the middle age, a form of cry or alarm to arms; on the hearing whereof the inhabitants of towns or villages were to issue forth, and attend their prince. The word seems originally from Galcony; and the Italians even now on a sudden insurrection of the people, commonly cry, Via-fora, by an usual change of the letter B into V."
+  },
+  "text_b": {
+   "headword": "BI\u00c6FORA",
+   "snippet": "BI\u00c6FORA, in the customs of the middle age, a form of cry or alarm to arms; on the hearing whereof the inhabitants of towns or villages were to issue forth, and attend their prince. The word seems originally from Ga\u017fcony; and the Italians even now on a sudden insurrection of the people, commonly cry, Via-fora, by an usual change of the letter B into V."
+  }
+ },
+ {
+  "id": 369,
+  "keep_key": "BIELEFELD",
+  "drop_key": "BIELFELD",
+  "keep_display": "BIELEFELD",
+  "drop_display": "BIELFELD",
+  "keep_eds": [
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.529,
+  "text_a": {
+   "headword": "BIELEFELD",
+   "snippet": "BIELEFELD, a walled town in the Prussian province of Westphalia, government of Minden, and capital of a circle of the same name. It is pleasantly situated at the foot of a hill on the river Lutter, on the line of the Minden and Cologne railway, 26 miles S.W. of Minden. It was formerly the capital of the county of Ravensberg, and is now the centre of the Westphalian linen trade, with extensive bleaching-fields, &c. It has a gymnasium, several schools, and 10,308 inhabitants. The circle in 1849 contained one city, six market-towns, thirty-one villages, and 47,739 inhabitants."
+  },
+  "text_b": {
+   "headword": "BIELFELD",
+   "snippet": "BIELFELD, a circle in the Prussian government of Minden, and province of Westphalia. It extends over 110 square miles, or 70,400 acres; contains one city, one market-town, five parishes, and sixteen hamlets; and is peopled by 31,840 persons. It is mostly of a poor soil, and chiefly produces hemp and flax, with but little corn. It is, however, the chief seat of the weaving and bleaching of Ravensburg linens. The principal place is the city of the same name, on the river Luther. It was fortified, but the walls have been converted into a pleasing promenade. It contains one Catholic, one Calvinist"
+  }
+ },
+ {
+  "id": 370,
+  "keep_key": "BOLTINGM",
+  "drop_key": "BOULTINGM",
+  "keep_display": "BOLTING-Mill",
+  "drop_display": "BOULTING-Mill",
+  "keep_eds": [
+   "EB.5",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.737,
+  "text_a": {
+   "headword": "BOLTING-Mill",
+   "snippet": "BOLTING-Mill, a versatile engine for sifting with more ease and expedition. The cloth round this is called the bolter."
+  },
+  "text_b": {
+   "headword": "BOULTING-Mill",
+   "snippet": "BOULTING-Mill, a versatile engine for sifting with more ease and expedition. The cloth round this is called the bolter."
+  }
+ },
+ {
+  "id": 371,
+  "keep_key": "BONNEFONS",
+  "drop_key": "BONEFONS",
+  "keep_display": "BONNEFONS",
+  "drop_display": "BONEFONS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.56,
+  "text_a": {
+   "headword": "BONEFONS",
+   "snippet": "BONEFONS, JOHN, or BONNEFONS, a Latin poet, was born at Clermont in Auvergne, in 1554. He became an advocate in the parliament of Paris, and was appointed lieutenant general of Bar sur Seine, and acquired great reputation by his Pancharis, and other poems. He died under the reign of Louis XIII. He ought not to be confounded with John Bonefons his son, another Latin poet."
+  },
+  "text_b": {
+   "headword": "BONNEFONS",
+   "snippet": "BONNEFONS (John), a Latin poet born at Clermont in Auvergne, and lieutenant-general of Bar sur Seine, acquired great reputation by his Pancharis, and other poems. He died under the reign of Lewis XIII. He ought not to be confounded with John Bonnefons his son, another Latin poet."
+  }
+ },
+ {
+  "id": 372,
+  "keep_key": "BOURDONE",
+  "drop_key": "BOURDONEY",
+  "keep_display": "BOURDONE'E",
+  "drop_display": "BOURDONEY",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.925,
+  "text_a": {
+   "headword": "BOURDONE, E",
+   "snippet": "BOURDONE, E, in Heraldry, the same with ROMER."
+  },
+  "text_b": {
+   "headword": "BOURDONEY",
+   "snippet": "BOURDONEY, in heraldry, the same with POMER."
+  }
+ },
+ {
+  "id": 373,
+  "keep_key": "BRAMBLEN",
+  "drop_key": "BRAMBLESN",
+  "keep_display": "BRAMBLE-Net",
+  "drop_display": "BRAMBLES-Net",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.714,
+  "text_a": {
+   "headword": "BRAMBLE-Net",
+   "snippet": "BRAMBLE-Net, otherwise called ballier, is a net to catch birds in of several sizes: the great meshes must be four inches square; those of the least size are three inches square; and those of the biggest, five. In the depth they should not be above three or four inches: but as for the length, they may be enlarged at pleasure; the shortest being 18 feet long."
+  },
+  "text_b": {
+   "headword": "BRAMBLES-Net",
+   "snippet": "BRAMBLES-Net, otherwise called ballier, is a net to catch birds in of several sizes: the great meshes must be four inches square; those of the least size are three inches square; and those of the biggest, five. In the depth they should not be above three or four inches; but as for the length, they may be enlarged at pleasure; the shortest being 18 feet long."
+  }
+ },
+ {
+  "id": 374,
+  "keep_key": "BRESELLO",
+  "drop_key": "BRESCELLO",
+  "keep_display": "BRESELLO",
+  "drop_display": "BRESCELLO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.762,
+  "text_a": {
+   "headword": "BRESCELLO",
+   "snippet": "BRESCELLO, a small town of Italy, in the duchy of Modena, seated on the river Po, in E. Long. 10. 25. N. Lat. 44. 55."
+  },
+  "text_b": {
+   "headword": "BRESELLO",
+   "snippet": "BRESELLO, a small town of Italy, in the duchy of Modena, seated on the river Po, in E. Long. 10. 25. N. Lat. 44. 55."
+  }
+ },
+ {
+  "id": 375,
+  "keep_key": "BRINEPANS",
+  "drop_key": "BRINEPAN",
+  "keep_display": "BRINE-PANS",
+  "drop_display": "BRINE-PAN",
+  "keep_eds": [
+   "EB.5",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.97,
+  "text_a": {
+   "headword": "BRINE-PAN",
+   "snippet": "BRINE-PAN, the pits wherein the salt-water is retained, and suffered to stand, to bear the action of the sun, whereby it is converted into salt. There are divers sorts of salt-pans, as the water-pans, second-pan, sun-pan; the water being transferred only from one to another."
+  },
+  "text_b": {
+   "headword": "BRINE-PANS",
+   "snippet": "BRINE-PANS, the pits wherein the salt-water is retained, and suffered to stand, to bear the action of the sun, whereby it is converted into salt. There are divers sorts of salt-pans, as the water-pan, second pan, sun-pan; the water being transferred orderly from one to another."
+  }
+ },
+ {
+  "id": 376,
+  "keep_key": "BRISACUS",
+  "drop_key": "BRISIACUS",
+  "keep_display": "BRISACUS MONS",
+  "drop_display": "BRISIACUS MONS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.85,
+  "text_a": {
+   "headword": "BRISACUS MONS",
+   "snippet": "BRISACUS MONS, in Ancient Geography, a town on the right or east side of the Rhine. Now Brisach, situated on a round hill; a fortified town of Suabia, and distinguished by the name of Old Brisach. E. Long. 7. 15. N. Lat. 48. 10."
+  },
+  "text_b": {
+   "headword": "BRISIACUS MONS",
+   "snippet": "BRISIACUS MONS (anc. geog.), a town on the right or east side of the Rhine. Now Brisac, situate on a round hill; a fortified town of Suabia, and distinguished by the name of Old Brisac. E. Long. 7. 15. Lat. 48. 10."
+  }
+ },
+ {
+  "id": 377,
+  "keep_key": "BUCANEER",
+  "drop_key": "BUCAINEER",
+  "keep_display": "BUCANEER",
+  "drop_display": "BUCAINEER",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.11",
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.897,
+  "text_a": {
+   "headword": "BUCAINEER",
+   "snippet": "BUCAINEER, one who dries and smokes flesh, or fish, after the manner of the Indians. The name was particularly given to the first French settlers on the island of St Domingo, whose sole employment consisted in hunting bulls or wild boars, in order to sell their hides and flesh. The name has also been applied to those famous piratical adventurers, chiefly English and French, who joined together to make depredations on the Spaniards of America. Of both these we shall give an account. 1. The Bucaneers of St Domingo. The Spaniards had not been long in the possession of the West-Indies and the cont"
+  },
+  "text_b": {
+   "headword": "BUCANEER",
+   "snippet": "BUCANEER, one who dries and smokes flesh or fish after the manner of the Indians. The name was particularly given to the first French settlers on the island of St Domingo, whose sole employment consisted in hunting bulls or wild boars, in order to sell their hides and flesh. The name has also been applied to those famous piratical adventurers, chiefly English and French, who joined together to make depredations on the Spaniards of America. Of both these we shall give an account. 1. The Bucaneers of St Domingo. The Spaniards had not been long in the possession of the West Indies and the contine"
+  }
+ },
+ {
+  "id": 378,
+  "keep_key": "BUSTUARI",
+  "drop_key": "BUSTUARII",
+  "keep_display": "BUSTUARI",
+  "drop_display": "BUSTUARII",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "BUSTUARI",
+   "snippet": "BUSTUARI, in Roman antiquity, gladiators who fought about the bustum or funeral pile of a person of distinction, that the blood which was spilt might serve as a sacrifice to the infernal gods, and render them more propitious to the manes of the deceased. This custom was introduced in the room of the more inhu- Bustarii man one of sacrificing captives at the bustum, or on the tombs of warriors."
+  },
+  "text_b": {
+   "headword": "BUSTUARII",
+   "snippet": "BUSTUARII, in Roman antiquity, gladiators who fought about the bustum or funeral pile of a person of distinction, that the blood which was spilt might serve as a sacrifice to the infernal gods, and render them more propitious to the manes of the deceased. This custom was introduced in the room of the more inhuman one of sacrificing captives at the bustum, or on the tombs of warriors."
+  }
+ },
+ {
+  "id": 379,
+  "keep_key": "CALVITIES",
+  "drop_key": "CALVITES",
+  "keep_display": "CALVITIES",
+  "drop_display": "CALVITES",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.868,
+  "text_a": {
+   "headword": "CALVITES",
+   "snippet": "CALVITES, or CALVITUM, in Medicine, baldness, or a want of hair, particularly on the scaput, occasioned by the moisture of the head, which should feed it, being dried up, by some disease, old age, or the immoderate use of powder, &c. See ALOPECIA."
+  },
+  "text_b": {
+   "headword": "CALVITIES",
+   "snippet": "CALVITIES, or CALVITUM, in medicine, baldness, or a want of hair, particularly on the scapula, occasioned by the moisture of the head, which should feed it, being dried up, by some disease, old age, or the immoderate use of powder, &c. See ALOPECIA."
+  }
+ },
+ {
+  "id": 380,
+  "keep_key": "CAPEQUIN",
+  "drop_key": "CAPERQUIN",
+  "keep_display": "CAPEQUIN",
+  "drop_display": "CAPERQUIN",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.945,
+  "text_a": {
+   "headword": "CAPEQUIN",
+   "snippet": "CAPEQUIN, a town of Ireland, in the county of Waterford, and province of Munster, situated on the river Blackwater. W. Long. 7. 50. N. Lat. 52. 5."
+  },
+  "text_b": {
+   "headword": "CAPERQUIN",
+   "snippet": "CAPERQUIN, a town of Ireland, in the county of Waterford, and province of Munster, situated on the river Blackwater. W. Long. 7. 50. N. Lat. 52. 5."
+  }
+ },
+ {
+  "id": 381,
+  "keep_key": "CARGAPOL",
+  "drop_key": "CARGAPOLE",
+  "keep_display": "CARGAPOL",
+  "drop_display": "CARGAPOLE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CARGAPOL",
+   "snippet": "CARGAPOL, or KARGAPOI, the capital of a territory of the same name, in the province of Dwina, in Muscovy. E. Long. 36. N. Lat. 63. CARGO denotes all the merchandises and effects which are laden on board a ship."
+  },
+  "text_b": {
+   "headword": "CARGAPOLE",
+   "snippet": "CARGAPOLE, or KARGAPOLE, the capital of a territory of the same name, in the province of Dwina, in Muscovy. E. Long. 36. N. Lat. 63. CARGO denotes all the merchandises and effects which are laden on board a ship."
+  }
+ },
+ {
+  "id": 382,
+  "keep_key": "CARIGNAN",
+  "drop_key": "CARIGNANO",
+  "keep_display": "CARIGNAN",
+  "drop_display": "CARIGNANO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CARIGNAN",
+   "snippet": "CARIGNAN, a fortified town of Piedmont, situated on the river Po, about seven miles south of Turin. L. Long. 7. 25. N. Lat. 44. 30. It was taken in 1544 by the French; who demolished the fortifications, but spared the castle. It was also taken, and retaken, in 1691. CARILLONS,"
+  },
+  "text_b": {
+   "headword": "CARIGNANO",
+   "snippet": "CARIGNANO, a fortified town of Piedmont, situated on the river Po, about seven miles south of Turin. E. Long. 7. 25. N. Lat. 44. 30. It was taken in 1544 by the French; who demolished the fortifications, but spared the castle. It was also taken, and retaken, in 1691. CARILLONS,"
+  }
+ },
+ {
+  "id": 383,
+  "keep_key": "CAROLINE",
+  "drop_key": "CAROLINEB",
+  "keep_display": "CAROLINE ISLANDS",
+  "drop_display": "CAROLINE-Books",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CAROLINE Books",
+   "snippet": "CAROLINE Books, the name of four books, composed by order of Charlemagne, to refute the second council of Nice. These books are couched in very harsh and severe terms, containing 120 heads of accusation against the council of Nice, and condemning the worship of images."
+  },
+  "text_b": {
+   "headword": "CAROLINE-Books",
+   "snippet": "CAROLINE-Books, the name of four books, composed by order of Charlemagne, to refute the second council of Nice. These books are couched in very harsh and severe terms, containing 120 heads of accusation against the council of Nice, and condemning the worship of images."
+  }
+ },
+ {
+  "id": 384,
+  "keep_key": "CASSIMER",
+  "drop_key": "CASSIMERE",
+  "keep_display": "CASSIMER",
+  "drop_display": "CASSIMERE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.17,
+  "text_a": {
+   "headword": "CASSIMER",
+   "snippet": "CASSIMER, or CASIMER, the name of a thin tweeled woolen cloth, much in fashion for summer use. CASSIMIRE or CASHMIRE. See CASHMIRE."
+  },
+  "text_b": {
+   "headword": "CASSIMERE",
+   "snippet": "CASSIMERE, the capital city of a province of the same name in the Hither India: E. long. 75^{\\circ}, and N. lat. 35^{\\circ}. It was once the capital of a kingdom, and is still sometimes the residence of the Mogul."
+  }
+ },
+ {
+  "id": 385,
+  "keep_key": "CEREAALIA",
+  "drop_key": "CEREALIA",
+  "keep_display": "CEREAALIA",
+  "drop_display": "CEREALIA",
+  "keep_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CEREAALIA",
+   "snippet": "CEREAALIA, in antiquity, feasts of Ceres, instituted by Triptolemus, son of C\u00e6leus king of Eleusine in Attica, in gratitude for his having been instructed by Ceres, who was supposed to have been his nurse, in the art of cultivating corn and making bread. There were two feasts of this kind at Athens; the one called Eleusinia, the other Thesmophoria. See the article ELEUSINIA. What both agreed in, and was common to all the cerealia, was, that they were celebrated with a world of religion and purity; so that it was esteemed a great pollution to meddle, on those days, in conjugal matters. It was n"
+  },
+  "text_b": {
+   "headword": "CEREALIA",
+   "snippet": "CEREALIA, in antiquity, feasts of Ceres, instituted by Triptolemus, son of Celsus king of Eleusis in Attica, in gratitude for his having been instructed by Ceres, who was supposed to have been his nurse, in the art of cultivating corn and making bread. There were two feasts of this kind at Athens; the one called Eleusinia, the other, Thesmophoria. See the article ELEUSINIA. What both agreed in, and was common to all the cerealia, was, that they were celebrated with a world of religion and purity; so that it was esteemed a great pollution to meddle, on those days, in conjugal matters. It was no"
+  }
+ },
+ {
+  "id": 386,
+  "keep_key": "CHANANAEI",
+  "drop_key": "CHANANEI",
+  "keep_display": "CHANAN\u00c6I",
+  "drop_display": "CHANANEI",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CHANANAEI",
+   "snippet": "CHANANAEI (anc. geog.) the name of the ancient inhabitants of Canaan in general, descendants of Canaan; but peculiarly appropriated to some one branch; though uncertain which branch or son of Canaan it was, or how it happened that they preferred the common gentilicious name to one more appropriated as descendants of one of the sons of Canaan; unless from their course of life, as being in the mercantile way, the import of the name Canaan; and for which their situation was greatly adapted, they living on the sea and about Jordan, and thus occupying the greater part of the Land of Promise."
+  },
+  "text_b": {
+   "headword": "CHANANEI",
+   "snippet": "CHANANEI, in Ancient Geography, the name of the ancient inhabitants of Canaan in general, descendants of Canaan; but peculiarly appropriated to some one branch; though uncertain which branch or son of Canaan it was, or how it happened that they preferred the common gentilious name to one more appropriated as descendants of one of the sons of Canaan; unless from their course of life, as being in the mercantile way, the import of the name of Canaan; and for which their situation was greatly adapted, they living on the sea and about Jordan, and thus occupying the greater part of the Land of Promi"
+  }
+ },
+ {
+  "id": 387,
+  "keep_key": "CHICUITOS",
+  "drop_key": "CHICUITO",
+  "keep_display": "CHICUITOS",
+  "drop_display": "CHICUITO",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.875,
+  "text_a": {
+   "headword": "CHICUITO",
+   "snippet": "CHICUITO, or CUYO, a province of South America, bounded by the province of La Plata on the north-east, and by Chili on the west."
+  },
+  "text_b": {
+   "headword": "CHICUITOS",
+   "snippet": "CHICUITOS, a province of South America, in the government of Santo-Cruz de la Sierra. The chief riches consist of honey and wax; and the original inhabitants are very voluptuous, yet very warlike. They maintained bloody wars with the Spaniards till 1690; since which, some of them have become Christians. It is bounded by la Plata on the N. E. and by Chili on the W."
+  }
+ },
+ {
+  "id": 388,
+  "keep_key": "CLAUBERG",
+  "drop_key": "CLAUBERGE",
+  "keep_display": "CLAUBERG",
+  "drop_display": "CLAUBERGE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CLAUBERG, JOHN",
+   "snippet": "CLAUBERG, JOHN, a learned professor of philosophy and divinity at Duisburg, was born at Solingen in 1622. He travelled into Holland, France, and England, and in each country obtained the esteem of the learned. The elector of Brandenburg gave him public testimonies of his esteem. He died in 1665. His works were printed at Amsterdam in 2 vols. 4to. The most celebrated of these is his treatise, entitled Logica vetus et nova, &c."
+  },
+  "text_b": {
+   "headword": "CLAUBERGE",
+   "snippet": "CLAUBERGE (John), a learned professor of philosophy and divinity at Duisburg, was born at Solingen in 1622. He travelled into Holland, France, and England, and in each country obtained the esteem of the learned. The elector of Brandenburg gave him public testimonies of his esteem. He died in 1665. His works were printed at Amsterdam in 2 vols. 4to. The most celebrated of these is his treatise, entitled Logica vetus et nova, &c."
+  }
+ },
+ {
+  "id": 389,
+  "keep_key": "CONDRUSII",
+  "drop_key": "CONDUSII",
+  "keep_display": "CONDRUSII",
+  "drop_display": "CONDUSII",
+  "keep_eds": [
+   "EB.5",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CONDRUSII",
+   "snippet": "CONDRUSII, (anc. geog.), a people of Belgica, originally Germans, dwelling about the Maese. Their country is now called Condrotz, in the bishopric of Liege, between Luxemburg and the Maese."
+  },
+  "text_b": {
+   "headword": "CONDUSII",
+   "snippet": "CONDUSII, in Ancient Geography, a people of Belgica, originally Germans, dwelling about the Maese. Their country is now called Condors, in the bishopric of Liege, between Luxemburg and the Maese."
+  }
+ },
+ {
+  "id": 390,
+  "keep_key": "CONIFERAE",
+  "drop_key": "CONIFERA",
+  "keep_display": "CONIFER\u00c6",
+  "drop_display": "CONIFERA",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.75,
+  "text_a": {
+   "headword": "CONIFERA",
+   "snippet": "CONIFERA, in Botany, an order of plants in the Fragmenta methodi naturalis of Linn\u00e6us, containing the following genera, viz. cupressus, ephedra, equisetum, juniperus, pinus, taxus, thuja. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "CONIFER\u00c6",
+   "snippet": "CONIFER\u00c6, in Botany, an order of plants in the Fragmenta methodi naturalis of LINNAEUS, containing the following genera, viz. cupressus, ephedra, equisetum, juniperus, pinus, taxus, thuja. See BOTANY INDEX."
+  }
+ },
+ {
+  "id": 391,
+  "keep_key": "CORREGGIO",
+  "drop_key": "CORREGIO",
+  "keep_display": "CORREGGIO",
+  "drop_display": "CORREGIO",
+  "keep_eds": [
+   "EB.4",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.222,
+  "text_a": {
+   "headword": "CORREGGIO",
+   "snippet": "CORREGGIO, a city of Italy, in the province of Reggio, of the duchy of Modena. It is a poor place, without industry, containing within the walls only 2200 inhabitants; but, including the extensive suburbs, about 7500. It was the birth-place of the celebrated painter Antonio Allegri."
+  },
+  "text_b": {
+   "headword": "CORREGIO",
+   "snippet": "CORREGIO, a town of Italy, duchy of Modena, and delegation of Reggio, 10 miles N.W. from Modena. It is chiefly remarkable as the birth-place of Antonio Allegri, better known as Corregio."
+  }
+ },
+ {
+  "id": 392,
+  "keep_key": "CROISERS",
+  "drop_key": "CROISIERS",
+  "keep_display": "CROISERS",
+  "drop_display": "CROISIERS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CROISERS",
+   "snippet": "CROISERS, a religious order founded in honour of the invention or discovery of the cross by the empress Helena. They are dispersed in several parts of Europe, particularly in the Low Countries, France, and Bohemia, those in Italy being at present suppressed. These religious follow the rule of St Augustine. They had in England the name of crouched friars."
+  },
+  "text_b": {
+   "headword": "CROISIERS",
+   "snippet": "CROISIERS, a religious order founded in honour of the invention or discovery of the cross by the empress Helena. They are dispersed in several parts of Europe, particularly in the Low Countries, France, and Bohemia, those in Italy being at present suppressed. These religious follow the rule of St Augustine. They had in England the name of crouched friars."
+  }
+ },
+ {
+  "id": 393,
+  "keep_key": "DARDANUM",
+  "drop_key": "DARDANIUM",
+  "keep_display": "DARDANUM PROMONTORIUM",
+  "drop_display": "DARDANIUM PROMONTORIUM",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.778,
+  "text_a": {
+   "headword": "DARDANIUM PROMONTORIUM",
+   "snippet": "DARDANIUM PROMONTORIUM, (Pliny); Dardanis, (Strabo): A promontory of Troas, near Abydos, running out into the Hellefont; with a cognominal town at it, called also Dardanus and Dardanus: All which give name to the Dardanelles. N\u00b0 97."
+  },
+  "text_b": {
+   "headword": "DARDANUM PROMONTORIUM",
+   "snippet": "DARDANUM PROMONTORIUM, (Pliny); Dardanis, (Strabo); a promontory of Troas, near Abydos, running out into the Hellefont; with a cognominal town at it, called also Dardanus, and Dardanum; all which gave name to the Dardanelles."
+  }
+ },
+ {
+  "id": 394,
+  "keep_key": "DELFTWARE",
+  "drop_key": "DELTWARE",
+  "keep_display": "DELFT-WARE",
+  "drop_display": "DELT-WARE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.779,
+  "text_a": {
+   "headword": "DELFT-WARE",
+   "snippet": "DELFT-WARE, a kind of pottery of baked earth, covered with an enamel or white glazing, which gives it the appearance and neatness of porcelain. Some kinds of this enamelled pottery differ much from others, either in their sustaining sudden heat without breaking, or in the beauty and regularity of their forms, of their enamel, and of the painting with which they are ornamented. In general, the fine and beautiful enamelled potteries, which approach the nearest to porcelain in external appearance, are, at the same time, those which least resist a brisk fire. Again, those which sustain a sudden he"
+  },
+  "text_b": {
+   "headword": "DELT-WARE",
+   "snippet": "DELT-WARE, a kind of pottery of baked earth, covered with an enamel or white glazing, which gives it the appearance and neatness of porcelain. Some kinds of this enamelled pottery differ much from others, either in their sustaining sudden heat without breaking, or in the beauty and regularity of their forms, of their enamel, and of the painting with which they are ornamented. In general, the fine and beautiful enamelled potteries, which approach the nearest to porcelain in external appearance, are, at the same time, those which least resist a brisk fire. Again, those which sustain a sudden hea"
+  }
+ },
+ {
+  "id": 395,
+  "keep_key": "DIETETAE",
+  "drop_key": "DIAETETAE",
+  "keep_display": "DIETET\u00c6",
+  "drop_display": "DI\u00c6TET\u00c6",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.692,
+  "text_a": {
+   "headword": "DI\u00c6TET\u00c6",
+   "snippet": "DI\u00c6TET\u00c6, in Grecian antiquity, a kind of judges, of which there were two sorts, the cleroti and diallaclerii. The former were public arbitrators, chosen by lot to determine all causes exceeding ten drachms, within their own tribe, and from their sentence an appeal lay to the superior courts. The diallaclerii, on the contrary, were private arbitrators, from whose sentence there lay no appeal, and accordingly they always took an oath to administer justice without partiality."
+  },
+  "text_b": {
+   "headword": "DIETET\u00c6",
+   "snippet": "DIETET\u00c6, in Grecian antiquity, a kind of judges, of which there were two sorts, the cleroti and diallaeterii. The former were public arbitrators, chosen by lot to determine all causes exceeding ten drachms, within their own tribe, and from their sentence an appeal lay to the superior courts. The diallaeterii, on the contrary, were private arbitrators from whose sentence there lay no appeal, and accordingly they always took an oath to administer justice without partiality."
+  }
+ },
+ {
+  "id": 396,
+  "keep_key": "DIATONICK",
+  "drop_key": "DIATONIC",
+  "keep_display": "DIATONICK",
+  "drop_display": "DIATONIC",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.15"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.778,
+  "text_a": {
+   "headword": "DIATONIC",
+   "snippet": "DIATONIC, in Music, a word compounded of the Greek proposition dia, signifying transition, and tonos, tension, is indifferently applied to a scale or gammut, to intervals of a certain kind, or to a species of music, whether in melody or harmony, composed of these intervals. Thus we say the diatonic series, a diatonic interval, diatonic melody or harmony. The diatonic scale forms the system of diatonic music, and consists of diatonic intervals."
+  },
+  "text_b": {
+   "headword": "DIATONICK",
+   "snippet": "DIATONICK, in Music, (compounded of two Greek words, viz. the preposition dia, signifying a transition from one thing to another, and the substantive tonos, importing a given degree of tension or musical note), is indifferently applied to a scale or gammut, to intervals of a certain kind, or to a species of music, whether in melody or harmony, composed of these intervals. Thus we say the diatonick series, a diatonick interval, diatonick melody or harmony. As the diatonick scale forms the system of diatonick music, and consists of diatonick intervals, it will be necessary, for understanding the"
+  }
+ },
+ {
+  "id": 397,
+  "keep_key": "DISANDRIA",
+  "drop_key": "DISANDRA",
+  "keep_display": "DISANDRIA",
+  "drop_display": "DISANDRA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.96,
+  "text_a": {
+   "headword": "DISANDRA",
+   "snippet": "DISANDRA, in botany: A genus of the digynia order, belonging to the heptandria class of plants. The calyx has seven leaves; the corolla parted into seven, and flat; the capsule two-celled."
+  },
+  "text_b": {
+   "headword": "DISANDRIA",
+   "snippet": "DISANDRIA, a genus of plants, belonging to the heptandria class. See Botany Index."
+  }
+ },
+ {
+  "id": 398,
+  "keep_key": "DROHICYN",
+  "drop_key": "DROHICZYN",
+  "keep_display": "DROHICYN",
+  "drop_display": "DROHICZYN",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.8,
+  "text_a": {
+   "headword": "DROHICYN",
+   "snippet": "DROHICYN, a circle in the Russian government of Bialystock, on the southernmost division of it. It is about 1100 square miles, or 704,000 acres in extent, and contains six cities, one market-town, and 112 villages, with, in 1797, 49,651 inhabitants, who are estimated to have increased in 1827 to 68,000. The chief place, of the same name, is situated on the river Bug, and contains a college, in which are 250 noble students, a Franciscan and a Benedictine monastery, and four churches. Long. 22. 38. E. Lat. 51. 4. N."
+  },
+  "text_b": {
+   "headword": "DROHICZYN",
+   "snippet": "DROHICZYN, a town of Russian Poland, province of Bialystok, and 58 miles S.S.W. of the town of that name. It stands on the right bank of the Bug, and has four churches, three convents, a Piarist college, and about 2000 inhabitants. It was formerly the capital of Podlachia."
+  }
+ },
+ {
+  "id": 399,
+  "keep_key": "DUPONDUS",
+  "drop_key": "DUPONDIUS",
+  "keep_display": "DUPONDUS",
+  "drop_display": "DUPONDIUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.9",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "string_ratio": 0.941,
+  "content_jaccard": 0.783,
+  "text_a": {
+   "headword": "DUPONDIUS",
+   "snippet": "DUPONDIUS, in antiquity, a weight of two pounds, or a money of the value of two asses. See AS. As the as at first weighed a just pondo or libra, the dupondius then weighed two; and hence the name. And though the weight of the as was afterwards diminished, and of consequence that of the dupondius also, yet they still retained the denomination. See POUND and LIBRA."
+  },
+  "text_b": {
+   "headword": "DUPONDUS",
+   "snippet": "DUPONDUS, in antiquity, the weight of two pounds: also a piece of money equal to two ascs in value."
+  }
+ }
+]

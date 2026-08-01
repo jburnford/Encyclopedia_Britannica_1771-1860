@@ -1,0 +1,602 @@
+[
+ {
+  "id": 800,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both bodies carry the identical Burgh-bote article on contributions for repairing borough walls under Athelstan's law; the keep entry is a weld beginning with a BURGH cross-reference."
+ },
+ {
+  "id": 801,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Busta Gallica is the place in ancient Rome where the slain Gauls' bones were deposited; Bustar is a Hindustan town in Gundwana \u2014 unrelated topics."
+ },
+ {
+  "id": 802,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the conical heaps of stones in Scotland and Wales used as sepulchral monuments; singular/plural variant."
+ },
+ {
+  "id": 803,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Word-for-word identical natural-history article on the semi-pellucid onyx-like gem camaea."
+ },
+ {
+  "id": 804,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article: a town of Asia on the frontiers of Tangut at the same longitude and latitude."
+ },
+ {
+  "id": 805,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Keep text is Edward Capell the Shakespeare editor of Suffolk; drop text is Lord Arthur Capel the Royalist peer \u2014 different people."
+ },
+ {
+  "id": 806,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Manuel Chrysoloras, the Constantinople-born Greek who brought Greek learning to Italy; CHRYSORORAS is an OCR corruption."
+ },
+ {
+  "id": 807,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Commodianus Gazaeus, 4th-century Christian author of the Instructions in Latin verse."
+ },
+ {
+  "id": 808,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the same muscle appellation; CONSTRUCTOR's body still says 'constricting or closing some of the orifices', showing it is a misprint of constrictor."
+ },
+ {
+  "id": 809,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the ancient Celtae/Celtes nation descended from Gomer; case-ending variant."
+ },
+ {
+  "id": 810,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the wedge-like ancient instruments (celts/battle-axes) found in Britain."
+ },
+ {
+  "id": 811,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antiquity article on the low inscribed column marking roads, boundaries, and graves."
+ },
+ {
+  "id": 812,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the ship fitting with projecting ends for belaying/fastening ropes; singular/plural variant."
+ },
+ {
+  "id": 813,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the ship's davit, the beam projecting over the side for hoisting (anchor flukes or boats); same nautical device across editions."
+ },
+ {
+  "id": 814,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the instrument for ascertaining the relative strength of men and animals; DYNANOMETER is a misprint of dynamometer."
+ },
+ {
+  "id": 815,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Deccan, the region of peninsular India south of the northern rivers; period spelling variants of the same country."
+ },
+ {
+  "id": 816,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the free-thinkers who acknowledge God but reject revealed religion, with the same account of the name's 16th-century origin."
+ },
+ {
+  "id": 817,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the 20-40 foot wide cuts carrying water off fen lands; singular/plural variant of the same agricultural article."
+ },
+ {
+  "id": 818,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical mathematical article on the ratio of 2 to 1 with the same 8:4 example; DUUPLE is a misprint."
+ },
+ {
+  "id": 819,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical medical article: remedies which attenuate and remove obstructions, with the same cross-references."
+ },
+ {
+  "id": 820,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical surgery/pharmacy article on irrigation of the affected part with oils or spirits; EMBRICATION is a misprint of embrocation."
+ },
+ {
+  "id": 821,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography article on the village 60 stadia northwest of Jerusalem, later Nicopolis."
+ },
+ {
+  "id": 822,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Diptera insect genus Empis; the shorter entry is the same genus with a cross-reference to Entomology."
+ },
+ {
+  "id": 823,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Roman holidays article with the same fourfold division of public feriae; ligature spelling variant."
+ },
+ {
+  "id": 824,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the maritime Chinese province (Fokien/Fujian) with the same coast and fisheries description."
+ },
+ {
+  "id": 825,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the musical scale of ut-re-mi-fa-sol-la attributed to Guido; GAMMUT/GAMUT spelling variant."
+ },
+ {
+  "id": 826,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the government of women, citing Britain and Spain; Greek transliteration variant."
+ },
+ {
+  "id": 827,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical scriptural article on the invisible regions of the dead; H\u00c6DES is a misprint of Hades."
+ },
+ {
+  "id": 828,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Spartan magistrates enforcing the veil law for married women; Greek transliteration variant."
+ },
+ {
+  "id": 829,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both treat the hydrophane stone (oculus mundi class of semi-pellucid gems); descriptions differ between editions but the subject is the same mineral."
+ },
+ {
+  "id": 830,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Dr Peter Heylin, English writer born at Burford in 1600; HELIN is an OCR loss of the Y."
+ },
+ {
+  "id": 831,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Otaheite superfine cloth, the finest preparation of the aouta."
+ },
+ {
+  "id": 832,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Greco-Roman subterranean bath furnace, including the Lincoln 1739 discovery."
+ },
+ {
+  "id": 833,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the botany genus Hypochaeris (hawk's-eye), syngenesia class, order Compositae."
+ },
+ {
+  "id": 834,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the island between Cape Clear and Baltimore Bay in Cork with Dunelong castle of the O'Driscolls."
+ },
+ {
+  "id": 835,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the timber border (starling) protecting bridge-pier foundations; spelling variant."
+ },
+ {
+  "id": 836,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "JEWELS is about ornaments worn by Jewish, Greek and Roman ladies; JEWES is about the Jewish people and their religious observances \u2014 different topics."
+ },
+ {
+  "id": 837,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "JOANA is a town on the north coast of Java; JOANNA is St Joanna/Hinzuan, one of the Comoro Islands \u2014 different places."
+ },
+ {
+  "id": 838,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry: a machine for lifting ships, cross-referenced to CAMEL."
+ },
+ {
+  "id": 839,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the sleight-of-hand article; the LEGENDEMAIN excerpt is mid-article text on the cups-and-balls trick from the same treatise."
+ },
+ {
+  "id": 840,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Louth town 37 miles from Dublin near the earl of Charlemont's seat; O/U misprint."
+ },
+ {
+  "id": 841,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "LIPPA is a fortified town of Hungary taken by the Turks; LIPPIA is a didynamia botany genus \u2014 unrelated topics."
+ },
+ {
+  "id": 842,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Asia Minor country divided into Major and Minor bounded by the Propontis; MYSTIA is a misprint of Mysia."
+ },
+ {
+  "id": 843,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the lesser Jewish excommunication requiring withdrawal to four cubits for a month."
+ },
+ {
+  "id": 844,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Materia Medica article on the inspissated narcotic juice of the white poppy; OPPIUM is a misprint."
+ },
+ {
+  "id": 845,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical nautical article on the uppermost deck from main to mizzen mast; ORLOPE is a spelling variant of orlop."
+ },
+ {
+  "id": 846,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical medical article on the foul ulcer of the nose with caries of the nasal bones; ligature variant."
+ },
+ {
+  "id": 847,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Ferrante Pallavicino, the Italian writer of noble Piacenza family who entered the Augustinian monastery at Milan."
+ },
+ {
+  "id": 848,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the three Fates (Clotho, Lachesis, Atropos) presiding over human life; ligature variant."
+ },
+ {
+  "id": 849,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar definition of intercalary words interrupting the thread of discourse; singular/plural variant."
+ },
+ {
+  "id": 850,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the British colony named for William Penn with the same 1679 grant and boundaries."
+ },
+ {
+  "id": 851,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Pennsylvania article; PENSVLVANIA is a V/Y type-setting error for Pensylvania."
+ },
+ {
+  "id": 852,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the diadelphia genus Pterocarpus, order Papilionaceae, with the same four species including Santalinus (red saunders)."
+ },
+ {
+  "id": 853,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the young man of Mytilene beautified by Venus's essence, beloved of Sappho."
+ },
+ {
+  "id": 854,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Marcus Fabius Quintilianus, the celebrated rhetorician and critic; the biographies differ in detail but treat the same man."
+ },
+ {
+  "id": 855,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the title assumed by Pharisees and doctors of the law, with the same account of the gradations; singular/plural variant."
+ },
+ {
+  "id": 856,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the act of renouncing or relinquishing any right; both are misprints of renunciation."
+ },
+ {
+  "id": 857,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "RICCI is Sebastiano Ricci the Venetian painter; RICCIA is a cryptogamia algae genus \u2014 unrelated topics."
+ },
+ {
+  "id": 858,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Cornish mining term for loose stones found at mine entrances running from the lode to the surface; SHOAL is a variant/misprint of shoad."
+ },
+ {
+  "id": 859,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the lex talionis, eye-for-eye punishment in the Mosaic law and the Twelve Tables."
+ },
+ {
+  "id": 860,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the table of merchandise duties settled among trading nations; spelling variant."
+ },
+ {
+  "id": 861,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Quintus Septimius Florens Tertullianus, the priest of Carthage; Latin/anglicised name variant."
+ },
+ {
+  "id": 862,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical medical definition of a preternatural rising or eminence in any part of the body; British/Latin spelling variant."
+ },
+ {
+  "id": 863,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the extensive Turkish empire in Europe, Asia and Africa; TURKY is the period spelling in EB.1."
+ },
+ {
+  "id": 864,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "WEBER is Carl Maria von Weber the composer born at Eutin; WEBERA is a pentandria botany genus \u2014 unrelated topics."
+ },
+ {
+  "id": 865,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Somersetshire market-town 18 miles south of Wells; YEVIL is a spelling variant of Yeovil."
+ },
+ {
+  "id": 866,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical natural-history term for an imperfect crystal with a long column of hexagonal prisms; both are garblings of the same Greek term."
+ },
+ {
+  "id": 867,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the note added below the lowest tetrachord of the Greek musical system; Greek case-ending variant."
+ },
+ {
+  "id": 868,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the usurious contract of compound interest (interest upon interest) from the Greek anatokismos."
+ },
+ {
+  "id": 869,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the American mineral bitumen recommended for coughs; BARBADORS is an OCR error for Barbadoes."
+ },
+ {
+  "id": 870,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Saintonge marquisate town with a linen manufacture at the same coordinates; terminal-letter misprint."
+ },
+ {
+  "id": 871,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Jan van Oldenbarnevelt, the Dutch statesman tried by 26 commissioners; vowel variant."
+ },
+ {
+  "id": 872,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same southern Italian territory/province bounded by Bari and Calabria (Basilicata in the kingdom of Naples)."
+ },
+ {
+  "id": 873,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Dutch Guelderland town on the Meuse opposite Ravenstein; BATTENBURY is a corruption of Battenburg."
+ },
+ {
+  "id": 874,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical sea-language article on the ropes lashing the great guns round the breech; BREACHINGS is a misprint."
+ },
+ {
+  "id": 875,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the ancient Calabrian port town Brundisium/Brundusium, modern Brindisi; the shorter entry is a cross-reference to the same place."
+ },
+ {
+  "id": 876,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both bodies carry the identical article on the Benedicite, the song of the three children in the fiery furnace; BENEDICTINE here is a misprint for Benedicite, not the monastic order."
+ },
+ {
+  "id": 877,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the sailors' term for a ship with an upright stem/stern; adjectival variant of the same term."
+ },
+ {
+  "id": 878,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Greek emperors' soldiery who guarded the ammunition bread, with the same Visigoth usage."
+ },
+ {
+  "id": 879,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the northeast coast of Terra Firma otherwise called New Andalusia; spelling variant."
+ },
+ {
+  "id": 880,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CASTELLANA is a town in the Neapolitan province of Bari; CASTELLANY is the territory belonging to a city, used in France and Flanders \u2014 different topics."
+ },
+ {
+  "id": 881,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Roman station four miles west of Falkirk in Stirlingshire; C/G misprint."
+ },
+ {
+  "id": 882,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antiquity article on oblique profile views of faces invented by Simon Cleoneus; Greek/Latin form variant."
+ },
+ {
+  "id": 883,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the feasts in honour of the lares held at cross-ways, older than Rome itself."
+ },
+ {
+  "id": 884,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the ancient divination drawn from words occasionally uttered, with the same Pythagorean examples from Cicero."
+ },
+ {
+  "id": 885,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Apollinarists who held the Word assumed a soul without understanding; OCR ligature confusion."
+ },
+ {
+  "id": 886,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article identifying the place 25 miles west of Durovernum as Rochester; vowel variant of the Roman name."
+ },
+ {
+  "id": 887,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry: the pitching of a camp; ENCAIMMENT is an OCR corruption of encampment."
+ },
+ {
+  "id": 888,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the tetrandria botany genus Embothrium; the shorter entry cross-references Botany for the same genus."
+ },
+ {
+  "id": 889,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical civil-law definition of a surety obliging himself with a principal; FIDR is a misprint of fide."
+ },
+ {
+  "id": 890,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the most westerly cape of Spain and of continental Europe; terminal-vowel variant."
+ },
+ {
+  "id": 891,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the sailors who take in top-sails, sling yards, and take turns at the helm; capitalisation variant only."
+ },
+ {
+  "id": 892,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical farriery article on pastern excoriation from an entangled halter, with the same linseed-oil-and-brandy cure."
+ },
+ {
+  "id": 893,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe s'Gravesande's optical instrument fixing the sun's rays across a dark chamber; terminal-vowel variant."
+ },
+ {
+  "id": 894,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the ancient love-philtre poison from the Greek for horse-madness, with Pliny's caruncle account."
+ },
+ {
+  "id": 895,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the 12th order of Linnaeus's natural method, pot-herbs used for the table; vowel variant."
+ },
+ {
+  "id": 896,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Romish-theology article on the worship rendered to the Virgin, above dulia; HYPARDULIA is a misprint (long-s edition text)."
+ },
+ {
+  "id": 897,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the southernmost city of Kiang-nan famed for tea, varnish and engravings; garbled romanisation of the same city."
+ },
+ {
+  "id": 898,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Ceylon sea-port taken by the Dutch in 1658, exporting tobacco and elephants; F/E misprint."
+ },
+ {
+  "id": 899,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the small mountainous Chinese province called the Siberia of China; I/L misprint in the romanisation."
+ }
+]

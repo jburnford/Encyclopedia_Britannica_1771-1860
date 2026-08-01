@@ -1,0 +1,34 @@
+group,term,EB.1,EB.4,EB.5,EB.9,EB.10,EB.11,EB.15,EB.16
+explorer,Captain Cook,0,111,281,278,279,272,195,77
+explorer,Mungo Park,0,0,0,7,7,7,10,17
+explorer,Humboldt,0,0,0,51,51,72,351,436
+explorer,Livingstone,0,5,2,5,5,5,6,26
+explorer,Clapperton,0,0,0,0,0,0,65,35
+explorer,Burckhardt,0,0,0,0,0,1,60,44
+explorer,Flinders,0,0,0,2,2,4,66,44
+explorer,Bougainville,0,19,30,28,29,31,59,35
+explorer,Vancouver,0,0,1,12,12,13,29,46
+explorer,Denham,0,7,13,13,14,14,53,76
+explorer,Barth,1,2,6,11,9,12,60,97
+region,Otaheite,0,6,64,101,104,113,69,33
+region,Tahiti,0,0,0,0,0,0,10,56
+region,New Holland,2,11,62,127,130,135,405,253
+region,Australia,0,1,0,2,1,2,72,692
+region,Polynesia,0,0,0,4,4,4,55,84
+region,New Zealand,0,31,74,152,147,165,180,180
+region,Sandwich Islands,0,0,23,25,27,18,46,65
+region,Timbuctoo,0,0,0,0,0,0,45,38
+region,Sahara,0,3,3,17,21,19,41,84
+region,Abyssinia,23,38,301,383,363,371,299,209
+region,interior of Africa,0,0,0,13,13,15,45,44
+region,Kamtschatka,0,20,108,110,105,115,112,83
+peoples,ethnology,0,0,0,0,0,0,0,87
+peoples,ethnography,0,0,0,0,0,0,0,22
+peoples,philology,3,16,36,40,41,40,78,336
+peoples,human race,10,63,189,211,210,209,346,310
+peoples,races of men,1,4,10,10,10,10,26,23
+peoples,savages,16,117,320,328,330,317,259,171
+peoples,aborigines,1,20,40,42,43,43,100,138
+peoples,Esquimaux,0,7,31,29,29,28,79,53
+peoples,Hottentots,2,47,126,111,105,104,54,55
+peoples,New Zealanders,0,1,12,10,10,10,17,13

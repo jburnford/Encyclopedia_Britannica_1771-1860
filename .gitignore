@@ -14,3 +14,17 @@ absorbed_candidates.jsonl
 repair_batches/
 wiki/
 wiki-deploy/
+
+# analytical store (derived; rebuild with scripts/build_store.py)
+britannica.duckdb
+diff_manifest.jsonl
+
+# derived analytical artifacts (rebuild: build_lineages.py / build_store.py / build_*_payload.py)
+britannica_v*.duckdb
+lineages_v*.jsonl
+diff_payload*.jsonl
+tag_payload.jsonl
+respell_chunks/
+# local backups of git-tracked files (git history is the real backup)
+repair_archive/
+absorbed_candidates_new.jsonl

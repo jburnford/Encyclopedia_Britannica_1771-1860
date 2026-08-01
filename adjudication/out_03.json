@@ -1,0 +1,602 @@
+[
+ {
+  "id": 200,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define SLEUT-HOUND(E) as the ancient Scots name of the blood-hound with identical Saxon etymology."
+ },
+ {
+  "id": 201,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define spoliation in ecclesiastical law identically as a clerk taking another's benefice fruits."
+ },
+ {
+  "id": 202,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define stalactite(s) as crystalline spars hanging like icicles from grotto roofs; singular/plural of one entry."
+ },
+ {
+  "id": 203,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Gaspar Taliacotius, surgeon to the duke of Tuscany born Bononia 1553, author of the nose-grafting treatise."
+ },
+ {
+  "id": 204,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same biography of Gaspar Taliacotius/Talicotius, born Bononia 1553, chief surgeon to the duke of Tuscany."
+ },
+ {
+  "id": 205,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Westphalian town and county capital bought by Prussia in 1707 at the same coordinates."
+ },
+ {
+  "id": 206,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the Spanish town of Valdepenas in the Ciudad Real district of New Castile/La Mancha, rewritten between editions."
+ },
+ {
+  "id": 207,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Saracen viceroy of Spain who revolted and founded the independent principality at Cordova."
+ },
+ {
+  "id": 208,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Paraguayan Chaco tribe displaced toward Santa Fe, citing Dobrizhoffer's 1785 account."
+ },
+ {
+  "id": 209,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Donato Acciaioli/Acciaiuoli of Florence, born 1428, translator of Plutarch and envoy to Louis XI."
+ },
+ {
+  "id": 210,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the same German liquid measure, thirty-two of which make a beemer."
+ },
+ {
+  "id": 211,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the town on the summit of Mount Athos noted by Mela for its long-lived inhabitants."
+ },
+ {
+  "id": 212,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both gloss the Italian musical direction 'Con Affetto' as tender and rather slow."
+ },
+ {
+  "id": 213,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both give AGONOTHETES as president of the sacred Greek games who funded them and awarded prizes."
+ },
+ {
+  "id": 214,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the magistrate elected by the Jews of Alexandria to superintend their policy and settle disputes."
+ },
+ {
+  "id": 215,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both give the same Blackstone-derived definition of allegiance as the ligamen binding subject to king."
+ },
+ {
+  "id": 216,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both entries treat the 1 November festival of All-Saints/All-Hallows and the multiplication of saints' days."
+ },
+ {
+  "id": 217,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both cover the three Amaltheus brothers, Latin poets printed at Amsterdam 1685, with the same epigram."
+ },
+ {
+  "id": 218,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Bedfordshire town seated between two hills in barren soil at identical coordinates."
+ },
+ {
+  "id": 219,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Thessalian river of Phthiotis by Mount Othrys where Apollo fed Admetus's herds."
+ },
+ {
+  "id": 220,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define ANABOLE as an upper coat worn over the tunica."
+ },
+ {
+  "id": 221,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the flexible German sonorous phials that crack loudly at the breath."
+ },
+ {
+  "id": 222,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the ichthyological term for fish ascending from sea to fresh water, citing the salmon."
+ },
+ {
+  "id": 223,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define verses composed wholly or chiefly of anapaests."
+ },
+ {
+  "id": 224,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the surgical term for stiffness or distortion of the joints with the same suggested remedies."
+ },
+ {
+  "id": 225,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Gnostic sect holding that a creature created evil and must be opposed."
+ },
+ {
+  "id": 226,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Apennine ridge running 700 miles through Italy from Liguria to Leucopetra."
+ },
+ {
+  "id": 227,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "APHRODITE is the mythological name of Venus, while APHRODITES is a gemstone equated with gemma veneris — different subjects."
+ },
+ {
+  "id": 228,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define apophthegm as a short sententious remark by a distinguished person."
+ },
+ {
+  "id": 229,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe verses for averting angry deities, with the same Alexiaci/Averunci parallels."
+ },
+ {
+  "id": 230,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Apennine mountain ridge of Italy in identical Pliny-derived wording."
+ },
+ {
+  "id": 231,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the episcopal maritime town on the isle of Osel in the Baltic at identical coordinates."
+ },
+ {
+  "id": 232,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the second-century sect rejecting symbols and sacraments in identical wording."
+ },
+ {
+  "id": 233,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the salutation room adjoining ancient churches, with the same Greek etymology and synonyms."
+ },
+ {
+  "id": 234,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the hunters' term for the second branches of a deer's horns."
+ },
+ {
+  "id": 235,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Babington, bishop of Worcester, born in Nottinghamshire, fellow of Trinity Cambridge, MA Oxford 1578."
+ },
+ {
+  "id": 236,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the baptistery as a building distinct from the church with porch and inner room until the sixth century."
+ },
+ {
+  "id": 237,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both gloss the headword as identical with sterility and cross-refer to STERILITY; 'flexibility' is an OCR corruption."
+ },
+ {
+  "id": 238,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the coal-miners' term for a vein rising toward the surface, opposed to dipping."
+ },
+ {
+  "id": 239,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Cardinal Robert Bellarmine, the Italian Jesuit polemical controversialist."
+ },
+ {
+  "id": 240,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same French territory in northern Picardy, 30 by 20 miles, chief town Boulogne, trading in pit-coal and butter."
+ },
+ {
+  "id": 241,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Marc Zuerius Boxhorn, born Bergen-op-Zoom 1612, Leyden professor, died 1653 aged 41, same booklist."
+ },
+ {
+  "id": 242,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the ropes lashing great guns to the ship's side, named from the gun's breech."
+ },
+ {
+  "id": 243,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the naval ropes fastening guns to the ship's side."
+ },
+ {
+  "id": 244,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define brilliants as diamonds of the finest cut, cross-referring to DIAMOND."
+ },
+ {
+  "id": 245,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both equate the headword with hernia inguinalis, a tumour in the inguen from prolapsed intestines."
+ },
+ {
+  "id": 246,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Greek-emperors' soldiery distributing ammunition bread and the Visigothic bucellarius."
+ },
+ {
+  "id": 247,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Italian painter who first put lettered labels in his figures' mouths, died 1340."
+ },
+ {
+  "id": 248,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Linnaean natural order Calamariae with the same genus list (scirpus, cyperus, carex, etc.)."
+ },
+ {
+  "id": 249,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the ancient-geography entry for cities named Callipolis, chiefly the Hellespont one now Gallipoli."
+ },
+ {
+  "id": 250,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the materia medica root akin to zedoary, cardiac and sudorific, dose five to fifteen grains."
+ },
+ {
+  "id": 251,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both entries define the cataplasm/poultice as a soft external topical application, with the same varieties."
+ },
+ {
+  "id": 252,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Susanna Centlivre the comic writer, daughter of Mr Freeman of Holbeach, reading Moliere before twelve."
+ },
+ {
+  "id": 253,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define champerty as a species of maintenance, a bargain campum partire to divide the land sued for."
+ },
+ {
+  "id": 254,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are William Cheselden the anatomist born at Burrow on the Hill who married Deborah Knight."
+ },
+ {
+  "id": 255,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the order of nuns founded by St Clara of Assisi in 1212."
+ },
+ {
+  "id": 256,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define koinos bios, the community of shared property ascribed to Pythagoras and the Essenes."
+ },
+ {
+  "id": 257,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the term as iron that is brittle when cold."
+ },
+ {
+  "id": 258,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Linnaeus's 10th natural order Coronariae with the same genus list of garden flowers."
+ },
+ {
+  "id": 259,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define a corpuscle as a minute physical atom not dissolved by ordinary heat, in identical wording."
+ },
+ {
+  "id": 260,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the bright white Phrygian marble with broad bluish-black veins."
+ },
+ {
+  "id": 261,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Hanau village of Dettingen where the Austrians and British were attacked by the French in June 1743, at identical coordinates."
+ },
+ {
+  "id": 262,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Apollinarist sect denying the Word assumed a rational soul, named for splitting the soul in two."
+ },
+ {
+  "id": 263,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Apollinarist sect entry in near-identical wording, only the headword spelling differs."
+ },
+ {
+  "id": 264,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Apollinarist sect entry, identical text apart from headword spelling."
+ },
+ {
+  "id": 265,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define dissenter(s) as those separating from an established church."
+ },
+ {
+  "id": 266,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the ancient British nation of Dorsetshire with the same Dur+Trigo etymology."
+ },
+ {
+  "id": 267,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Greek chronological intercalation of a thirteenth lunar month, called embolimos."
+ },
+ {
+  "id": 268,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the same plant genus of the tetrandria class, cross-referring to BOTANY."
+ },
+ {
+  "id": 269,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define emollients as remedies that sheath the humours and relax the solids."
+ },
+ {
+  "id": 270,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the ancient punishment of curses, using the Athenians' decree against Philip of Macedon."
+ },
+ {
+  "id": 271,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define a hammer whose handle is tapered into the form of a fid."
+ },
+ {
+  "id": 272,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are James Fouquieres, the Antwerp-born landscape painter compared to Titian and patronised by the elector Palatine."
+ },
+ {
+  "id": 273,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Chinese city in Fo-kien famous for its hundred-arch stone bridge and viceroy's residence."
+ },
+ {
+  "id": 274,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Henry Gellibrand, astronomer born 1597, Oxford student, Gunter's successor recommended by Briggs."
+ },
+ {
+  "id": 275,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the diadelphous plant genus of the 32nd natural order Papilionaceae."
+ },
+ {
+  "id": 276,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are Giggleswick in the west riding of Yorkshire near Settle, described as village/township at the foot of a rock."
+ },
+ {
+  "id": 277,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the plant genus Glochidion of the monoecia class."
+ },
+ {
+  "id": 278,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the urethral discharge from venereal infection."
+ },
+ {
+  "id": 279,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are James Gronovius, son of the preceding, educated at Leyden and professor at Pisa."
+ },
+ {
+  "id": 280,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both explain hallelujah as Hebrew hallelu + jah introduced into church service by St Jerome."
+ },
+ {
+  "id": 281,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the chief of the frank-pledge with the same list of alternative titles."
+ },
+ {
+  "id": 282,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Hellanicus of Mitylene, the Greek historian older than Herodotus, flourishing c.480 BC."
+ },
+ {
+  "id": 283,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the weight equal to half an obolus, a twelfth of a drachm, five grains."
+ },
+ {
+  "id": 284,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the sect founded by Henry the monk who settled at Toulouse in 1147 and was opposed by Bernard of Clairvaux."
+ },
+ {
+  "id": 285,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Platonic solid identical with the cube."
+ },
+ {
+  "id": 286,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the astronomer Hipparchus born at Nice in Bithynia, commentator on Aratus."
+ },
+ {
+  "id": 287,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the fountain of Mount Helicon sacred to the muses, equated by Ovid with Aganippe."
+ },
+ {
+  "id": 288,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the southernmost city of Kiang-nan famed for tea, varnish and engravings, with six third-class cities."
+ },
+ {
+  "id": 289,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the legal petition for a day to answer the plaintiff's action."
+ },
+ {
+  "id": 290,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Scots-law solemnity of delivering an heritable subject to the purchaser."
+ },
+ {
+  "id": 291,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the New Hebrides island Erramango of 24-25 leagues circuit at identical coordinates."
+ },
+ {
+  "id": 292,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Mogul holder of a jagueer with the same three-word Persian etymology."
+ },
+ {
+  "id": 293,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the same cross-reference entry for the Jellalaean calendar, epocha and year."
+ },
+ {
+  "id": 294,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the paid Roman applauders attending rehearsals and orations, in identical wording."
+ },
+ {
+  "id": 295,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Titus Lucretius Carus, the Epicurean Latin poet maddened by his wife's philtre."
+ },
+ {
+  "id": 296,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the New Hebrides island next in size to Espiritu Santo, 18 leagues long with the same bay."
+ },
+ {
+  "id": 297,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both treat manganese/magnesia nigra, the glass-makers' soap that renders glass colourless."
+ },
+ {
+  "id": 298,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the Athenian officers, five in the city and ten in the Piraeus, inspecting measures other than corn."
+ },
+ {
+  "id": 299,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the jet-black people of the river Gambia visited yearly by a priest from the Cape de Verd islands."
+ }
+]

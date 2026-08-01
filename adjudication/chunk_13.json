@@ -1,0 +1,1492 @@
+[
+ {
+  "id": 1200,
+  "keep_key": "CYZICUM",
+  "drop_key": "CYZICUS",
+  "keep_display": "CYZICUM",
+  "drop_display": "CYZICUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.321,
+  "text_a": {
+   "headword": "CYZICUM",
+   "snippet": "CYZICUM, or CYZICUS, in Ancient Geography, a noble city of Asia Minor, situated in an island of the same name in Propontis, on the coast of Mysia."
+  },
+  "text_b": {
+   "headword": "CYZICUS",
+   "snippet": "CYZICUS, in Ancient Geography, a town of Mysia, in Asia Minor, situated on the narrowest part of a considerable peninsula which juts out into the Propontis on its southern shore. This peninsula was at one time an island, and was believed to have been joined to the mainland by Alexander the Great with moles and bridges. During the Peloponnesian war, Cyzicus was alternately subject to the Athenians and Laced\u00e6monians, as the power of either state predominated. At this period, however, it was a very unimportant place. At the peace of Antalcidas, Cyzicus, like the other Greek cities in Asia, was ma"
+  }
+ },
+ {
+  "id": 1201,
+  "keep_key": "CZASLAU",
+  "drop_key": "CZASLAW",
+  "keep_display": "CZASLAU",
+  "drop_display": "CZASLAW",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.558,
+  "text_a": {
+   "headword": "CZASLAU",
+   "snippet": "CZASLAU, a town of Bohemia, and capital of a circle of the same name. Here is the highest tower in all Bohemia; and near this place the king of Prussia gained a victory over the Austrians in 1742. It is seated on the river Crudenka, in E. Long. 15. 33. N. Lat. 49. 50."
+  },
+  "text_b": {
+   "headword": "CZASLAW",
+   "snippet": "CZASLAW, a town of Bohemia, about thirty-five miles south-east of Prague: E. long. 15\u00b0 8', and N. lat. 49\u00b0 50'."
+  }
+ },
+ {
+  "id": 1202,
+  "keep_key": "CONTIGUITY",
+  "drop_key": "CONFIGURITY",
+  "keep_display": "CONTIGUITY",
+  "drop_display": "CONFIGURITY",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "CONFIGURITY",
+   "snippet": "CONFIGURITY, in Geometry, is when the surface of one body touches that of another."
+  },
+  "text_b": {
+   "headword": "CONTIGUITY",
+   "snippet": "CONTIGUITY, in geometry, is when the surface of one body touches that of another."
+  }
+ },
+ {
+  "id": 1203,
+  "keep_key": "CRESCENTIA",
+  "drop_key": "CRESCENTINO",
+  "keep_display": "CRESCENTIA",
+  "drop_display": "CRESCENTINO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.635,
+  "text_a": {
+   "headword": "CRESCENTIA",
+   "snippet": "CRESCENTIA, the CALABASH TREE; a genus of plants belonging to the didynamia class; and in the natural method ranking under the 25th order, Putamine\u00e6. See BOTANY Index. The shells of calabashes are made use of for various purposes. At Barbadoes, besides drinking-cups and punch bowls, there are made of them spoons, dishes, and other utensils for the slaves. Some of these shells are so large, as to be capable of holding 15 pints of water. The pulp is seldom eaten, except by cattle in the time of drought. The wood, which is hard and smooth, is made into stools, chairs, and other furniture."
+  },
+  "text_b": {
+   "headword": "CRESCENTINO",
+   "snippet": "CRESCENTINO, a town of Italy, in the province of Bercelli and kingdom of Sardinia. It is situated on the river Po, and contains 3960 inhabitants."
+  }
+ },
+ {
+  "id": 1204,
+  "keep_key": "DERBEND",
+  "drop_key": "DERBENT",
+  "keep_display": "DERBEND",
+  "drop_display": "DERBENT",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DERBEND",
+   "snippet": "DERBEND, a strong town of Asia, in Persia, said to have been founded by Alexander the Great. The walls are built with stones as hard as marble; and near it are the remains of a wall which reached from the Caspian to the Black sea. It is seated near the Caspian sea, at the foot of Mount Caucasus. E. Long. 50. 0. N. Lat. 42. 8."
+  },
+  "text_b": {
+   "headword": "DERBENT",
+   "snippet": "DERBENT, a city of Dagistan, on the western coast of the Caspian sea: E. long. 51^{\\circ}, and 41^{\\circ} 15' N. lat."
+  }
+ },
+ {
+  "id": 1205,
+  "keep_key": "DIGNYIA",
+  "drop_key": "DIGYNIA",
+  "keep_display": "DIGNYIA",
+  "drop_display": "DIGYNIA",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "DIGNYIA",
+   "snippet": "DIGNYIA, (from die, twice, and gyne, a woman), the name of an order or secondary division in each of the first 13 classes, except the 9th, in Linnaeus's sexual method; consisting of plants, which to the classic character, whatever it is, add the circumstance of having two styles or female organs. DII, the divinities of the ancient inhabitants of the earth, were very numerous. Every object which caused terror, inspired gratitude, or bestowed affluence received the tribute of veneration. Man saw a superior agent in the stars, the elements, or the trees; and supposed that the waters which communi"
+  },
+  "text_b": {
+   "headword": "DIGYNIA",
+   "snippet": "DIGYNIA, (from dis, twice, and gyn\u0113, a woman), the name of an order or secondary division in each of the first 13 classes, except the 9th, in Linnaeus's sexual method; consisting of plants, which to the classic character, whatever it is, add the circumstance of having two styles or female organs. DII, the divinities of the ancient inhabitants of the earth, were very numerous. Every object which caused terror, inspired gratitude, or bestowed assuence, received the tribute of veneration. Man saw a superior agent in the stars, the elements, or the trees; and supposed that the waters which communi"
+  }
+ },
+ {
+  "id": 1206,
+  "keep_key": "DRAYTON",
+  "drop_key": "DRYATON",
+  "keep_display": "DRAYTON",
+  "drop_display": "DRYATON",
+  "keep_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.5,
+  "text_a": {
+   "headword": "DRAYTON",
+   "snippet": "DRAYTON, MICHAEL, an eminent English poet, was born at Harshull, in the parish of Atherston, in 1563, and was descended of an ancient family in Warwickshire. His propensity to poetry showed itself even from his infancy; and we find that his principal poems had been published, and he himself distinguished as a poet, by the time he had attained about thirty years of age. It appears from his poem of Moses's Birth and Miracles, that he was a spectator at Dover of the Spanish Armada; and it is not improbable that he was there engaged in some military employment. It is certain, indeed, that, owing b"
+  },
+  "text_b": {
+   "headword": "DRYATON",
+   "snippet": "DRYATON, a market-town of Shropshire, fourteen miles north-east of Shrewsbury."
+  }
+ },
+ {
+  "id": 1207,
+  "keep_key": "EHRETI",
+  "drop_key": "EHRRETIA",
+  "keep_display": "EHRETI",
+  "drop_display": "EHRRETIA",
+  "keep_eds": [
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "EHRETI",
+   "snippet": "EHRETI, a genus of plants belonging to the pentandria class. See BOTANY Index."
+  },
+  "text_b": {
+   "headword": "EHRRETIA",
+   "snippet": "EHRRETIA, a genus of plants belonging to the pentandra class. See BOTANY INDEX."
+  }
+ },
+ {
+  "id": 1208,
+  "keep_key": "EXCULPATION",
+  "drop_key": "EXCUSATION",
+  "keep_display": "LETTERS OF EXCULPATION",
+  "drop_display": "Letters of EXCUSATION",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.848,
+  "text_a": {
+   "headword": "LETTERS of EXCULPATION",
+   "snippet": "LETTERS of EXCULPATION, in Scots law, a writ or summons issued by authority of the court of justice, at the instance of a pannel, for citing witnesses to prove his defences, or his objections to any of the jury or witnesses cited against him."
+  },
+  "text_b": {
+   "headword": "Letters of EXCUSATION",
+   "snippet": "Letters of EXCUSATION, in Scots law, a writ or summons issued by authority of the court of judicature, at the instance of a panel, for citing witnesses to prove his defences, or his objections to any of the jury or witnesses cited against him. See tit. 33."
+  }
+ },
+ {
+  "id": 1209,
+  "keep_key": "FARTACH",
+  "drop_key": "FARTASH",
+  "keep_display": "FARTACH",
+  "drop_display": "FARTASH",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.635,
+  "text_a": {
+   "headword": "FARTACH",
+   "snippet": "FARTACH, or FARTAK, a sea-port of Arabia, in the province of Hadramaut, belonging to the sheik of Keshun. It is 133 miles south-east of Hadramaut, and 480 east of Mocha."
+  },
+  "text_b": {
+   "headword": "FARTASH",
+   "snippet": "FARTASH, or FARTAK, a cape on the S. coast of Arabia, province of Hadramaut; Lat. 15. 36. 40. N., Long. 52. 21. 10. E."
+  }
+ },
+ {
+  "id": 1210,
+  "keep_key": "FEETBEARER",
+  "drop_key": "FEASTBEARER",
+  "keep_display": "FEET-BEARER",
+  "drop_display": "FEAST-BEARER",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FEAST-BEARER",
+   "snippet": "FEAST-BEARER, the name of an officer in the courts of the ancient Anglo-Saxon and Welsh kings. He was a young gentleman whose duty it was to sit on the floor, with his back towards the fire, and hold the king's feet in his bosom all the time he sat at table, to keep them warm and comfortable: a piece of slate and luxury unknown in modern times."
+  },
+  "text_b": {
+   "headword": "FEET-BEARER",
+   "snippet": "FEET-BEARER, the name of an officer in the courts of the ancient Anglo-Saxon and Welch kings. He was a young gentleman whose duty it was to sit on the floor, with his back towards the fire, and hold the king's feet in his bosom all the time he sat at table, to keep them warm and comfortable: A piece of state and luxury unknown in modern times. Leges W. l. l. c. p. 58."
+  }
+ },
+ {
+  "id": 1211,
+  "keep_key": "FRANKL",
+  "drop_key": "FRANKLAW",
+  "keep_display": "FRANK-Law",
+  "drop_display": "FRANK-LAW",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "FRANK-Law",
+   "snippet": "FRANK-Law, a word applied to the free and common law of the land; or the benefit a person has by it. He that for any offence loseth this frank-law, incurs these inconveniences, viz. He may not be permitted to serve on juries, nor used as an evidence to the truth; and if he has any thing to do in the king's court, he must not approach it in person, but appoint his attorney; his lands, goods, and chattels, shall be seized into the king's hands; and his lands be escheated, his trees rooted up, and his body committed to custody."
+  },
+  "text_b": {
+   "headword": "FRANK-LAW",
+   "snippet": "FRANK-LAW, a word applied to the free and common law of the land, or the benefit a person has by it. He that for any offence loseth this frank-law, incurs these inconveniences, viz. He may not be permitted to serve on juries, nor used as an evidence to the truth; and if he has any thing to do in the king's court, he must not approach it in person, but appoint his attorney; his lands, goods, and chattels, shall be seized into the king's lands; and his lands be escheated, his trees rooted up, and his body committed to custody."
+  }
+ },
+ {
+  "id": 1212,
+  "keep_key": "FRONTIGNIAC",
+  "drop_key": "FRONTIGNAN",
+  "keep_display": "FRONTIGNIAC WINE",
+  "drop_display": "FRONTIGNAN",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.645,
+  "text_a": {
+   "headword": "FRONTIGNAN",
+   "snippet": "FRONTIGNAN, a city of the department of the Herault, in France. It is on a lake surrounded with an amphitheatre of vine-clad hills, from which the celebrated muscatel wine is made. Much rosin and table salt is also made. Long. 3. 39. E. Lat. 43. 28. N."
+  },
+  "text_b": {
+   "headword": "FRONTIGNIAC WINE",
+   "snippet": "FRONTIGNIAC WINE, is so called from a town of Languedoc in France, situated 16 miles south-west of Montpellier, remarkable for producing it."
+  }
+ },
+ {
+  "id": 1213,
+  "keep_key": "GALLEOT",
+  "drop_key": "GALLIOT",
+  "keep_display": "GALLEOT, or GALLIOT",
+  "drop_display": "GALLIOT",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.774,
+  "text_a": {
+   "headword": "GALLEOT",
+   "snippet": "GALLEOT, a small galley designed only for chase, carrying but one mast and two patternees; it can both sail and row, and has 16 or 20 oars. All the seamen on board are soldiers, and each has a musket by him on quitting his oar."
+  },
+  "text_b": {
+   "headword": "GALLIOT",
+   "snippet": "GALLIOT, a small galley designed only for chase, carrying but one mast and two pattereroes; it can both sail and row, and has 16 or 20 oars. All the seamen on board are soldiers, and each has a musket by him on quitting his oar."
+  }
+ },
+ {
+  "id": 1214,
+  "keep_key": "GUANUCO",
+  "drop_key": "GUANUGO",
+  "keep_display": "GUANUCO",
+  "drop_display": "GUANUGO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.58,
+  "text_a": {
+   "headword": "GUANUCO",
+   "snippet": "GUANUCO, a rich and handsome town of South America, and capital of a district of the same name in the audience of Lima. W. Long. 72. 55. S. Lat. 9. 55."
+  },
+  "text_b": {
+   "headword": "GUANUGO",
+   "snippet": "GUANUGO, a rich and handsome town of South America, and capital of a district of the same name in the audience of Lima. W. Long. 75^{\\circ} 15'. S. Lat. 9^{\\circ} 55'."
+  }
+ },
+ {
+  "id": 1215,
+  "keep_key": "HARMOSYNIA",
+  "drop_key": "HARMOSYNANS",
+  "keep_display": "HARMOSYNIA",
+  "drop_display": "HARMOSYNANS",
+  "keep_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.881,
+  "text_a": {
+   "headword": "HARMOSYNANS",
+   "snippet": "HARMOSYNANS, \u1f21\u03c1\u03bc\u1ff6\u03bd, in antiquity, were magistrates among the Spartans, who, after the death of Lycurgus, were appointed to enforce the observance of that law of the Spartan legislator which required married women to wear a veil when they appeared in the streets, whereby they were distinguished from single females, who were allowed to appear abroad with their faces uncovered."
+  },
+  "text_b": {
+   "headword": "HARMOSYNIA",
+   "snippet": "HARMOSYNIA, \u1f21\u03c1\u03bc\u1ff6\u03bd, in antiquity, were magistrates among the Spartans, who, after the death of Lycurgus, were appointed to enforce the observance of that law of the Spartan legislator which required married women to wear a veil when they appeared in the streets, whereby they were distinguished from single females, who were allowed to appear abroad with their faces uncovered."
+  }
+ },
+ {
+  "id": 1216,
+  "keep_key": "HOEITCHEOU",
+  "drop_key": "HOEITENCHOU",
+  "keep_display": "HOEI-TCHEOU",
+  "drop_display": "HOEI-TEN-CHOU",
+  "keep_eds": [
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.922,
+  "text_a": {
+   "headword": "HOEI-TCHEOU",
+   "snippet": "HOEI-TCHEOU, the most southern city of the province of Kiang-nan in China, and one of the richest of the empire. The people are economical and temperate, but they are active and enterprising in trade; they boast of their tea, varnish, and engravings, which are indeed the most esteemed in China. It has dependent upon it six cities of the third class; the mountains which surround this canton contain gold, silver, and copper mines."
+  },
+  "text_b": {
+   "headword": "HOEI-TEN-CHOU",
+   "snippet": "HOEI-TEN-CHOU, the most southern city of the province of Kiang-nan in China, and one of the richest of the empire. The people are economical and temperate, but they are active and enterprising in trade: they boast of their tea, varnish, and engravings, which are indeed the most esteemed in China. It has dependent upon it six cities of the third class; the mountains which surround this canton contain gold, silver, and copper mines."
+  }
+ },
+ {
+  "id": 1217,
+  "keep_key": "HONANF",
+  "drop_key": "HONANFOU",
+  "keep_display": "HONAN-Fou",
+  "drop_display": "HONAN-FOU",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.945,
+  "text_a": {
+   "headword": "HONAN-Fou",
+   "snippet": "HONAN-Fou, a city of the above province, situated amidst mountains and between three rivers. The Chinese formerly believed this city to be the centre of the earth, because it was in the middle of their empire. Its jurisdiction is very extensive; for it comprehends one city of the second class and thirteen of the third: one of these cities named Teng-fong-hien, is famous on account of the tower erected by the celebrated Techeou-kong for an observatory; there is still to be seen in it an instrument which he made use of to find the shadow at noon, in order to determine the latitude. This astronom"
+  },
+  "text_b": {
+   "headword": "HONAN-FOU",
+   "snippet": "HONAN-FOU, a city of the above province, situated amidst mountains and between three rivers. The Chinese formerly believed this city to be the centre of the earth, because it was in the middle of their empire. Its jurisdiction is very extensive; for it comprehends one city of the second class and thirteen of the third: one of these cities named Teng-fong-hien, is famous on account of the tower erected by the celebrated Tchou-kong for an observatory; there is still to be seen in it an instrument which he made use of to find the shadow at noon, in order to determine the latitude. This astronomer"
+  }
+ },
+ {
+  "id": 1218,
+  "keep_key": "IDALIAM",
+  "drop_key": "IDALIUM",
+  "keep_display": "IDALIAM",
+  "drop_display": "IDALIUM",
+  "keep_eds": [
+   "EB.4",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.633,
+  "text_a": {
+   "headword": "IDALIAM",
+   "snippet": "IDALIAM, (anc. geog.) a promontory on the east side of Cyprus. Now Capo di Griego; with a high rugged eminence rising over it, in the form of a table. It was sacred to Venus; and hence the epithet Idalia given her by the poets. The eminence was covered with a grove; and in the grove was a little town, in Pliny's time extinct. Idalia, according to Bochart, denotes the place or spot sacred to the goddess."
+  },
+  "text_b": {
+   "headword": "IDALIUM",
+   "snippet": "IDALIUM (anc. geog.), a promontory on the east side of Cyprus. Now Capo di Grigo; with a high rugged eminence rising over it, in the form of a table. It was sacred to Venus; and hence the epithet Idalia given her by the poets. The eminence was covered with a grove; and in the grove was a little town, in Pliny's time extinct. Idalia, according to Bochart, denotes the place or spot sacred to the goddess."
+  }
+ },
+ {
+  "id": 1219,
+  "keep_key": "IUERNUS",
+  "drop_key": "IVERNUS",
+  "keep_display": "IUERNUS",
+  "drop_display": "IVERNUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.877,
+  "text_a": {
+   "headword": "IUERNUS",
+   "snippet": "IUERNUS, in Ancient Geography, a town in the south-west of Ireland. Now Dunkeram, (Camden); called Doneyue by the natives, situated on the river Maire, in the province of Munster."
+  },
+  "text_b": {
+   "headword": "IVERNUS",
+   "snippet": "IVERNUS, in Ancient Geography, a town in the south-west of Ireland. Now Dunkerran, (Camden); called Donekyne by the natives, situated on the river Maire, in the province of Munster."
+  }
+ },
+ {
+  "id": 1220,
+  "keep_key": "ILA",
+  "drop_key": "ILAY",
+  "keep_display": "ILA",
+  "drop_display": "ILLA, ILAY, or Isla",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.9,
+  "text_a": {
+   "headword": "ILA",
+   "snippet": "ILA, ILAY or Illa, one of the Western Isles of Scotland, lying to the west of Jura, from which it is separated by a narrow channel. It extends 28 miles in length from north to south, and is 18 in breadth from east to west. On the east side, it is full of mountains covered with heath; to the southward, the land is tolerably well cultivated. In some parts the inhabitants have found great plenty of limetone, and lead-mines are worked in three different places. The only harbour in Illa is at Lochendale, near the north end of the island. Here are several rivers and lakes well stored with trout, eel"
+  },
+  "text_b": {
+   "headword": "ILLA, ILAY, or Isla",
+   "snippet": "ILLA, ILAY, or Isla, one of the chief of the Hebrides or Western isles of Scotland, lying to the west of Jura, from which it is separated by a narrow channel. It extends 24 miles in length from north to south, and is 18 in breadth from east to west. On the east side there are many lofty sterile mountains; but in the interior, and to the southward and westward, the land is in good cultivation. A great body of limestone of a bluish colour lying in the middle part of the island, stretches almost through its whole length, and is now extensively employed for the purposes of manure. Marl, which is a"
+  }
+ },
+ {
+  "id": 1221,
+  "keep_key": "LICENSE",
+  "drop_key": "LICENCE",
+  "keep_display": "LICENSE, of Excise",
+  "drop_display": "LICENCE",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.852,
+  "text_a": {
+   "headword": "LICENCE",
+   "snippet": "LICENCE, in law, an authority given to a person to do some lawful act. LICENSER of the Prefi. See LIBERTY of the Prefi."
+  },
+  "text_b": {
+   "headword": "LICENSE",
+   "snippet": "LICENSE, in Law, an authority given to a person to do some lawful act."
+  }
+ },
+ {
+  "id": 1222,
+  "keep_key": "MACEDONIANS",
+  "drop_key": "MACEDONIUS",
+  "keep_display": "MACEDONIANS",
+  "drop_display": "MACEDONIUS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.46,
+  "text_a": {
+   "headword": "MACEDONIANS",
+   "snippet": "MACEDONIANS, in Ecclesiastical History, the followers of Macedonius, bishop of Constantinople, who, through the influence of the Eunomians, was deposed by the council of Constantinople in 360, and sent into exile. He considered the Holy Ghost as a divine energy diffused throughout the universe, and not as a person distinct from the Father and the Son. The sect of Macedonians was crushed before it had arrived at its full maturity, by the council at Constantinople, in the year 381."
+  },
+  "text_b": {
+   "headword": "MACEDONIUS",
+   "snippet": "MACEDONIUS, the name of two bishops of Constantinople. (1.) Macedonius, a deacon, raised to the bishopric by the Arians in A.D. 341, while the orthodox party elected the patriarch Paul. The partisans of the two rivals involved the city in a tumultuous broil, murdered Hermogenes the general whom Constantius II., during his own absence, had empowered to preserve order, and were not quelled until the emperor himself returned to the city and banished Paul. Macedonius was recognised as patriarch in A.D. 342. In that year Paul again returned, and was again banished, and Macedonius, amid much tumult "
+  }
+ },
+ {
+  "id": 1223,
+  "keep_key": "MARTEAU",
+  "drop_key": "MANTEAU",
+  "keep_display": "MARTEAU",
+  "drop_display": "MANTEAU",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.915,
+  "text_a": {
+   "headword": "MANTEAU",
+   "snippet": "MANTEAU, the name given by French naturalists to a peculiar species of oysters, called also malleus by others, the figure of which is that of a hammer, or rather of a pickaxe. See OSTREA, CONCHOLGY Index."
+  },
+  "text_b": {
+   "headword": "MARTEAU",
+   "snippet": "MARTEAU, the name given by French naturalists to a peculiar species of oysters, called also malleus by others, the figure of which is that of a hammer, or rather of a pickaxe. See OSTREA, CONCHOLGY Index."
+  }
+ },
+ {
+  "id": 1224,
+  "keep_key": "MASBOITHAEI",
+  "drop_key": "MASBUTHAEI",
+  "keep_display": "MASBOITH\u00c6I",
+  "drop_display": "MASBUTH\u00c6I",
+  "keep_eds": [
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.97,
+  "text_a": {
+   "headword": "MASBOITH\u00c6I",
+   "snippet": "MASBOITH\u00c6I, or MESBOITH\u00c6I, the name of a sect, or rather of two sects; for Eusebius, or rather Hegesippus whom he cites, makes mention of two different sects of Masbotheans. The first was one of the seven sects that rose out of Judaism, and proved very troublesome to the church; the other was one of the seven Jewish sects before the coming of Jesus Christ. The word is derived from the Hebrew \u05e9\u05d1\u05ea, schabat, \"to rest or repose;\" and signifies idle easy indolent people. Eusebius speaks of them as if they had been so called from one Masbotheus their chief: but it is much more probable that their na"
+  },
+  "text_b": {
+   "headword": "MASBUTH\u00c6I",
+   "snippet": "MASBUTH\u00c6I, or MASBUTH\u00c6I, the name of a sect, or rather of two sects; for Eusebius, or rather Hegezipus whom he cites, makes mention of two different sects of Masbuth\u00e6ans. The first was one of the seven sects that rose out of Judaism, and proved very troublesome to the church; the other was one of the seven Jewish sects before the coming of Jesus Christ. The word is derived from the Hebrew \u05de\u05b4\u05e9\u05b0\u05c1\u05d1\u05b5\u05bc\u05ea, sehabet, \"to rest or repose,\" and signifies idle easy indolent people. Eusebius speaks of them as if they had been so called from one Masbuth\u00e6us their chief: but it is much more probable that their"
+  }
+ },
+ {
+  "id": 1225,
+  "keep_key": "MOUGDEN",
+  "drop_key": "MOUKDEN",
+  "keep_display": "MOUG-DEN",
+  "drop_display": "MOUKDEN",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.495,
+  "text_a": {
+   "headword": "MOUG-DEN",
+   "snippet": "MOUG-DEN, or CHEN-YANG; a city of Chinese Tartary, and capital of the country of the Mantchews or Eastern Tartars. These people have been at great pains to ornament it with several public edifices, and to provide it with magazines of arms and storehouses. They consider it as the principal place of their nation; and since China has been under their dominion, they have established the same tribunals here as at Peking, excepting that called Lii-pou: these tribunals are composed of Tartars only; their determination is final; and in all their acts they use the Tartar characters and language. The ci"
+  },
+  "text_b": {
+   "headword": "MOUKDEN",
+   "snippet": "MOUKDEN, a town of the Chinese empire, capital of Manchouria, in Lat. 41. 50. N., Long. 123. 37. E., 500 miles N.E. of Peking. It is large and populous, and is surrounded by walls. An inner wall incloses the palace, government offices, court-house, &c. The outer city, which is also walled, is inhabited chiefly by the working-classes, and has a circuit of about 10 miles."
+  }
+ },
+ {
+  "id": 1226,
+  "keep_key": "MICHEL",
+  "drop_key": "MICHELIA",
+  "keep_display": "MICHEL ANGELO BUONARROTI",
+  "drop_display": "MICHELIA",
+  "keep_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "MICHEL ANGELO BUONAROTTI",
+   "snippet": "MICHEL ANGELO BUONAROTTI, the greatest master of the arts of design who has appeared since the days of Phidias, was born in the castle of Caprese, in Tuscany, on the 6th of March 1474. His father, Ludovico di Leonardo Buonarrotti Simone, was a descendant of the noble and illustrious family of the counts of Canossa, and allied to the imperial blood. This circumstance had nearly occasioned the world the loss of the great artist; for when the strong bias of his mind became apparent, which occurred at a very early age, his father and uncles discouraged his pursuits, and treated him with harshness,"
+  },
+  "text_b": {
+   "headword": "MICHELIA",
+   "snippet": "MICHELIA, in botany, a genus of the polyandria polygynia class. The calix consists of eight segments, and the corolla of eight petals; and the berries contain many seeds. There is but one species, a native of India."
+  }
+ },
+ {
+  "id": 1227,
+  "keep_key": "NONCASE",
+  "drop_key": "NONCAPE",
+  "keep_display": "NON-CASE",
+  "drop_display": "NON-CAPE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "NON-CAPE",
+   "snippet": "NON-CAPE, a promontory on the west coast of Africa, opposite to the Canary islands. W. Long. 12. o. N. Lat. 44. 28."
+  },
+  "text_b": {
+   "headword": "NON-CASE",
+   "snippet": "NON-CASE, a promontory on the west coast of Africa, opposite to the Canary islands. W. Long. 12. 0. N. Lat. 44. 28."
+  }
+ },
+ {
+  "id": 1228,
+  "keep_key": "OSCILLA",
+  "drop_key": "OSCHILA",
+  "keep_display": "OSCILLA",
+  "drop_display": "OSCHILA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.975,
+  "text_a": {
+   "headword": "OSCHILA",
+   "snippet": "OSCHILA, small images of wax or clay made in the shape of men or women, and consecrated to Saturn, to render him propitious. The word is sometimes used to signify a kind of masks scooped from the bark of trees, and worn by the performers of comedy in the ruder ages of Rome. In this sense we find it in Virg. Georg. ii. 386. It also signifies little heads or images of Bacchus, which the country men of old hung upon trees, that the face might turn every way, out of a notion that the countenance of this god gave felicity to themselves, and fertility to their vineyards. An allusion to this opinion "
+  },
+  "text_b": {
+   "headword": "OSCILLA",
+   "snippet": "OSCILLA, small images of wax or clay made in the shape of men or women, and consecrated to Saturn, to render him propitious. The word is sometimes used to signify a kind of masks scooped from the bark of trees, and worn by the performers of comedy in the ruder ages of Rome. In this sense we find it in Virg. Georg. ii. 386. It also signifies little heads or images of Bacchus, which the country men of old hung upon trees, that the face might turn every way, out of a notion that the countenance of this god gave felicity to themselves, and fertility to their vineyards. An allusion to this opinion "
+  }
+ },
+ {
+  "id": 1229,
+  "keep_key": "OMO",
+  "drop_key": "OMOA",
+  "keep_display": "OMO",
+  "drop_display": "OMOA",
+  "keep_eds": [
+   "EB.5",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.855,
+  "text_a": {
+   "headword": "OMO",
+   "snippet": "OMO, a Spanish town and fortification on the south side of the bay of Honduras, N. Lat. 15. 50. W. Long. 89. 50. from London. It is the key to the bay; and such is the depth of the water, that ships of any burden may ride in the harbour with safety. It is a place of the utmost importance to Spain, as the regifter ships to and from Guatemala are sent to it in the time of war. The town was first established in 1751, under the command of Don Joseph Antonio de Palmo. At that period the inhabitants were about 20 white men, 60 mulattoes and free negroes, and 200 slaves to the king of Spain; and the "
+  },
+  "text_b": {
+   "headword": "OMOA",
+   "snippet": "OMOA, a Spanish town and fortification on the south side of the bay of Honduras, N. Lat. 15. 50. W. Long. 89. 50. from London. It is the key to the bay; and such is the depth of the water, that ships of any burden may ride in the harbour with safety. It is a place of the utmost importance to Spain, as the register ships to and from Guatemala are sent to it in the time of war. The town was first established in 1751, under the command of Don Joseph Antonio de Palmo. At that period the inhabitants were about 20 white men, 60 mulattoes and free negroes, and 200 slaves to the king of Spain; and the"
+  }
+ },
+ {
+  "id": 1230,
+  "keep_key": "PARESIS",
+  "drop_key": "PARISIS",
+  "keep_display": "PARESIS",
+  "drop_display": "PARISIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.812,
+  "text_a": {
+   "headword": "PARESIS",
+   "snippet": "PARESIS, in Medicine, a palsy of the bladder, wherein the urine is either suppressed or discharged involuntarily."
+  },
+  "text_b": {
+   "headword": "PARISIS",
+   "snippet": "PARISIS, in Medicine, a palsy of the bladder wherein the urine is either suppressed or discharged involuntarily."
+  }
+ },
+ {
+  "id": 1231,
+  "keep_key": "PASTER",
+  "drop_key": "PASTERNA",
+  "keep_display": "PASTER",
+  "drop_display": "PASTERNA of a Horse",
+  "keep_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.821,
+  "text_a": {
+   "headword": "PASTER",
+   "snippet": "PASTER of a HORSE, in the man\u00e8ge, is the distance betwixt the joint next the foot and the coronet of the hoof. This part should be short, especially in middle sized horses; because long pasterns are weak, and cannot so well endure travelling."
+  },
+  "text_b": {
+   "headword": "PASTERNA of a Horse",
+   "snippet": "PASTERNA of a Horse, in the man\u00e8ge, is the distance between the joint next the foot and the coronet of the hoof. This part should be short, especially in middle sized-horses, because long pasterns are weak, and cannot so well endure travelling."
+  }
+ },
+ {
+  "id": 1232,
+  "keep_key": "PASTER",
+  "drop_key": "PASTERNE",
+  "keep_display": "PASTER",
+  "drop_display": "PASTERNE",
+  "keep_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.36,
+  "text_a": {
+   "headword": "PASTER",
+   "snippet": "PASTER, of a barse, in the man\u00e8ge, is the distance between the joint next the foot, and the coronet of the hoof. This part should be short, especially in middle-sized horses, because long pasterns are weak, and cannot so well endure travelling."
+  },
+  "text_b": {
+   "headword": "PASTERNE",
+   "snippet": "PASTERNE of a Horse, in the menage, is the distance betwixt the joint next the foot and the coronet of the hoof. This part should be short, especially in middle-sized horses; because long pasterns are weak, and cannot so well endure travelling."
+  }
+ },
+ {
+  "id": 1233,
+  "keep_key": "PERGAMA",
+  "drop_key": "PERGAMO",
+  "keep_display": "PERGAMA",
+  "drop_display": "PERGAMO",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.46,
+  "text_a": {
+   "headword": "PERGAMA",
+   "snippet": "PERGAMA, (Virgil), the citadel of Troy; which, because of its extraordinary height, gave name to all high buildings (Servius). Others say the walls of Troy were called Pergama."
+  },
+  "text_b": {
+   "headword": "PERGAMO",
+   "snippet": "PERGAMO, a town of Asiatic Turkey, once a large capital, but now a place of very little importance. It is situated about fifteen miles from the mouth of the Gramalki. The inhabitants are chiefly Turks, though it has a church belonging to the Christians. Long. 27. E. Lat. 39. 11. N."
+  }
+ },
+ {
+  "id": 1234,
+  "keep_key": "PIISKER",
+  "drop_key": "PISSKER",
+  "keep_display": "PIISKER",
+  "drop_display": "PISSKER",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PIISKER",
+   "snippet": "PIISKER, in Ichthyology, is a fish of the mussela kind, commonly called the fossile mussela, or fossile-fish. This fish is generally found as long as an ordinary man's hand is broad, and as thick as the finger; but it sometimes grows much longer: the back is of gray, with a number of spots and transverse streaks, partly black and partly blue; the belly is yellow, and spotted with red, white, and black; the white are the larger, the others look as if they were made with the point of a needle; and there is on each of the sides a longitudinal black and white line. There are some fleshy excrescenc"
+  },
+  "text_b": {
+   "headword": "PISSKER",
+   "snippet": "PISSKER, in Ichthyology, is a fish of the mussels kind, commonly called the fossile mussels, or fossile fish. This fish is generally found as long as an ordinary man's hand is broad, and as thick as the finger; but it sometimes grows much longer: the back is of gray with a number of spots and transverse streaks, partly black and partly blue; the belly is yellow, and spotted with red, white, and black; the white are the larger, the others look as if they were made with the point of a needle; and there is on each of the sides a longitudinal black and white line. There are some fleshy excrescence"
+  }
+ },
+ {
+  "id": 1235,
+  "keep_key": "PRECIAE",
+  "drop_key": "PRECISE",
+  "keep_display": "PRECIAE",
+  "drop_display": "PRECISE",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.765,
+  "text_a": {
+   "headword": "PRECIAE",
+   "snippet": "PRECIAE, (precious, \"early\"), the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, Natural Orders."
+  },
+  "text_b": {
+   "headword": "PRECISE",
+   "snippet": "PRECISE, (precisus, \"early\"), the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few Precipitant few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, Natural Orders."
+  }
+ },
+ {
+  "id": 1236,
+  "keep_key": "PURFLEW",
+  "drop_key": "PURPLEW",
+  "keep_display": "PURFLEW",
+  "drop_display": "PURPLEW",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PURFLEW",
+   "snippet": "PURFLEW, a term in heraldry, expressing ermins, peans, or any of the furs, when they compose a bordure round a coat of arms: thus they say, He beareth gules, a bordure, purflew, vair; meaning, that the bordure is vair."
+  },
+  "text_b": {
+   "headword": "PURPLEW",
+   "snippet": "PURPLEW, a term in heraldry, expressing ermins, peans, or any of the furs, when they compose a bordure round a coat of arms: thus they say, He beareth gules, a bordure, purlew, vairy; meaning, that the bordure is vairy."
+  }
+ },
+ {
+  "id": 1237,
+  "keep_key": "PISSAELAEUM",
+  "drop_key": "PISSELLEUM",
+  "keep_display": "PISS\u00c6L\u00c6UM INDICUM, Barbadoes Tar",
+  "drop_display": "PISSELLEUM INDICUM",
+  "keep_eds": [
+   "EB.1",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.545,
+  "text_a": {
+   "headword": "PISS\u00c6L\u00c6UM INDICUM",
+   "snippet": "PISS\u00c6L\u00c6UM INDICUM, BARBADOS TAR, a mineral fluid, of the nature of the thicker bitumens, and of all others the most approaching in appearance, colour, and consistence, to the true pissaphaltum, though differing from it in other respects. It is very frequent in many parts of America, where it is found trickling down the sides of mountains in large quantities, and sometimes floating on the surface of the waters. It has been greatly recommended internally in coughs and other disorders of the breast and lungs."
+  },
+  "text_b": {
+   "headword": "PISSELLEUM INDICUM",
+   "snippet": "PISSELLEUM INDICUM, Barbadoes Tar; a mineral fluid, of the nature of the thicker bitumens, and of all others the most approaching, in appearance, colour, and consistence, to the true pissaphaltum, but differing from it in other respects. It is very frequent in many parts of America, where it is found trickling down the sides of mountains in large quantities, and sometimes floating on the surface of the waters. It has been greatly recommended internally in coughs, and other disorders of the breast and lungs."
+  }
+ },
+ {
+  "id": 1238,
+  "keep_key": "PLATAEAE",
+  "drop_key": "PLATEE",
+  "keep_display": "PLAT\u00c6\u00c6",
+  "drop_display": "PLATEE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.995,
+  "text_a": {
+   "headword": "PLAT\u00c6\u00c6",
+   "snippet": "PLAT\u00c6\u00c6, in Ancient Geography, a very strong town of B\u0153otia, in its situation exposed to the north wind (Theophrastus); burnt to the ground by Xerxes (Herodotus, Isinus); mentioned much in the course of the Persian war: Famous for the defeat of Mardonius, the Persian general; and for the most signal victory of the Laced\u00e6monians and other Greeks under Pausanias the Laced\u00e6monian, and Aristides an Athenian general (Nepos, Diodorus, Plutarch); in memory of which the Greeks erected a temple to Jupiter Eleutherius, and instituted games which they called Eleutheria; and there they show the tombs of th"
+  },
+  "text_b": {
+   "headword": "PLATEE",
+   "snippet": "PLATEE, in Ancient Geography, a very strong town of B\u0153otia, in its situation exposed to the north wind (Theophrastus); burnt to the ground by Xerxes (Herodotus, Justinus); mentioned much in the course of the Persian war: Famous for the defeat of Mardonius, the Persian general; and for the most signal victory of the Laced\u00e6monians and other Greeks under Pausanias the Laced\u00e6monian, and Aristides an Athenian general (Nepos, Diodorus, Plutarch); in memory of which the Greeks erected a temple to Jupiter Eleutherius, and instituted games which they called Eleutheria; and there they show the tombs of "
+  }
+ },
+ {
+  "id": 1239,
+  "keep_key": "PORTOFARINA",
+  "drop_key": "PORTOFARRA",
+  "keep_display": "PORTO-FARINA",
+  "drop_display": "PORTO-FARRA",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.93,
+  "text_a": {
+   "headword": "PORTO-FARINA",
+   "snippet": "PORTO-FARINA, a port about 12 miles from Cape Carthage, in the bay of Tunis, where formerly the large vessels belonging to the bey were fitted out, and laid up on their return from a cruise. This harbour is safe from the weather, and opens into a large lake, formed by the Mejerdah, which runs through into the sea.\u2014The north-west wind, which blows right upon the shore, together with the soil brought down by the river, which has the same quality as the Nile of overflowing its banks, has formed a bar, so that only small vessels can now enter. It is still the arsenal where the naval stores are kep"
+  },
+  "text_b": {
+   "headword": "PORTO-FARRA",
+   "snippet": "PORTO-FARRA, a handsome town of Italy, in the isle of Elba, with a good citadel. It is very strong, and seated on a long, high, steep point of land, to the west of the bay of the same name, which has two forts. It belongs to the great duke of Tuscany, who always keeps a good garrison there. E. Long. 10. 37. N. Lat. 48. 55."
+  }
+ },
+ {
+  "id": 1240,
+  "keep_key": "RAM",
+  "drop_key": "RAMA",
+  "keep_display": "BATTERING RAM",
+  "drop_display": "RAMA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.825,
+  "text_a": {
+   "headword": "RAM",
+   "snippet": "RAM. See OVIS, MAMMALIA Index. Battering Ram, in antiquity, a military engine used to batter down the walls of besieged places. See BATTURING Ram. Ram's Head, in a ship, is a great block belonging to the fore and main halyards. It has three shivers in it, in which the halyards are put; and in a hole at the end are reeved the ties."
+  },
+  "text_b": {
+   "headword": "RAMA",
+   "snippet": "RAMA, or RAMLA, a considerable town of Palestine, situated in one of the most fertile and extensive districts of the Holy Land; though at the time when Dr Clarke visited the country it was almost deserted, in consequence of the ravages of the plague. It seems doubtful, however, whether this was the ancient city described in Scripture. Some ascribe its origin to the Moslems; yet this can scarcely have been the case, as it is distinctly mentioned by St Jerome. Rama was a splendid city, well fortified, exceedingly populous, adorned with stately buildings, and abounding in all the luxuries of the "
+  }
+ },
+ {
+  "id": 1241,
+  "keep_key": "RONFARD",
+  "drop_key": "RONSARD",
+  "keep_display": "RONFARD",
+  "drop_display": "RONSARD",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.922,
+  "text_a": {
+   "headword": "RONFARD, PETER DE",
+   "snippet": "RONFARD, PETER DE, a French poet, was born at the castle of Poissoniere in Vendomois in 1524. He was descended of a noble family, and was educated at Paris in the college of Navarre. Academical pursuits not suiting his genius, he left college, and became page to the duke of Orleans, who resigned him to James Stuart, king of Scots, married to Magdalene of France. Ronfard continued in Scotland with King James upwards of two years, and afterwards went to France, where he was employed by the duke of Orleans in several negotiations. He accompanied Lazarus de Baif to the diet of Spire. Having from t"
+  },
+  "text_b": {
+   "headword": "RONSARD",
+   "snippet": "RONSARD, PETER DE, a French poet, was born at the castle of Poissonni\u00e8re in Vend\u00f4mois in 1524. He was descended of a noble family, and was educated at Paris in the college of Navarre. Academical pursuits not suiting his genius, he left college, and became page to the duke of Orleans, who resigned him to James Stuart, king of Scots, married to Magdalene of France. Ronsard continued in Scotland with King James upwards of two years, and afterwards went to France, where he was employed by the duke of Orleans in several negotiations. He accompanied Lazarus de Baif to the diet of Spire. Having from "
+  }
+ },
+ {
+  "id": 1242,
+  "keep_key": "SEJANUS",
+  "drop_key": "SEIANUS",
+  "keep_display": "SEJANUS",
+  "drop_display": "SEIANUS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.625,
+  "text_a": {
+   "headword": "SEIANUS",
+   "snippet": "SEIANUS, Aelius, a native of Valsinum in Tuscany, who distinguished himself in the court of Tiberius. His father's name was Seius Strabo; a Roman knight, commander of the pretorian guards. His mother was descended from the Junian family. Sejanus first gained the favour of Caius C\u00e6sar, the grandson of Augustus, but afterwards he attached himself to the interest and the views of Tiberius, who then sat on the imperial throne. The emperor, who was naturally of a suspicious temper, was free and open with Sejanus, and while he distrusted others, he communicated his greatest secrets to this favouring"
+  },
+  "text_b": {
+   "headword": "SEJANUS",
+   "snippet": "SEJANUS (\u00c6lius), a native of Vulsinum in Tuscany, who distinguished himself in the court of Tiberius. His father's name was Seius Strabo; a Roman knight, commander of the pretorian guards. His mother was descended from the Junian family. Sejanus first gained the favours of Caius Caesar, the grandson of Augustus, but afterwards he attached himself to the interest and the views of Tiberius, who then sat on the imperial throne. The emperor, who was naturally of a suspicious temper, was free and open with Sejanus, and while he distrusted others, he communicated his greatest secrets to this fawning"
+  }
+ },
+ {
+  "id": 1243,
+  "keep_key": "SOUBISE",
+  "drop_key": "SOURISE",
+  "keep_display": "SOUBISE",
+  "drop_display": "SOURISE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SOUBISE",
+   "snippet": "SOUBISE, a town of France, in the department of Lower Charente, and late territory of Saintonge. It is seated on the river Charente, 22 miles south of Rochelle, in W. Long. 1. 2. N. Lat. 45. 57."
+  },
+  "text_b": {
+   "headword": "SOURISE",
+   "snippet": "SOURISE, a town of France, in the department of Lower Charente, and late territory of Saintonge. It is seated on the river Charente, 22 miles south of Rochelle, in W. Long. x. 2. N. Lat. 45. 57."
+  }
+ },
+ {
+  "id": 1244,
+  "keep_key": "SPIRAEA",
+  "drop_key": "SPIRANA",
+  "keep_display": "SPIR\u00c6A",
+  "drop_display": "SPIRANA",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.869,
+  "text_a": {
+   "headword": "SPIR\u00c6A",
+   "snippet": "SPIR\u00c6A, in botany, a genus of the pentagynia order, belonging to the icofandria class of plants.\u2014There are 12 species; of which the most remarkable are, 1. The salicifolia, or common spir\u00e6a frutex, rises with several shrubby stalks, to the height of six or eight feet. The branches are terminated by spikes of pale flowers, the lower parts of the spikes are branched out into small spikes, but the upper parts are close and obtuse. When the flowers are past, the germens changes to pointed capsules; but they seldom come to perfection. 2. The filipendula, or common dropwort, grows in mountainous pas"
+  },
+  "text_b": {
+   "headword": "SPIRANA",
+   "snippet": "SPIRANA, in botany, a genus of the icosandria pentagonia class. The calix consists of five segments, and the corolla of five petals; and the capsule contains many seeds. There are eleven species, none of them natives of Britain."
+  }
+ },
+ {
+  "id": 1245,
+  "keep_key": "SHAFFESBURY",
+  "drop_key": "SHAFTSBURY",
+  "keep_display": "SHAFFESBURY",
+  "drop_display": "SHAFTSBURY",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SHAFFESBURY",
+   "snippet": "SHAFFESBURY, a town of Dorsetshire in England, in W. Long. 2. 10. N. Lat. 51. 0. It stands on a high hill, and is built in the form of a bow. It enjoys a serene wholesome air, and has a fine prospect, but has little water. It is a good thoroughfare, is governed by a mayor, and sends two members to parliament. It gives the title of earl to the noble family of Cooper."
+  },
+  "text_b": {
+   "headword": "SHAFTSBURY",
+   "snippet": "SHAFTSBURY, a borough of Dorsetshire, twenty-five miles north-east of Dorchester; from whence the noble family of Cooper took the title of earl. It sends two members to parliament."
+  }
+ },
+ {
+  "id": 1246,
+  "keep_key": "SMOKEF",
+  "drop_key": "SMOKEFAR",
+  "keep_display": "SMOKE-Farthings",
+  "drop_display": "SMOKE-FARthings",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.95,
+  "text_a": {
+   "headword": "SMOKE-Farthings",
+   "snippet": "SMOKE-Farthings. The pentecostals or customary oblations offered by the dispersed inhabitants within a diocese when they made their procession to the mother or cathedral church, came by degrees into a standing annual rent called smoke-farthings."
+  },
+  "text_b": {
+   "headword": "SMOKE-FARthings",
+   "snippet": "SMOKE-FARthings. The pentecostals or customary oblations offered by the dispersed inhabitants within a diocese when they made their procession to the mother or cathedral church, came by degrees into a standing annual rent called smoke-farthings."
+  }
+ },
+ {
+  "id": 1247,
+  "keep_key": "SOUP",
+  "drop_key": "SOU",
+  "keep_display": "SOUP",
+  "drop_display": "SOU",
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.335,
+  "text_a": {
+   "headword": "SOU",
+   "snippet": "SOU, a strong decoction of flesh or other substances. Portable or dry soup is a kind of cake formed by boiling the gelatinous parts of animal substances till the watery parts are evaporated. This species of soup is chiefly used at sea, and has been found of great advantage. The following receipt will show how it is prepared. Of calves feet take 4; leg of beef 12 lbs.; knuckle of veal 3 lbs.; and leg of mutton 10 lbs. These are to be boiled in a sufficient quantity of water, and the scum taken off as usual; after which the soup is to be separated from the meat by straining and pressure. The mea"
+  },
+  "text_b": {
+   "headword": "SOUP",
+   "snippet": "SOUP, a strong decoction of flesh or other substances. Portable or dry soup is a kind of cake formed by boiling the gelatinous parts of animal substances till the watery parts are evaporated. This species of soup is chiefly used at sea, and has been found of great advantage. The following receipt will show how it is prepared. Of calves feet take 4; leg of beef 12 lbs.; knuckle of veal 3 lbs.; and leg of mutton 10 lbs. These are to be boiled in a sufficient quantity of water, and the foam taken off as usual; after which the soup is to be separated from the meat by straining and pressure. The me"
+  }
+ },
+ {
+  "id": 1248,
+  "keep_key": "SOU",
+  "drop_key": "SOUR",
+  "keep_display": "SOU",
+  "drop_display": "SOUR CROUT",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "SOU",
+   "snippet": "SOU, a strong decoction of flesh or other substances. Portable or dry soup is a kind of cake formed by boiling the gelatinous parts of animal substances till the watery parts are evaporated. This species of soup is chiefly used at sea, and has been found of great advantage. The following receipt will show how it is prepared. Of calves feet take 4; leg of beef 12 lbs.; knuckle of veal 3 lbs.; and leg of mutton 10 lbs. These are to be boiled in a sufficient quantity of water, and the scum taken off as usual; after which the soup is to be separated from the meat by straining and pressure. The mea"
+  },
+  "text_b": {
+   "headword": "SOUR CROUT",
+   "snippet": "SOUR CROUT; a preparation of cabbage, very useful at sea. See Means of Preserving the Health of SEAMEN."
+  }
+ },
+ {
+  "id": 1249,
+  "keep_key": "TALLYM",
+  "drop_key": "TALLYMAN",
+  "keep_display": "TALLY-Man",
+  "drop_display": "TALLY-MAN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.955,
+  "text_a": {
+   "headword": "TALLY-Man",
+   "snippet": "TALLY-Man, a person that sells or lets goods, clothes, &c. to be paid by so much a-week."
+  },
+  "text_b": {
+   "headword": "TALLY-MAN",
+   "snippet": "TALLY-MAN, a person that sells or lets goods, clothes, &c. to be paid by so much a-week."
+  }
+ },
+ {
+  "id": 1250,
+  "keep_key": "TATIAN",
+  "drop_key": "TATIANUS",
+  "keep_display": "TATIAN",
+  "drop_display": "TATIANUS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.345,
+  "text_a": {
+   "headword": "TATIAN",
+   "snippet": "TATIAN, a writer of the primitive church in the second century. He was born in Assyria, and trained up in the heathen religion and learning. Coming over to Christianity, he became the disciple of Justin Martyr, whom he attended to Rome. While Justin lived, he continued steadily orthodox: but after Justin's death he made a schism, and became the author of a new sect, condemning marriage, enjoining abstinence from wine and animal food, and suffering only water to be used in the holy mysteries; whence his followers were called Emcratit\u00e6 and Hydroparastat\u00e6. None of his works are now extant, but hi"
+  },
+  "text_b": {
+   "headword": "TATIANUS",
+   "snippet": "TATIANUS, a Greek writer of the primitive church, was a native of Syria, and by profession a rhetorician. He was educated in paganism, but became a convert to Christianity, and a disciple of Justin Martyr, whom he attended at Rome. After the death of Justin, in the year 165, he adopted some very unsound opinions, and appeared as the author of a new sect, condemning marriage, enjoining abstinence from wine and animal food, and suffering only water to be used in the holy mysteries; whence his followers were called Encratit\u00e6 and Hydroparastat\u00e6. From Rome he returned to the east, and opened a scho"
+  }
+ },
+ {
+  "id": 1251,
+  "keep_key": "TERTULL",
+  "drop_key": "TESTULL",
+  "keep_display": "TERTULL",
+  "drop_display": "TESTULL",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.895,
+  "text_a": {
+   "headword": "TERTULL",
+   "snippet": "TERTULL. Carm. contr. Marc. l. 1. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him. Baptism of the Dead, a custom which anciently prevailed among some people in Africa, of giving baptism to the dead. The third council of Carthage speaks of it as a thing that ignorant Christians were fond of. Gregory Nazianzen also takes notice of the same superstitious opinion prevailing among some who delayed to be baptized. In his address to this kind of men, he asks, whether they should be baptized after "
+  },
+  "text_b": {
+   "headword": "TESTULL",
+   "snippet": "TESTULL. Carin. contr. Marc. l. t. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him. Baptism of the Dead, a custom which anciently prevailed among some people in Africa, of giving baptism to the dead. The third council of Carthage speaks of it as a thing that ignorant Christians were fond of. Gregory Nazianzen also takes notice of the same superstitious opinion prevailing among some who delayed to be baptized. In his address to this kind of men, he asks, whether they stayed to be baptized af"
+  }
+ },
+ {
+  "id": 1252,
+  "keep_key": "TERTULL",
+  "drop_key": "TEXTULL",
+  "keep_display": "TERTULL",
+  "drop_display": "TEXTULL",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.855,
+  "text_a": {
+   "headword": "TERTULL",
+   "snippet": "TERTULL. Carm. contr. Marc. l. 1. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him. Baptism of the Dead, a custom which anciently prevailed among some people in Africa, of giving baptism to the dead. The third council of Carthage speaks of it as a thing that ignorant Christians were fond of. Gregory Nazianzen also takes notice of the same superstitious opinion prevailing among some who delayed to be baptized. In his address to this kind of men, he asks, whether they should be baptized after "
+  },
+  "text_b": {
+   "headword": "TEXTULL",
+   "snippet": "TEXTULL. Cirm. contr. Marc. l. 1. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him."
+  }
+ },
+ {
+  "id": 1253,
+  "keep_key": "TESTULL",
+  "drop_key": "TEXTULL",
+  "keep_display": "TESTULL",
+  "drop_display": "TEXTULL",
+  "keep_eds": [
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.85,
+  "text_a": {
+   "headword": "TESTULL",
+   "snippet": "TESTULL. Carin. contr. Marc. l. t. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him. Baptism of the Dead, a custom which anciently prevailed among some people in Africa, of giving baptism to the dead. The third council of Carthage speaks of it as a thing that ignorant Christians were fond of. Gregory Nazianzen also takes notice of the same superstitious opinion prevailing among some who delayed to be baptized. In his address to this kind of men, he asks, whether they stayed to be baptized af"
+  },
+  "text_b": {
+   "headword": "TEXTULL",
+   "snippet": "TEXTULL. Cirm. contr. Marc. l. 1. Heracleon, cited by Clemens Alexandrinus, says, that some applied a red-hot iron to the ears of the person baptized, as if to impress some mark upon him."
+  }
+ },
+ {
+  "id": 1254,
+  "keep_key": "THLAPSI",
+  "drop_key": "THLASPI",
+  "keep_display": "THLAPSI, BASTARD-CRESS",
+  "drop_display": "THLASPI",
+  "keep_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 0.665,
+  "text_a": {
+   "headword": "THLAPSI",
+   "snippet": "THLAPSI, BASTARD-CRESS, or mithridate-mustard; a genus of plants belonging to the class of tetradynamis. See BOTANY INDEX."
+  },
+  "text_b": {
+   "headword": "THLASPI",
+   "snippet": "THLASPI, MITHEIDATE, or Treacle mustard; a genus of the siliculosus order, belonging to the tetradynamia class of plants. There are 10 species; of which the most remarkable are, 1. The arvense, or penny-cress, is a native of several places of England and Scotland, growing in corn-fields, but not very common. The stalk is a foot high, angular and branched; the leaves sessile, embracing the stalk at their base; the flowers very small and white. The plant smells of garlic; and in countries where it abounds, is found often to communicate its disagreeable odour to the milk of cows that feed on it. "
+  }
+ },
+ {
+  "id": 1255,
+  "keep_key": "THOUBIA",
+  "drop_key": "THOUNIA",
+  "keep_display": "THOUBIA",
+  "drop_display": "THOUNIA",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "THOUBIA",
+   "snippet": "THOUBIA, in botany; a genus of plants belonging to the class of diandria, and order of monogynia. The corolla is quadripetalous; the calyx quadripartite, and the anthers sessile. There is only one species discovered, the rutans."
+  },
+  "text_b": {
+   "headword": "THOUNIA",
+   "snippet": "THOUNIA, a genus of plants belonging to the class of diandria, and order of monogynia. See BOTANY Index."
+  }
+ },
+ {
+  "id": 1256,
+  "keep_key": "VENTRILLOQUISM",
+  "drop_key": "VENTRILLOQUOUS",
+  "keep_display": "VENTRILLOQUISM",
+  "drop_display": "VENTRILLOQUOUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "VENTRILLOQUISM",
+   "snippet": "VENTRILLOQUISM, an art by which certain persons can so modify their voice, as to make it appear to the audience to proceed from any distance, and in any direction. Some faint traces of this art are to be found in the writings of the ancients; and it is the opinion of M. de la Chapelle, who in the year 1772 published an ingenious work on the subject, that the responses of many of the oracles were delivered by persons thus qualified to serve the purposes of priest-craft and delusion. As the ancient ventriloquists, when exercising their art, seemed generally to speak from their own bellies, the n"
+  },
+  "text_b": {
+   "headword": "VENTRILLOQUOUS",
+   "snippet": "VENTRILLOQUOUS, a term applied to persons who speak inwardly; having a peculiar art of forming speech, by drawing the air into the lungs, so that the voice, proceeding out of the thorax, to a by-stander seems to come from a distance. The word is compounded of venter, \"belly;\" and loquor, \"I speak.\""
+  }
+ },
+ {
+  "id": 1257,
+  "keep_key": "ZEA",
+  "drop_key": "ZEAE",
+  "keep_display": "ZEA",
+  "drop_display": "ZE\u00c6, INDIAN CORN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.857,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ZEA",
+   "snippet": "ZEA, INDIAN CORN; a genus of plants of the class monocotyledon. See BOTANY Index.\u2014There is only one species, the Maize, maize. The Indians in New England, and many other parts of America, had no other vegetable but maize or Indian corn for making their bread. They call it weachin; and in the United States of America there is much of the bread of the country made of this grain, not of the European corn. In Italy and Germany also there is a species of maize which is the food of the poor inhabitants. The ear of the maize yields a much greater quantity of grain than any of our corn ears. There are"
+  },
+  "text_b": {
+   "headword": "ZE\u00c6, INDIAN CORN",
+   "snippet": "ZE\u00c6, INDIAN CORN; a genus of plants of the class monocotyledons. See BOTANY INDEX.\u2014There is only one species, the Maize, maize. The Indians in New England, and many other parts of America, had no other vegetable but maize or Indian corn for making their bread. They call it weachin; and in the United States of America there is a great proportion of the bread of the country made of this grain. In Italy and Germany also there is a species of maize which is the food of the poor inhabitants. The ear of the maize yields a much greater quantity of grain than any of our corn ears. There are commonly a"
+  }
+ }
+]

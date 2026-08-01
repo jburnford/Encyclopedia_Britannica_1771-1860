@@ -1,0 +1,602 @@
+[
+ {
+  "id": 1100,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both read verbatim 'an old term applied to minerals of a fibrous structure' — Æ/plain spelling only."
+ },
+ {
+  "id": 1101,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both define the old mineralogical term for fibrous fossils/minerals composed of parallel fibres; FIBRARIUM is the Latin singular of the same entry."
+ },
+ {
+  "id": 1102,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same petty state of Gundwana at 22 N bounded on the north by Chuta Nagpoor — Gangpur under two transliterations."
+ },
+ {
+  "id": 1103,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fortification definition of a half-moon outwork; HALE-MOON is an OCR misread of HALF-MOON."
+ },
+ {
+  "id": 1104,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text for the ear-shell genus Haliotis, differing only in plate number."
+ },
+ {
+  "id": 1105,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Word-for-word identical Scots-law definition of heritage."
+ },
+ {
+  "id": 1106,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same rhetorical figure 'or SUBJECTION' from υπο/βαλλω with the identical Cicero example."
+ },
+ {
+  "id": 1107,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both describe the Linnaean genus Illicium in class dodecandria (anisatum/floridanum species), just revised between editions."
+ },
+ {
+  "id": 1108,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same account of the people near Lake Michigan, near-identical wording — spelling variant of Illinois."
+ },
+ {
+  "id": 1109,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both give the identical heraldic definition 'denotes a thing fluted or furrowed'; INJECTED is an OCR error for INVECTED."
+ },
+ {
+  "id": 1110,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Glamorganshire medicinal spring famed for curing the king's evil, near-identical wording."
+ },
+ {
+  "id": 1111,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Article A is headed 'MACEDON, or MACEDONIA' for the same territory that B describes as the Turkish province — same region, ancient and modern treatment."
+ },
+ {
+  "id": 1112,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the Roman iron door-knocker."
+ },
+ {
+  "id": 1113,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Jewish parchment fixed to door-posts."
+ },
+ {
+  "id": 1114,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same feudal fine paid for leave to marry a daughter, near-identical text with the Latin form MERCHELETUM/MERCHEETUM."
+ },
+ {
+  "id": 1115,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "MERCURA is a fortified town in Coorg, Mysore built by Hyder Ally; MERCURIAL is an adjective 'relating to mercury' — unrelated subjects."
+ },
+ {
+  "id": 1116,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of men posted beyond the grand guard; OUT-ROSTS is an OCR misread."
+ },
+ {
+  "id": 1117,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define a recantation with the phrase palinodium canere."
+ },
+ {
+  "id": 1118,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammatical definition of the figure adding a word or syllable at the end."
+ },
+ {
+  "id": 1119,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the pastern of a horse, the joint next the foot."
+ },
+ {
+  "id": 1120,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text for the monandria plant genus (Pollichia)."
+ },
+ {
+  "id": 1121,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Linnaeus's 25th natural order from 'putamen, a shell' — same order, OCR-mangled headword."
+ },
+ {
+  "id": 1122,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same definition of the corn measure turned food for cattle; article A is headed 'PROVEND, or PROVENDER'."
+ },
+ {
+  "id": 1123,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define an apostate from Christianity, article A headed 'RENEGADE, or RENEGADO'."
+ },
+ {
+  "id": 1124,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Zealand town with bishop's see, 1658 treaty and royal tombs, identical coordinates — Roskilde."
+ },
+ {
+  "id": 1125,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "RUSSELL is the biography of historian William Russell (b. 1741 Selkirk); RUSSELLIA is a pentandria plant genus — different subjects."
+ },
+ {
+  "id": 1126,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of a triangular sail extended upon a stay."
+ },
+ {
+  "id": 1127,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the engine of punishment for scolds, Latin form TUMBRILLUM in both."
+ },
+ {
+  "id": 1128,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the diandria/monogynia plant genus Thouinia; A merely adds the species detail."
+ },
+ {
+  "id": 1129,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical one-line entry for the diandria/monogynia genus Thouinia."
+ },
+ {
+  "id": 1130,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical one-line entry for the diandria/monogynia genus Thouinia, OCR variant spellings."
+ },
+ {
+  "id": 1131,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "TRANSIENT NOTES is a music cross-reference for passing notes; TRANSIT is the passage of a planet over the sun — unrelated."
+ },
+ {
+  "id": 1132,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical geographical definition of the farther part of a province; ULPERIOR is an OCR misread of ULTERIOR."
+ },
+ {
+  "id": 1133,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical architectural definition of a beam mortised into another."
+ },
+ {
+  "id": 1134,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the liquorice genus Glycyrrhiza, diadelphia/decandria, with the same two species beginning with glabra."
+ },
+ {
+  "id": 1135,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define a wrongful inclosure or encroachment in law; POURFESTURE is an OCR misread."
+ },
+ {
+  "id": 1136,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Brunswick town and ducal castle with the 116,000-volume library — Wolfenbüttel."
+ },
+ {
+  "id": 1137,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the stone or brass holy-water vessel at ancient sacrifices, near-identical text."
+ },
+ {
+  "id": 1138,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical heraldic entry cross-referring to ACCOLADE with the Ogilvy lion example."
+ },
+ {
+  "id": 1139,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry: trivial name of a species of Spilanthus."
+ },
+ {
+  "id": 1140,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the town of New Castile/La Mancha on the Guadarrama-Guardamena at lat. 38 deg. — same Alcaraz."
+ },
+ {
+  "id": 1141,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the southernmost province of Portugal bounded by the Guadiana and Alentejo — Algarve."
+ },
+ {
+  "id": 1142,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both cite the same two Horace odes for Algidum/Algidus in Latium between Præneste and Alba — the same place, redescribed as mountain instead of town."
+ },
+ {
+  "id": 1143,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical arithmetic definition with the same 2-of-4, 3-of-9 examples."
+ },
+ {
+  "id": 1144,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same deep red ochre identified as the Sil Atticum of the ancients."
+ },
+ {
+  "id": 1145,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ANDENES is a fishermen's island off Norway; ANDENNE is a Belgian town on the Meuse near Namur — different places."
+ },
+ {
+  "id": 1146,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same city of Jaen in Andalusia below the Sierra Morena near the Jandula with a bridge over the Guadalquivir."
+ },
+ {
+  "id": 1147,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both entries describe the goddess Auxesia/Auxesis honoured at Aegina/Troezen and Epidaurus; A merely also carries the rhetorical sense."
+ },
+ {
+  "id": 1148,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the town of Phocis famous for the oracle of Apollo and a temple plundered and burnt by the Persians."
+ },
+ {
+  "id": 1149,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both 'the Threshing-floor of Atad', the lamentation of the Egyptians for Jacob, supposed near Hebron."
+ },
+ {
+  "id": 1150,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the minor order who light and trim the candles."
+ },
+ {
+  "id": 1151,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Claudius Aelianus of Praeneste, rhetoric teacher under Alexander Severus, nicknamed Honey-tongued."
+ },
+ {
+  "id": 1152,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the tent-dwelling Arabians distinguished by dress from town Arabs."
+ },
+ {
+  "id": 1153,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ALCYON is the trivial name of a species of alcedo (a kingfisher); ALCYONIA is a family of marine zoophytes — different animals."
+ },
+ {
+  "id": 1154,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Wiltshire market town six miles north of Salisbury with identical coordinates — Amesbury."
+ },
+ {
+  "id": 1155,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "AMMANATI is the Florentine architect-sculptor Bartolomeo; AMMANT is a French term for a public notary — unrelated."
+ },
+ {
+  "id": 1156,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on ancient vessels with a prow at each end used in rapid rivers."
+ },
+ {
+  "id": 1157,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ANABASII are ancient mounted couriers; ANABAS is Cuvier's genus of climbing fishes (with Xenophon's Anabasis appended) — different subjects."
+ },
+ {
+  "id": 1158,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ANACLASTICS is the branch of optics treating refraction (dioptrics); ANAELASTIC GLASSES are flexible German sonorous phials — distinct articles."
+ },
+ {
+  "id": 1159,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Athenian action of seizing three men from a community harbouring a murderer."
+ },
+ {
+  "id": 1160,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Near-identical definition of inhabitants under the same meridian equidistant north and south of the equator."
+ },
+ {
+  "id": 1161,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the first day of Lent; only hyphenation differs."
+ },
+ {
+  "id": 1162,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry for the African cape south of the Canaries with the same coordinates — Cape Bojador."
+ },
+ {
+  "id": 1163,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BANIANA is a city on the Surat-Agra road; BANIANS is the Mogul religious sect believing in metempsychosis — different topics."
+ },
+ {
+  "id": 1164,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical bricklayers' definition of tiling projecting beyond the principal rafters."
+ },
+ {
+  "id": 1165,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe Fort Barraux in the Grésivaudan between Montmélian and Grenoble at lat. 45 N — the same fortress under French/Savoyard framing."
+ },
+ {
+  "id": 1166,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both a species of sea-fish cross-referenced to Asterias; BASKER is an OCR misread."
+ },
+ {
+  "id": 1167,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Word-for-word identical biography of Giovanni Battista Bassani, maestro di cappella at Bologna."
+ },
+ {
+  "id": 1168,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Near-identical article on the two ancient kingdoms of Boeotia founded by Cadmus; BCEOTIA is the OCR form."
+ },
+ {
+  "id": 1169,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the sharp Portuguese pilot-boat with iron-plated stem and lateen sail."
+ },
+ {
+  "id": 1170,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BERCHEM is Nicholas Berchem of Haarlem, b. 1624, painter of cattle; BERCHET is Peter Berchet, French history-painter b. 1659 — different men."
+ },
+ {
+  "id": 1171,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Overijssel fortress on the Aa at the Zuider Zee with identical bastions and coordinates — Blokzijl."
+ },
+ {
+  "id": 1172,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BOUCHET is the 16th-century French poet-historian; BOUCHES DU RHONE is a French department — unrelated."
+ },
+ {
+  "id": 1173,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the Welsh drink of malt, honey and spices."
+ },
+ {
+  "id": 1174,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the same man: chief of the Brissotine republican party, born near Chartres 14 January 1754, pastry-cook's son."
+ },
+ {
+  "id": 1175,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Hungarian circle of 266 square miles/170,240 acres with 6300 inhabitants at the Buda-Danube junction."
+ },
+ {
+  "id": 1176,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are John Francis Buddeus, Lutheran divine born 1667 at Anclam, with the same career details."
+ },
+ {
+  "id": 1177,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Bunzlau in Silesia, duchy of Jauer, with the same coordinates; both headed 'or BUNTZLAU'."
+ },
+ {
+  "id": 1178,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Staffordshire pottery town in Pirehill hundred near the Trent and Mersey canal, ~150 miles from London."
+ },
+ {
+  "id": 1179,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both bodies define the canticle of the three children beginning with 'benedicite'; the BENEDICTINE headword is a printer's/OCR corruption of BENEDICITE, not the monastic order."
+ },
+ {
+  "id": 1180,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the African kingdom east of Benin, west of Medra — Biafra under variant spellings."
+ },
+ {
+  "id": 1181,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BIE is Adrian de Bie, painter born at Liere 1594; BIEL is the town on the lake in canton Bern — different subjects."
+ },
+ {
+  "id": 1182,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical mineralogical definition of dressed and washed tin-ore; only capitalisation differs."
+ },
+ {
+  "id": 1183,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical salt-making definition citing the Namptwich/Nantwich spring in Cheshire."
+ },
+ {
+  "id": 1184,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are 'THUNDER-STONES' in natural history — the same brontiae entry."
+ },
+ {
+  "id": 1185,
+  "decision": "uncertain",
+  "confidence": "low",
+  "reason": "BUGGER traces the term from the Bulgarian heretics while BUGGERER merely defines a person guilty of buggery and refers to the next article; related lexical entries but possibly distinct slots."
+ },
+ {
+  "id": 1186,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry: an East India oil resembling cardamoms, cross-referenced to Melaleuca."
+ },
+ {
+  "id": 1187,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both 'or CAYSTRUS', the river of Ionia between Colophon and Ephesus famed for swans."
+ },
+ {
+  "id": 1188,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the town or district of Upper Egypt, Dr Wells's Coptos, whence the Caphtorim in Palestine."
+ },
+ {
+  "id": 1189,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both 'or CARIBIANA', the north-east coast of Terra Firma otherwise called New Andalusia."
+ },
+ {
+  "id": 1190,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Estremaduran sea-port town of fishermen west of Lisbon — Cascais."
+ },
+ {
+  "id": 1191,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Thames-side village a mile west of Westminster with the soldiers' hospital and Ranelagh — Chelsea."
+ },
+ {
+  "id": 1192,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Word-for-word identical biography of Giovanni Cimabue, Florentine painter born 1240."
+ },
+ {
+  "id": 1193,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Anna Comnena, daughter of Alexius, and her 15-book history."
+ },
+ {
+  "id": 1194,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CORBEIL is the French town at the Essonne-Seine junction; CORBELS are earth-filled fortification baskets — unrelated."
+ },
+ {
+  "id": 1195,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CORBELL here is the Seine-et-Oise arrondissement/city; CORBELS are fortification baskets — unrelated."
+ },
+ {
+  "id": 1196,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Andalusian city on the Guadalquivir; article A is headed 'CORDOUA, CORDOVA'."
+ },
+ {
+  "id": 1197,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of the Athenian tyrant, disciple of Socrates, killed c. 400 years before the Augustan age."
+ },
+ {
+  "id": 1198,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both 'GREAT and LITTLE', the two islands in the Firth of Clyde belonging to Buteshire."
+ },
+ {
+  "id": 1199,
+  "decision": "no_merge",
+  "confidence": "medium",
+  "reason": "CURRANS/CURRANTS is the fruit of a species of grossularia (Ribes bush); CURRANT (from Corinth) is the small grape of Zante and Cephalonia — botanically different plants."
+ }
+]

@@ -1,0 +1,2595 @@
+[
+ {
+  "id": 700,
+  "keep_key": "LESGUIS",
+  "drop_key": "LESGUI",
+  "keep_display": "LESGUIS",
+  "drop_display": "LESGUI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "LESGUI",
+   "snippet": "LESGUI, a people of Asia, whose country is indifferently called by the Georgians Lesguistan and Doghestan. It is bounded to the south and east by Persia and the Caspian; to the south-west and west by Georgia, the Ossi, and Kisti; and to the north by the Kisti and Tartar tribes. It is divided into a variety of districts, generally independent, and governed by chiefs elected by the people. Guldenstaedt has remarked, in the Lesguian language, eight different dialects, and has classed their tribes in conformity to this observation. The first dialect comprehends 15 tribes, which are as follow: 1. A"
+  },
+  "text_b": {
+   "headword": "LESGUIS",
+   "snippet": "LESGUIS, a people of Asia, whose country is indifferently called by the Georgians Lesguistan and Daghestan. It is bounded to the south and east by Persia and the Caspian; to the south-west and west by Georgia, the Ossii, and Kitti; and to the north by the Kitti and Tartar tribes. It is divided into a variety of districts, generally independent, and governed by chiefs elected by the people. Guldenstaedt has remarked, in the Lesguis language, eight different dialects, and has classed their tribes in conformity to this observation. The first dialect comprehends 15 tribes, which are as follow: 1. "
+  }
+ },
+ {
+  "id": 701,
+  "keep_key": "LILIIUM",
+  "drop_key": "LILIUM",
+  "keep_display": "LILIIUM",
+  "drop_display": "LILIUM, the LILY;",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "LILIIUM",
+   "snippet": "LILIIUM, the LILY, in botany: A genus of the monogynia order, belonging to the hexandria class of plants; and in the natural method ranking under the 10th order, Coronariae. The corolla is hexapetalous, and campanulated, with a longitudinal nectariferous line or furrow; the capsules connected by small cancellated hairs. There are many species; all of them bulbous-rooted, herbaceous, flowery perennials, rising with erect annual stalks three or four feet high, garnished with long narrow leaves, and terminated by fine clusters of large, bell-shaped, hexapetalous flowers of exceeding great beauty,"
+  },
+  "text_b": {
+   "headword": "LILIUM, the LILY;",
+   "snippet": "LILIUM, the LILY; a genus of the monogynia order, belonging to the hexandria class of plants. There are nine species, all of them bulbous-rooted, herbaceous, flowery perennials, rising with erect annual stalks three or four feet high, garnished with long narrow leaves, and terminated by fine clusters of large, bell-shaped, hexapetalous flowers of exceeding great beauty, of white, red, scarlet, orange, purple, and yellow colours. Culture. All the species are propagated by sowing the seeds; and if care is taken to preserve these seeds from good flowers, very beautiful varieties are often produce"
+  }
+ },
+ {
+  "id": 702,
+  "keep_key": "LIZARD",
+  "drop_key": "LIZZARD",
+  "keep_display": "LIZARD POINT",
+  "drop_display": "LIZZARD",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "LIZARD",
+   "snippet": "LIZARD, in geography, a cape or promontory of Cornwall, situated according to the most common computation, in W. Long. 5. 47. N. Lat. 49. 50."
+  },
+  "text_b": {
+   "headword": "LIZZARD",
+   "snippet": "LIZZARD, in geography, a cape, or promontory of Cornwall, fifteen miles south of Falmouth: W. long. 5^{\\circ} 47', N. lat. 49^{\\circ} 50'."
+  }
+ },
+ {
+  "id": 703,
+  "keep_key": "MAEATAE",
+  "drop_key": "MAEATE",
+  "keep_display": "M\u00c6AT\u00c6",
+  "drop_display": "M\u00c6ATE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.843,
+  "text_a": {
+   "headword": "M\u00c6AT\u00c6",
+   "snippet": "M\u00c6AT\u00c6, anciently a people of Britain, near Severus's wall, inhabiting the district now called Lauderdale, in Scotland."
+  },
+  "text_b": {
+   "headword": "M\u00c6ATE",
+   "snippet": "M\u00c6ATE, anciently a people of Britain, near Severus's wall, inhabiting the district now called Lauderdale, in Scotland."
+  }
+ },
+ {
+  "id": 704,
+  "keep_key": "MANILLA",
+  "drop_key": "MANILA",
+  "keep_display": "MANILLA",
+  "drop_display": "MANILA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.667,
+  "text_a": {
+   "headword": "MANILA, LUCONIA, or Luzon",
+   "snippet": "MANILA, LUCONIA, or Luzon, the name of the largest of the Philippine islands in the East Indies, subject to Spain. It had the name of Luzon from a custom that prevailed among the natives of beating or bruising their rice in wooden mortars, before they either boiled or baked it; luzon, in their language, signifying \"a mortar.\" As to situation, it is remarkably happy, lying between the eastern and western continents, and having China on the north, at the distance of about 60 leagues; the islands of Japan on the north-east, at the distance of about 250 leagues from the nearest of them; the ocean "
+  },
+  "text_b": {
+   "headword": "MANILLA",
+   "snippet": "MANILLA, LUCONIA, or Luzon, the name of the largest of the Philippine islands in the East Indies, subject to Spain. It had the name of Luzon from a custom that prevailed among the natives of beating or bruising their rice in wooden mortars, before they either boiled or baked it; luzon in their language, signifying \"a mortar.\" As to situation, it is remarkably happy, lying between the eastern and western continents, and having China on the north, at the distance of about 60 leagues; the islands of Japan on the north-east, at the distance of about 250 leagues from the nearest of them; the ocean "
+  }
+ },
+ {
+  "id": 705,
+  "keep_key": "METALLISATION",
+  "drop_key": "METALLIZATION",
+  "keep_display": "METALLISATION",
+  "drop_display": "METALLIZATION",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.667,
+  "text_a": {
+   "headword": "METALLISATION",
+   "snippet": "METALLISATION, the natural process by which metals are formed in the bowels of the earth. See METALLURGY, sect. i."
+  },
+  "text_b": {
+   "headword": "METALLIZATION",
+   "snippet": "METALLIZATION, the natural process by which metals are formed in the bowels of the earth. See METALLURGY, sect. i."
+  }
+ },
+ {
+  "id": 706,
+  "keep_key": "MENCCKE",
+  "drop_key": "MENCKE",
+  "keep_display": "MENCCKE",
+  "drop_display": "MENCKE",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.931,
+  "text_a": {
+   "headword": "MENCCKE",
+   "snippet": "MENCCKE (John Burchard), son to the preceding. After his studies he travelled into England and Holland; and upon his return was appointed professor of history at Leipzig in 1699. He gained great reputation by his lectures as well as his writings. He died in 1732, aged 58. He wrote many pieces. His De Chorlataneria eruditorum declamationes duas, is an excellent satire, designed to expose the artifices used by false scholars to raise themselves a name. As he named and pointed at certain persons, it exasperated them, and they procured his book to be seized; but it spread, and editions of it were "
+  },
+  "text_b": {
+   "headword": "MENCKE",
+   "snippet": "MENCKE (John Burchard), son to the preceding. After his studies he travelled into England and Holland; and upon his return was appointed professor of history at Leipzig in 1699. He gained great reputation by his lectures as well as his writings. He died in 1732, aged 38. He wrote many pieces. His De Charlataneria eruditorum declamationes du\u00e6, is an excellent satire, designed to expose the artifices used by false scholars to raise themselves a name. As he named and pointed at certain persons, it exasperated them, and they procured his book to be seized; but it spread, and editions of it were mu"
+  }
+ },
+ {
+  "id": 707,
+  "keep_key": "METECI",
+  "drop_key": "METOECI",
+  "keep_display": "METECI",
+  "drop_display": "METOECI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "METECI",
+   "snippet": "METECI, a name given by the Athenians to such as had their fixed habitations in Attica, though foreigners by birth. The meteci were admitted by the council of Areopagus, and entered in the public register. They differed both from the polites and xeni; because the polites or \"citizens\" were freemen of Athens, and the xeni or \"strangers\" had lodgings only for a short time; whereas the meteci, though not freemen of Athens, constantly resided upon the spot whither they had removed."
+  },
+  "text_b": {
+   "headword": "METOECI",
+   "snippet": "METOECI, a name given by the Athenians to such as had their fixed habitations in Attica, though foreigners by birth. The meteci were admitted by the council of Areopagus, and entered in the public register. They differed both from the \u03c0\u03bf\u03bb\u03bb\u03b1\u03b9 and \u03be\u03b5\u03bd\u03b9; because the politai or \"citizens\" were freemen of Athens, and the xeni or \"strangers\" had lodgings only for a short time; whereas the meteci though not freemen of Athens, constantly resided upon the spot whither they had removed."
+  }
+ },
+ {
+  "id": 708,
+  "keep_key": "NOTARI",
+  "drop_key": "NOTARII",
+  "keep_display": "NOTARI",
+  "drop_display": "NOTARII",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.94,
+  "text_a": {
+   "headword": "NOTARI",
+   "snippet": "NOTARI, persons employed by the Romans to take, by notar, trials and pleadings in their courts of judicature, or to write as amanuenses from the mouth of an author. These notarii were of servile condition. Under the reign of Justinian, they were formed into a college or corporate body. Notarii were also appointed to attend the prefects, to transcribe for them. There were likewise notari domestici, who were employed in keeping Notary||Nota. keeping the accounts of the Roman nobility; and when the empire became Christian, there were notaries for ecclesiastical affairs, who attested the acts of a"
+  },
+  "text_b": {
+   "headword": "NOTARII",
+   "snippet": "NOTARII, persons employed by the Romans to take, by not\u00e6, trials and pleadings in their courts of judicature, or to write as amanuenses from the mouth of an author. These notarii were of servile condition. Under the reign of Justinian, they were formed into a college or corporate body. Notarii were also appointed to attend the prefects, to transcribe for them. There were likewise notarii domestici, who were employed in keeping keeping the accounts of the Roman nobility; and when the empire became Christian, there were notaries for ecclesiastical affairs, who attested the acts of archbishops, b"
+  }
+ },
+ {
+  "id": 709,
+  "keep_key": "PASTERNOJOINT",
+  "drop_key": "PASTERNSJOINT",
+  "keep_display": "PASTERNO-JOINT",
+  "drop_display": "PASTERNS-JOINT",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.901,
+  "text_a": {
+   "headword": "PASTERNO-JOINT",
+   "snippet": "PASTERNO-JOINT, the joint next a horse's foot."
+  },
+  "text_b": {
+   "headword": "PASTERNS-JOINT",
+   "snippet": "PASTERNS-JOINT, the joint next a horse's foot."
+  }
+ },
+ {
+  "id": 710,
+  "keep_key": "POMPEYSPILLAR",
+  "drop_key": "POMPERSPILLAR",
+  "keep_display": "POMPEY'S Pillar",
+  "drop_display": "POMPER'S Pillar",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "POMPER'S Pillar",
+   "snippet": "POMPER'S Pillar, a celebrated column near Alexandria in Egypt, 114 feet high, and of which the shaft, composed of a single piece of granite, is 90 feet. For an account of different opinions concerning the origin and design of this pillar, see ALEXANDRIA, p. 596."
+  },
+  "text_b": {
+   "headword": "POMPEY'S Pillar",
+   "snippet": "POMPEY'S Pillar, a celebrated column near Alexandria in Egypt, 114 feet high, and of which the shaft, composed of a single piece of granite, is 90 feet. For an account of different opinions concerning the origin and design of this pillar, see ALEXANDRIA, p. 596."
+  }
+ },
+ {
+  "id": 711,
+  "keep_key": "PLYERS",
+  "drop_key": "PLAYERS",
+  "keep_display": "PLYERS",
+  "drop_display": "PLAYERS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.15"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PLAYERS",
+   "snippet": "PLAYERS, in fortification, denote a kind of balance used in raising or letting down a draw-bridge. They consist of two timber levers, twice as long as the bridge they lift, joined together by other timbers framed in the form of a St Andrew's cross to counterpoise them. They are supported by two upright jams, on which they swing; and the bridge is raised or let down by means of chains joining the ends of the plyers and bridge."
+  },
+  "text_b": {
+   "headword": "PLYERS",
+   "snippet": "PLYERS, in fortification, denote a kind of balance used in raising or letting down a draw-bridge. They consist of two timber levers, twice as long as the bridge they lift, joined together by other timbers framed in the form of a St. Andrew's cross to counterpoise them. They are supported by two upright jambs, on which they swing; and the bridge is raised or let down by means of chains joining the ends of the plyers and bridge."
+  }
+ },
+ {
+  "id": 712,
+  "keep_key": "PRECIE",
+  "drop_key": "PRECIAE",
+  "keep_display": "PRECIE",
+  "drop_display": "PRECIAE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.805,
+  "text_a": {
+   "headword": "PRECIAE",
+   "snippet": "PRECIAE, (precious, \"early\"), the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, Natural Orders."
+  },
+  "text_b": {
+   "headword": "PRECIE",
+   "snippet": "PRECI\u00c6, (precius, \"early\"), the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, Natural Orders."
+  }
+ },
+ {
+  "id": 713,
+  "keep_key": "PRECIE",
+  "drop_key": "PRECISE",
+  "keep_display": "PRECIE",
+  "drop_display": "PRECISE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.805,
+  "text_a": {
+   "headword": "PRECIE",
+   "snippet": "PRECIE, (precis, \"early,\") the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, p. 461. col. 2."
+  },
+  "text_b": {
+   "headword": "PRECISE",
+   "snippet": "PRECISE, (precisus, \"early\"), the name of the 21st order in Linnaeus's fragments of a natural method; consisting of primrose, an early flowering plant, and a few Precipitant few genera which agree with it in habit and structure, though not always in the character or circumstance expressed in the title. See BOTANY, Natural Orders."
+  }
+ },
+ {
+  "id": 714,
+  "keep_key": "PRISON",
+  "drop_key": "PRISONS",
+  "keep_display": "PRISON",
+  "drop_display": "PRISONS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.636,
+  "text_a": {
+   "headword": "PRISON",
+   "snippet": "PRISON, a gaol, or place of confinement. Lord Coke observes, that a prison is only a place of safe custody, salva custodia, not a place of punishment. If this be the case, prisons ought not to be, what they have been in most, and still are in some places of Europe, (A) Apportas or apportagium (from portare), an acknowledgement, oblation, or obvention, to the mother house or church. Du Cange. rope, loathsome dungeons. Any place where a person is confined may be said to be a prison; and when a process is issued against one, he must, when arrested thereon, either be committed to prison, or be bou"
+  },
+  "text_b": {
+   "headword": "PRISONS",
+   "snippet": "PRISONS. Prisons. THE arrangements necessary to adapt prisons to the ends for which they are designed seem to require little more than the exercise of practical good sense; and yet the manner in which the practice of the world blunders on from one absurdity, and very often from one atrocity to another, shows pretty distinctly, how little the public affairs of mankind have hitherto had the benefit of that practical faculty, or of any thing that resembles it. Ends of imprisonment. Prisons have been applied to three purposes: 1st, That of safe custody; 2dly, That of punishment; 3dly, That of refo"
+  }
+ },
+ {
+  "id": 715,
+  "keep_key": "RASTADT",
+  "drop_key": "RASTAT",
+  "keep_display": "RASTADT",
+  "drop_display": "RASTAT",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.93,
+  "text_a": {
+   "headword": "RASTADT",
+   "snippet": "RASTADT, a town of Germany, in the circle of Suabia and marquise of Baden, with a handsome castle. It is remarkable for a treaty concluded here between the French and Imperialists in 1714; and is seated on the river Merg, near the Rhine. E. Long. 9. 14. N. Lat. 48. 52."
+  },
+  "text_b": {
+   "headword": "RASTAT",
+   "snippet": "RASTAT, a town of Germany, in the circle of Suabia and marquisate of Baden, with a handsome castle. It is remarkable for a treaty concluded here between the French and Imperialists in 1714; and is seated on the river Merg, near the Rhine. E. long. 9. 14. N. lat. 48. 52."
+  }
+ },
+ {
+  "id": 716,
+  "keep_key": "REGATA",
+  "drop_key": "REGATTA",
+  "keep_display": "REGATA",
+  "drop_display": "REGATTA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.755,
+  "text_a": {
+   "headword": "REGATA",
+   "snippet": "REGATA, or REGATTA, a species of amusement peculiar to the republic of Venice. This spectacle has the power of exciting the greatest emotions of the heart, admiration, enthusiasm, a sense of glory, and the whole train of our best feelings. The grand regata is only exhibited on particular occasions, as the visits of foreign princes and kings at Venice. It is difficult to give a just idea of the ardour that the notice of a regata spreads among all classes of the inhabitants of Venice. Proud of the exclusive privilege of giving such a spectacle, through the wonderful local circumstances of that c"
+  },
+  "text_b": {
+   "headword": "REGATTA",
+   "snippet": "REGATTA, a species of amusement peculiar to the republic of Venice. This spectacle had the power of exciting admiration, enthusiasm, and a sense of glory. The grand regatta was only exhibited on particular occasions, as the visits of foreign princes and kings at Venice."
+  }
+ },
+ {
+  "id": 717,
+  "keep_key": "RESSORT",
+  "drop_key": "RESORT",
+  "keep_display": "RESSORT",
+  "drop_display": "RESORT",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.15"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "RESORT",
+   "snippet": "RESORT, a French word, sometimes used by English authors to signify the jurisdiction of a court, and particularly one from which there is no appeal.\u2014Thus it is said, that the house of lords judge en dernier ressort, or in the last resort."
+  },
+  "text_b": {
+   "headword": "RESSORT",
+   "snippet": "RESSORT, a French word, sometimes used by English authors to signify the jurisdiction of a court, and particularly one from which there is no appeal.\u2014Thus it is said, that the house of lords judge en dernier ressort, or in the last resort."
+  }
+ },
+ {
+  "id": 718,
+  "keep_key": "ROYENIA",
+  "drop_key": "ROYENA",
+  "keep_display": "ROYENIA",
+  "drop_display": "ROYENA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ROYENA",
+   "snippet": "ROYENA, in botany, a genus of the decandria digynia class. The calix is urceolate; the corolla consists of one petal, bent back at the edge; the capsule has one cell, and four valves. There are three species, all natives of the Cape of Good Hope."
+  },
+  "text_b": {
+   "headword": "ROYENIA",
+   "snippet": "ROYENIA, in botany: A genus of the digynia order, belonging to the decandria class of plants; and in the natural method ranking under the 18th order, Bicornes. The calyx is unceolated; the corolla monopetalous, with the limb revolute; the capsule is unilocular and quadrivalved."
+  }
+ },
+ {
+  "id": 719,
+  "keep_key": "SUBREPTITIOUS",
+  "drop_key": "SURREPTITIOUS",
+  "keep_display": "SUBREPTITIOUS",
+  "drop_display": "SURREPTITIOUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "SUBREPTITIOUS",
+   "snippet": "SUBREPTITIOUS, a term applied to a letter, licence, patent, or other act, fraudulently obtained of a superior, by concealing some truth which, had it been known, would have prevented the concession or grant."
+  },
+  "text_b": {
+   "headword": "SURREPTITIOUS",
+   "snippet": "SURREPTITIOUS, a term applied to a letter, licence, patent, or other act, fraudulently obtained of a superior, by concealing some truth which, had it been known, would have prevented the concession or grant."
+  }
+ },
+ {
+  "id": 720,
+  "keep_key": "SCHELD",
+  "drop_key": "SCHELDT",
+  "keep_display": "SCHELD",
+  "drop_display": "SCHELDT",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.84,
+  "text_a": {
+   "headword": "SCHELD",
+   "snippet": "SCHELD, a river which rises on the confines of Picardy, and runs north-east by Cambray, Valenciennes, Tournay, Oudenarde, &c. and receiving the Lis at Ghent, runs east by Dendermond, and then north to Antwerp: below which city it divides into two branches, one called the Wester-Scheld, which separates Flanders from Zeeland, and discharges itself into the sea near Flushing; and the other called the Oster-Scheld, which runs by Bergen-op-zoom, and afterwards between the islands Beveland and Schouwen, and a little below falls in the sea."
+  },
+  "text_b": {
+   "headword": "SCHELDT",
+   "snippet": "SCHELDT, a river which rises on the confines of Picardy, and runs north-east by Cambrai, Valenciennes, Tournay, and Oudenarde, and receiving the Lis at Ghent, runs east by Dendermond, and then north to Antwerp. Below this city it divides into two branches, one called the Wester Scheldt, which separates Flanders from Zeeland, and discharges itself into the sea near Flushing; and the other called the Ooster-Scheldt, which runs by Bergen-op-Zoom, and afterwards between the islands Beveland and Schouwen, and a little below falls into the sea."
+  }
+ },
+ {
+  "id": 721,
+  "keep_key": "SEBUAEI",
+  "drop_key": "SEBUAI",
+  "keep_display": "SEBU\u00c6I",
+  "drop_display": "SEBUAI",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "SEBU\u00c6I",
+   "snippet": "SEBU\u00c6I, a sect among the ancient Samaritans, whom St Epiphanius accuses of changing the time expressed in the law, for the celebration of the great annual feasts of the Jews."
+  },
+  "text_b": {
+   "headword": "SEBUAI",
+   "snippet": "SEBUAI, a sect among the ancient Samaritans, whom St Epiphanius accuses of changing the time expressed in the law, for the celebration of the great annual feasts of the Jews."
+  }
+ },
+ {
+  "id": 722,
+  "keep_key": "STATICE",
+  "drop_key": "STATIC",
+  "keep_display": "STATICE THRIFT",
+  "drop_display": "STATIC",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.633,
+  "text_a": {
+   "headword": "STATIC",
+   "snippet": "STATIC, THRIFT, a genus of plants belonging to the class of pentandria, and order of pentagynia; and in the natural system ranging under the 48th order, Aggregata. See BOTANY INDEX."
+  },
+  "text_b": {
+   "headword": "STATICE THRIFT",
+   "snippet": "STATICE THRIFT, in botany: A genus of plants belonging to the class of pentandria, and order of pentagynia; and in the natural system ranging under the 48th order, aggregata. The calyx is monophyllous, entire, folded, and scarious. There are five petals, with one superior seed. There are 22 species, the armeria, plendens, armeria, limonium, incana, cordata, reticulata, echnoides, speciosa, tatarica, echinus, flexuosa, purpurata, minuta, suffruticosa, monopetala, aurea, ferulacea, linifolia, pruinosa, sinuata, muconata, and lobata. Three of these are British plants. 1. The armeria, thrift, or s"
+  }
+ },
+ {
+  "id": 723,
+  "keep_key": "STETIN",
+  "drop_key": "STETTIN",
+  "keep_display": "STETIN",
+  "drop_display": "STETTIN",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "STETIN",
+   "snippet": "STETIN, or STETTIN, a sea-port town of Germany, in the circle of Upper Saxony, and capital of Hither Pomerania, with the title of a duchy, and a castle. It had long a famous school, which the wars of Germany never disturbed. The ancient dukes of Pomerania resided here; and it was taken by the elector of Brandenburg in 1676, but given to Sweden by the treaty of Nimeguen. In 1713 it submitted to the allies; and then the said elector was put in possession again of this important place, which is a bulwark to the marche of Brandenburg; and the fortifications have been greatly improved. It is now a "
+  },
+  "text_b": {
+   "headword": "STETTIN",
+   "snippet": "STETTIN, or STETTIN, a sea-port town of Germany, belonging to Prussia, and capital of Hither Pomerania, with the title of a duchy, and a castle. It had long a famous school, which the wars of Germany never disturbed. The ancient dukes of Pomerania resided here; and it was taken by the elector of Brandenburg in 1676, but given to Sweden by the treaty of Nimeguen. In 1713 it submitted to the allies; and then the said elector was put in possession again of this important place, which is a bulwark to the marche of Brandenburg; and the fortifications have been greatly improved. It is now a flourish"
+  }
+ },
+ {
+  "id": 724,
+  "keep_key": "TAILZIE",
+  "drop_key": "TALZIE",
+  "keep_display": "TAILZIE",
+  "drop_display": "TALZIE",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.82,
+  "text_a": {
+   "headword": "TAILZIE",
+   "snippet": "TAILZIE, in Scots law, the same with TAIL. See LAW, No clxxx. 9."
+  },
+  "text_b": {
+   "headword": "TALZIE",
+   "snippet": "TALZIE, in Scots law, the same with TAIL. See LAW, No. cxxx. 9."
+  }
+ },
+ {
+  "id": 725,
+  "keep_key": "VALAIS",
+  "drop_key": "VALAISE",
+  "keep_display": "VALAIS",
+  "drop_display": "VALAISE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "VALAIS",
+   "snippet": "VALAIS, a valley in Switzerland, which extends from the source of the river Rhone to the lake of Geneva. It is near 100 miles in length, but of unequal breadth. It is bounded on the north by the Alps, which separate it from the cantons of Berne and Uri, on the east by the mountains of Forche, on the south by the duchy of Milan and the Val d'Aoste, and on the west by Savoy and the republic of Geneva. The inhabitants profess the Roman Catholic religion, and are subject to the swelling of the throat called bronchocoele; and idiots are said to abound among them more than in any other place of the "
+  },
+  "text_b": {
+   "headword": "VALAISE",
+   "snippet": "VALAISE, or WALLIS, a canton of Switzerland, in the south-western part, a district comprehending a large portion of the Alps and the land between them and Italy. It extends in north latitude from 45\u00b0 55' to 46\u00b0 30', and in east longitude from 6\u00b0 35' to 8\u00b0 9', containing 1254 square geographical miles. It is bounded on the north-west by the Lake of Geneva and the canton of Vaud, on the north by Berne, on the north-east by Uri and Ticino, on the east, south-east, and south-west by the states of the king of Sardinia. This canton is on every side surrounded by lofty mountains, so close to each oth"
+  }
+ },
+ {
+  "id": 726,
+  "keep_key": "VELEZDEGOMARA",
+  "drop_key": "VELEZDEGOMERA",
+  "keep_display": "VELEZ-DE-GOMARA",
+  "drop_display": "VELEZ-DE-GOMERA",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.828,
+  "text_a": {
+   "headword": "VELEZ-DE-GOMARA",
+   "snippet": "VELEZ-DE-GOMARA, a town of Africa, in the kingdom of Fez, and in the province of Eriff. It is the ancient ACARTH. With a harbour and a handsome castle, where the governor resides. It is seated between two high mountains, on the coast of the Mediterranean Sea. W. Long. 4. 0. N. Lat. 35. 10."
+  },
+  "text_b": {
+   "headword": "VELEZ-DE-GOMERA",
+   "snippet": "VELEZ-DE-GOMERA, a town of Africa, in the kingdom of Fez, and in the province of Eriff. It is the ancient ACARTH; which see. With a harbour and a handsome castle, where the governor resides. It is seated between two high mountains, on the coast of the Mediterranean Sea. W. Long. 5. 0. N. Lat. 35. 0."
+  }
+ },
+ {
+  "id": 727,
+  "keep_key": "WIBURG",
+  "drop_key": "WIBURGH",
+  "keep_display": "WIBURG",
+  "drop_display": "WIBURGH",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.923,
+  "content_jaccard": 0.98,
+  "text_a": {
+   "headword": "WIBURG",
+   "snippet": "WIBURG, a considerable town of Denmark, in North Jutland, with a bishop's see, remarkable for being the seat of the chief court of justice in the province. The hall where the council assembles has the archives of the country, and escaped the terrible fire that happened in the year 1726, and which burned the cathedral-church, that of the Black Friars, the town-house, and the bishop's palace; but they have all been rebuilt more magnificent than before. It is seated on the lake Weter, in a peninsula, 25 miles north-west of Sleswick, and 110 north-by-west of Copenhagen. E. Long. 9. 50. N. Lat. 56."
+  },
+  "text_b": {
+   "headword": "WIBURGH",
+   "snippet": "WIBURGH, a considerable town of Denmark, in North Jutland, with a bishop's see, remarkable for being the seat of the chief court of justice in the province. The hall where the council assembles has the archives of the country, and escaped the terrible fire that happened in the year 1726, and which burned the cathedral-church, that of the Black Friars, the town-house, and the bishop's palace; but they have all been rebuilt more magnificent than before. It is seated on the lake Weter, in a peninsula, 25 miles north-west of Sleswick, and 110 north-by-west of Copenhagen. E. Long. 9. 50. N. Lat. 56"
+  }
+ },
+ {
+  "id": 728,
+  "keep_key": "ADCORDABILIS",
+  "drop_key": "ADCORDABILES",
+  "keep_display": "ADCORDABILIS DENARIJ",
+  "drop_display": "ADCORDABILES",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.897,
+  "text_a": {
+   "headword": "ADCORDABILES DENARI",
+   "snippet": "ADCORDABILES DENARI, in old law-books, signify money paid by the vassal to his lord, upon the selling or exchanging of a feud."
+  },
+  "text_b": {
+   "headword": "ADCORDABILIS DENARIJ",
+   "snippet": "ADCORDABILIS DENARIJ, in old law books, signify money paid by the vassal to his lord, upon the selling or exchanging of a feud."
+  }
+ },
+ {
+  "id": 729,
+  "keep_key": "ADCRESCENTES",
+  "drop_key": "ADGRESCENTES",
+  "keep_display": "ADCRESCENTES",
+  "drop_display": "ADGRESCENTES",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.857,
+  "text_a": {
+   "headword": "ADCRESCENTES",
+   "snippet": "ADCRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  },
+  "text_b": {
+   "headword": "ADGRESCENTES",
+   "snippet": "ADGRESCENTES, among the Romans, denoted a kind of soldiery, entered in the army, but not yet put on duty; from these the standing forces were recruited. See ACCENSI."
+  }
+ },
+ {
+  "id": 730,
+  "keep_key": "ANTISTOCHEON",
+  "drop_key": "ANTISTOICHON",
+  "keep_display": "ANTISTOCHEON",
+  "drop_display": "ANTISTOICHON",
+  "keep_eds": [
+   "EB.1",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.97,
+  "text_a": {
+   "headword": "ANTISTOCHEON",
+   "snippet": "ANTISTOCHEON, in Grammar, the using one letter instead of another: as illi for illi."
+  },
+  "text_b": {
+   "headword": "ANTISTOICHON",
+   "snippet": "ANTISTOICHON, in Grammar, the using one letter instead of another: as olli for illi."
+  }
+ },
+ {
+  "id": 731,
+  "keep_key": "BARCELONETTA",
+  "drop_key": "BARCELONETTE",
+  "keep_display": "BARCELONETTA",
+  "drop_display": "BARCELONETTE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.865,
+  "text_a": {
+   "headword": "BARCELONETTA",
+   "snippet": "BARCELONETTA, a town of France, in the department of the Lower Alps, formerly in the government of Dauphiny, and capital of the valley of its own name. It belonged to the duke of Savoy, and was ceded to France by the treaty of Utrecht in 1712. E. Long. 6. 40. N. Lat. 44. 26."
+  },
+  "text_b": {
+   "headword": "BARCELONETTE",
+   "snippet": "BARCELONETTE, a town of France, in the department of the Lower Alps, formerly in the government of Dauphiny, and capital of the valley of its own name. It belonged to the duke of Savoy, and was ceded to France by the treaty of Utrecht in 1712. E. Long. 6. 40. N. Lat. 44. 26."
+  }
+ },
+ {
+  "id": 732,
+  "keep_key": "BASIOGLOSSUS",
+  "drop_key": "BASTOGLOSSUS",
+  "keep_display": "BASIOGLOSSUS",
+  "drop_display": "BASTOGLOSSUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.733,
+  "text_a": {
+   "headword": "BASIOGLOSSUS",
+   "snippet": "BASIOGLOSSUS, a muscle arising from the base of the os hyoides. See ANATOMY, Table of the Muscles."
+  },
+  "text_b": {
+   "headword": "BASTOGLOSSUS",
+   "snippet": "BASTOGLOSSUS, a muscle arising from the base of the os hyoides. See ANATOMY, Table of the Muscles."
+  }
+ },
+ {
+  "id": 733,
+  "keep_key": "BATTERINGRAM",
+  "drop_key": "BATTARINGRAM",
+  "keep_display": "BATTERING-RAM",
+  "drop_display": "BATTARING-RAM",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BATTARING-RAM",
+   "snippet": "BATTARING-RAM, in antiquity, a military engine used to batter and beat down the walls of places besieged. It is said to have been invented by Artemanes of Clazomene, a Greek architect who flourished 441 B. C.\u2014The machine is thus described by Josephus: It is a vast beam, like the mast of a ship, strengthened at the one end with a head of iron, something resembling that of a ram, whence it took its name. This was hung by the middle with ropes to another beam, which lay across two posts; and hanging thus equally balanced, it was by a great number of men drawn backwards and pushed forwards, striki"
+  },
+  "text_b": {
+   "headword": "BATTERING-RAM",
+   "snippet": "BATTERING-RAM, in antiquity, a military engine used to batter and beat down the walls of places besieged. It is said to have been invented by Artemanes of Clazomene, a Greek architect who flourished 441 B. C.\u2014The machine is thus described by Josephus: It is a vast beam, like the mast of a ship, strengthened at * See Appeal. ing, at the one end with a head of iron, something resembling that of a ram, whence it took its name. This was hung by the middle with ropes to another beam, which lay across two posts; and hanging thus equally balanced, it was by a great number of men drawn backwards and p"
+  }
+ },
+ {
+  "id": 734,
+  "keep_key": "BERGENOPZOOM",
+  "drop_key": "BERGENOFZOOM",
+  "keep_display": "BERGEN-OP-ZOOM",
+  "drop_display": "BERGEN-OF-ZOOM",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BERGEN-OF-ZOOM",
+   "snippet": "BERGEN-OF-ZOOM, a town of the Low Countries, in Dutch Brabant, and in the marquisate of the same name. It is seated on an eminence, in the middle of a morass, about a mile and a half from the eastern branch of the Scheld, with which it has a communication by a navigable canal. The houses are well built, and the market-places and squares handsome and spacious. The church before the last siege was reckoned a good building, and so was the marquis's palace. It has a good tract of land under its jurisdiction, with several villages, and some islands in the Scheld. It has a very advantageous situatio"
+  },
+  "text_b": {
+   "headword": "BERGEN-OP-ZOOM",
+   "snippet": "BERGEN-OP-ZOOM, a town of the Low Countries, in Dutch Brabant, and in the marquisate of the same name. It is seated on an eminence, in the middle of a morass, about a mile and a half from the eastern branch of the Scheld, with which it has a communication by a navigable canal. The houses are well built, and the market-places and squares handsome and spacious. The church, before the last siege, was reckoned a good building, and so was the marquis's palace. It has a good tract of land under its jurisdiction, with several villages, and some islands in the Scheld. It has a very advantageous situat"
+  }
+ },
+ {
+  "id": 735,
+  "keep_key": "BREWERSHAVEN",
+  "drop_key": "BREWERSHOVEN",
+  "keep_display": "BREWERS-HAVEN",
+  "drop_display": "BREWERS-HOVEN",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.876,
+  "text_a": {
+   "headword": "BREWERS-HAVEN",
+   "snippet": "BREWERS-HAVEN, a good harbour at the north end of the island of Chiloe on the coast of Chili, in South America, and in the South Sea. The Dutch landed forces here in 1643, desiring to get possession of some part of Chili; but they were driven from thence by the Spaniards and the natives. W. Long. 82. S. Lat. 42."
+  },
+  "text_b": {
+   "headword": "BREWERS-HOVEN",
+   "snippet": "BREWERS-HOVEN, a good harbour at the north end of the island of Chiloe on the coast of Chili, in South America, and in the South sea. The Dutch landed forces here in 1643, desiring to get possession of some part of Chili; but they were driven from thence by the Spaniards and the natives. W. Long. 82\u00b0. S. Lat. 42\u00b0."
+  }
+ },
+ {
+  "id": 736,
+  "keep_key": "BENEFICIARI",
+  "drop_key": "BENEFICIARIUS",
+  "keep_display": "BENEFICIARI",
+  "drop_display": "BENEFICIARIUS",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.16"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.695,
+  "text_a": {
+   "headword": "BENEFICIARI",
+   "snippet": "BENEFICIARI, in Roman antiquity, denote soldiers who attended the chief officers of the army, being exempted from other duty. Beneficiarii were also soldiers discharged from the military service or duty, and provided with beneficia to subsist on. These were probably the same with the former, and both might be comprised in the same definition. They were old experienced soldiers, who, having served out their legal time, or received a discharge as a particular mark of honour, were invited again to the service, where they were held in great esteem, exempted from all military drudgery, and appointe"
+  },
+  "text_b": {
+   "headword": "BENEFICIARIUS",
+   "snippet": "BENEFICIARIUS, in Roman antiquity, denote soldiers who attended the chief officers of the army, being exempted from other duty. Beneficiarii were also soldiers discharged from the military service or duty, and provided with beneficia to subsist on. These were probably the same with the former, and both might be comprised in the same definition. They were old experienced soldiers, who, having served out their legal time, or received a discharge as a particular mark of honour, were invited again to the service, where they were held in great esteem, exempted from all military drudgery, and appoin"
+  }
+ },
+ {
+  "id": 737,
+  "keep_key": "BRACHYPRENI",
+  "drop_key": "BRACHYPRENIAE",
+  "keep_display": "BRACHYPRENI",
+  "drop_display": "BRACHYPRENI\u00c6",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.818,
+  "text_a": {
+   "headword": "BRACHYPRENI",
+   "snippet": "BRACHYPRENI, in the history of fossils, a genus of septaria, with a short, roundish nucleus. See SEPTARIZ."
+  },
+  "text_b": {
+   "headword": "BRACHYPRENI\u00c6",
+   "snippet": "BRACHYPRENI\u00c6, in the history of fossils, a genus of septarine, with a short, roundish nucleus. See SEPTARI\u00c6."
+  }
+ },
+ {
+  "id": 738,
+  "keep_key": "BRACHYPYRENIA",
+  "drop_key": "BRACHYPRENI",
+  "keep_display": "BRACHYPYRENIA",
+  "drop_display": "BRACHYPRENI",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.781,
+  "text_a": {
+   "headword": "BRACHYPRENI",
+   "snippet": "BRACHYPRENI, in the history of fossils, a genus of septaria, with a short, roundish nucleus. See SEPTARIZ."
+  },
+  "text_b": {
+   "headword": "BRACHYPYRENIA",
+   "snippet": "BRACHYPYRENIA, in the history of fossils, a genus of septariae, with a short roundish nucleus. See SEPTARIAE."
+  }
+ },
+ {
+  "id": 739,
+  "keep_key": "CANCHERIZANTE",
+  "drop_key": "CANCHEZANTE",
+  "keep_display": "CANCHERIZANTE",
+  "drop_display": "CANCHEZANTE",
+  "keep_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.536,
+  "text_a": {
+   "headword": "CANCHERIZANTE",
+   "snippet": "CANCHERIZANTE, or CANCHERIZATO, in the Italian music, a term signifying a piece of music that begins at the end, being the retrograde motion from the end of a song, &c. to the beginning."
+  },
+  "text_b": {
+   "headword": "CANCHEZANTE",
+   "snippet": "CANCHEZANTE, or CANCHEZATO, in the Italian music, a term signifying a piece of music that begins at the end, being the retrograde motion from the end of a song, or other composition, to the beginning."
+  }
+ },
+ {
+  "id": 740,
+  "keep_key": "CASTLERISING",
+  "drop_key": "CASTLERIFING",
+  "keep_display": "CASTLE-RISING",
+  "drop_display": "CASTLE-RIFING",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.965,
+  "text_a": {
+   "headword": "CASTLE-RIFING",
+   "snippet": "CASTLE-RIFING, a borough town of Norfolk in England, which sends two members to parliament. E. Long. 0. 40. N. Lat. 52. 46."
+  },
+  "text_b": {
+   "headword": "CASTLE-RISING",
+   "snippet": "CASTLE-RIFONG, a borough-town of Norfolk in England, which sends two members to parliament. E. Long. 0. 40. N. Lat. 52. 46."
+  }
+ },
+ {
+  "id": 741,
+  "keep_key": "CATAPHRYGIANS",
+  "drop_key": "CATAPHRYGIA",
+  "keep_display": "CATAPHRYGIANS",
+  "drop_display": "CATAPHRYGIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.892,
+  "text_a": {
+   "headword": "CATAPHRYGIA",
+   "snippet": "CATAPHRYGIA, a sect in the second century, so called as being of the country of Phrygia. They were orthodox in every thing, setting aside this, that they took Montanus for a prophet, and Priscilla and Maximilla for true prophetesses, to be consulted in every thing relating to religion; as supposing the Holy Spirit had abandoned the church. See MONTANIST."
+  },
+  "text_b": {
+   "headword": "CATAPHRYGIANS",
+   "snippet": "CATAPHRYGIANS, a sect in the second century, so called as being of the country of Phrygia. They were orthodox in every thing, setting aside this, that they took Montanus for a prophet, and Priscilla and Maximilla for true prophetesses, to be consulted in every thing relating to religion; as supposing the Holy spirit had abandoned the church. See MONTANIST."
+  }
+ },
+ {
+  "id": 742,
+  "keep_key": "CHURCHREEVER",
+  "drop_key": "CHURCHREEVES",
+  "keep_display": "CHURCH-REEVER",
+  "drop_display": "CHURCH-REEVES",
+  "keep_eds": [
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.333,
+  "text_a": {
+   "headword": "CHURCH-REEVER",
+   "snippet": "CHURCH-REEVER, the same with CHURCH-WARDEN."
+  },
+  "text_b": {
+   "headword": "CHURCH-REEVES",
+   "snippet": "CHURCH-REEVES, the same with CHURCH-WARDENS."
+  }
+ },
+ {
+  "id": 743,
+  "keep_key": "CYNOCEPHALAE",
+  "drop_key": "CYNOSCEPHALE",
+  "keep_display": "CYNOCEPHAL\u00c6",
+  "drop_display": "CYNOSCEPHALE",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.765,
+  "text_a": {
+   "headword": "CYNOCEPHAL\u00c6",
+   "snippet": "CYNOCEPHAL\u00c6, in Ancient Geography, a place in Theffaly near Scotussa; where the Romans, under Q. Flaminius, gained a great victory over Philip, son of Demetrius king of Macedon. These Cynosce- Cynossema phal\u00e6 are small tops of several equal eminences; named from their resemblance to dogs' heads, according to Plutarch."
+  },
+  "text_b": {
+   "headword": "CYNOSCEPHALE",
+   "snippet": "CYNOSCEPHALE, in Ancient Geography, a place in Thessaly, near Scotussa, where the Romans under Q. Flaminius gained a great victory over Philip, son of Demetrius, king of Macedon."
+  }
+ },
+ {
+  "id": 744,
+  "keep_key": "DESAGUILIERS",
+  "drop_key": "DESAIGULIERS",
+  "keep_display": "DESAGUILIERS",
+  "drop_display": "DESAIGULIERS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.885,
+  "text_a": {
+   "headword": "DESAGUILIERS",
+   "snippet": "DESAGUILIERS, JOHN THEOPHILUS, who introduced the practice of reading public lectures in experimental philosophy in the metropolis, and who made several improvements in mechanics; was the son of the reverend John Desaguiliers, a French Protestant refugee, and was born at Rochelle in 1683. His father brought him to England an infant; and at a proper age placed him at Christ-Church College, Oxford; where he succeeded Dr Keil in reading lectures on experimental philosophy at Hart-Hall. The magnificent duke of Chandos made Dr Desaguiliers his chaplain, and presented him to the living of Edgeware, "
+  },
+  "text_b": {
+   "headword": "DESAIGULIERS",
+   "snippet": "DESAIGULIERS (John Theophilus), who introduced the practice of reading public lectures in experimental philosophy in the metropolis, and who made several improvements in mechanics; was the son of the reverend John Desaguliers, a French protestant refugee, and was born at Rochelle in 1683. His father brought him to England an infant; and at a proper age placed him at Christ-church college, Oxford: where he succeeded Dr Keil in reading lectures on experimental philosophy at Hart Hall. The magnificent duke of Chandos made Dr Desaguliers his chaplain, and presented him to the living of Edgware, ne"
+  }
+ },
+ {
+  "id": 745,
+  "keep_key": "FRONTISPICEE",
+  "drop_key": "FRONTISPIECE",
+  "keep_display": "FRONTISPICEE",
+  "drop_display": "FRONTISPIECE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.16"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.932,
+  "text_a": {
+   "headword": "FRONTISPICEE",
+   "snippet": "FRONTISPICEE, in architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q. d. frontis hominis inspectio.\u2014Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  },
+  "text_b": {
+   "headword": "FRONTISPIECE",
+   "snippet": "FRONTISPIECE, in Architecture, the principal face of a fine building. The word is formed of the Latin frontispicium, q. d. frontis hominis inspectio. Hence also, by a figure, we say, the frontispiece of a book; meaning an ornament with an engraven title on the first page."
+  }
+ },
+ {
+  "id": 746,
+  "keep_key": "GALLINACIOUS",
+  "drop_key": "GALLINACEOUS",
+  "keep_display": "GALLINACIOUS",
+  "drop_display": "GALLINACEOUS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "GALLINACEOUS",
+   "snippet": "GALLINACEOUS, an appellation given to the birds of the order of the gallin\u00e6."
+  },
+  "text_b": {
+   "headword": "GALLINACIOUS",
+   "snippet": "GALLINACIOUS, an appellation given to the birds of the order of the gallin\u00e6."
+  }
+ },
+ {
+  "id": 747,
+  "keep_key": "HECATOMBAEON",
+  "drop_key": "HECATOMBOEON",
+  "keep_display": "HECATOMB\u00c6ON",
+  "drop_display": "HECATOMBOEON",
+  "keep_eds": [
+   "EB.1",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.33,
+  "text_a": {
+   "headword": "HECATOMB\u00c6ON",
+   "snippet": "HECATOMB\u00c6ON was the first month of the Athenian year, consisting of thirty days; beginning on the first new moon after the summer solstice, and consequently answering to the latter part of our June and the beginning of July. It had its name from the great number of hecatombs sacrificed in it."
+  },
+  "text_b": {
+   "headword": "HECATOMBOEON",
+   "snippet": "HECATOMBOEON was the first month of the Athenian year, consisting of 30 days; beginning on the first new moon after the summer solstice, and consequently answering to the latter part of our June and the beginning of July. It had its name from the great number of hecatombs sacrificed in it. See HECATOMB."
+  }
+ },
+ {
+  "id": 748,
+  "keep_key": "KINGTETCHING",
+  "drop_key": "KINGTETEHING",
+  "keep_display": "KING-TE-TCHING",
+  "drop_display": "KING-TE-TEHING",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.825,
+  "text_a": {
+   "headword": "KING-TE-TCHING",
+   "snippet": "KING-TE-TCHING, a famous village belonging to the district of Jao-teheu-fou, a city of China, in the province of Kiang-si. This village, in which are collected the best workmen in porcelain, is as populous as the largest cities of China. It is reckoned to contain a million of inhabitants, who consume every day more than ten thousand loads of rice. It extends a league and a half along the banks of a beautiful river, and is not a collection of straggling houses intermixed with spots of ground: on the contrary, the people complain that the buildings are too crowded, and that the long streets whic"
+  },
+  "text_b": {
+   "headword": "KING-TE-TEHING",
+   "snippet": "KING-TE-TEHING, a famous village belonging to the district of Jao-teheu-fou, a city of China in the province of Kiang-si. This village, in which are collected the best workmen in porcelain, is as populous as the largest cities of China. It is reckoned to contain a million of inhabitants, who consume every day more than ten thousand loads of rice. It extends a league and a half along the banks of a beautiful river, and is not a collection of straggling houses intermixed with spots of ground; on the contrary, the people complain that the buildings are too crowded, and that the long streets which"
+  }
+ },
+ {
+  "id": 749,
+  "keep_key": "MANDERSCHHEIT",
+  "drop_key": "MANDERSCHIT",
+  "keep_display": "MANDERSCHHEIT",
+  "drop_display": "MANDERSCHIT",
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "MANDERSCHHEIT",
+   "snippet": "MANDERSCHHEIT, a town of Germany in the Mandeville circle of the Lower Rhine, and in the electorate of Triers, capital of a county of the same name, between the diocese of Triers and the duchy of Juliers. E. Long. 6. 32. N. Lat. 50. 20."
+  },
+  "text_b": {
+   "headword": "MANDERSCHIT",
+   "snippet": "MANDERSCHIT, a town of Germany in the circle of the Lower Rhine, and in the electorate of Triers, capital of a county of the same name, between the diocese of Triers and the duchy of Juliers. E. Long. 6. 32. N. Lat. 50. 20."
+  }
+ },
+ {
+  "id": 750,
+  "keep_key": "MONTEPULFANO",
+  "drop_key": "MONTEPULIANO",
+  "keep_display": "MONTE-PULFANO",
+  "drop_display": "MONT\u00c9-PULIANO",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.886,
+  "text_a": {
+   "headword": "MONTE-PULFANO",
+   "snippet": "MONTE-PULFANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  },
+  "text_b": {
+   "headword": "MONT\u00c9-PULIANO",
+   "snippet": "MONT\u00c9-PULIANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  }
+ },
+ {
+  "id": 751,
+  "keep_key": "MONTEPULSANO",
+  "drop_key": "MONTEPULFANO",
+  "keep_display": "MONT\u00c9-PULSANO",
+  "drop_display": "MONTE-PULFANO",
+  "keep_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.886,
+  "text_a": {
+   "headword": "MONTE-PULFANO",
+   "snippet": "MONTE-PULFANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  },
+  "text_b": {
+   "headword": "MONT\u00c9-PULSANO",
+   "snippet": "MONT\u00c9-PULSANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  }
+ },
+ {
+  "id": 752,
+  "keep_key": "MONTEPULSANO",
+  "drop_key": "MONTEPULIANO",
+  "keep_display": "MONT\u00c9-PULSANO",
+  "drop_display": "MONT\u00c9-PULIANO",
+  "keep_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "MONT\u00c9-PULIANO",
+   "snippet": "MONT\u00c9-PULIANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  },
+  "text_b": {
+   "headword": "MONT\u00c9-PULSANO",
+   "snippet": "MONT\u00c9-PULSANO, a town of Italy, in Tuscany, with a bishop's see; seated on a high mountain, near the river Chiana, in a country noted for excellent wine, 25 miles south-east of Siena, and 50 south by east of Florence. E. Long. 11. 49. N. Lat. 43. 10."
+  }
+ },
+ {
+  "id": 753,
+  "keep_key": "PASTERJOINT",
+  "drop_key": "PASTERNOJOINT",
+  "keep_display": "PASTER-JOINT",
+  "drop_display": "PASTERNO-JOINT",
+  "keep_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.571,
+  "text_a": {
+   "headword": "PASTER-JOINT",
+   "snippet": "PASTER-JOINT, the joint next a horse's foot."
+  },
+  "text_b": {
+   "headword": "PASTERNO-JOINT",
+   "snippet": "PASTERNO-JOINT, the joint next a horse's foot."
+  }
+ },
+ {
+  "id": 754,
+  "keep_key": "PASTERJOINT",
+  "drop_key": "PASTERNSJOINT",
+  "keep_display": "PASTER-JOINT",
+  "drop_display": "PASTERNS-JOINT",
+  "keep_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.548,
+  "text_a": {
+   "headword": "PASTER-JOINT",
+   "snippet": "PASTER-JOINT, the joint next a horse's foot."
+  },
+  "text_b": {
+   "headword": "PASTERNS-JOINT",
+   "snippet": "PASTERNS-JOINT, the joint next a horse's foot."
+  }
+ },
+ {
+  "id": 755,
+  "keep_key": "PINGLEANGFOU",
+  "drop_key": "PINGLEANGYOU",
+  "keep_display": "PING-LEANG-FOU",
+  "drop_display": "PING-LEANG-YOU",
+  "keep_eds": [
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.985,
+  "text_a": {
+   "headword": "PING-LEANG-FOU",
+   "snippet": "PING-LEANG-FOU, a city of China in the province of Chen-ki. It is one of the most considerable cities of the western part of the province, and is situated on the river Kin-ho. The air here is mild; and the agreeable views which the surrounding mountains present, added to the streams which water the country, render it a very delightful residence. It has under its jurisdiction three cities of the second class and seven of the third. In this district is a valley so deep and narrow, that it is almost impervious to the light: a large highway, paved with square stones, runs through it. VOL. XVI. Par"
+  },
+  "text_b": {
+   "headword": "PING-LEANG-YOU",
+   "snippet": "PING-LEANG-YOU, a city of China in the province of Chen-si. It is one of the most considerable cities of the western part of the province, and is situated on the river Kin-ho. The air here is mild; and the agreeable views which the surrounding mountains present, added to the streams which water the country, render it a very delightful residence. It has under its jurisdiction three cities of the second class and seven of the third. In this district is a valley so deep and narrow, that it is almost impervious to the light: a large highway, paved with square stones, runs through it. VOL. XVI. Par"
+  }
+ },
+ {
+  "id": 756,
+  "keep_key": "POLYSYLLABLE",
+  "drop_key": "POLYLYLLABLE",
+  "keep_display": "POLYSYLLABLE",
+  "drop_display": "POLYLYLLABLE",
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "POLYLYLLABLE",
+   "snippet": "POLYLYLLABLE, in Grammar, a word consisting of more than three syllables: for when a word consists of one, two, or three syllables, it is called a monosyllable, a disyllable, and trisyllable."
+  },
+  "text_b": {
+   "headword": "POLYSYLLABLE",
+   "snippet": "POLYSYLLABLE, in Grammar, a word consisting of more than three syllables; for when a word consists of one, two, or three syllables, it is called a monosyllable, a disyllable, and trisyllable."
+  }
+ },
+ {
+  "id": 757,
+  "keep_key": "PORTAAUGUSTA",
+  "drop_key": "PORTAANGUSTA",
+  "keep_display": "PORTA-AUGUSTA",
+  "drop_display": "PORTA-ANGUSTA",
+  "keep_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "PORTA-ANGUSTA",
+   "snippet": "PORTA-ANGUSTA (anc. geog.), mentioned only by Ptolemy; a town of the Vacc\u00e6i in the Hither Spain; thought by some to be Torre Quemada, in Old Castile; by others Los Valvases, a village between Burgos and Torre Quemada."
+  },
+  "text_b": {
+   "headword": "PORTA-AUGUSTA",
+   "snippet": "PORTA-AUGUSTA, in Ancient Geography, mentioned only by Ptolemy; a town of the Vaccei in the Hither Spain; thought by some to be Torre Quemada, in Old Castile; by others Los Valones, a village between Burgos and Torre Quemada."
+  }
+ },
+ {
+  "id": 758,
+  "keep_key": "PHILOMATHES",
+  "drop_key": "PHILOMATHESES",
+  "keep_display": "PHILOMATHES",
+  "drop_display": "PHILOMATHESES",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 0.58,
+  "text_a": {
+   "headword": "PHILOMATHES",
+   "snippet": "PHILOMATHES, a lover of learning or science."
+  },
+  "text_b": {
+   "headword": "PHILOMATHESES",
+   "snippet": "PHILOMATHESES, a lover of learning or science."
+  }
+ },
+ {
+  "id": 759,
+  "keep_key": "QUANGPINGFOU",
+  "drop_key": "QUANGPINGPOU",
+  "keep_display": "QUANG-PING-FOU",
+  "drop_display": "QUANG-PING-POU",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "QUANG-PING-FOU",
+   "snippet": "QUANG-PING-FOU, a city in China, is situated in the northern part of the province of Pe-tcheli, between the provinces of Chang-tong and Ho-nan, and has nine cities of the third class dependent on it; all its plains are well watered by rivers. Among its temples, there is one dedicated to those men who, as the Chinese pretend, discovered the secret of rendering themselves immortal."
+  },
+  "text_b": {
+   "headword": "QUANG-PING-POU",
+   "snippet": "QUANG-PING-POU, a city in China, is situated in the northern part of the province of Pe-tcheli, between the provinces of Chang-tong and Ho-nan, and has nine cities of the third class dependent on it; all its plains are well watered by rivers. Among its temples, there is one dedicated to those men who, as the Chinese pretend, discovered the secret of rendering themselves immortal."
+  }
+ },
+ {
+  "id": 760,
+  "keep_key": "RECTIFICATION",
+  "drop_key": "REIFICATION",
+  "keep_display": "RECTIFICATION OF ETHER",
+  "drop_display": "REIFICATION",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "RECTIFICATION",
+   "snippet": "RECTIFICATION, in chemistry, is nothing but the repetition of a distillation or sublimation several times, in order to render the substance purer, finer, and freer from aqueous and earthy parts."
+  },
+  "text_b": {
+   "headword": "REIFICATION",
+   "snippet": "REIFICATION, in chemistry, is nothing but the repetition of a distillation or sublimation several times, in order to render the substance purer, finer, and freer from aqueous or earthy parts."
+  }
+ },
+ {
+  "id": 761,
+  "keep_key": "RECUPERATORES",
+  "drop_key": "RECUPERATOR",
+  "keep_display": "RECUPERATORES",
+  "drop_display": "RECUPERATOR",
+  "keep_eds": [
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.917,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "RECUPERATOR",
+   "snippet": "RECUPERATOR, among the Romans, were commissioners appointed to take cognizance of private matters in dispute, between the subjects of the state and foreigners, and to take care that the former had justice done them. It came at last to be used for commissioners, to whom the praetor referred the determination of any affair between one subject and another."
+  },
+  "text_b": {
+   "headword": "RECUPERATORES",
+   "snippet": "RECUPERATORES, among the Romans, were commissioners appointed to take cognizance of private matters in dispute, between the subjects of the state and foreigners, and to take care that the former had justice done them. It came at last to be used for commissioners, to whom the praetor referred the determination of any affair between one subject and another."
+  }
+ },
+ {
+  "id": 762,
+  "keep_key": "CRICOARYTENOIDAEUS",
+  "drop_key": "CRICOARYTANOIDEUS",
+  "keep_display": "CRICOARYTENOID\u00c6US",
+  "drop_display": "CRICOARYTANOIDEUS",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "string_ratio": 0.914,
+  "content_jaccard": 0.8,
+  "text_a": {
+   "headword": "CRICOARYTANOIDEUS",
+   "snippet": "CRICOARYTANOIDEUS, in anatomy, a name given to two muscles of the larynx. See ANATOMY, no 116."
+  },
+  "text_b": {
+   "headword": "CRICOARYTENOID\u00c6US",
+   "snippet": "CRICOARYTENOID\u00c6US, in Anatomy, a name given to two muscles of the larynx. See ANATOMY, Table of the Muscles."
+  }
+ },
+ {
+  "id": 763,
+  "keep_key": "ABARA",
+  "drop_key": "ABARAN",
+  "keep_display": "ABARA",
+  "drop_display": "ABARAN",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.824,
+  "text_a": {
+   "headword": "ABARA",
+   "snippet": "ABARA, a town in the Greater Armenia, under the dominion of the Turks; it is often the residence of the archbishop of Naksivan. E. Long. 46. 25. N. Lat. 39. 45."
+  },
+  "text_b": {
+   "headword": "ABARAN",
+   "snippet": "ABARAN, a small town in the department of Ziezar, and province of Mureia, in Spain."
+  }
+ },
+ {
+  "id": 764,
+  "keep_key": "ABCDE",
+  "drop_key": "ABCDEF",
+  "keep_display": "ABCDE",
+  "drop_display": "ABCDEF",
+  "keep_eds": [
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.525,
+  "text_a": {
+   "headword": "ABCDE",
+   "snippet": "ABCDE, (fig. 24.) represents the body of the solar microscope; one part thereof, ABCD, is conical; the other, CDEF, is cylindrical. The cylindrical part receives the tube G of the opaque box, or the tube Y of the single microscope. At the large end AB of the conical part, there is a lens to receive the rays from the mirror, and refract them towards the box HIKL. NOP is a brass frame; which is fixed to the moveable circular plate a b c; in this frame there is a plane mirror, to reflect the solar rays on the aforementioned lens. This mirror may be moved into the most convenient position for refl"
+  },
+  "text_b": {
+   "headword": "ABCDEF",
+   "snippet": "ABCDEF, (fig. 24.) represents the body of the solar microscope; one part thereof, ABCD, is conical; the other, CDEF, is cylindrical. The cylindrical part receives the tube G of the opaque box, or the tube Y of the single microscope. At the large end AB of the conical part, there is a lens to receive the rays from the mirror, and refract them towards the box HIKL. NOP is a brass frame; which is fixed to the moveable circular plate abc: in this frame there is a plane mirror, to reflect the solar rays on the aforementioned lens. This mirror may be moved into the most convenient position for refle"
+  }
+ },
+ {
+  "id": 765,
+  "keep_key": "ABDOMINALES",
+  "drop_key": "ABDOMINALIS",
+  "keep_display": "ABDOMINALES",
+  "drop_display": "ABDOMINALIS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ABDOMINALES",
+   "snippet": "ABDOMINALES, or ABDOMINAL FISHES, constitute the Fourth Order of the Fourth Class of Ani-mals, in the Linnaean system. See ICHTHYOLOGY."
+  },
+  "text_b": {
+   "headword": "ABDOMINALIS",
+   "snippet": "ABDOMINALIS, or ABDOMINAL FISHES, constitute the Fourth Order of the Fourth Class of Animals, in the Linn\u00e6an system. See ICHTHYOLOGY."
+  }
+ },
+ {
+  "id": 766,
+  "keep_key": "ABELMINRAIM",
+  "drop_key": "ABELMIZRAIM",
+  "keep_display": "ABEL-MINRAIM",
+  "drop_display": "ABEL-MIZRAIM",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.629,
+  "text_a": {
+   "headword": "ABEL-MINRAIM",
+   "snippet": "ABEL-MINRAIM, called also the Threshing-floor of Atad; signifying the lamentation of the Egyptians; in allusion to the mourning for Jacob, Gen. i. 3, 10, 11. Supposed to be near Hebron."
+  },
+  "text_b": {
+   "headword": "ABEL-MIZRAIM",
+   "snippet": "ABEL-MIZRAIM, called also the Threshing-floor of Atad; signifying the lamentation of the Egyptians; in allusion to the mourning for Jacob, Gen. Gen. i. 3, 10, 11. Supposed to be near Hebron. (Wells.) ABELMOSCH, or ABELMUSCH, in botany, the trivial name of a species of the hibiscus. See HIBISCUS."
+  }
+ },
+ {
+  "id": 767,
+  "keep_key": "ABRACADABRA",
+  "drop_key": "ARRACADABRA",
+  "keep_display": "ABRACADABRA",
+  "drop_display": "ARRACADABRA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.905,
+  "text_a": {
+   "headword": "ABRACADABRA",
+   "snippet": "ABRACADABRA, a magical word, recommended by Serenus Samonicus as an antidote against agues and several other diseases. It was to be written upon a piece of paper as many times as the word contains letters, omitting the last letter of the former every time, as in the margin \u2020, and repeated in the same order; and then suspended about the neck by a linen thread. Abracadabra was the name of a god worshipped by the Syrians; so wearing his name was a sort of invocation of his aid; a practice which, though not more useful, yet was less irrational, than is the equally heathenish practice among those w"
+  },
+  "text_b": {
+   "headword": "ARRACADABRA",
+   "snippet": "ARRACADABRA, a magical word, recommended by Serenus Samonicus as an antidote against agues and several other diseases. It was to be written upon a piece of paper as many times as the word contains letters, omitting the last letter of the former every time, as in the margin \u2020, and repeated in the same order; and then suspended about the neck by a linen thread. Abracadabra was the name of a god worshipped by the Syrians; so wearing his name was a sort of invocation of his aid; a practice which, though not more useful, yet was less irrational, than is the equally heathenish practice among those w"
+  }
+ },
+ {
+  "id": 768,
+  "keep_key": "ACHYRANTHES",
+  "drop_key": "ACHRYANTHES",
+  "keep_display": "ACHYRANTHES",
+  "drop_display": "ACHRYANTHES",
+  "keep_eds": [
+   "EB.1",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.6,
+  "text_a": {
+   "headword": "ACHRYANTHES",
+   "snippet": "ACHRYANTHES, in botany, a genus of the pentandria order, belonging to monogynia class of plants. There are seven species, all natives of the Indies. Only one of them, the amaranthus, is commonly cultivated in botanical gardens, and that more for the sake of variety than beauty. This species grows to the height of three feet, with oblong pointed leaves. The flowers come out in long spikes from the extremities of the branches, and appear in July, the seeds ripening in September. Plants of this kind must be reared in a hot-bed, and may be transplanted when they have acquired sufficient strength. "
+  },
+  "text_b": {
+   "headword": "ACHYRANTHES",
+   "snippet": "ACHYRANTES, in botany, a genus of the pentandria monogynia class. There are seven species of the achyranthes, most of them natives of the Indies."
+  }
+ },
+ {
+  "id": 769,
+  "keep_key": "ALIMENTARIJ",
+  "drop_key": "ALIMENTARIU",
+  "keep_display": "ALIMENTARIJ PUCRI",
+  "drop_display": "ALIMENTARIU Pueri",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.98,
+  "text_a": {
+   "headword": "ALIMENTARIJ Pueri",
+   "snippet": "ALIMENTARIJ Pueri, &c. were certain children maintained and educated by the munificence of the emperors, in a sort of public places, not unlike our hospitals.\u2014Trajan was the first who brought up any of these alimentary boys. He was imitated by Adrian. Antoninus Pius did the same for a number of maids, at the solicitation of Faustina; and hence, in some medals of that empress, we read PVELLAE FAUSTINIANAE.\u2014Alexander Severus did the like at the request of Mam\u00e6a; and the maids thus educated were called Mam\u00e6\u00e6. ALIMENTARY Duct or Canal, is a name given by Dr Tyson and some others to that part of th"
+  },
+  "text_b": {
+   "headword": "ALIMENTARIU Pueri",
+   "snippet": "ALIMENTARIU Pueri, &c. were certain children maintained and educated by the munificence of the emperors, in a sort of public places, not unlike our hospitals.\u2014Trajan was the first who brought up any of these alimentary boys. He was imitated by Adrian. Antoninus Pius did the same for a number of maids, at the solicitation of Faustina; and hence, in some medals of that empress, we read PVELLAR PAVSTINIANAE.\u2014Alexander Severus did the like at the request of Mammea; and the maids thus educated were called Mammecane. ALIMENTARY Duct or Canal, is a name given by Dr. Tyson and some others to that part"
+  }
+ },
+ {
+  "id": 770,
+  "keep_key": "ALTORIPIENO",
+  "drop_key": "ALTOREPIENO",
+  "keep_display": "ALTO-RIPIENO",
+  "drop_display": "ALTO-REPIENO",
+  "keep_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALTO-REPIENO",
+   "snippet": "ALTO-REPIENO, in Music, the tenor of the great chorus, which sings and plays only now and then in some particular places."
+  },
+  "text_b": {
+   "headword": "ALTO-RIPIENO",
+   "snippet": "ALTO-RIPIENO, in music, the tenor of the great chorus which sings and plays only now and then in some particular places."
+  }
+ },
+ {
+  "id": 771,
+  "keep_key": "AMPHICTYONS",
+  "drop_key": "AMPHICTYONY",
+  "keep_display": "AMPHICTYONS",
+  "drop_display": "AMPHICTYONY",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.919,
+  "text_a": {
+   "headword": "AMPHICTYONS",
+   "snippet": "AMPHICTYONS, in Grecian Antiquity, an assembly composed of deputies from the different states of Greece. Some suppose the word \u0391\u03bc\u03c6\u03b9\u03ba\u03c4\u03cd\u03c9\u03bd\u03b5\u03c2 to be formed of \u03b1\u03bc\u03c6\u03af, about, and \u03ba\u03c4\u03cd\u03c9 or \u03ba\u03c4\u03cd\u03b5\u03b9\u03bd, in regard the inhabitants of the country round about met here in council; others, with more probability, from Amphictyon, son of Deucalion, whom they suppose to have been the founder of this assembly; though others will have Acrisius, king of the Argives, to have been the first who gave a form and laws to it. Authors differ in their accounts of the number of the Amphictyons, as well as of the states who were "
+  },
+  "text_b": {
+   "headword": "AMPHICTYONY",
+   "snippet": "AMPHICTYONY, in Greek Antiquity, was an association of several tribes for the purpose of insuring the observation of the law of nations towards one another, and of protecting the temple of the deity whose worship formed the outward bond of union among the several tribes. It is acknowledged on all hands, and admitted by the ancients themselves, that the name is formed from \u1f00\u03bc\u03c6\u03af and \u03ba\u03c4\u03af\u03b6\u03c9, or rather \u03ba\u03c4\u03af\u03b6\u03c9, whence its meaning is \"the dwellers around\" (a common centre). According to this etymology, the name ought to be spelt Amphictyony; but in deference to the ancient legend, which connects the i"
+  }
+ },
+ {
+  "id": 772,
+  "keep_key": "AMPHIPHORAE",
+  "drop_key": "AMPHIPRORAE",
+  "keep_display": "AMPHIPHOR\u00c6",
+  "drop_display": "AMPHIPROR\u00c6",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AMPHIPHOR\u00c6",
+   "snippet": "AMPHIPHOR\u00c6, in the naval affairs of the ancients, vessels with a prow at each end. They were used chiefly in rapid rivers and narrow channels, where it was not easy to tack about."
+  },
+  "text_b": {
+   "headword": "AMPHIPROR\u00c6",
+   "snippet": "AMPHIPROR\u00c6, in the naval affairs of the ancients, vessels with a prow at each end. They were used chiefly in rapid rivers and narrow channels, where it was not easy to tack about."
+  }
+ },
+ {
+  "id": 773,
+  "keep_key": "ANTHRACOSIS",
+  "drop_key": "ANTHRACOCIS",
+  "keep_display": "ANTHRACOSIS",
+  "drop_display": "ANTHRACOCIS",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.625,
+  "text_a": {
+   "headword": "ANTHRACOCIS",
+   "snippet": "ANTHRACOCIS, in Medicine, a corrosive scaly ulcer either in the bulb of the eye or the eyelids."
+  },
+  "text_b": {
+   "headword": "ANTHRACOSIS",
+   "snippet": "ANTHRACOSIS, in Medicine, a corrosive scaly ulcer either in the bulb of the eye or the eyelids."
+  }
+ },
+ {
+  "id": 774,
+  "keep_key": "APPOGIATURA",
+  "drop_key": "APOGGIATURA",
+  "keep_display": "APPOGIATURA",
+  "drop_display": "APOGGIATURA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "APOGGIATURA",
+   "snippet": "APOGGIATURA, in Music, a small note inserted by the practical musician, between two others, at some distance."
+  },
+  "text_b": {
+   "headword": "APPOGIATURA",
+   "snippet": "APPOGIATURA, in Music, a small note inserted by the practical musician, between two others, at some distance."
+  }
+ },
+ {
+  "id": 775,
+  "keep_key": "ARGYLESHIRE",
+  "drop_key": "ARGYLLSHIRE",
+  "keep_display": "ARGYLESHIRE",
+  "drop_display": "ARGYLLSHIRE",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.667,
+  "text_a": {
+   "headword": "ARGYLESHIRE",
+   "snippet": "ARGYLESHIRE, or ARGATHIA, in Scotland, which, together with Perthshire and the Western Islands, is said to have constituted the ancient Kingdom of the Scots, while the rest of Caledonia was subject to the Picts and Romans, comprehends Kintyre, Knapdale, Argyle Proper, Cowal and Lorn. It is bounded on the south by the Irish sea and the Frith of Clyde; on the east, by Perthshire; on the north-east, by Lochaber; and on the north-west, by several islands. The extent of it from south to north, between the Mull of Kintyre and the point of Ardnamurchan where it joins the shore of Inverness, is about "
+  },
+  "text_b": {
+   "headword": "ARGYLLSHIRE",
+   "snippet": "ARGYLLSHIRE, one of the counties of Scotland, supposed to have formed the principal part of the Caledonian kingdom, when the eastern provinces of Scotland submitted to the irresistible power of the Roman empire. It is bounded on the east by the shores of Perth and Dunbarton; on the north by Inverness; on the west and south by the Irish sea and the frith of Clyde, which enter into various bays, sounds, and inlets, round the coast, and form both in the main land and the islands, many spacious and commodious harbours. This county is subdivided into the districts of Kintyre, Knapdale, Argyll Prope"
+  }
+ },
+ {
+  "id": 776,
+  "keep_key": "ASCLEPIADES",
+  "drop_key": "ASCLEPIADAE",
+  "keep_display": "ASCLEPIADES",
+  "drop_display": "ASCLEPIAD\u00c6",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.488,
+  "text_a": {
+   "headword": "ASCLEPIAD\u00c6",
+   "snippet": "ASCLEPIAD\u00c6, the descendants of \u00c6sculapius, or \u00c6sculapius, by his sons Machaon and Podalirius, who were physicians in the Greek army, and ruled over Tricca, Ithome, and \u00c6chalia. Combining the functions of priest, prophet, and physician, they spread themselves, along with the worship of the god, over Greece and Asia Minor. They may be regarded as the founders of scientific medicine. They resided in the temples of the god, and there wrought cures of the sick by various remedies, by charms, incantations, and also by means which are supposed to have reference to magnetism. The Sermones Sacri of the"
+  },
+  "text_b": {
+   "headword": "ASCLEPIADES",
+   "snippet": "ASCLEPIADES, one of the most celebrated physicians among the ancients, was a native of Prusa in Bithynia, and practised physic at Rome under Pompey 96 years before the Christian era. He was the head of a new sect; and, by making use of wine and cold water in the cure of the sick, acquired a very great reputation. He wrote several books, which are frequently mentioned by Galen, Celsus, and Pliny; but they do not now exist."
+  }
+ },
+ {
+  "id": 777,
+  "keep_key": "ACENA",
+  "drop_key": "ACAENA",
+  "keep_display": "ACENA",
+  "drop_display": "AC\u00c6NA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.11",
+   "EB.15"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "AC\u00c6NA",
+   "snippet": "AC\u00c6NA, in antiquity, a Grecian measure of length, being a ten-feet rod, used in measuring their lands."
+  },
+  "text_b": {
+   "headword": "ACENA",
+   "snippet": "ACENA, in antiquity, a Grecian measure of length, being a ten-feet rod, used in measuring their lands. ACENE in Botany. See BOTANY Index."
+  }
+ },
+ {
+  "id": 778,
+  "keep_key": "ACHALALACTLI",
+  "drop_key": "ACHALACTLI",
+  "keep_display": "ACHALALACTLI",
+  "drop_display": "ACHALACTLI",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.10"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.827,
+  "text_a": {
+   "headword": "ACHALACTLI",
+   "snippet": "ACHALACTLI, a species of king's-fisher. See ALC\u00c9DO, ORNITHOLOGY Index."
+  },
+  "text_b": {
+   "headword": "ACHALALACTLI",
+   "snippet": "ACHALALACTIL, in Ornithology, a species of king's-fisher. See ALCEDO, ORNITHOLOGY INDEX."
+  }
+ },
+ {
+  "id": 779,
+  "keep_key": "AEGEA",
+  "drop_key": "AEGEAE",
+  "keep_display": "\u00c6GEA",
+  "drop_display": "\u00c6GE\u00c6",
+  "keep_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.85,
+  "text_a": {
+   "headword": "\u00c6GEA",
+   "snippet": "\u00c6GEA, or \u00c6GEA, in Ancient Geography, the name of \u00c6dessa, so called from the following adventure: Caranus, the first king of Macedonia, being ordered by the oracle to seek out a settlement in Macedonia, under the conduct of a flock of goats, surprised the town of \u00c6dessa, during a thick fog and rainy weather, in following the goats that fled from the rain; which goats ever after, in all his military expeditions, he caused to precede his standard; and in memory of this he called \u00c6dessa \u00c6gea, and his people \u00c6gead\u00e6. And hence probably, in the prophet Daniel, the he-goat is the symbol of the king of"
+  },
+  "text_b": {
+   "headword": "\u00c6GE\u00c6",
+   "snippet": "\u00c6GE\u00c6, or \u00c6GE\u00c6, in Ancient Geography, the name of \u00c6dessa, so called from the following adventure: Caranus, the first king of Macedonia, being ordered by the oracle to seek out a settlement in Macedonia, under the conduct of a flock of goats, surprised the town of \u00c6dessa, during a thick fog and rainy weather, in following the goats that fled from the rain; which goats ever after, in all his military expeditions, he caused to precede his standard; and in memory of this he called \u00c6dessa \u00c6gea, and his people \u00c6geades. And hence probably, in the prophet Daniel, the he-goat is the symbol of the king o"
+  }
+ },
+ {
+  "id": 780,
+  "keep_key": "AGOGE",
+  "drop_key": "AGOGAE",
+  "keep_display": "AGOGE",
+  "drop_display": "AGOG\u00c6",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.66,
+  "text_a": {
+   "headword": "AGOG\u00c6",
+   "snippet": "AGOG\u00c6, among ancient musicians, a species of modulation, wherein the notes proceed by continuous degrees."
+  },
+  "text_b": {
+   "headword": "AGOG\u00c9",
+   "snippet": "AGOG\u00c9, among ancient musicians, a species of modulation, wherein the notes proceed by contiguous degrees."
+  }
+ },
+ {
+  "id": 781,
+  "keep_key": "ALOOOF",
+  "drop_key": "ALOOF",
+  "keep_display": "ALOOOF",
+  "drop_display": "ALOOF",
+  "keep_eds": [
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALOOF",
+   "snippet": "ALOOF, has frequently been mentioned as a feather; but whether justly or not, we shall not presume to determine. It is known in common discourse to imply at a distance; and the resemblance of the phrases keep a loof, and keep a luff, or keep the luff, in all probability gave rise to this conjecture. If it was really a sea-phrase originally, it seems to have referred to the dangers of a lee-shore, in which situation the pilot might naturally apply it in the sense commonly understood, viz. keep all off, or quite off: it is, however, never expressed in that manner by seamen now*. It may not be im"
+  },
+  "text_b": {
+   "headword": "ALOOOF",
+   "snippet": "ALOOOF, has frequently been mentioned as a feather; but whether justly or not, we shall not presume to determine. It is known in common discourse to imply at a distance; and the resemblance of the phrases keep aloof, and keep a luff, or keep the luff, in all probability gave rise to the conjecture. If it was really a- AloofAlp Arslan. || || sea-phrase originally, it seems to have referred to the dangers of a lee-l shore, in which situation the pilot might naturally apply it in the sense commonly understood, viz. keep all off, or quite off: it is, however, never expressed in that manner by seam"
+  }
+ },
+ {
+  "id": 782,
+  "keep_key": "ALTAI",
+  "drop_key": "ALTAIC",
+  "keep_display": "ALTAI",
+  "drop_display": "ALTAIC CHAIN",
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ALTAI MOUNTAINS",
+   "snippet": "ALTAI MOUNTAINS, an extensive range of mountains in the northern parts of Asia. It begins at the vast mountain Bogdo, passes above the head of the Ir-tish, and then takes a course rugged, precipitous, clothed with snow, and rich in minerals, between the Ir-tish and Oby; then proceeds by the lake Telezkoi, the rise of the Oby; after which it retires, in order to comprehend the great rivers which form the Jenesei, and are locked up in these high mountains; finally under the name of the Sainner, it is uninterrupted, continued to the lake of Baikal. A branch infuses itself between the sources of t"
+  },
+  "text_b": {
+   "headword": "ALTAIC CHAIN",
+   "snippet": "ALTAIC CHAIN, a range of mountains which bounds Asia on the south. It begins at the vast mountain Bogdo, passes above the head of the Irtych, and then takes a course rugged, precipitous, clothed with snow, and rich in minerals, between the Irtych and Altamont Ob; then proceeds by the lake Telezkoi, the rise of the Ob; after which it retires, in order to comprehend the great rivers which form the Jenefei, and are locked up in these high mountains; finally, under the name of the Saimnes, is uninterrupted continued to the lake of Baikal. A branch insinuates itself between the sources of the river"
+  }
+ },
+ {
+  "id": 783,
+  "keep_key": "AMHAR",
+  "drop_key": "AMHARA",
+  "keep_display": "AMHAR",
+  "drop_display": "AMHARA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.924,
+  "text_a": {
+   "headword": "AMHAR",
+   "snippet": "AMHAR, or AMHARA, a province of Abyssinia, said to extend 40 leagues from east to west. It is considered as the most noble in the whole empire, both on account of its being the usual residence of the Abyssinian monarchs, and having a peculiar dialect, which is become the language of the court. Here is the famed rock Amba-geshen, where the young monarchs were formerly confined."
+  },
+  "text_b": {
+   "headword": "AMHARA",
+   "snippet": "AMHARA, one of the great divisions of Abyssinia, including the whole country north of the upper basin of the Blue River, and separated on the north-east from Tigr\u00e9 by the Taczaze. The province of Amhara Proper is in the south-east of this territory, and constitutes a state or kingdom still nominally subject to the head of the royal family, who is however a mere puppet in the hands of his temporary minister, with a paltry pension. The great lake of Dembea lies in the centre, surrounded by the plain of Dembea, which has been called the granary of the country, on account of its fertility and the "
+  }
+ },
+ {
+  "id": 784,
+  "keep_key": "ANGOR",
+  "drop_key": "ANGORA",
+  "keep_display": "ANGOR",
+  "drop_display": "ANGORA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ANGOR",
+   "snippet": "ANGOR, among ancient physicians, a concentration of the natural heat: the consequence of which is a pain of the head, palpitation, and sadness."
+  },
+  "text_b": {
+   "headword": "ANGORA",
+   "snippet": "ANGORA, ANGURA, or ANKORA, a city of Asia in Anatolia, the ancient Ancyra, situated on a stream called Tabana. It is large and neatly built, and its streets are causewayed with large blocks of granite, but have no footpaths. Its position is lofty and imposing, surrounded by mountains, with numerous gardens which yield the finest fruits. The city was celebrated in the ancient world for its fine edifices; and it still contains the remains of its former grandeur. In its streets are to be seen pillars, some of porphyry, and jasper, and fine marbles. The city has been encompassed by a substantial w"
+  }
+ },
+ {
+  "id": 785,
+  "keep_key": "ANOSSI",
+  "drop_key": "ANOSI",
+  "keep_display": "ANOSSI",
+  "drop_display": "ANOSI",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.888,
+  "text_a": {
+   "headword": "ANOSI",
+   "snippet": "ANOSI, a province of the island of Madagascar, lying between Lat. 23. 18. and 26. 0. S. It is watered by many rivers, most of which run into the Franchere, Ramevotte, or Immour, the spring of which is in a mountain called Manghage, and discharges itself into the sea in Lat. 25. 18. S. The mouth of this river is often stopped, and the course to the sea interrupted, unless kept open by the overflows of great rains and high tides. The water runs salt one league above the mouth, particularly in a free communication with the sea. A lake, called Ambou, is formed at the mouth, half a league wide, wit"
+  },
+  "text_b": {
+   "headword": "ANOSSI",
+   "snippet": "ANOSSI, a province of the island of Madagascar, lying between Lat. 23. 18. and 26. 0. S. It is watered by many rivers, most of which run into the Franchere, Romevate, or Immour, the spring of which is in a mountain called Manghage, and discharges itself into the sea in Lat. 25. 18. S. The mouth of this river is often stopped, and the course to the sea interrupted, unless kept open by the overflows of great rains and high tides. The water runs salt one league above the mouth, particularly in a free communication with the sea. A lake, called Ambou, is formed at the mouth, half a league wide, wit"
+  }
+ },
+ {
+  "id": 786,
+  "keep_key": "ASIITO",
+  "drop_key": "ASITO",
+  "keep_display": "ASIITO",
+  "drop_display": "ASITO",
+  "keep_eds": [
+   "EB.5",
+   "EB.9"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ASIITO",
+   "snippet": "ASIITO, a town of Italy, in Perugia, and in the Pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  },
+  "text_b": {
+   "headword": "ASITO",
+   "snippet": "ASITO, a town of Italy, in Perugia, and in the pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  }
+ },
+ {
+  "id": 787,
+  "keep_key": "ASISIA",
+  "drop_key": "ASSIA",
+  "keep_display": "ASISIA",
+  "drop_display": "ASSIA",
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.786,
+  "text_a": {
+   "headword": "ASISIA",
+   "snippet": "ASISIA, or ASSISIA, a town of Liburnia (Ptolemy, Antonine), now in ruins, but exhibiting many monuments of antiquity. It is the Asseria or Asseria of Pliny. This author, after having specified the Liburnian cities that were obliged to attend the congress or diet of Scardona, adds to the catalogue the free Asserians, immuneque Asserates; and this people who created their own magistrates, and were governed by their own municipal laws, were no doubt more rich and powerful than their neighbours. The vestiges of the walls of Asseria that still remain, are a sufficient proof of this; for their circu"
+  },
+  "text_b": {
+   "headword": "ASSIA",
+   "snippet": "ASSIA, or ASSISIA, a town of Liburnia (Ptolemy, Antonine), now in ruins, but exhibiting many monuments of antiquity. It is the Asseria or Asseria of Pliny. This author, after having specified the Liburnian cities that were obliged to attend the congress or diet of Scardona, adds to the catalogue the free Asserians, immunesque Asseriat\u00e6; and this people, who created their own magistrates, and were governed by their own municipal laws, were no doubt more rich and powerful than their neighbours. The vestiges of the walls of Asseria that still remain, are a sufficient proof of this; for their circ"
+  }
+ },
+ {
+  "id": 788,
+  "keep_key": "ASITIO",
+  "drop_key": "ASITO",
+  "keep_display": "ASITIO",
+  "drop_display": "ASITO",
+  "keep_eds": [
+   "EB.4"
+  ],
+  "drop_eds": [
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ASITIO",
+   "snippet": "ASITIO, a town of Italy, in Perugia, and in the Pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  },
+  "text_b": {
+   "headword": "ASITO",
+   "snippet": "ASITO, a town of Italy, in Perugia, and in the pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  }
+ },
+ {
+  "id": 789,
+  "keep_key": "ASITO",
+  "drop_key": "ASIUTO",
+  "keep_display": "ASITO",
+  "drop_display": "ASIUTO",
+  "keep_eds": [
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.10"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ASITO",
+   "snippet": "ASITO, a town of Italy, in Perugia, and in the pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  },
+  "text_b": {
+   "headword": "ASIUTO",
+   "snippet": "ASIUTO, a town of Italy, in Perugia, and in the pope's territories. E. Long. 23. 40. N. Lat. 43. 0."
+  }
+ },
+ {
+  "id": 790,
+  "keep_key": "ASSISE",
+  "drop_key": "ASSIS",
+  "keep_display": "ASSISE",
+  "drop_display": "ASSIS",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ASSIS",
+   "snippet": "ASSIS, in natural history, a term used to denote opium, or the powder of hempseed, which being formed into bolusses is swallowed by the Egyptians, who are thereby intoxicated."
+  },
+  "text_b": {
+   "headword": "ASSISE",
+   "snippet": "ASSISE, in old English law-books, is defined to be an assembly of knights and other substantial men, together with the justice, in a certain place, and at a certain time: but the word, in its present acceptance, implies a court, place, or time, when and where the writs and process, whether civil or criminal, are decided by judge and jury. All the counties of England are divided into six circuits; and two judges are assigned by the king's commission, who hold their assises twice a-year in every county (except London and Middlesex, where courts of nisi prius are holden in and after every term, b"
+  }
+ },
+ {
+  "id": 791,
+  "keep_key": "ATURAE",
+  "drop_key": "ATURE",
+  "keep_display": "ATURAE",
+  "drop_display": "ATUR\u00c9",
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "ATUR\u00c6",
+   "snippet": "ATUR\u00c6, an ancient town in the district of Novempopulana in Aquitania, on the river Aturus; now Aire in Gascogne, on the Adour. E. Long. 0. 3. N. Lat. 43. 40."
+  },
+  "text_b": {
+   "headword": "ATUR\u00c9",
+   "snippet": "ATUR\u00c9, an ancient town in the district of Novempopulana in Aquitania, on the river Aturus; now Aire in Gascogne, on the Adour. E. Long. 0. 3. N. Lat. 43. 40."
+  }
+ },
+ {
+  "id": 792,
+  "keep_key": "BANIER",
+  "drop_key": "BANIE",
+  "keep_display": "BANIER",
+  "drop_display": "BANIE",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.92,
+  "text_a": {
+   "headword": "BANIE",
+   "snippet": "BANIE, ANTHONY, licentiate in laws, member of the academy of inscriptions and belles lettres, and ecclesiastic of the diocese of Clermont in Auvergne; died in November 1741, aged 69. He is principally celebrated for his translation of the Metamorphoses of Ovid, with historical remarks and explanations; which was published in 1732, at Amsterdam, in folio, finely ornamented with copperplates, by Picart; and reprinted at Paris 1738, in two vols. 4to: and for his Mythology, or Fables of the Ancients, explained by history; a work full of the most important information, which was translated into Eng"
+  },
+  "text_b": {
+   "headword": "BANIER",
+   "snippet": "BANIER, (Anthony), licentiate in laws, member of the academy of inscriptions and belles lettres, and ecclesiastic of the diocese of Clermont in Auvergne; died in November 1741, aged 69. He is principally celebrated for his translation of the Metamorphoses of Ovid, with historical remarks and explanations; which was published in 1732, at Amsterdam, in folio, finely ornamented with copperplates, by Picart; and reprinted at Paris 1738, in two vols 4to: and for his Mythology, or fables of the ancients explained by history; a work full of the most important information, which was translated into En"
+  }
+ },
+ {
+  "id": 793,
+  "keep_key": "BATTERINGRAM",
+  "drop_key": "BATTERINGR",
+  "keep_display": "BATTERING-RAM",
+  "drop_display": "BATTERING-Ram",
+  "keep_eds": [
+   "EB.4",
+   "EB.9",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BATTERING-Ram",
+   "snippet": "BATTERING-Ram, in antiquity, a military engine used to batter and beat down the walls of places besieged. It is said to have been invented by Artemanes of Clazomene, a Greek architect who flourished 441 B. C.\u2014The machine is thus described by Josephus: It is a vast beam, like the mast of a ship, strengthened at the one end with a head of iron, something resembling that of a ram, whence it took its name. This was hung by the middle with ropes to another beam, which lay across two posts; and hanging thus equally balanced, it was by a great number of men drawn backwards and pulled forwards, striki"
+  },
+  "text_b": {
+   "headword": "BATTERING-RAM",
+   "snippet": "BATTERING-RAM, in Antiquity, a military engine used to batter and beat down the walls of places besieged. It is said to have been invented by Artemones of Clazomene, a Greek architect who flourished 441 B. C.\u2014The machine is thus described by Josephus: It is a vast beam, like the mast of a ship, strengthened at the one end with a head of iron, something resembling that of a ram, whence it took its name. This was hung by the middle with ropes to another beam, which lay across two posts; and hanging thus equally balanced, it was by a great number of men drawn backwards and pushed forwards, striki"
+  }
+ },
+ {
+  "id": 794,
+  "keep_key": "BLACKFRIARS",
+  "drop_key": "BLACKFRIERS",
+  "keep_display": "BLACK-FRIARS",
+  "drop_display": "BLACK-FRIERS",
+  "keep_eds": [
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.4"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.773,
+  "text_a": {
+   "headword": "BLACK-FRIARS",
+   "snippet": "BLACK-FRIARS, a name given to the dominican order; called also predicans and preaching friars; in France, jacobins."
+  },
+  "text_b": {
+   "headword": "BLACK-FRIERS",
+   "snippet": "BLACK-FRIERS, a name given to the dominican order; called also predicans and preaching fryers; in France, jacobins."
+  }
+ },
+ {
+  "id": 795,
+  "keep_key": "BELIN",
+  "drop_key": "BELION",
+  "keep_display": "BELIN",
+  "drop_display": "BELION",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.39,
+  "text_a": {
+   "headword": "BELIN",
+   "snippet": "BELIN, a town in the circle of Leutmeritz, in the Austrian kingdom of Bohemia, on the river Biela. It is celebrated for its mineral springs, the water of which resembles that of Selzer, and for its preparations from it of Epsom salts and magnesia. The vicinity is most abundantly furnished with fossil coal. The resident inhabitants are about 1700, besides numerous occasional visitors."
+  },
+  "text_b": {
+   "headword": "BELION",
+   "snippet": "BELION, in Ancient Geography, a river of Lusitania; otherwise called Lim\u00e6a, Limius, Limia, and Lethe, or the river of oblivion; now El Lima, in Portugal."
+  }
+ },
+ {
+  "id": 796,
+  "keep_key": "BLAEUM",
+  "drop_key": "BLEUM",
+  "keep_display": "BL\u00c6UM",
+  "drop_display": "BLEUM",
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.72,
+  "text_a": {
+   "headword": "BL\u00c6UM",
+   "snippet": "BL\u00c6UM, \u03b2\u03bb\u03b1\u1fe6, in Rhetoric, denotes a kind of counter-argument, by which something alleged for the adversary is retorted against him, and made to conclude a different way: for instance, Occidisti, quia adstitisti interfecto. Bl\u00e6um, Immo quia adstiti interfecto, non occidi; nam si id esset, in fugam me conjecissem. \"You killed the person, because you were found standing by his body. Bl\u00e6um, Rather, I did not kill him because I was found standing by his body; because, in that case, I should have fled.\""
+  },
+  "text_b": {
+   "headword": "BLEUM",
+   "snippet": "BLEUM, Blum, in rhetoric, denotes a kind of counter-argument, whereby something alleged for the adversary is retorted against him, and made to conclude a different way: for instance, Occidisti, quia adstitisti interficere.\u2014Blum, Immo quia adstiti interficere, non occidi; nam si id esset, in sagam me conjecissem. \"You killed the person, because you were found standing by his body. Blum, Rather I did not kill him because I was found standing by his body; since, in the other case, I should have fled away.\""
+  }
+ },
+ {
+  "id": 797,
+  "keep_key": "BLANC",
+  "drop_key": "BLANCH",
+  "keep_display": "Mont BLANC",
+  "drop_display": "BLANCH-holding",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 1.0,
+  "text_a": {
+   "headword": "BLANC",
+   "snippet": "BLANC, a town of Berry in France, seated on the river Creuse, by which it is divided into two parts. The land about it is barren, and full of trees, heaths, and lakes. E. Long. 1. 13. N. Lat. 46. 38."
+  },
+  "text_b": {
+   "headword": "BLANCH-holding",
+   "snippet": "BLANCH-holding, in Scots law, a tenure by which the vassal is only bound to pay an elusory yearly duty to his superior merely as an acknowledgment of his right. See SCOTS LAW, tit. The several kinds of holdings."
+  }
+ },
+ {
+  "id": 798,
+  "keep_key": "BONAIS",
+  "drop_key": "BONAI",
+  "keep_display": "BONAIS",
+  "drop_display": "BONAI",
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.833,
+  "text_a": {
+   "headword": "BONAI",
+   "snippet": "BONAI, very high mountains of Italy, in the duchy of Savoy, not far from Laforceburg: in some seasons they cannot be ascended without great danger."
+  },
+  "text_b": {
+   "headword": "BONAIS",
+   "snippet": "BONAISS, very high mountains of Italy, in the duchy of Savoy, not far from Lafforeburg: in some seasons they cannot be ascended without great danger."
+  }
+ },
+ {
+  "id": 799,
+  "keep_key": "BRACTEARIA",
+  "drop_key": "BRACKETEARIA",
+  "keep_display": "BRACTEARIA",
+  "drop_display": "BRACKETEARIA",
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "string_ratio": 0.909,
+  "content_jaccard": 0.818,
+  "text_a": {
+   "headword": "BRACKETEARIA",
+   "snippet": "BRACKETEARIA, in Natural History, a genus of tules, composed of small plates in form of spangles, each plate either being very thin, or fissile into very thin ones. Of this genus there are a great many species, called from their different colours, mica aurea, or gold-glimmer; and mica argentea, silver-glimmer, or cats-silver, &c."
+  },
+  "text_b": {
+   "headword": "BRACTEARIA",
+   "snippet": "BRACTEARIA, in Natural History, a genus of tales, composed of small plates in form of spangles, each plate either being very thin, or fissile into very thin ones. Of this genus there are a great many species, called from their different colours, mica aurea, or gold-glimmer; and mica argentea, silver-glimmer, or cats-silver, &c."
+  }
+ }
+]

@@ -54,6 +54,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--article-dir", default="article_data")
     ap.add_argument("--out", default="lineages.jsonl")
+    ap.add_argument("--variant-merges", default=None,
+                    help="JSON list from variant_merge_detect.py; folds OCR "
+                         "variant lineages into their canonical key")
     args = ap.parse_args()
 
     members = defaultdict(list)       # norm key -> member dicts
@@ -88,6 +91,38 @@ def main():
                                  "display": r["headword"]})
                 members[key].append(member)
 
+    # --- OCR-variant merging (step 4 of the alignment cascade). The redirect
+    # rule below only catches variants the encyclopaedia itself flagged with a
+    # "See X". An OCR misread of a substantive headword (BURNTISLAND ->
+    # BURNISLAND in the 7th ed.) is flagged by nobody and becomes a spurious
+    # single-edition lineage, leaving a false gap in the real one. Candidates
+    # come from scripts/variant_merge_detect.py, which gates on string
+    # similarity AND edition-disjointness AND body-text agreement.
+    merged_away = {}
+    if args.variant_merges and Path(args.variant_merges).exists():
+        for c in json.loads(Path(args.variant_merges).read_text()):
+            keep, drop = c["keep_key"], c["drop_key"]
+            if keep in members and drop in members and keep != drop:
+                merged_away[drop] = keep
+        # resolve chains (A<-B, B<-C) so every member lands on a final key
+        for drop in list(merged_away):
+            seen_chain = {drop}
+            k = merged_away[drop]
+            while k in merged_away and k not in seen_chain:
+                seen_chain.add(k)
+                k = merged_away[k]
+            merged_away[drop] = k
+        for drop, keep in merged_away.items():
+            for m in members[drop]:
+                members[keep].append({**m, "ocr_variant": True})
+        variant_names = defaultdict(set)
+        for drop, keep in merged_away.items():
+            for m in members[drop]:
+                variant_names[keep].add(m["headword"])
+        print(f"OCR-variant lineages merged away: {len(merged_away)}")
+    else:
+        variant_names = defaultdict(set)
+
     # --- variant linking: a name that is ONLY ever a redirect (never a
     # substantive article) is a variant of its target, not a lineage of its
     # own. Fold its members into the target lineage as name_variants.
@@ -102,13 +137,15 @@ def main():
 
     lineages = []
     for key, ms in sorted(members.items()):
-        if key in only_redirect:
+        if key in only_redirect or key in merged_away:
             continue
         variant_of = None
-        # attach pure-redirect variant names pointing here
+        # attach pure-redirect variant names pointing here, plus any OCR
+        # variant headwords folded in above
         variants = sorted({e["display"] for src in only_redirect
                            for e in redirects[src] if e["target"] == key
-                           for e2 in [e]}) if redirects else []
+                           for e2 in [e]} | variant_names.get(key, set())
+                          ) if redirects else sorted(variant_names.get(key, set()))
         # per-edition presence
         by_ed = defaultdict(list)
         for m in ms:

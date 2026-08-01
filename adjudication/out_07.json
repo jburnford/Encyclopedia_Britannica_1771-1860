@@ -1,0 +1,602 @@
+[
+ {
+  "id": 600,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the same doubtful gynandria botanical genus with the sole Guiana species; RHOPHUM is an OCR-shortened cross-reference version."
+ },
+ {
+  "id": 601,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the chain of Russian mountains north-east of the Oby; AE/OE ligature variant only."
+ },
+ {
+  "id": 602,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Danish town on Zealand with the 1658 treaty and royal tombs (Roskilde)."
+ },
+ {
+  "id": 603,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the biography of Miguel de Cervantes, author of Don Quixote, born Madrid 1549."
+ },
+ {
+  "id": 604,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same ancient Spanish town now Morvedro with Roman amphitheatre ruins; texts near-identical."
+ },
+ {
+  "id": 605,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Somersetshire tract where Monmouth was defeated in 1685."
+ },
+ {
+  "id": 606,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Keep lineage is 'SEGMENTS, LINE OF', a scale on Gunter's sector; drop is the geometric segment of a circle - two different concepts."
+ },
+ {
+  "id": 607,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the grammarian Maurus Honoratus Servius, commentator on Virgil."
+ },
+ {
+  "id": 608,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Dalmatian seaport built on Diocletian's palace (Split); same city."
+ },
+ {
+  "id": 609,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical sea-language definition of untwisting and working rope strands together; SPICING drops a letter."
+ },
+ {
+  "id": 610,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define the chemical compound of sulphuric acid with a base; SULPHAT is the older nomenclature spelling."
+ },
+ {
+  "id": 611,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both articles treat playhouses and the history of the stage; the EB.16 THEATRES essay is a rewritten treatment of the same subject."
+ },
+ {
+  "id": 612,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the bastard-cress/mithridate-mustard genus (Thlaspi) of tetradynamia; one is a cross-reference version."
+ },
+ {
+  "id": 613,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both snippets are the identical 'Tobacco-Pipes, Manufacture of' article with the six stages of pipe-making."
+ },
+ {
+  "id": 614,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the capital of Siberia at the Tobol-Irtysh confluence with matching coordinates."
+ },
+ {
+  "id": 615,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the ancient galley with three ranks of oars."
+ },
+ {
+  "id": 616,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the biography of the lame Athenian schoolmaster-poet flourishing 682 BC."
+ },
+ {
+  "id": 617,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical legal definition of a contract exceeding statutory interest."
+ },
+ {
+  "id": 618,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of something belonging to venery (lues venerea); one-letter OCR drop."
+ },
+ {
+  "id": 619,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the price of homicide paid to king, lord, and kin."
+ },
+ {
+  "id": 620,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the identical cross-reference 'queen of Palmyra, see PALMYRA'."
+ },
+ {
+  "id": 621,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of ripening figs by wild-fig insects, citing Tournefort and Pontedera."
+ },
+ {
+  "id": 622,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of revenues from forfeitures and confiscations; CAUSAL is a printer's transposition of CASUAL."
+ },
+ {
+  "id": 623,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of depriving a citizen of rights; s/z spelling variant."
+ },
+ {
+  "id": 624,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the chart-island Carteret proved non-existent in 1767; ILSAND is a transposition."
+ },
+ {
+  "id": 625,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both treat the practice of eating human flesh; EB.1's ANTHROPOPHAGY (the act) is the predecessor of the ANTHROPOPHAGI (men-eaters) article."
+ },
+ {
+  "id": 626,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammatical definition of using one letter for another."
+ },
+ {
+  "id": 627,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical festival in honour of Acca Laurentia, also called Laurentalia."
+ },
+ {
+  "id": 628,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both tell the same fable of the hunter turned into a stag by Diana and devoured by his dogs."
+ },
+ {
+  "id": 629,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the Judah town near Eleutheropolis where David hid in a cave (Adullam)."
+ },
+ {
+  "id": 630,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the seven Lipari islands between Sicily and Italy named from Aeolus."
+ },
+ {
+  "id": 631,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Constantinopolitan court officers who conveyed corn and messages."
+ },
+ {
+  "id": 632,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Spanish La Mancha town with the richest silver (mercury) mines in Europe."
+ },
+ {
+  "id": 633,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the marshmallow genus Althaea; EB.16 version is a condensed rewrite naming A. officinalis."
+ },
+ {
+  "id": 634,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Same French place-name entry: the Normandy town Andely and the later arrondissement of Andelys whose chief place bears the same name (Les Andelys)."
+ },
+ {
+  "id": 635,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both tell the same fable of the Libyan giant crushed by Hercules after being lifted from the earth."
+ },
+ {
+  "id": 636,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical geographic definition of inhabitants under the same meridian at equal opposite latitudes."
+ },
+ {
+  "id": 637,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the rigid Lutheran sect opposing Osiander on justification."
+ },
+ {
+  "id": 638,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both define soldiers armed with bow and arrows; singular/plural variants of the same entry."
+ },
+ {
+  "id": 639,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Guido of Arezzo, the Benedictine monk famous for musical improvements."
+ },
+ {
+  "id": 640,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Austrian Netherlands town 14 miles east of Mechlin at the same coordinates."
+ },
+ {
+  "id": 641,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ARTEDI is the Swedish naturalist Peter Artedi (b. 1705); ARTEDIA is a botanical genus of the pentandria class - a person versus a plant."
+ },
+ {
+  "id": 642,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Montanist sect that danced round an inflated skin, citing Matth. ix. 17."
+ },
+ {
+  "id": 643,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical anatomical entry equating the term with the windpipe or trachea."
+ },
+ {
+  "id": 644,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the ancient Campanian town between Capua and Neapolis that named the Atellane farces."
+ },
+ {
+  "id": 645,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical French custom of the king inheriting from foreigners dying in his dominions."
+ },
+ {
+  "id": 646,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fortification portcullis made like a pit-fall with a counterpoise."
+ },
+ {
+  "id": 647,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the prophet-diviner of Pethor from the book of Numbers; BALAAAM is an OCR doubling."
+ },
+ {
+  "id": 648,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BAUMAN ISLANDS are a South Pacific island cluster found in 1722; BAUMANS HOHLE is a limestone cavern near Elbingerode described by Leibnitz - unrelated topics."
+ },
+ {
+  "id": 649,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fossil genus of septaria with a short roundish nucleus."
+ },
+ {
+  "id": 650,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the island off the southern tip of the Malay peninsula near 1 degree N (Bintan)."
+ },
+ {
+  "id": 651,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Messapian vine-pruning feast; texts differ only in OCR noise."
+ },
+ {
+  "id": 652,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical meal-sieve entry used by bakers and millers; singular/plural variant."
+ },
+ {
+  "id": 653,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BOSSUPT is a town in Brabant with coordinates; BOSSUT is Charles Bossut, the French mathematician - a place versus a person."
+ },
+ {
+  "id": 654,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Turkish janizary detachment sent on particular enterprises."
+ },
+ {
+  "id": 655,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on roundish stones found on sea-shores and river channels (boulder stones)."
+ },
+ {
+  "id": 656,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the 16th-century physician of Fontenai-le-Comte who restored Hippocrates and Galen."
+ },
+ {
+  "id": 657,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Adriaen Brouwer, the Dutch low-life painter born 1608, pupil of Frans Hals."
+ },
+ {
+  "id": 658,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Neapolitan town Civita Burella near the river Sangro."
+ },
+ {
+  "id": 659,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on cotton cloth named from Calicut."
+ },
+ {
+  "id": 660,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Roman army drill-officers entry, also called campigeni."
+ },
+ {
+  "id": 661,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the British promontory (North Foreland) that named Kent and the Cantii."
+ },
+ {
+  "id": 662,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Turkish grand-master of the seraglio, chief of the white eunuchs."
+ },
+ {
+  "id": 663,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Edward Capell, the Suffolk-born Shakespeare editor of 1768."
+ },
+ {
+  "id": 664,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on knights of peaceable professions dubbed kneeling on a carpet."
+ },
+ {
+  "id": 665,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Milanese town on the Po at the same coordinates."
+ },
+ {
+  "id": 666,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical 32-chord Hebrew musical instrument figured by Kircher."
+ },
+ {
+  "id": 667,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Bithynian bay named from the town and river Cius."
+ },
+ {
+  "id": 668,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the enchanter's nightshade genus of the diandria class with two species."
+ },
+ {
+  "id": 669,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Argolis town above Mycenae where Hercules slew the lion; ae-ligature variant."
+ },
+ {
+  "id": 670,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Publius Horatius Cocles defending the bridge against Porsenna."
+ },
+ {
+  "id": 671,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Linnaean order comprising spiked willow, dropwort, and meadow-sweet."
+ },
+ {
+  "id": 672,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical naval grappling instrument for recovering objects from the bottom."
+ },
+ {
+  "id": 673,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on descendants of Spaniards settled at Mexico, extended to West Indies natives."
+ },
+ {
+  "id": 674,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical territory of Great Poland with palatinates of Inowloez and Brest."
+ },
+ {
+  "id": 675,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the monkish cultores Dei of Scotland and Ireland."
+ },
+ {
+  "id": 676,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Dnieper rising in the Volkonski forest and falling into the Black Sea."
+ },
+ {
+  "id": 677,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on wood-nymphs distinguished from the Hamadryades."
+ },
+ {
+  "id": 678,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Durotriges town Durnovaria, now Dorchester on the Frome."
+ },
+ {
+  "id": 679,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on ancient patrons of cities resembling modern syndics."
+ },
+ {
+  "id": 680,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the same pentandria botanical genus; EHRETI is a truncated cross-reference to Ehretia."
+ },
+ {
+  "id": 681,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Keep lineage ERMINES is the heraldic fur (reverse of ermine, white spots on black); the EB.16 ERMINE article is the Mustela animal - different topics."
+ },
+ {
+  "id": 682,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on periodic anniversary winds akin to monsoons and trade-winds."
+ },
+ {
+  "id": 683,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the island between Attica and Thessaly, now Negropont."
+ },
+ {
+  "id": 684,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the church-annexed buildings of antiquity, chief among them the baptistery."
+ },
+ {
+  "id": 685,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the French term for delicacy or subtlety of mind."
+ },
+ {
+  "id": 686,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical woollen-stuff entry with Dr Black's explanation of warmth."
+ },
+ {
+  "id": 687,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical military entry on hay and grain brought into camp for horses."
+ },
+ {
+  "id": 688,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Gothic people settled at the Vistula mouth and in Dacia."
+ },
+ {
+  "id": 689,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical stringed instrument of five double rows, first used in Spain."
+ },
+ {
+  "id": 690,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Alsatian town on the Motter taken by the French in 1673 (Haguenau)."
+ },
+ {
+  "id": 691,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical spasmodic affection of the stomach and oesophagus (hiccup)."
+ },
+ {
+  "id": 692,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical cross-reference for the Hindostan province, city, and river; see HUGHLEY."
+ },
+ {
+  "id": 693,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Essex town near the Thames at the Hope; HORN-ON is an OCR mangling."
+ },
+ {
+  "id": 694,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical predestinarian sect holding God's decrees formed infra lapsum."
+ },
+ {
+  "id": 695,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical East India pension from the Grand Mogul for military services."
+ },
+ {
+  "id": 696,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical warlike people between the Senegal and the Gambia described from Park."
+ },
+ {
+  "id": 697,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical first-day-of-the-month entry in Roman chronology."
+ },
+ {
+  "id": 698,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical dithyrambic poet of Hermione, c. 500 BC, whose answer was 'Experience'."
+ },
+ {
+  "id": 699,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "LEBEDA is a seaport of Tripoli in Africa on the Mediterranean; LEBEDAN is a Russian circle in Tambov on the Don - two unrelated places."
+ }
+]

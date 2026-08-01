@@ -1,0 +1,824 @@
+[
+ {
+  "keep_key": "BEAGLES",
+  "drop_key": "BEAGLE",
+  "keep_display": "BEAGLES",
+  "drop_display": "BEAGLE",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.261,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.16"
+  ],
+  "compared": [
+   "EB.1_ed1_v01_A-B_144133901.jsonl:4076",
+   "EB.4_ed2_v02_Astronomy-BZO_144850373.jsonl:1139"
+  ]
+ },
+ {
+  "keep_key": "CIVITA",
+  "drop_key": "CIVITAT",
+  "keep_display": "CIVITA Turchino",
+  "drop_display": "CIVITA-Turchino",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.241,
+  "keep_eds": [
+   "EB.1",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "compared": [
+   "EB.1_ed1_v02_C-L_144133902.jsonl:1397",
+   "EB.4_ed2_v03_C_144850374.jsonl:1907"
+  ]
+ },
+ {
+  "keep_key": "DRACHM",
+  "drop_key": "DRACHMA",
+  "keep_display": "DRACHM",
+  "drop_display": "DRACHMA",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.267,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.15_ed7_v08_DIA-England_193322688.jsonl:493",
+   "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl:454"
+  ]
+ },
+ {
+  "keep_key": "EMETICS",
+  "drop_key": "EMETIC",
+  "keep_display": "EMETICS",
+  "drop_display": "EMETIC",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.161,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.16"
+  ],
+  "compared": [
+   "EB.1_ed1_v02_C-L_144133902.jsonl:3837",
+   "EB.4_ed2_v04_D-F_144850375.jsonl:1304"
+  ]
+ },
+ {
+  "keep_key": "ISCHIUM",
+  "drop_key": "ISCHUM",
+  "keep_display": "ISCHIUM",
+  "drop_display": "ISCHUM",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.174,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "compared": [
+   "EB.5_ed3_v09_Hydrostatics-LES_149982181.jsonl:835",
+   "EB.9_ed4_v11_Part1_HYD-JUN_191679019.jsonl:862"
+  ]
+ },
+ {
+  "keep_key": "NAIADES",
+  "drop_key": "NAIADS",
+  "keep_display": "NAIADES",
+  "drop_display": "NAIADS",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.214,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "compared": [
+   "EB.4_ed2_v07_Medicines-Optics_144850378.jsonl:713",
+   "EB.1_ed1_v03_M-Z_144133903.jsonl:769"
+  ]
+ },
+ {
+  "keep_key": "RIBAND",
+  "drop_key": "RIBBAND",
+  "keep_display": "RIBAND",
+  "drop_display": "RIBBAND",
+  "string_ratio": 0.923,
+  "content_jaccard": 0.2,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "compared": [
+   "EB.4_ed2_v09_POI-SCU_190273289.jsonl:1228",
+   "EB.1_ed1_v03_M-Z_144133903.jsonl:3187"
+  ]
+ },
+ {
+  "keep_key": "BADENWEILLER",
+  "drop_key": "BADENWEILERS",
+  "keep_display": "BADEN-WEILLER",
+  "drop_display": "BADEN-WEILERS",
+  "string_ratio": 0.917,
+  "content_jaccard": 0.298,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "compared": [
+   "EB.9_ed4_v03_Part1_ASS-BAR_191809865.jsonl:592",
+   "EB.10_ed5_v03_ASS-BOO_193108318.jsonl:615"
+  ]
+ },
+ {
+  "keep_key": "BALLISHANNON",
+  "drop_key": "BALLYSHANNON",
+  "keep_display": "BALLISHANNON",
+  "drop_display": "BALLYSHANNON",
+  "string_ratio": 0.917,
+  "content_jaccard": 0.15,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15",
+   "EB.16"
+  ],
+  "compared": [
+   "EB.11_ed6_v03_ASS-BOO_193696080.jsonl:772",
+   "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl:471"
+  ]
+ },
+ {
+  "keep_key": "AGATA",
+  "drop_key": "AGATHA",
+  "keep_display": "AGATA",
+  "drop_display": "AGATHA",
+  "string_ratio": 0.909,
+  "content_jaccard": 0.192,
+  "keep_eds": [
+   "EB.1"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.1_ed1_v01_A-B_144133901.jsonl:1028",
+   "EB.15_ed7_v02_A-Anatomy_192984259.jsonl:1063"
+  ]
+ },
+ {
+  "keep_key": "AMINA",
+  "drop_key": "AMINTA",
+  "keep_display": "AMINA",
+  "drop_display": "AMINTA",
+  "string_ratio": 0.909,
+  "content_jaccard": 0.25,
+  "keep_eds": [
+   "EB.1"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.1_ed1_v01_A-B_144133901.jsonl:1945",
+   "EB.16_ed8_v02_A-Anatomy_193322698.jsonl:1879"
+  ]
+ },
+ {
+  "keep_key": "MICON",
+  "drop_key": "MICONE",
+  "keep_display": "MICON",
+  "drop_display": "MICONE",
+  "string_ratio": 0.909,
+  "content_jaccard": 0.23,
+  "keep_eds": [
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.16_ed8_v14_Magnetism-MIH_193696088.jsonl:609",
+   "EB.15_ed7_v15_MEY-Navigation_193819044.jsonl:23"
+  ]
+ },
+ {
+  "keep_key": "PENEA",
+  "drop_key": "PENEAE",
+  "keep_display": "PENEA",
+  "drop_display": "PENEAE",
+  "string_ratio": 0.909,
+  "content_jaccard": 0.165,
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.5"
+  ],
+  "compared": [
+   "EB.9_ed4_v16_Part1_PAR-PHL_191689060.jsonl:284",
+   "EB.5_ed3_v14_PAS-PLA_192200061.jsonl:252"
+  ]
+ },
+ {
+  "keep_key": "PROSOPOPOEIA",
+  "drop_key": "PROSOPOEIA",
+  "keep_display": "PROSOPOPOEIA",
+  "drop_display": "PROSOPOEIA",
+  "string_ratio": 0.909,
+  "content_jaccard": 0.286,
+  "keep_eds": [
+   "EB.1",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "compared": [
+   "EB.4_ed2_v09_POI-SCU_190273289.jsonl:448",
+   "EB.1_ed1_v03_M-Z_144133903.jsonl:2572"
+  ]
+ },
+ {
+  "keep_key": "AMBETTUWAY",
+  "drop_key": "AMBERTUWAY",
+  "keep_display": "AMBETTUWAY",
+  "drop_display": "AMBERTUWAY",
+  "string_ratio": 0.9,
+  "content_jaccard": 0.152,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "compared": [
+   "EB.9_ed4_v01_Part2_Agriculture-AME_191253819.jsonl:708",
+   "EB.5_ed3_v01_A-ANG_190273291.jsonl:1800"
+  ]
+ },
+ {
+  "keep_key": "CORPULENCY",
+  "drop_key": "CORPULENCE",
+  "keep_display": "CORPULENCY",
+  "drop_display": "CORPULENCE",
+  "string_ratio": 0.9,
+  "content_jaccard": 0.238,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.16_ed8_v07_CLI-DIA_193109114.jsonl:728",
+   "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl:724"
+  ]
+ },
+ {
+  "keep_key": "DISPAUPER",
+  "drop_key": "DISPAUPERED",
+  "keep_display": "DISPAUPER",
+  "drop_display": "DISPAUPERED",
+  "string_ratio": 0.9,
+  "content_jaccard": 0.182,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.15_ed7_v08_DIA-England_193322688.jsonl:222",
+   "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl:213"
+  ]
+ },
+ {
+  "keep_key": "REUTLINGEN",
+  "drop_key": "RETULINGEN",
+  "keep_display": "REUTLINGEN",
+  "drop_display": "RETULINGEN",
+  "string_ratio": 0.9,
+  "content_jaccard": 0.167,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "compared": [
+   "EB.9_ed4_v17_Part2_Projectiles-RHI_191320558.jsonl:952",
+   "EB.5_ed3_v16_RAN-SCO_191319917.jsonl:399"
+  ]
+ },
+ {
+  "keep_key": "ACTUARILAE",
+  "drop_key": "ACTUARAE",
+  "keep_display": "ACTUARIL\u00c6 NAVES",
+  "drop_display": "ACTUAR\u00c6 NAVES",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.25,
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.15_ed7_v02_A-Anatomy_192984259.jsonl:695",
+   "EB.5_ed3_v01_A-ANG_190273291.jsonl:619"
+  ]
+ },
+ {
+  "keep_key": "AEGE",
+  "drop_key": "AEGEA",
+  "keep_display": "\u00c6GE",
+  "drop_display": "\u00c6GEA",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.207,
+  "keep_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "drop_eds": [
+   "EB.10",
+   "EB.11"
+  ],
+  "compared": [
+   "EB.5_ed3_v01_A-ANG_190273291.jsonl:867",
+   "EB.10_ed5_v01_A-AME_192016229.jsonl:1024"
+  ]
+ },
+ {
+  "keep_key": "BRIL",
+  "drop_key": "BRILL",
+  "keep_display": "BRIL",
+  "drop_display": "BRILL, MATTHEW and PAUL",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.182,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.10"
+  ],
+  "compared": [
+   "EB.4_ed2_v02_Astronomy-BZO_144850373.jsonl:2575",
+   "EB.1_ed1_v01_A-B_144133901.jsonl:5222"
+  ]
+ },
+ {
+  "keep_key": "CYNOMETRA",
+  "drop_key": "CYNOMETRY",
+  "keep_display": "CYNOMETRA",
+  "drop_display": "CYNOMETRY",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.2,
+  "keep_eds": [
+   "EB.1",
+   "EB.5",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.9",
+   "EB.11"
+  ],
+  "compared": [
+   "EB.5_ed3_v05_CIC-DIA_149979156.jsonl:2081",
+   "EB.9_ed4_v07_Part1_CTE-Dyeing_192692191.jsonl:224"
+  ]
+ },
+ {
+  "keep_key": "DIRAE",
+  "drop_key": "DIRA",
+  "keep_display": "DIR\u00c6",
+  "drop_display": "DIRA",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.273,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "compared": [
+   "EB.9_ed4_v07_Part1_CTE-Dyeing_192692191.jsonl:1048",
+   "EB.5_ed3_v06_DIA-ETH_149979622.jsonl:194"
+  ]
+ },
+ {
+  "keep_key": "NOVATIAN",
+  "drop_key": "NOVATIANUS",
+  "keep_display": "NOVATIAN",
+  "drop_display": "NOVATIANUS",
+  "string_ratio": 0.889,
+  "content_jaccard": 0.235,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.15_ed7_v16_Navigation-PAN_194474782.jsonl:403",
+   "EB.16_ed8_v16_Navigation-Ornithology_193322699.jsonl:323"
+  ]
+ },
+ {
+  "keep_key": "AUSONEUM",
+  "drop_key": "AUSONIUM",
+  "keep_display": "AUSONEUM MARE",
+  "drop_display": "AUSONIUM MARE",
+  "string_ratio": 0.875,
+  "content_jaccard": 0.167,
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.11_ed6_v03_ASS-BOO_193696080.jsonl:411",
+   "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl:181"
+  ]
+ },
+ {
+  "keep_key": "BATTATAS",
+  "drop_key": "BATTANTA",
+  "keep_display": "BATTATAS",
+  "drop_display": "BATTANTA",
+  "string_ratio": 0.875,
+  "content_jaccard": 0.239,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl:827",
+   "EB.11_ed6_v03_ASS-BOO_193696080.jsonl:1260"
+  ]
+ },
+ {
+  "keep_key": "BENDIDA",
+  "drop_key": "BENDIDEIA",
+  "keep_display": "BENDIDA",
+  "drop_display": "BENDIDEIA",
+  "string_ratio": 0.875,
+  "content_jaccard": 0.196,
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl:1100",
+   "EB.16_ed8_v04_Astronomy-BOM_193696086.jsonl:1168"
+  ]
+ },
+ {
+  "keep_key": "KILLALA",
+  "drop_key": "KILLALALA",
+  "keep_display": "KILLALA",
+  "drop_display": "KILLALALA",
+  "string_ratio": 0.875,
+  "content_jaccard": 0.165,
+  "keep_eds": [
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.15_ed7_v12_Hydrodynamics-KYR_192693199.jsonl:1209",
+   "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl:208"
+  ]
+ },
+ {
+  "keep_key": "ALYPIUS",
+  "drop_key": "ALYPIAS",
+  "keep_display": "ALYPIUS",
+  "drop_display": "ALYPIAS",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.182,
+  "keep_eds": [
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "compared": [
+   "EB.1_ed1_v01_A-B_144133901.jsonl:1777",
+   "EB.9_ed4_v01_Part2_Agriculture-AME_191253819.jsonl:633"
+  ]
+ },
+ {
+  "keep_key": "ANDANTE",
+  "drop_key": "ANDANTI",
+  "keep_display": "ANDANTE",
+  "drop_display": "ANDANTI",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.225,
+  "keep_eds": [
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.1",
+   "EB.4"
+  ],
+  "compared": [
+   "EB.5_ed3_v01_A-ANG_190273291.jsonl:2159",
+   "EB.4_ed2_v01_A-AST_144850370.jsonl:1965"
+  ]
+ },
+ {
+  "keep_key": "ANGELOS",
+  "drop_key": "ANGELUS",
+  "keep_display": "ANGELOS",
+  "drop_display": "ANGELUS SILESIUS",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.222,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.11_ed6_v02_America-ASS_192015835.jsonl:380",
+   "EB.16_ed8_v03_Anatomy-Astronomy_193696085.jsonl:110"
+  ]
+ },
+ {
+  "keep_key": "BUTTERM",
+  "drop_key": "BUTTERY",
+  "keep_display": "BUTTER-Milk",
+  "drop_display": "BUTTERY",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.25,
+  "keep_eds": [
+   "EB.4",
+   "EB.10"
+  ],
+  "drop_eds": [
+   "EB.1"
+  ],
+  "compared": [
+   "EB.4_ed2_v02_Astronomy-BZO_144850373.jsonl:2967",
+   "EB.1_ed1_v01_A-B_144133901.jsonl:5579"
+  ]
+ },
+ {
+  "keep_key": "BEWDLY",
+  "drop_key": "BEWDELEY",
+  "keep_display": "BEWDLY",
+  "drop_display": "BEWDELEY",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.237,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl:1287",
+   "EB.11_ed6_v03_ASS-BOO_193696080.jsonl:1865"
+  ]
+ },
+ {
+  "keep_key": "CORBEIL",
+  "drop_key": "CORBELL",
+  "keep_display": "CORBEIL",
+  "drop_display": "CORBELL",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.216,
+  "keep_eds": [
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.16_ed8_v07_CLI-DIA_193109114.jsonl:641",
+   "EB.15_ed7_v07_CLO-Dialling_193819043.jsonl:640"
+  ]
+ },
+ {
+  "keep_key": "DITRIHEDRIA",
+  "drop_key": "DITHIEDRIA",
+  "keep_display": "DITRIHEDRIA",
+  "drop_display": "DITHIEDRIA",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.182,
+  "keep_eds": [
+   "EB.1",
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.10",
+   "EB.11",
+   "EB.15"
+  ],
+  "drop_eds": [
+   "EB.16"
+  ],
+  "compared": [
+   "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl:248",
+   "EB.15_ed7_v08_DIA-England_193322688.jsonl:270"
+  ]
+ },
+ {
+  "keep_key": "EXCUSATI",
+  "drop_key": "EXCUSA",
+  "keep_display": "EXCUSATI",
+  "drop_display": "EXCUSA",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.286,
+  "keep_eds": [
+   "EB.5",
+   "EB.10",
+   "EB.11",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.9"
+  ],
+  "compared": [
+   "EB.9_ed4_v08_Part1_ELE-FAI_191320560.jsonl:699",
+   "EB.5_ed3_v07_ETM-GOA_149981189.jsonl:167"
+  ]
+ },
+ {
+  "keep_key": "MALDON",
+  "drop_key": "MALDONAT",
+  "keep_display": "MALDON",
+  "drop_display": "MALDONAT",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.167,
+  "keep_eds": [
+   "EB.1",
+   "EB.15",
+   "EB.16"
+  ],
+  "drop_eds": [
+   "EB.4",
+   "EB.5"
+  ],
+  "compared": [
+   "EB.1_ed1_v03_M-Z_144133903.jsonl:73",
+   "EB.4_ed2_v06_K-Medicine_144850377.jsonl:1219"
+  ]
+ },
+ {
+  "keep_key": "WAIGATS",
+  "drop_key": "WAIGATZ",
+  "keep_display": "WAIGATS STRAITS",
+  "drop_display": "WAIGATZ",
+  "string_ratio": 0.857,
+  "content_jaccard": 0.279,
+  "keep_eds": [
+   "EB.4",
+   "EB.5",
+   "EB.9",
+   "EB.11"
+  ],
+  "drop_eds": [
+   "EB.15"
+  ],
+  "compared": [
+   "EB.11_ed6_v20_SUI-ZYM_193696081.jsonl:1419",
+   "EB.15_ed7_v21_Surveying-ZYM_193819045.jsonl:1291"
+  ]
+ }
+]

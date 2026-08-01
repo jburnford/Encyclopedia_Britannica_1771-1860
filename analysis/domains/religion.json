@@ -1,0 +1,53 @@
+{
+  "domain": "religion",
+  "description": "Religion, belief, and unbelief 1771-1860. Recall-first: modalities over-include; the roster records WHY each lineage matched so precision passes can prune with evidence.",
+  "explicit": [
+    "RELIGION", "THEOLOGY", "CHRISTIANITY", "MIRACLES", "ATHEISM", "ATHEIST",
+    "DEISM", "INFIDELITY", "SCEPTICISM", "POLYTHEISM", "PROVIDENCE",
+    "SUPERSTITION", "ENTHUSIASM", "TOLERATION", "MAHOMET", "MAHOMETANS",
+    "ALCORAN", "JEW", "JEWS", "HINDOSTAN", "HINDOOS", "BRAMINS", "BUDDHA",
+    "GOTAMA BUDDHA", "LAMA", "FOHI", "TALAPOINS", "DRUIDS", "PROPHECY",
+    "REVELATION", "RESURRECTION", "IMMORTALITY", "SOUL", "TRINITY",
+    "PREDESTINATION", "GRACE", "JUSTIFICATION", "REFORMATION", "PURGATORY",
+    "TRANSUBSTANTIATION", "TITHES", "SABBATH", "SUNDAY", "BLASPHEMY",
+    "HERESY", "MARTYR", "PILGRIMAGE", "MONACHISM", "MYSTERIES", "ORACLE",
+    "IDOLATRY", "PAGANISM", "MYTHOLOGY", "METAPHYSICS", "MORAL PHILOSOPHY"
+  ],
+  "headword_patterns": [
+    "RELIGIO", "THEOLOG", "CHRISTIAN", "CHURCH", "BIBLE", "GOSPEL",
+    "SCRIPTURE", "PRIEST", "BISHOP", "CLERGY", "MONK(?!EY)", "MONASTER", "ABBEY",
+    "ABBOT", "CONVENT", "NUN\\b", "POPE\\b", "PAPAC", "CARDINAL", "SYNOD",
+    "COUNCIL OF", "LITURG", "SACRAMENT", "BAPTIS", "EUCHARIST", "COMMUNION",
+    "CATECHIS", "CREED", "PSALM", "HYMN", "PRAYER", "SERMON", "PULPIT",
+    "PARISH", "DIOCES", "PRESBYTER", "EPISCOPA", "METHODIS", "QUAKER",
+    "PURITAN", "DISSENT", "NONCONFORM", "CALVINIS", "LUTHERAN", "ARMINIAN",
+    "SOCINIAN", "UNITARIAN", "ANABAPTIS", "JESUIT", "INQUISITION",
+    "CRUSADE", "TALMUD", "SYNAGOGUE", "RABBI", "PHARISEE", "SADDUCEE",
+    "KORAN", "MOSQUE", "CALIPH", "MUSSULMAN", "DERVIS", "BRAHM", "VEDA",
+    "PAGOD", "JUGGERNAUT", "SHASTER", "ZOROAST", "ATHEIS", "DEIS[MT]",
+    "SCEPTIC", "INFIDEL", "PROPHET", "MESSIAH", "APOSTLE", "EVANGELIS",
+    "SAINT\\b", "ANGEL\\b", "DEMON", "DEVIL", "SATAN", "HELL\\b",
+    "HEAVEN\\b", "PARADISE", "SALVATION", "REDEMPTION", "ATONEMENT",
+    "COVENANT", "EXCOMMUNICAT", "SCHISM", "SECT\\b", "FANATIC", "MIRACL",
+    "DIVINATION", "AUGUR", "SACRIFICE", "TEMPLE", "ALTAR", "WORSHIP",
+    "FEST[AI]VAL", "FAST(ING)?\\b", "LENT\\b", "EASTER", "CHRISTMAS",
+    "PENTECOST", "PASSOVER"
+  ],
+  "xref_hubs": [
+    "RELIGION", "THEOLOGY", "CHRISTIANITY", "SCRIPTURE", "BIBLE", "MIRACLES",
+    "PROVIDENCE", "MAHOMETANS", "MYTHOLOGY", "METAPHYSICS", "MORAL PHILOSOPHY"
+  ],
+  "body_terms": [
+    "infidel", "atheis", "deism", "deist", "sceptic", "skeptic", "blasphem",
+    "heresy", "heretic", "revelation", "gospel", "apostle", "salvation",
+    "redemption", "sacrament", "clergy", "dissenter", "methodist",
+    "presbyterian", "episcopal", "popery", "papist", "reformation",
+    "missionary", "idolatry", "prophet", "messiah", "trinity", "unitarian",
+    "quaker", "toleration", "tithe", "sabbath", "miracle", "theolog",
+    "providence", "scripture", "worship", "divine revelation", "unbeliever"
+  ],
+  "body_min_distinct_terms": 5,
+  "body_min_articles": 2,
+  "tag_domains": ["religion_theology"],
+  "tag_relevance_field": true
+}

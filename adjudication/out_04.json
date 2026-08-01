@@ -1,0 +1,602 @@
+[
+ {
+  "id": 300,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe obsidian stone of the ancients (one a cross-reference to Mineralogy), OBSDIANUS an OCR drop of the I."
+ },
+ {
+  "id": 301,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text equating the term with midwifery; OBTETRICS is a dropped-S misprint."
+ },
+ {
+  "id": 302,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Near-identical medical definition of obstructing bodily passages by peccant humours."
+ },
+ {
+  "id": 303,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on spring winds of the birds of passage per Pliny."
+ },
+ {
+  "id": 304,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the sparry substance osteocolla reputed to unite broken bones; rewritten between editions."
+ },
+ {
+  "id": 305,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both a pentandria-class plant genus in the 30th natural order Contortae, i.e. the genus Paederota."
+ },
+ {
+  "id": 306,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Roman gold wreaths interwoven in garments, one edition abridged."
+ },
+ {
+  "id": 307,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Different people: James Pelletier, physician-mathematician born Mans 1517, vs Bertrand Pelletier, chemist born Bayonne 1761."
+ },
+ {
+  "id": 308,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical drama definition of the turning of a tragedy's action."
+ },
+ {
+  "id": 309,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same ancient-geography article on the country of the Philistines from Joppa to Egypt."
+ },
+ {
+  "id": 310,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Greek poet of Miletus flourishing 540 BC with identical remarks on the extant poem."
+ },
+ {
+  "id": 311,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the 4th-century sect of Photinus, bishop of Sirmium; singular/plural headword."
+ },
+ {
+  "id": 312,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Barbadoes Tar, the bituminous mineral fluid."
+ },
+ {
+  "id": 313,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of fullness/redundancy of blood; PLENTITUDE an intrusive-T misprint."
+ },
+ {
+  "id": 314,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical opening of the precession-of-the-equinoxes treatise."
+ },
+ {
+  "id": 315,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical precession-of-the-equinoxes treatise; PRECSSION a dropped-E misprint."
+ },
+ {
+  "id": 316,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the first-cohort centurion bearing the Roman eagle."
+ },
+ {
+  "id": 317,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same definition of reciprocal proportion with the Newton remark."
+ },
+ {
+  "id": 318,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the province Roussillon bounded by Languedoc, the Mediterranean, Catalonia and the Pyrenees."
+ },
+ {
+  "id": 319,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same doubtful dioecia plant genus (Schaeffera), diacritic variant only."
+ },
+ {
+  "id": 320,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Roman slaves' wooden shoes likened to French sabots."
+ },
+ {
+  "id": 321,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Semi-Arian branch denying the Son homoousios; singular/plural."
+ },
+ {
+  "id": 322,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the half-bath up to the navel."
+ },
+ {
+  "id": 323,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same vermes/zoophyta genus Sertularia, one edition a cross-reference, the other descriptive."
+ },
+ {
+  "id": 324,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the twelve loaves set before the Lord in the Jewish temple; SHREW- a misprint of SHEW-."
+ },
+ {
+  "id": 325,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same triandria genus Bur-reed in order Calamariae."
+ },
+ {
+  "id": 326,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same syngenesia genus in 49th order Compositae (Staehelina), diacritic variant."
+ },
+ {
+  "id": 327,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Stanislas Leczinski, king of Poland, born 20 Oct 1677, ambassador to Charles XII in 1704."
+ },
+ {
+  "id": 328,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Same French city on the Lower Rhine; one edition describes the arrondissement whose chief city of the same name is Strasbourg."
+ },
+ {
+  "id": 329,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical botanical definition of an under-shrub such as lavender."
+ },
+ {
+  "id": 330,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Sulpicius Severus, ecclesiastical writer, disciple of St Martin of Tours."
+ },
+ {
+  "id": 331,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Gloucestershire town at the Severn-Avon confluence."
+ },
+ {
+  "id": 332,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Hampshire market town Titchfield near Southampton Water with its abbey remains."
+ },
+ {
+  "id": 333,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the umbel-flowered class of Ray and Tournefort."
+ },
+ {
+  "id": 334,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same machine for discharging noxious air from hospitals, gaols and ships (Hales's ventilator)."
+ },
+ {
+  "id": 335,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography article on the Sicilian town whose ruins lie near Trippi."
+ },
+ {
+  "id": 336,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same law term for those who drive away herds of cattle by stealth; each edition lists both spellings."
+ },
+ {
+  "id": 337,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical civil-law definition of revocation of a grant; ADEPTION a dropped-M misprint of ADEMPTION."
+ },
+ {
+  "id": 338,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical glandular-form epithet applied to the prostate."
+ },
+ {
+  "id": 339,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same fern genus Maiden-hair, one edition a bare Botany cross-reference."
+ },
+ {
+  "id": 340,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical law definition of court-leet officers who assess fines upon oath."
+ },
+ {
+  "id": 341,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Franconian bishopric town with the jewelled Sun of the Holy Sacrament."
+ },
+ {
+  "id": 342,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the small Guienne town at the Garonne-Lot confluence (Aiguillon)."
+ },
+ {
+  "id": 343,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography article on Alemannia as a name of Germany."
+ },
+ {
+  "id": 344,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Mahometan free-will sect derived from alkadar."
+ },
+ {
+  "id": 345,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical commerce article on dividing a ship's cargo by lot."
+ },
+ {
+  "id": 346,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical statute-law definition of eldership or seniority citing 14 Henry III of Ireland."
+ },
+ {
+  "id": 347,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the grove by Lacus Fucinus sacred to Angitia, sister of Medea."
+ },
+ {
+  "id": 348,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical rhetoric figure of retorting crimes on an accuser."
+ },
+ {
+  "id": 349,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on ignorance of learning and Huet's apaedeutae faction at Paris."
+ },
+ {
+  "id": 350,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both concern apocryphal books excluded from the canon of scripture; same subject, differing scope."
+ },
+ {
+  "id": 351,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Lot-et-Garonne canton town in the arrondissement of Agen."
+ },
+ {
+  "id": 352,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical law article on attainder as the consequence of sentence of death."
+ },
+ {
+  "id": 353,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both law entries on being attainted/under attainder; ATTAINED is the dropped-T form of the same term."
+ },
+ {
+  "id": 354,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Swabian imperial city Augsburg; rewritten between editions."
+ },
+ {
+  "id": 355,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Triballi town in Maesia Inferior at the same coordinates."
+ },
+ {
+  "id": 356,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical trades article on makers of brewers' liquor-backs; back/bac spelling variant."
+ },
+ {
+  "id": 357,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entomology definition of the poising organs under the wings of two-winged flies."
+ },
+ {
+  "id": 358,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Roman bath attendants (fornacatores, capsarii, aliptae, unctores); Latin plural variant."
+ },
+ {
+  "id": 359,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Francisco Barsanti, musician born at Lucca about 1690."
+ },
+ {
+  "id": 360,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Armenian metal staff instrument with rings."
+ },
+ {
+  "id": 361,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar definition of superfluous repetition; BATTOLGY a dropped-O misprint."
+ },
+ {
+  "id": 362,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Languedoc town Beaucaire on the Rhone near Arles."
+ },
+ {
+  "id": 363,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Natolian province anciently Bithynia, principal town Bursa."
+ },
+ {
+  "id": 364,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Sligo town at identical coordinates."
+ },
+ {
+  "id": 365,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the valley of Hinnom east of Jerusalem with Tophet."
+ },
+ {
+  "id": 366,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Peter Berchett, history painter born in France 1659."
+ },
+ {
+  "id": 367,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the four kinds of Roman beast-fighters; Latin plural variant."
+ },
+ {
+  "id": 368,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the medieval alarm-cry Via-fora."
+ },
+ {
+  "id": 369,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Same Westphalian place: one edition the town Bielefeld, the other the Minden circle of the same name whose chief place is that city."
+ },
+ {
+  "id": 370,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the sifting engine whose cloth is the bolter; bolting/boulting variant."
+ },
+ {
+  "id": 371,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same John Bonnefons, Latin poet of Clermont, author of the Pancharis."
+ },
+ {
+  "id": 372,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Identical heraldry cross-reference entry; BOURDONE/BOURDONEY and ROMER/POMER are OCR variants of the same line."
+ },
+ {
+  "id": 373,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the bird-catching net with four-inch meshes."
+ },
+ {
+  "id": 374,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Modenese town on the Po at identical coordinates."
+ },
+ {
+  "id": 375,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on salt-water pits converted to salt by the sun; singular/plural."
+ },
+ {
+  "id": 376,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography article on Old Brisach on the east bank of the Rhine."
+ },
+ {
+  "id": 377,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the St Domingo hunters and piratical buccaneers."
+ },
+ {
+  "id": 378,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on gladiators fighting at the funeral pile; Latin plural variant."
+ },
+ {
+  "id": 379,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical medical article on baldness, cross-referencing Alopecia."
+ },
+ {
+  "id": 380,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Waterford town on the Blackwater (Cappoquin)."
+ },
+ {
+  "id": 381,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Dwina-province capital Kargapol at the same coordinates."
+ },
+ {
+  "id": 382,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the fortified Piedmont town on the Po taken by the French in 1544."
+ },
+ {
+  "id": 383,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on Charlemagne's four books against the second council of Nice."
+ },
+ {
+  "id": 384,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Different topics: CASSIMER is a thin twilled woollen cloth, CASSIMERE is the capital city of Cashmere in Hither India."
+ },
+ {
+  "id": 385,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the feasts of Ceres instituted by Triptolemus."
+ },
+ {
+  "id": 386,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the ancient inhabitants of Canaan."
+ },
+ {
+  "id": 387,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both a South American province bounded by La Plata on the NE and Chili on the W, i.e. the same Chiquitos entry despite the 'or Cuyo' confusion."
+ },
+ {
+  "id": 388,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on John Clauberg, Duisburg professor born at Solingen 1622."
+ },
+ {
+  "id": 389,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Belgic people about the Maese, country now Condroz."
+ },
+ {
+  "id": 390,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical botanical order listing cupressus, ephedra, equisetum, etc.; ligature variant."
+ },
+ {
+  "id": 391,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the Modenese town Correggio, birthplace of the painter Antonio Allegri."
+ },
+ {
+  "id": 392,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the religious order honouring the invention of the cross (crouched friars)."
+ },
+ {
+  "id": 393,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the Troas promontory near Abydos giving name to the Dardanelles."
+ },
+ {
+  "id": 394,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on enamelled pottery resembling porcelain; DELT- a dropped-F misprint."
+ },
+ {
+  "id": 395,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical article on the two sorts of Greek arbitrator-judges."
+ },
+ {
+  "id": 396,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same music article on the diatonic scale and intervals; period -ck spelling."
+ },
+ {
+  "id": 397,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same heptandria plant genus Disandra, one edition a bare Botany cross-reference."
+ },
+ {
+  "id": 398,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Same place in Bialystok on the Bug: one edition the circle Drohiczyn whose chief place of the same name, the other the town itself."
+ },
+ {
+  "id": 399,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antiquity definition of the two-pound weight and two-as coin."
+ }
+]

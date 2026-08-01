@@ -1,0 +1,301 @@
+{
+ "apply": [
+  {
+   "keep_key": "EXCUSATI",
+   "drop_key": "EXCUSA",
+   "keep_display": "EXCUSATI",
+   "drop_display": "EXCUSA",
+   "content_jaccard": 0.286,
+   "string_ratio": 0.857,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both articles are the near-verbatim same canon-law entry on slaves taking church sanctuary; EXCUSA is a truncated form of EXCUSATI."
+  },
+  {
+   "keep_key": "EMETICS",
+   "drop_key": "EMETIC",
+   "keep_display": "EMETICS",
+   "drop_display": "EMETIC",
+   "content_jaccard": 0.161,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both define the same medical term, a medicine inducing vomiting; singular/plural variation only."
+  },
+  {
+   "keep_key": "KILLALA",
+   "drop_key": "KILLALALA",
+   "keep_display": "KILLALA",
+   "drop_display": "KILLALALA",
+   "content_jaccard": 0.165,
+   "string_ratio": 0.875,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same Co. Mayo seaport on the bay of its name where the French under Humbert landed in 1798; KILLALALA is an OCR stutter of KILLALA."
+  },
+  {
+   "keep_key": "DISPAUPER",
+   "drop_key": "DISPAUPERED",
+   "keep_display": "DISPAUPER",
+   "drop_display": "DISPAUPERED",
+   "content_jaccard": 0.182,
+   "string_ratio": 0.9,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both define the same legal term about a suitor in forma pauperis losing the privilege; noun/participle variation of one entry."
+  },
+  {
+   "keep_key": "BEAGLES",
+   "drop_key": "BEAGLE",
+   "keep_display": "BEAGLES",
+   "drop_display": "BEAGLE",
+   "content_jaccard": 0.261,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same kinds of hunting hounds (southern beagle, northern cat-beagle, lap-dog-sized beagle); singular/plural variants."
+  },
+  {
+   "keep_key": "RIBAND",
+   "drop_key": "RIBBAND",
+   "keep_display": "RIBAND",
+   "drop_display": "RIBBAND",
+   "content_jaccard": 0.2,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both open with the same definition of the narrow silk ribbon used for head-ornaments and badges of chivalry; spelling variant of one entry."
+  },
+  {
+   "keep_key": "REUTLINGEN",
+   "drop_key": "RETULINGEN",
+   "keep_display": "REUTLINGEN",
+   "drop_display": "RETULINGEN",
+   "content_jaccard": 0.167,
+   "string_ratio": 0.9,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Same imperial Swabian town near the Neckar with identical coordinates; RETULINGEN is a metathesis misprint of REUTLINGEN."
+  },
+  {
+   "keep_key": "DITRIHEDRIA",
+   "drop_key": "DITHIEDRIA",
+   "keep_display": "DITRIHEDRIA",
+   "drop_display": "DITHIEDRIA",
+   "content_jaccard": 0.182,
+   "string_ratio": 0.857,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both define the same old mineralogy term for six-sided crystals of two trigonal pyramids joined base to base; DITHIEDRIA is a misprint."
+  },
+  {
+   "keep_key": "AMBETTUWAY",
+   "drop_key": "AMBERTUWAY",
+   "keep_display": "AMBETTUWAY",
+   "drop_display": "AMBERTUWAY",
+   "content_jaccard": 0.152,
+   "string_ratio": 0.9,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same Guinea tree whose leaves boiled in wine create appetite; AMBERTUWAY is a one-letter misprint."
+  },
+  {
+   "keep_key": "DIRAE",
+   "drop_key": "DIRA",
+   "keep_display": "DIR\u00c6",
+   "drop_display": "DIRA",
+   "content_jaccard": 0.273,
+   "string_ratio": 0.889,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Identical article on the three Furies, daughters of Night and Acheron; Latin ligature variant DIRA/DIRAE."
+  },
+  {
+   "keep_key": "DRACHM",
+   "drop_key": "DRACHMA",
+   "keep_display": "DRACHM",
+   "drop_display": "DRACHMA",
+   "content_jaccard": 0.267,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both cover the same Greek silver coin and the apothecary weight of one-eighth ounce; drachm/drachma are the same word."
+  },
+  {
+   "keep_key": "BEWDLY",
+   "drop_key": "BEWDELEY",
+   "keep_display": "BEWDLY",
+   "drop_display": "BEWDELEY",
+   "content_jaccard": 0.237,
+   "string_ratio": 0.857,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same Worcestershire borough on the Severn (Bewdley); spelling variants of one town."
+  },
+  {
+   "keep_key": "ISCHIUM",
+   "drop_key": "ISCHUM",
+   "keep_display": "ISCHIUM",
+   "drop_display": "ISCHUM",
+   "content_jaccard": 0.174,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Identical one-line anatomy entry on the pelvis bone cross-referencing ANATOMY no 41; ISCHUM is a misprint."
+  },
+  {
+   "keep_key": "ACTUARILAE",
+   "drop_key": "ACTUARAE",
+   "keep_display": "ACTUARIL\u00c6 NAVES",
+   "drop_display": "ACTUAR\u00c6 NAVES",
+   "content_jaccard": 0.25,
+   "string_ratio": 0.889,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same light swift Roman ships; ACTUARIAE/ACTUARILAE are variants of one Latin term."
+  },
+  {
+   "keep_key": "CYNOMETRA",
+   "drop_key": "CYNOMETRY",
+   "keep_display": "CYNOMETRA",
+   "drop_display": "CYNOMETRY",
+   "content_jaccard": 0.2,
+   "string_ratio": 0.889,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both are the same decandria botanical genus ranked with those of doubtful order; CYNOMETRY is a corrupted form of CYNOMETRA."
+  },
+  {
+   "keep_key": "CORBEIL",
+   "drop_key": "CORBELL",
+   "keep_display": "CORBEIL",
+   "drop_display": "CORBELL",
+   "content_jaccard": 0.216,
+   "string_ratio": 0.857,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same French town at the junction of the Essonne and Seine near Paris, trading in corn, leather, and linen; spelling variant of Corbeil."
+  },
+  {
+   "keep_key": "NAIADES",
+   "drop_key": "NAIADS",
+   "keep_display": "NAIADES",
+   "drop_display": "NAIADS",
+   "content_jaccard": 0.214,
+   "string_ratio": 0.923,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both define the same mythological nymphs of rivers and fountains; Latin/English plural variants of one entry."
+  },
+  {
+   "keep_key": "CORPULENCY",
+   "drop_key": "CORPULENCE",
+   "keep_display": "CORPULENCY",
+   "drop_display": "CORPULENCE",
+   "content_jaccard": 0.238,
+   "string_ratio": 0.9,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both cover obesity with the same examples (Spartan infamy, Sennertus's cases, Bright of Malden); corpulence/corpulency are the same word."
+  },
+  {
+   "keep_key": "AEGE",
+   "drop_key": "AEGEA",
+   "keep_display": "\u00c6GE",
+   "drop_display": "\u00c6GEA",
+   "content_jaccard": 0.207,
+   "string_ratio": 0.889,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Verbatim same ancient-geography entry on Edessa renamed Aegea by Caranus and his goats; grammatical variant."
+  },
+  {
+   "keep_key": "ANDANTE",
+   "drop_key": "ANDANTI",
+   "keep_display": "ANDANTE",
+   "drop_display": "ANDANTI",
+   "content_jaccard": 0.225,
+   "string_ratio": 0.857,
+   "adjudicated": true,
+   "confidence": "medium",
+   "reason": "Both are the musical term andante; the early-edition thorough-bass definition (notes played distinctly) and the later tempo definition are historical senses of the same word, ANDANTI being a variant spelling."
+  },
+  {
+   "keep_key": "BENDIDA",
+   "drop_key": "BENDIDEIA",
+   "keep_display": "BENDIDA",
+   "drop_display": "BENDIDEIA",
+   "content_jaccard": 0.196,
+   "string_ratio": 0.875,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the Athenian festival in honour of Diana/Bendis-Artemis resembling the Bacchanalia; Greek ending variants of the same festival name."
+  },
+  {
+   "keep_key": "BADENWEILLER",
+   "drop_key": "BADENWEILERS",
+   "keep_display": "BADEN-WEILLER",
+   "drop_display": "BADEN-WEILERS",
+   "content_jaccard": 0.298,
+   "string_ratio": 0.917,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Verbatim identical entry on the Baden town with the same coordinates; hyphenated spelling variants."
+  },
+  {
+   "keep_key": "BALLISHANNON",
+   "drop_key": "BALLYSHANNON",
+   "keep_display": "BALLISHANNON",
+   "drop_display": "BALLYSHANNON",
+   "content_jaccard": 0.15,
+   "string_ratio": 0.917,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both describe the same Co. Donegal town with a good harbour; BALLISHANNON/BALLYSHANNON is standard period spelling variation."
+  },
+  {
+   "keep_key": "PENEA",
+   "drop_key": "PENEAE",
+   "keep_display": "PENEA",
+   "drop_display": "PENEAE",
+   "content_jaccard": 0.165,
+   "string_ratio": 0.909,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both are the same tetrandria botanical genus of doubtful natural order; Latin singular/plural variants."
+  },
+  {
+   "keep_key": "AUSONEUM",
+   "drop_key": "AUSONIUM",
+   "keep_display": "AUSONEUM MARE",
+   "drop_display": "AUSONIUM MARE",
+   "content_jaccard": 0.167,
+   "string_ratio": 0.875,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Verbatim identical ancient-geography entry on the sea from Iapygium to Sicily; Latin spelling variant."
+  },
+  {
+   "keep_key": "PROSOPOPOEIA",
+   "drop_key": "PROSOPOEIA",
+   "keep_display": "PROSOPOPOEIA",
+   "drop_display": "PROSOPOEIA",
+   "content_jaccard": 0.286,
+   "string_ratio": 0.909,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both define the same rhetorical figure of raising inanimate things into persons; PROSOPOEIA is a haplographic misprint of PROSOPOPOEIA."
+  },
+  {
+   "keep_key": "NOVATIAN",
+   "drop_key": "NOVATIANUS",
+   "keep_display": "NOVATIAN",
+   "drop_display": "NOVATIANUS",
+   "content_jaccard": 0.235,
+   "string_ratio": 0.889,
+   "adjudicated": true,
+   "confidence": "high",
+   "reason": "Both are biographies of the same third-century Roman priest baptized on his sick-bed who founded the Novatianist schism; Latinised name variant."
+  }
+ ]
+}

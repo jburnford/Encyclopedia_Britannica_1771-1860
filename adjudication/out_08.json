@@ -1,0 +1,602 @@
+[
+ {
+  "id": 700,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Caucasian people of Lesguistan/Daghestan in near-identical wording."
+ },
+ {
+  "id": 701,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the botanical genus Lilium, the lily, with matching species description."
+ },
+ {
+  "id": 702,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Cornwall cape at W.5.47 N.49.50, the Lizard."
+ },
+ {
+  "id": 703,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the ancient British people near Severus's wall in Lauderdale."
+ },
+ {
+  "id": 704,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are Manila/Luzon, largest of the Philippine islands, in identical wording."
+ },
+ {
+  "id": 705,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of metal formation in the earth; spelling s/z variant."
+ },
+ {
+  "id": 706,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are John Burchard Mencke, Leipzig history professor, near-identical biography."
+ },
+ {
+  "id": 707,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of Athenian resident foreigners admitted by the Areopagus."
+ },
+ {
+  "id": 708,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of Roman notarii amanuenses; Latin plural spelling variant."
+ },
+ {
+  "id": 709,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical one-line definition of the joint next a horse's foot."
+ },
+ {
+  "id": 710,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the 114-foot column near Alexandria; POMPER is an OCR error for POMPEY."
+ },
+ {
+  "id": 711,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fortification drawbridge-balance text; PLAYERS is a misprint of PLYERS."
+ },
+ {
+  "id": 712,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of Linnaeus's 21st natural order Preciae."
+ },
+ {
+  "id": 713,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "PRECISE's body is the same Linnaean order Preciae text, an OCR corruption of the headword."
+ },
+ {
+  "id": 714,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both treat imprisonment/prisons; EB.15 rewrote the entry as a treatise on prison arrangements, same subject."
+ },
+ {
+  "id": 715,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Baden town on the Merg with the 1714 treaty, identical coordinates."
+ },
+ {
+  "id": 716,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Venetian regatta amusement; EB.15 is an abridgement of the same entry."
+ },
+ {
+  "id": 717,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the French legal term for final jurisdiction."
+ },
+ {
+  "id": 718,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same decandria botanical genus Royena/Royenia of the Cape, rewritten between editions."
+ },
+ {
+  "id": 719,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of a grant fraudulently obtained by concealment; sub/sur spelling variant."
+ },
+ {
+  "id": 720,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same river from Picardy through Ghent and Antwerp dividing into Wester/Ooster branches."
+ },
+ {
+  "id": 721,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Samaritan sect accused by Epiphanius."
+ },
+ {
+  "id": 722,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both are the botanical genus Statice (thrift), pentandria pentagynia, 48th order Aggregata."
+ },
+ {
+  "id": 723,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Pomeranian seaport with duchy, famous school and 1676/1713 history."
+ },
+ {
+  "id": 724,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Scots-law cross-reference to TAIL."
+ },
+ {
+  "id": 725,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both describe the Valais/Wallis canton-valley of the Rhone in Switzerland, rewritten in EB.15."
+ },
+ {
+  "id": 726,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same town in Fez province of Eriff, the ancient Acarth, near-identical text."
+ },
+ {
+  "id": 727,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Jutland town with the 1726 fire, on lake Weter."
+ },
+ {
+  "id": 728,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical old-law definition of money paid by vassal on selling a feud."
+ },
+ {
+  "id": 729,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of Roman recruits not yet on duty; ADGRESCENTES is an OCR error."
+ },
+ {
+  "id": 730,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar definition of using one letter for another."
+ },
+ {
+  "id": 731,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Lower Alps town ceded to France in 1712."
+ },
+ {
+  "id": 732,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical anatomy entry on the muscle from the os hyoides base."
+ },
+ {
+  "id": 733,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical battering-ram entry with the Josephus description; BATTARING is a misprint."
+ },
+ {
+  "id": 734,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Dutch Brabant fortress town; OF/OP printer variant."
+ },
+ {
+  "id": 735,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Chiloe harbour and the 1643 Dutch landing."
+ },
+ {
+  "id": 736,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of Roman soldiers attending chief officers; Latin ending variant."
+ },
+ {
+  "id": 737,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical fossil entry on septaria with short roundish nucleus."
+ },
+ {
+  "id": 738,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same septaria genus entry with short roundish nucleus, spelling corruption."
+ },
+ {
+  "id": 739,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Italian-music definition of retrograde pieces."
+ },
+ {
+  "id": 740,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Norfolk borough sending two members, identical coordinates; RIFING is long-s OCR."
+ },
+ {
+  "id": 741,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Phrygian Montanist sect of the second century."
+ },
+ {
+  "id": 742,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical cross-reference to church-warden."
+ },
+ {
+  "id": 743,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe Cynoscephalae in Thessaly where Flaminius defeated Philip."
+ },
+ {
+  "id": 744,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same biography of John Theophilus Desaguliers, born Rochelle 1683."
+ },
+ {
+  "id": 745,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical architecture definition of the principal face of a building."
+ },
+ {
+  "id": 746,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical one-line definition of birds of the gallinae order."
+ },
+ {
+  "id": 747,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the first Athenian month after the summer solstice."
+ },
+ {
+  "id": 748,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Chinese porcelain village of a million inhabitants."
+ },
+ {
+  "id": 749,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Trier-electorate county town at E.6.32 N.50.20."
+ },
+ {
+  "id": 750,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical text on the Tuscan wine town near the Chiana (Montepulciano)."
+ },
+ {
+  "id": 751,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Montepulciano text, both OCR corruptions of the same headword."
+ },
+ {
+  "id": 752,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Montepulciano text, both OCR corruptions of the same headword."
+ },
+ {
+  "id": 753,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the joint next a horse's foot."
+ },
+ {
+  "id": 754,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the joint next a horse's foot."
+ },
+ {
+  "id": 755,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Chen-si city on the river Kin-ho; FOU/YOU OCR variant."
+ },
+ {
+  "id": 756,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical grammar definition of words over three syllables."
+ },
+ {
+  "id": 757,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Ptolemaic entry on the Vaccaei town identified with Torre Quemada."
+ },
+ {
+  "id": 758,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of a lover of learning."
+ },
+ {
+  "id": 759,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Pe-tcheli city with nine dependent cities."
+ },
+ {
+  "id": 760,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical chemistry definition of repeated distillation; REIFICATION is a misprint of RECTIFICATION."
+ },
+ {
+  "id": 761,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of Roman commissioners for disputes with foreigners."
+ },
+ {
+  "id": 762,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical anatomy entry on two muscles of the larynx."
+ },
+ {
+  "id": 763,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ABARA is a town in Greater Armenia under the Turks; ABARAN is a town in Murcia, Spain - different places."
+ },
+ {
+  "id": 764,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both are the same fig. 24 solar-microscope figure-label fragment with identical text."
+ },
+ {
+  "id": 765,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the fourth Linnaean order of abdominal fishes."
+ },
+ {
+  "id": 766,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Threshing-floor of Atad, mourning place for Jacob near Hebron."
+ },
+ {
+  "id": 767,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Serenus Samonicus magical word; ARRACADABRA is an OCR error."
+ },
+ {
+  "id": 768,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same pentandria monogynia genus of seven Indian species; letter-swap variant."
+ },
+ {
+  "id": 769,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of children maintained by the emperors from Trajan onward."
+ },
+ {
+  "id": 770,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical music definition of the tenor of the great chorus."
+ },
+ {
+  "id": 771,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both treat the Greek amphictyonic institution; EB.16 rewrote the entry under the abstract noun, same subject."
+ },
+ {
+  "id": 772,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on ancient double-prowed vessels."
+ },
+ {
+  "id": 773,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical medical definition of the corrosive eye ulcer."
+ },
+ {
+  "id": 774,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical music definition of the inserted small note."
+ },
+ {
+  "id": 775,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the same Scottish county Argyll, rewritten between editions."
+ },
+ {
+  "id": 776,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ASCLEPIADES is the Bithynian physician at Rome; ASCLEPIADAE are the priestly descendants of Aesculapius - different subjects."
+ },
+ {
+  "id": 777,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Grecian ten-feet measuring rod."
+ },
+ {
+  "id": 778,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ornithology cross-reference for the same kingfisher species."
+ },
+ {
+  "id": 779,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Caranus goat-legend entry on Aegea/Edessa."
+ },
+ {
+  "id": 780,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the musical modulation by contiguous degrees."
+ },
+ {
+  "id": 781,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical discussion of the sea-phrase aloof/keep a luff."
+ },
+ {
+  "id": 782,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Asian mountain range from Bogdo past lake Telezkoi, near-identical wording."
+ },
+ {
+  "id": 783,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe the Abyssinian province Amhara, royal residence with its own dialect."
+ },
+ {
+  "id": 784,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ANGOR is a medical term for concentration of natural heat; ANGORA is the Anatolian city Ancyra - different subjects."
+ },
+ {
+  "id": 785,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Madagascar province and the Franchere river."
+ },
+ {
+  "id": 786,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Perugian town at E.23.40 N.43.0."
+ },
+ {
+  "id": 787,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the ruined Liburnian town Asseria of Pliny."
+ },
+ {
+  "id": 788,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Perugian town at E.23.40 N.43.0."
+ },
+ {
+  "id": 789,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Perugian town at E.23.40 N.43.0."
+ },
+ {
+  "id": 790,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ASSIS is opium/hempseed powder swallowed by Egyptians; ASSISE is the English law court - different subjects."
+ },
+ {
+  "id": 791,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Aquitanian town now Aire on the Adour."
+ },
+ {
+  "id": 792,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same biography of Anthony Banier, translator of Ovid, died 1741."
+ },
+ {
+  "id": 793,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical battering-ram entry; capitalization variant only."
+ },
+ {
+  "id": 794,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the Dominican order name."
+ },
+ {
+  "id": 795,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BELIN is a Bohemian spa town on the Biela; BELION is an ancient river of Lusitania (El Lima) - different places."
+ },
+ {
+  "id": 796,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same rhetoric counter-argument term with the same Occidisti example."
+ },
+ {
+  "id": 797,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "Excerpts show a Berry town (Blanc) versus the Scots-law tenure blanch-holding - different subjects."
+ },
+ {
+  "id": 798,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the high Savoy mountains near Laforceburg."
+ },
+ {
+  "id": 799,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical natural-history entry on the spangle-plate talc genus."
+ }
+]

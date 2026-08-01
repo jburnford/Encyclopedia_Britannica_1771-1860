@@ -1,0 +1,10 @@
+{
+  "_comment": "User page-image verdicts for EB.16 (8th ed.) gaps, same format as gap_verdicts_EB15.json. Started 2026-08-01 with the LUXURY check from blog post 06.",
+  "LUXURY": {
+    "verdict": "absent",
+    "evidence": "NLS scan vol 13 printed p.742 (identifier 193916150, cv=754) passes directly from LUXOR to LUZON; no LUXURY entry printed",
+    "checked_by": "user page-image inspection",
+    "date": "2026-08-01",
+    "context": "present EB.5-EB.15 (12,297-12,377 chars, sumptuary/moral article); genuine editorial omission in 8th ed"
+  }
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "id": 900,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical biography of Benedict Lampridius of Cremona, Latin poet tutor to Gonzaga; '6th' vs '16th century' is an OCR digit drop."
+ },
+ {
+  "id": 901,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of the monastery conversation hall; single-vowel OCR variant."
+ },
+ {
+  "id": 902,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the puff-ball fungus genus (cryptogamia, ten species incl. tuber and bovista); LYCOFERDON is an F/P OCR error."
+ },
+ {
+  "id": 903,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same account of the two Masbothean sects citing Eusebius/Hegesippus; vowel variant only."
+ },
+ {
+  "id": 904,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same vain Syracusan physician of 360 B.C. followed by cured patients dressed as gods; C/G OCR slip."
+ },
+ {
+  "id": 905,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Word-for-word same episcopal Basilicata town on the Basento with identical coordinates; PESO is a truncated PELOSO."
+ },
+ {
+  "id": 906,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same auricular-tube hearing instrument cross-referencing Acoustics; Q/O OCR error."
+ },
+ {
+  "id": 907,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical one-line medical epithet for scurvy; I/U variant."
+ },
+ {
+  "id": 908,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical hexandria plant-genus entry under order Ensatae; PONTERERIA is a misprint of Pontederia."
+ },
+ {
+  "id": 909,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same island near Pulo-Condore with the forked 'asses ears' mountain seen by Macartney's squadron; one vowel differs."
+ },
+ {
+  "id": 910,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Peter Pomponatius, dwarf philosopher of Mantua b. 1462; POMPONIUS is a syllable-dropped misprint, not the Roman jurist."
+ },
+ {
+  "id": 911,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same definition of an appointed meeting place; REINDEVOUS is an OCR garbling of Rendezvous."
+ },
+ {
+  "id": 912,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same French town on the Saudre with Caesar's tower and woollen manufacture; updated population, same place."
+ },
+ {
+  "id": 913,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Cumberland village with the Whit-Monday fortnightly fair; HILL/MILL single-letter slip."
+ },
+ {
+  "id": 914,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical half-bath definition; B/P variant of semicupium."
+ },
+ {
+  "id": 915,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the vermes/intestina worm genus Sipunculus; one is the cross-reference form, F/P OCR slip."
+ },
+ {
+  "id": 916,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same legal definition from French seigneurie of a manor or lordship, including seignory in gross; spelling variant."
+ },
+ {
+  "id": 917,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Gaspar Tagliacozzi, Bologna surgeon b. 1553 who wrote on grafting noses; both spellings are corruptions of the same name."
+ },
+ {
+  "id": 918,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the church father Theodoret, bishop of Cyrus in Syria c. 420, pupil of Chrysostom; rewritten but same person."
+ },
+ {
+  "id": 919,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the sixth-ranked Swiss canton bounded by Lucerne and Bern; UNDERWALDEN is the fuller form."
+ },
+ {
+  "id": 920,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Hesse district on the Maine comprehending Hanau and Nassau; I/T transposition."
+ },
+ {
+  "id": 921,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Wittenberg text (university of Melanchthon, Luther's preaching); WITZENBERG is a misprint."
+ },
+ {
+  "id": 922,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical holy-water vessel entry; PERIPHANTERIUM is a mangled perirrhanterium."
+ },
+ {
+  "id": 923,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical flamens' sacrificial table definition; B/D OCR slip."
+ },
+ {
+  "id": 924,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical prosody definition of a complete verse (acatalectic); P/C misprint."
+ },
+ {
+  "id": 925,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Jesuit fathers advising the general; DJ/DY OCR variant."
+ },
+ {
+  "id": 926,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same flamens' table entry; Latin singular ADSIDELLA vs plural ADSIDELAE."
+ },
+ {
+  "id": 927,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical discussion of the aetherial regions above the element of fire; -EAL/-IAL spelling variant."
+ },
+ {
+  "id": 928,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on hoodwinked mounted gladiators; ANDABATZE is a ligature-mangled Andabatae."
+ },
+ {
+  "id": 929,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the kidney-vetch genus of the diadelphia decandria with species vulneraria; rewritten description of the same genus."
+ },
+ {
+  "id": 930,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of apaedeusia and Huet's apedeutes; transposed-vowel variant."
+ },
+ {
+  "id": 931,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical description of the Apennine ridge from Liguria to Reggio; single/double-P variant."
+ },
+ {
+  "id": 932,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Scots-law action of apprising superseded by adjudication; Y/I spelling."
+ },
+ {
+  "id": 933,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Martin de Azpilcueta, Doctor of Navarre b. 1491; C/Q variant."
+ },
+ {
+  "id": 934,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical definition of want of proportion / incommensurables; doubled-letter variant."
+ },
+ {
+  "id": 935,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same St Abb's Head promontory with identical coordinates and shore description; doubled-S misprint."
+ },
+ {
+  "id": 936,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ABLA is a town on the river Almeria in Granada, Spain; ABLAC is a Swabian river falling into the Danube \u2014 different subjects."
+ },
+ {
+  "id": 937,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ADEA is a province on the east coast of Africa (Adel); ADEIA is an Athenian legal indemnity \u2014 different subjects."
+ },
+ {
+  "id": 938,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "ADZE is a cooper's cutting tool; ADZEL is a town in Livonia on the river Aa \u2014 different subjects."
+ },
+ {
+  "id": 939,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry for the Hainault town Ath on the Dender; double/single-E variant."
+ },
+ {
+  "id": 940,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same eye distemper amaurosis from insensibility of the retina; both are corruptions of the same headword."
+ },
+ {
+  "id": 941,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical rhetorical figure of retorting a charge; syllable-dropped variant of antanagoge."
+ },
+ {
+  "id": 942,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical ancient-geography entry for the Dalmatian town now Cattaro, same citations and coordinates."
+ },
+ {
+  "id": 943,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on absolute power and the Athenian generals; -OR suffix variant."
+ },
+ {
+  "id": 944,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "BACH is the composer Johann Sebastian Bach; BACHA is a bailiwick town on the Werra in Saxe-Weimar \u2014 different subjects."
+ },
+ {
+  "id": 945,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Caspian port town of Shirvan on the Gulf of Ghilan, same coordinates; O/U transliteration variant."
+ },
+ {
+  "id": 946,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same subject \u2014 the law and practice of bankruptcy \u2014 retitled and rewritten in EB.16."
+ },
+ {
+  "id": 947,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antler-branch definition; bes-antler with an OCR letter slip."
+ },
+ {
+  "id": 948,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antler-branch definition; bes/bez-antler misprinted."
+ },
+ {
+  "id": 949,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Cavan town on the river Erne with identical coordinates; BEETURBET is a misprint."
+ },
+ {
+  "id": 950,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Sligo town entry with identical coordinates; doubled-L variant."
+ },
+ {
+  "id": 951,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Isaac de Benserade, French poet favoured by Richelieu and Mazarin; long-s read as F."
+ },
+ {
+  "id": 952,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical antler-branch definition; bes/bet are misprints of the same term."
+ },
+ {
+  "id": 953,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry for Buntzlau in Silesia on the Bobar; L/I OCR swap."
+ },
+ {
+  "id": 954,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Lower Saxony town entry subject to the Danes; E/C OCR slip."
+ },
+ {
+  "id": 955,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical muscle cross-reference to the Anatomy table; I/L swap."
+ },
+ {
+  "id": 956,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical bord-lode tenant service definition; hyphenation variant only."
+ },
+ {
+  "id": 957,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Rene le Bossu, canon of St Genevieve b. 1631; diacritic variant."
+ },
+ {
+  "id": 958,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical bird-net (ballier) description with the same mesh sizes; capitalisation variant."
+ },
+ {
+  "id": 959,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Edward Brerewood, Gresham astronomy professor b. 1565; BREWERWOOD is an OCR expansion."
+ },
+ {
+  "id": 960,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Languedoc carding-instrument entry; -ES/-US ending variant."
+ },
+ {
+  "id": 961,
+  "decision": "merge",
+  "confidence": "medium",
+  "reason": "Both denote Kashmir \u2014 EB.1 describes the capital city of the same-named Mogul province the later editions describe; same toponym, article rescoped."
+ },
+ {
+  "id": 962,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both describe Coele-Syria, the hollow valley between Libanus and Anti-Libanus; E/O transliteration variant."
+ },
+ {
+  "id": 963,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Motacilla species cross-reference; F/P misprint."
+ },
+ {
+  "id": 964,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same definition of a woman prostituting herself to people of rank; EB.1 short form, later expanded; spelling variant."
+ },
+ {
+  "id": 965,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Malabar-coast town 15 miles south of Bombay taken by the Portuguese in 1507; vowel variant."
+ },
+ {
+  "id": 966,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "CHAR is a fish, a species of Salmo; CHARA is a botanical genus of the cryptogamia algae \u2014 different subjects."
+ },
+ {
+  "id": 967,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical sea-language phrase about a broad-bowed ship; hyphenation variant."
+ },
+ {
+  "id": 968,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Persian town Darab-Guierd with the orange and lemon groves; B/D final-letter slip (province misattributed in one)."
+ },
+ {
+  "id": 969,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same festival of Diana Dictynna commemorating the nymph caught in a fisherman's net; M/N variant."
+ },
+ {
+  "id": 970,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical account of the Apollinarist name for those separating understanding from soul; garbled Latin plural."
+ },
+ {
+  "id": 971,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both Dorpat in Livonia on the Embach (Ambeck/Eimbec); shorter EB.1 entry, same town."
+ },
+ {
+  "id": 972,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "DIOCLEIA is a Megarian spring solemnity for the hero Diocles; DIOCLESIAN is the Roman emperor and his era \u2014 different subjects."
+ },
+ {
+  "id": 973,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the three Furies as ministers of divine vengeance; ligature-stripped variant."
+ },
+ {
+  "id": 974,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same heraldic term for nightshade used for sable; DWALE is the fuller spelling."
+ },
+ {
+  "id": 975,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the bull's blood of the taurobolia; transposed-letter variant."
+ },
+ {
+  "id": 976,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Esquiline, one of the seven hills of Rome, citing Varro; ligature variant."
+ },
+ {
+  "id": 977,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical polyandria plant-genus cross-reference; Y/I variant."
+ },
+ {
+  "id": 978,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both snippets define the flea-bitten horse colour \u2014 the FLEA-keyed record is the same Flea-bitten subentry."
+ },
+ {
+  "id": 979,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Gangotri pilgrimage site on the upper Ganges with the small temple; transliteration variant."
+ },
+ {
+  "id": 980,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical four-foot box gauging-rod description; capitalisation variant."
+ },
+ {
+  "id": 981,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical Courland town on the Weia with identical coordinates; vowel variant of Goldingen."
+ },
+ {
+  "id": 982,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of Gelo(n), tyrant of Syracuse 484 B.C., victor at Himera; Latin nominative variant."
+ },
+ {
+  "id": 983,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical diadelphia genus entry (order Papilionaceae) with the same run-on Geoffrey of Monmouth text; spelling variant."
+ },
+ {
+  "id": 984,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of the dragoman Bobowski at the Grand Signior's court; I/L OCR slip."
+ },
+ {
+  "id": 985,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same cicada 'harvest-fly' of Italy erroneously thought a grasshopper; capitalisation variant."
+ },
+ {
+  "id": 986,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical manchineel-tree genus entry; D/P OCR slip."
+ },
+ {
+  "id": 987,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry for Mount Horeb beside Sinai; HOEB dropped a letter."
+ },
+ {
+  "id": 988,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry on the Greek particle meaning under; doubled-P misprint."
+ },
+ {
+  "id": 989,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical derivation of the ancient name of Ireland from Inis Bheal; I/L terminal swap."
+ },
+ {
+  "id": 990,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same place near Bath in Somersetshire with the October cattle fair; spelling variant of Lansdown."
+ },
+ {
+  "id": 991,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical life of George Lord Lyttelton b. 1700 with the midwife anecdote; spelling variant."
+ },
+ {
+  "id": 992,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both the capital of Upper Austria on the Danube with castle on a hill; rewritten later but same city."
+ },
+ {
+  "id": 993,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "LOXA is a province of Colombia famous for cinchona; LOXIA is a genus of birds of the order passeres \u2014 different subjects."
+ },
+ {
+  "id": 994,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Both manganese / magnesia nigra, the glass-makers' soap; same substance, later entry condensed to a cross-reference."
+ },
+ {
+  "id": 995,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same ship's mat of beaten rope-yarn protecting the yards; terminal-letter variant."
+ },
+ {
+  "id": 996,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same Megalesian games for Cybele on 12 April with the Galli procession; vowel misprint."
+ },
+ {
+  "id": 997,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Same ancient bridge-name identified with Maastricht on the Meuse, identical coordinates; ligature/accent variant."
+ },
+ {
+  "id": 998,
+  "decision": "merge",
+  "confidence": "high",
+  "reason": "Identical entry for the Chinese port Ning-po (Liampo) opposite Japan; F/P OCR slip."
+ },
+ {
+  "id": 999,
+  "decision": "no_merge",
+  "confidence": "high",
+  "reason": "NYON is a Swiss town on Lake Geneva (N. lat. 46.24); NYONS is a town of Dauphine in France (N. lat. 44.28) \u2014 different places."
+ }
+]
