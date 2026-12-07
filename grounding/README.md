@@ -265,10 +265,54 @@ lead) when the precision matters.
 
 **Not reached.** 521 commodities have no name in common with a headword, and 223 more have candidates but no
 accepted link. Trade articles under period names the vocabulary lacks (ARRACK, CYDER, KERSEY, TOKAY, PETROLEUM)
-are not candidates; a second pass from those articles is the next step.
+are not candidates; the second pass below starts from those articles.
 
-**In git:** the script; `commodities/items.jsonl` (index → commodity and its candidate versions with their
+**In git (first pass):** the script; `commodities/items.jsonl` (index → commodity and its candidate versions with their
 refs and openings), `commodities/decisions.jsonl` (every decision, with the model), `commodities/usage.jsonl`
 (tokens and cost per batch); `commodity_links.tsv` and `commodity_links_review.tsv`. Rebuild with
 `ground_commodities.py candidates`, then `apply`; `candidates` must see the same article data and gazetteer,
 because decisions are keyed by the index it assigns.
+
+### Second pass: from the articles to the vocabulary (2026-12-07)
+
+`scripts/ground_commodities_articles.py` starts from the articles. **Pool:** every version of a lineage tagged
+`thing` or `species_taxon` in technology and trades, mineralogy, commerce, chemistry, agriculture, botany,
+medicine, zoology or domestic life, at least 60 characters, that no first-pass link reached: 16,827 versions
+(9,843 things, 6,984 taxa) of 8,460 lineages.
+
+**Step A (read).** Qwen4 35B-A3B (reasoning `low`) says of each version whether it is about a traded good
+(`commodity`), a plant, animal or mineral whose products were traded (`source`), or neither; names the goods as a
+customs ledger would; and gives up to two of the vocabulary's 44 commodity groups. Each group is shown with up to
+eight of its shortest concept labels: with the bare group names the model misplaced groups (a woollen stuff in
+wood pulp and fuel, a cheese in stimulant beverages; that pilot is kept as `a_decisions_pilot_bare_groups.jsonl`);
+with the examples, all ten goods of the 120-version pilot were placed right. Result: commodity 425 high / 338
+medium / 399 low, source 77 / 163 / 189, not trade 15,236. Three batches came back empty and some article ids were
+mangled; the 651 undecided versions were rerun in smaller batches until none was left.
+
+**Step B (match).** Per group, the versions step A placed there at high or medium confidence (1,103 group–article
+pairs, 62 batches) are matched against that group's concepts only, with the relations of the first pass; a good
+with no concept that is the same good is named in `new_good`. Relations given: about 325 high / 139 medium / 35
+low; broader 38 / 210 / 198; narrower 154 / 169 / 119; source 194 / 42 / 37.
+
+**Results.** `commodity_links_from_articles.tsv` (high and medium, same columns as `commodity_links.tsv` plus the
+group and the goods step A named): **2,369 rows, 817 versions, 346 concepts, 69 of them not reached by the first
+pass** (1,923 concepts reached by either). Low: `commodity_links_from_articles_review.tsv`, 799 rows. A random
+reading of 30 links found them right (KERSEY → Woollen Manufactures Cloths, narrower; MUSCADINE → Wine, narrower;
+ADATAIS → Piece Goods of India Muslin; AMBERGREASE → Ambergris; SANDARACH → Realgar, the old name of the mineral;
+MALALEUCA → Cajeput Oil, source).
+
+`commodity_new_goods.tsv` lists the goods the model found no concept for, one row per name (261 names from 619
+group–article rows), with the headwords, editions, versions and any concepts it linked as broader. It is a list of
+leads for the vocabulary, mostly period sorts of cloth (batiste, cassimeres, rateen, abrokani), drugs and earths
+(Terra Lemnia, elaterium), drinks (usquebaugh, rack, stum) and minerals (corundum). 22 names are already in the
+gazetteer (`in_vocabulary_as`): step A put those articles in another group (Myrrh, Storax, Isinglass), so step B
+never saw the concept; a rerun in the right group would link them. Other names will be in the vocabulary under
+another spelling (Areca Nuts as Betel Nut). Read it before adding anything.
+
+Spend for the second pass: US$ 0.60 (pilots included).
+
+**In git (second pass):** the script; `commodities_articles/pool.jsonl` (versions with refs and openings),
+`a_decisions.jsonl`, `b_decisions.jsonl` (keyed by version id, and group for B), the bare-groups pilot,
+`usage.jsonl`; the three TSVs. Batches and logs are ignored. Rebuild with `pool`, `a-batches`, `a-run`,
+`b-batches`, `b-run`, `apply`; `pool` must see the same article data and first-pass links, because version ids
+follow the records of each lineage.

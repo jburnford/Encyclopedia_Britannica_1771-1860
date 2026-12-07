@@ -143,28 +143,8 @@ def cmd_candidates(args):
             for k in keys(norm(w[-1])) | keys(norm(w[0])):
                 add(c, k, "one_word")
 
-    lins = sorted({k for _, k in pairs})
-    recs = con.execute("""select a.ref, a.eb, a.headword, a.base_headword, a.char_count, a.lineage_key, t.body
-                          from articles a join article_text t using (ref)
-                          where a.lineage_key in (select unnest(?)) and not a.is_cross_reference
-                            and a.char_count >= 40""", [lins]).fetchall()
-    versions = defaultdict(dict)  # lineage -> opening key -> version
-    for ref, eb, hw, base, chars, lk, body in sorted(recs, key=lambda r: EDITION_YEAR[r[1]]):
-        if not ({norm(hw), norm(base)} & ({lk} | keys(lk) | {lk + "S", lk + "ES"})):
-            continue  # a compound headword filed under the lineage (BLACK SEA under BLACK)
-        text = re.sub(r"\s+", " ", body or "")
-        vkey = re.sub(r"[^a-z]", "", text.lower())[:70]
-        v = versions[lk].setdefault(vkey, {"headword": hw, "refs": [], "years": [], "chars": 0, "opening": text[:OPENING]})
-        v["refs"].append(ref)
-        v["years"].append(EDITION_YEAR[eb])
-        v["chars"] = max(v["chars"], chars)
-    vid = {}
-    for lk, vs in versions.items():
-        for n, v in enumerate(vs.values(), 1):
-            v["a"] = f"{lk}~{n}"
-            v["domain"] = tags.get(lk, ("", ""))[0]
-            v["entity_type"] = tags.get(lk, ("", ""))[1]
-            vid[v["a"]] = v
+    versions = article_versions(con, sorted({k for _, k in pairs}), tags)
+    vid = {v["a"]: v for vs in versions.values() for v in vs.values()}
 
     out = wdir(args)
     by_c = defaultdict(list)
@@ -185,6 +165,31 @@ def cmd_candidates(args):
             n += len(cands)
     print(f"{len(by_c)} concepts, {n} (concept, version) candidates, {len(vid)} versions "
           f"of {len(versions)} lineages; by match: {dict(Counter(pairs.values()))}")
+
+
+def article_versions(con, lineage_keys, tags, min_chars=40):
+    """lineage -> {opening key -> version}: the records of a lineage whose openings agree (first 70 letters),
+    in edition order; cross-references and compound headwords filed under the lineage are left out."""
+    recs = con.execute("""select a.ref, a.eb, a.headword, a.base_headword, a.char_count, a.lineage_key, t.body
+                          from articles a join article_text t using (ref)
+                          where a.lineage_key in (select unnest(?)) and not a.is_cross_reference
+                            and a.char_count >= ?""", [list(lineage_keys), min_chars]).fetchall()
+    versions = defaultdict(dict)
+    for ref, eb, hw, base, chars, lk, body in sorted(recs, key=lambda r: EDITION_YEAR[r[1]]):
+        if not ({norm(hw), norm(base)} & ({lk} | keys(lk) | {lk + "S", lk + "ES"})):
+            continue  # a compound headword filed under the lineage (BLACK SEA under BLACK)
+        text = re.sub(r"\s+", " ", body or "")
+        vkey = re.sub(r"[^a-z]", "", text.lower())[:70]
+        v = versions[lk].setdefault(vkey, {"headword": hw, "refs": [], "years": [], "chars": 0, "opening": text[:OPENING]})
+        v["refs"].append(ref)
+        v["years"].append(EDITION_YEAR[eb])
+        v["chars"] = max(v["chars"], chars)
+    for lk, vs in versions.items():
+        for n, v in enumerate(vs.values(), 1):
+            v["a"] = f"{lk}~{n}"
+            v["domain"] = tags.get(lk, ("", ""))[0]
+            v["entity_type"] = tags.get(lk, ("", ""))[1]
+    return versions
 
 
 def load_items(args):
@@ -256,13 +261,13 @@ def merge(args, rows, executor, usage):
     return st
 
 
-def call_api(args, key, batch):
+def call_api(args, key, batch, instructions=INSTRUCTIONS, schema=SCHEMA):
     import urllib.request
     body = {"model": args.model, "temperature": 0,
-            "messages": [{"role": "system", "content": INSTRUCTIONS},
+            "messages": [{"role": "system", "content": instructions},
                          {"role": "user", "content": json.dumps(batch, ensure_ascii=False)}],
             "response_format": {"type": "json_schema", "json_schema": {"name": "decisions", "strict": True,
-                                                                       "schema": SCHEMA}},
+                                                                       "schema": schema}},
             "usage": {"include": True}}
     if args.reasoning == "off":
         body["reasoning"] = {"enabled": False}

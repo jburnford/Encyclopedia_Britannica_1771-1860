@@ -55,3 +55,6 @@ grounding/place_review_queue.tsv
 # commodity linking: batches are rebuilt from grounding/commodities/items.jsonl
 grounding/commodities/batches/
 grounding/commodities/*.log
+grounding/commodities_articles/a_batches/
+grounding/commodities_articles/b_batches/
+grounding/commodities_articles/*.log
