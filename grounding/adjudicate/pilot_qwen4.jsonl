@@ -1,0 +1,80 @@
+{"i": 5600, "sense_id": "HOOD#1", "choice": "none", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5601, "sense_id": "HOOD#2", "choice": "none", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5602, "sense_id": "HOODI", "choice": "none", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5603, "sense_id": "HOOKE#1", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5604, "sense_id": "HOOKE#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5605, "sense_id": "HOOKER", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5606, "sense_id": "HOOKS", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5607, "sense_id": "HOORN#1", "choice": "Q9938", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5608, "sense_id": "HOORN#2", "choice": "Q1628286", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5609, "sense_id": "HOORN#3", "choice": "Q9938", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5610, "sense_id": "HOPE#1", "choice": "none", "conf": "medium", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5611, "sense_id": "HOPE#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5612, "sense_id": "HOR#1", "choice": "Q2915115", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5613, "sense_id": "HOR#2", "choice": "Q2915115", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5614, "sense_id": "HOREB", "choice": "none", "conf": "medium", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5615, "sense_id": "HORESTI", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5616, "sense_id": "HORIZONTAL", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5617, "sense_id": "HORN", "choice": "none", "conf": "high", "modern_name": "Cape Horn", "country": "Chile", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5618, "sense_id": "HORNBERG", "choice": "Q507581", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5619, "sense_id": "HORNCASTLE", "choice": "Q1628403", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5620, "sense_id": "HORNDON", "choice": "none", "conf": "medium", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5621, "sense_id": "HORNE", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5622, "sense_id": "HORNECK", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5623, "sense_id": "HORNSEY#1", "choice": "none", "conf": "medium", "modern_name": "Hornsea", "country": "United Kingdom", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5624, "sense_id": "HORNSEY#3", "choice": "Q2454407", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5625, "sense_id": "HORNSEY#4", "choice": "Q2454407", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5626, "sense_id": "HOUGHTON", "choice": "Q2326854", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5627, "sense_id": "HOUGHTONLESPRING", "choice": "Q2326854", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5628, "sense_id": "HOUNSLOW", "choice": "Q2022317", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5629, "sense_id": "HOWARD", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5630, "sense_id": "HOWE", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5631, "sense_id": "HOY#1", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5632, "sense_id": "HOY#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5633, "sense_id": "HOY#3", "choice": "Q1139771", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5634, "sense_id": "HOYE", "choice": "Q168701", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5635, "sense_id": "HUBERT", "choice": "none", "conf": "high", "modern_name": "Saint-Hubert", "country": "Belgium", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5636, "sense_id": "HUDSON#2", "choice": "Q3140", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5637, "sense_id": "HUDSON#4", "choice": "Q1023499", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5638, "sense_id": "HUDSON#5", "choice": "Q3140", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 5639, "sense_id": "HUELVA#1", "choice": "Q95015", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2400, "sense_id": "BUENOSAYRES#3", "choice": "none", "conf": "high", "modern_name": "Buenos Aires Province", "country": "Argentina", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2401, "sense_id": "BUENRETIRO", "choice": "none", "conf": "medium", "modern_name": "Buen Retiro Palace", "country": "Spain", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2402, "sense_id": "BUG#1", "choice": "Q156237", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2403, "sense_id": "BUG#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2404, "sense_id": "BUGEN", "choice": "none", "conf": "low", "modern_name": null, "country": "Japan", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2405, "sense_id": "BUGIA#1", "choice": "Q59975", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2406, "sense_id": "BUGIA#2", "choice": "Q59975", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2407, "sense_id": "BUGIA#3", "choice": "Q233665", "conf": "medium", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2408, "sense_id": "BUHL#1", "choice": "none", "conf": "medium", "modern_name": null, "country": "Germany", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2409, "sense_id": "BUHL#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2410, "sense_id": "BUIS", "choice": "none", "conf": "low", "modern_name": "Buis-les-Baronnies", "country": "France", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2411, "sense_id": "BUKARI", "choice": "none", "conf": "low", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2412, "sense_id": "BUKHARIA#3", "choice": "Q5764", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2413, "sense_id": "BUKHARIA#4", "choice": "none", "conf": "low", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2414, "sense_id": "BULAC", "choice": "Q1003523", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2415, "sense_id": "BULAM#1", "choice": "none", "conf": "medium", "modern_name": "Boloma Island", "country": "Guinea-Bissau", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2416, "sense_id": "BULAM#2", "choice": "none", "conf": "medium", "modern_name": "Boloma Island", "country": "Guinea-Bissau", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2417, "sense_id": "BULGAR", "choice": "none", "conf": "medium", "modern_name": "Bolgar", "country": "Russia", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2418, "sense_id": "BULKAU", "choice": "none", "conf": "low", "modern_name": null, "country": "Austria", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2419, "sense_id": "BULKH#2", "choice": "none", "conf": "high", "modern_name": "Balkh", "country": "Afghanistan", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2420, "sense_id": "BULKH#3", "choice": "none", "conf": "high", "modern_name": "Balkh", "country": "Afghanistan", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2421, "sense_id": "BULL", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2422, "sense_id": "BULLA", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2423, "sense_id": "BULLEN", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2424, "sense_id": "BULLEYN", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2425, "sense_id": "BULLIALDUS", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2426, "sense_id": "BULLS", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2427, "sense_id": "BUNDE", "choice": "none", "conf": "medium", "modern_name": "Bünde", "country": "Germany", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2428, "sense_id": "BUNDER#1", "choice": "none", "conf": "medium", "modern_name": null, "country": "Iran", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2429, "sense_id": "BUNDER#2", "choice": "none", "conf": "high", "modern_name": "Bandar Abbas", "country": "Iran", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2430, "sense_id": "BUNKER", "choice": "none", "conf": "high", "modern_name": "Bunker Hill", "country": "United States", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2431, "sense_id": "BUOY", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2432, "sense_id": "BUQUOI", "choice": "none", "conf": "low", "modern_name": null, "country": "France", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2433, "sense_id": "BURCHAUSEN", "choice": "Q262669", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2434, "sense_id": "BURDEGALA#1", "choice": "Q1479", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2435, "sense_id": "BURDWAN", "choice": "Q808023", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2436, "sense_id": "BURELLI", "choice": "none", "conf": "low", "modern_name": null, "country": "Italy", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2437, "sense_id": "BUREN#3", "choice": "none", "conf": "medium", "modern_name": "Büren", "country": "Germany", "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2438, "sense_id": "BURG#1", "choice": "none", "conf": "low", "modern_name": null, "country": null, "executor": "api:qwen/qwen4-35b-a3b"}
+{"i": 2439, "sense_id": "BURG#2", "choice": "none", "conf": "low", "modern_name": "Viborg", "country": "Denmark", "executor": "api:qwen/qwen4-35b-a3b"}

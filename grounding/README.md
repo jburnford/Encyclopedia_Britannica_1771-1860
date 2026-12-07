@@ -1,0 +1,224 @@
+# Place grounding: Britannica articles → Wikidata
+
+First tier (deterministic, no web API) of linking the encyclopedia's place articles to
+Wikidata QIDs, against the local snapshot of **2026-11-09** (slim parquet on spark,
+`/mnt/data/jic823/wikidata/20261109/slim/`). The QIDs are the join key to the Open
+Empire ontology (`spark-drive-archive`: ports, places, polities).
+
+## Unit: the sense, not the lineage
+
+A lineage is keyed on the bare headword, so it pools homonyms: `KINGSTON` holds Jamaica,
+Kingston upon Thames, King's County, Kingston upon Hull and Kingston (Upper Canada / Canada
+West). Grounding therefore works on **senses**: records of one lineage that describe the same
+place, at most one per edition, linked by the similarity of their opening words and printed
+coordinates (`sense_id` = `KINGSTON#1` …). Clustering is deliberately strict, so one place
+can come out as two senses (RIGA's 1860 entry opens differently from 1771–1823); both are
+grounded separately and end up with the same QID.
+
+## Pipeline
+
+| step | script | where | output |
+|---|---|---|---|
+| 1. select place records, read place type, context, printed point, name forms; cluster senses | `scripts/ground_places_export.py` | local (needs `britannica.duckdb`) | `place_records.jsonl`, `place_senses.jsonl` |
+| 2. candidates from the snapshot + deterministic decision | `scripts/ground_places_match.py` | spark (venv `/mnt/data/jic823/wikidata/venv`) | `place_senses_wikidata.jsonl`, `place_record_qids.tsv`, `place_review_queue.tsv` |
+| 3. LLM adjudication of the review queue (tier 2, below) | `scripts/ground_places_adjudicate.py` | local (OpenRouter) | `place_senses_adjudicated.jsonl`, `place_record_qids_llm.tsv`, `place_identified_names.tsv` |
+| 3b. look up the modern names the model gave, adjudicate again (tier 3, below) | `scripts/ground_places_modern.py` (spark), then `ground_places_adjudicate.py --tier modern` | spark + local | `place_senses_modern.jsonl` → `place_senses_tier3.jsonl`, `place_record_qids_tier3.tsv` |
+| 3c. name the senses that never had a candidate, look the names up, adjudicate (tier 4, below) | `ground_places_adjudicate.py --tier naming`, `ground_places_modern.py --names place_identified_names_nc.tsv …`, `ground_places_adjudicate.py --tier modern_nc` | local + spark | `place_senses_tier4.jsonl`, `place_senses_modern_nc.jsonl` → **`place_senses_grounded.jsonl`, `place_record_qids_all.tsv`** (final, all tiers) |
+| 4. check against the port gazetteer's independently linked QIDs | `scripts/ground_places_eval.py` | local | printed report |
+
+Step 2 caches candidate tables as `_cand_*.parquet` (on spark); `--rebuild` drops them. A full
+run over the 122M-item snapshot takes under a minute.
+
+**Record selection.** Not redirects, and any of: a place type in the opening appositive
+(`RIGA, a large … town of …`), a printed latitude/longitude (parser of `extract_coords.py`, run
+on every record rather than one witness per place), or a `place` lineage tag. Openings that
+define a term (`in geography`, `in natural history`, `among the moderns`) and biographies
+without a place type or point are dropped.
+
+**Candidates.** (a) Snapshot items with coordinates whose English label, a label in any
+extracted language, an English/French alias, or an official/native name (P1448/P1705/P1813)
+normalises to a name key of the sense. Name keys are the headword, its `X, or Y` and
+parenthetical alternatives, Saint/San variants, and names the article itself gives (`now the
+MARITZA`, `properly LIVORNO`, `(Italian Livorno)`). (b) For senses with a printed point, items
+within ~80 km whose label is a close spelling (Jaro-Winkler ≥ 0.88, length within a quarter) —
+catches period spellings such as BOURBONNE LE BAINS, JUMIEGE, VALETTA, FREDERICKSTADT.
+
+**Evidence per candidate.** Place-type compatibility (the article's town / county / river /
+island / water / relief against the item's P31 class labels; stations, castles, ports as
+facilities, airports, shipwrecks, conferences and similar are excluded unless the article
+calls the place a fort or castle); the article's context names (`a town of Ireland, in the
+province of Leinster`) against the item's description and its P131 / P17 labels, with a table
+of period names (Livonia → Latvia/Estonia, Hindostan → India, Lucania → Basilicata …);
+distance to the printed point; sitelinks.
+
+**Accept rules** (each accepted sense records which one, in `method`):
+
+| method | rule |
+|---|---|
+| `name+printed_coords` | same-name item of a compatible type within 75 km of the printed point, no comparable rival within 30 km |
+| `spelling+printed_coords` | close-spelling item of a compatible type within 30 km, no rival |
+| `name+context` | top same-name item matches the article's context, leads the next by ≥ 1.0, printed point (if any) within 300 km; a match only at country level (`England`, `Italy`) needs ≥ 10 sitelinks |
+| `name+prominence` | no context conflict, compatible type, ≥ 40 sitelinks and 4× the next same-name item |
+| `name+unique` | the only same-name item of the right type, and the article gives no context |
+| `lineage_sibling` | a sense left in review whose own candidates include the one QID accepted elsewhere in its lineage, same type, context agrees below country level |
+
+Everything else goes to `place_review_queue.tsv` with its top candidates. `multi` = the article
+names several places (`DEE, the name of several rivers`), never grounded to one item.
+
+## Results (run of 2026-12-06)
+
+- 60,596 records → **25,693 senses** in 17,836 lineages; 3,603 senses carry a printed point.
+- **7,589 senses accepted (29.5%)** → **19,511 article records** with a QID, **5,525 distinct
+  QIDs**. By type: settlement 5,622 · admin 934 · island 396 · river 288 · relief 162 · water 75.
+- By method: name+context 5,525 · name+printed_coords 1,483 · spelling+printed_coords 315 ·
+  lineage_sibling 160 · name+prominence 80 · name+unique 26.
+- Review 11,207 (with candidates) · no candidate 6,784 · multi 113.
+- Records with a QID by edition: EB.1 1,353 · EB.4 1,980 · EB.5 2,367 · EB.7 12 · EB.9 2,453 ·
+  EB.10 2,485 · EB.11 2,519 · EB.12 43 · EB.15 2,890 · EB.16 3,409.
+
+### Checks
+
+- **Port gazetteer gold set** (`ground_places_eval.py`): where a grounded sense and a port with
+  a QID name the same place, **511 agree, 21 differ**. Of the 21, five are river articles
+  correctly grounded to the river (Calabar, Miramichi, Chagres …), several are granularity
+  (Uppsala Municipality vs Uppsala, Seville, Malacca state vs city, Porto) or ours is the better
+  item (Calcutta → Kolkata rather than Kolkata district, Mostaganem town rather than province,
+  Tor Bay); about five are errors (Banff → Scottish parish item, Bonaire, Cape Coast Castle →
+  Cape Coast).
+- **Random samples** read by hand: name+context 30/30 correct (after the country-level rule;
+  before it 2 of 22 were wrong), name+printed_coords 8/8, spelling+printed_coords 8/8.
+  The prominence and sibling rules were tightened after samples showed 3/10 and 2/10 errors
+  (ABERE "in the deserts of Arabia" → a French commune; PALAIS in Lower Navarre → Le Palais in
+  Brittany); they were not re-sampled after the change and now accept 240 senses together.
+- Known granularity choice: where Wikidata has both a city and its municipality or parish,
+  the more prominent item of the article's type usually wins, but not always.
+
+## Tier 2: LLM adjudication of the review queue (2026-12-07)
+
+`scripts/ground_places_adjudicate.py` packs the 11,207 review senses into 281 batches of 40
+(`grounding/adjudicate/batches/`; headword, editions, place type, printed point, one or two
+openings, up to 8 candidates with description, coordinates, distance and sitelinks). For each
+sense the model returns a candidate QID, `none` or `not_place`, a confidence, and — for
+`none` — the place's modern name and country. Decisions are keyed by a global index; the sense
+id and the allowed QIDs come from `items.jsonl`, and a QID outside the sense's own candidates
+is rejected. `apply` accepts `high` and `medium` choices (`method` =
+`llm_adjudicated:high|medium`) and writes `place_senses_adjudicated.jsonl`,
+`place_record_qids_llm.tsv` (all accepted records, both tiers) and
+`place_identified_names.tsv`.
+
+**Model choice (pilot on batches 0060 and 0140, read by hand):** Claude Sonnet agents 0 wrong
+links, 28 accepted; `qwen/qwen4-35b-a3b` on OpenRouter accepted 27, all the same QIDs as
+Sonnet (it declined one, BUHL); local `qwen3-next:80b` on spark 2–4 wrong links per 40 and
+~10 min per batch. The full run used `qwen/qwen4-35b-a3b` (24 parallel requests, ~25 min,
+US$2.09 including the pilot; executor recorded per decision).
+
+**Result:** 5,016 more senses accepted (high 4,185, medium 831); 2,380 marked `not_place`
+(biographies, terms, ship parts, peoples); 3,811 stay in review (3,671 `none`, 140
+low-confidence). Totals with tier 1: **12,605 senses accepted → 30,555 article records with a
+QID, 8,428 distinct QIDs.** Records by edition: EB.1 2,144 · EB.4 2,969 · EB.5 3,571 · EB.7 37 ·
+EB.9 3,697 · EB.10 3,754 · EB.11 3,800 · EB.12 159 · EB.15 4,917 · EB.16 5,507.
+
+**Checks.** Random sample of 30 LLM accepts: 28 correct; ANDENES ("an island") went to the
+town rather than Andøya, and Anglesey (county) / Astracan (province) went to the island and
+the modern oblast — granularity rather than wrong places. Port gazetteer
+(`ground_places_eval.py --senses grounding/place_senses_adjudicated.jsonl`): LLM-tier senses
+agree 236, differ 22. Most of the 22 are granularity (town vs municipality, district or
+arrondissement; island vs archipelago; Gijón vs "Xixón City") or the historical item
+(Batavia, Königsberg, Coringa rather than Kakinada); a few are wrong (Ajaccio →
+arrondissement, Kuopio → province). Overall: agree 702, differ 36.
+
+## Tier 3: candidates from the modern names (2026-12-07)
+
+For 2,388 tier-2 `none` senses the model named the place as it is known today
+(`place_identified_names.tsv`). `scripts/ground_places_modern.py` (spark, ~30 s) looks each
+name up in the snapshot (English label, any extracted-language label, alias; items with
+coordinates), keeps items whose P17 or description matches the stated present country and
+whose class fits the article's place type (compat ≥ 0.3, within 800 km of a printed point),
+and writes them as new review senses, `place_senses_modern.jsonl`: 2,009 senses got
+candidates, 125 names had no hit, 254 none in the right country.
+
+The names are guesses (GHARA, the joint Beas–Sutlej, was given as Panjnad further down;
+SANGA in Kyushu as Sasebo; Cook's Hood Island as Tahuata, which is Fatu Huku), so the
+candidates go through the same adjudication again
+(`ground_places_adjudicate.py --tier modern …`), with a note that the candidates came from a
+guessed name and must fit the article's own description; the earlier guess is not shown.
+`apply --tier modern --accept high` starts from `place_senses_adjudicated.jsonl` and writes
+`place_senses_tier3.jsonl` and `place_record_qids_tier3.tsv` (`method` = `llm_modern_name:high`).
+
+Only `high` is accepted in this tier: in a hand sample of 30 accepts, all 25 `high` were right
+(Caraman → Karaman, Cherso → Cres, Zombor → Sombor, Jagerndorf → Krnov, Sarum → Old Sarum,
+Basque/Labour → Labourd, Geby → Gebze), while of 5 `medium` two were wrong (CHIAPAS → Chiapa de
+Corzo where the text describes the Spanish seat, SANGA → Sasebo) and two were the wrong level
+(Leipzig circle → modern Leipzig District, Silhet district → Sylhet Division). Port gazetteer:
+13 agree, 7 differ, none of them wrong on our side (town vs port, castle or ancient-site item;
+HALMSTAD#1–2 are the county articles; MITYLENE#2 is the island). One shows a gazetteer error:
+`oep:port_wisbeach` is linked to Lode (Q1925664), with Lode's coordinates, instead of Wisbech
+(Q1012031).
+
+**Result:** 1,392 more senses accepted (US$0.3); totals after tier 3: 13,997 senses, 33,340
+records, 9,184 QIDs; port gazetteer agree 714, differ 43.
+
+## Tier 4: senses that never had a candidate (2026-12-07)
+
+The 6,784 `no_candidate` senses (period spellings and transliterations: ALBOURG, BOSNASERAJO,
+OOJAIN, Hindustani towns) went first through a **naming** pass
+(`ground_places_adjudicate.py --tier naming`, separate instructions, no candidates): for each
+article, `none` (a place) or `not_place`, and the present name in Wikipedia-title form, the
+present country and a confidence. `not_place` is recorded (`llm_naming`) but does not change
+the status in this tier, because the model gives it low confidence for real places too
+(CORONÆ). Reasoning matters here: with reasoning off the model invents confident names
+(Coopang → Kefamenanu for Kupang, Copraja → Palmaria for Capraia), and the non-reasoning
+`qwen/qwen3-235b-a22b-2507` does the same (Corbey → Corby, invented Indian towns). The run used
+`qwen/qwen4-35b-a3b` with `--reasoning low` (US$ 2.75; a few batches that stalled were rerun
+in pieces of 10). Result: 2,776 named (1,834 high, 702 medium, 240 low), 2,335 left unnamed,
+1,673 flagged `not_place`.
+
+The names (`place_identified_names_nc.tsv`) were looked up as in tier 3
+(`ground_places_modern.py --names place_identified_names_nc.tsv --base place_senses_tier4.jsonl
+--out place_senses_modern_nc.jsonl`): 2,449 senses got candidates, 180 names had no hit, 147
+none in the right country. They were then adjudicated as in tier 3 (`--tier modern_nc`, with the
+guessed-name note) and applied with `--accept high`, starting from `place_senses_tier4.jsonl`.
+
+**Result:** 1,910 more senses accepted (`llm_modern_name:high`); 309 `medium` and 48 `low`
+choices kept in `adjudicate_modern_nc/decisions.jsonl` but not applied. Hand sample of 30
+accepts: 30 correct (Schassburg → Sighișoara, Clausenburg → Cluj-Napoca, Elsimburg →
+Helsingborg, Magadoxo → Mogadishu, Crocceus/Hoambo → Yellow River, Alduabis → Doubs,
+Spoletto duchy → Duchy of Spoleto, Namacul → Namakkal). Port gazetteer: 7 agree, 1 differs
+(Orotava: municipality vs town item).
+
+## Totals, all tiers
+
+**15,907 senses accepted → 36,734 article records with a QID, 10,136 distinct QIDs** (from
+7,589 / 19,511 / 5,525 after tier 1). Records by edition: EB.1 2,771 · EB.4 3,460 · EB.5 4,230 ·
+EB.7 49 · EB.9 4,367 · EB.10 4,433 · EB.11 4,482 · EB.12 166 · EB.15 6,292 · EB.16 6,484.
+By method: name+context 5,525 · llm_adjudicated:high 4,185 · llm_modern_name:high 3,302 ·
+name+printed_coords 1,483 · llm_adjudicated:medium 831 · spelling+printed_coords 315 ·
+lineage_sibling 160 · name+prominence 80 · name+unique 26. Port gazetteer overall: agree 721,
+differ 44. OpenRouter spend for tiers 2–4: US$ 5.82.
+
+## What is left
+
+- **Review (2,419)** and **no candidate (4,874)** remain ungrounded: the model's choice was
+  below the accept level, it could not name the place (many Hindustani towns), the name had no
+  snapshot item, or the article is not about a place. 583 `medium` choices (tiers 3 and 4) are
+  kept in the decisions files and could be read by hand. The Wikidata MCP vector search is the
+  remaining tool for the unnamed ones; not the REST API.
+- Printed coordinates are sometimes wrong (LEGHORN parses at 0.18°E and 6.08°W);
+  `coord_verdicts.json` has corrections for 716 places but is not used yet. A far point sends a
+  sense to review; it never vetoes on its own.
+
+## What is kept in git
+
+The final outputs, `place_senses_grounded.jsonl` (every sense with its status, method, QID, candidates and the
+model's decisions) and `place_record_qids_all.tsv` (one row per accepted article record); the model's modern
+names (`place_identified_names.tsv`, `place_identified_names_nc.tsv`); and for each LLM tier its `items.jsonl`
+(index → sense and allowed QIDs) and `decisions.jsonl` (every decision, with the model that made it), plus the
+pilot decisions the model comparisons above rest on. The intermediate tier files are ignored and regenerated:
+`ground_places_export.py` (local), `ground_places_match.py` and `ground_places_modern.py` (spark, snapshot of
+2026-11-09), then `ground_places_adjudicate.py batches|apply --tier …` in the order review, modern, naming,
+modern_nc. `batches` must be rebuilt from the same inputs before `apply`, because decisions are keyed by the
+index it assigns.
+
+Article references (`file:line`) are lines of the `article_data/*.jsonl` files as committed in 7c25d76
+("Article data: repairs made since 1 August"); a later change to those files that adds or removes lines moves
+them.

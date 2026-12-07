@@ -1,0 +1,40 @@
+{"i": 2000, "sense_id": "CONNOISSEUR", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2001, "sense_id": "CONOVUM", "choice": "none", "conf": "high", "modern_name": "Caerhun", "country": "United Kingdom", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2002, "sense_id": "CONSTANTINOGRADE", "choice": "none", "conf": "high", "modern_name": "Konstantinograd", "country": "Ukraine", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2003, "sense_id": "CONSTERNATION", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2004, "sense_id": "CONTANAGUR", "choice": "none", "conf": "high", "modern_name": "Kantanka", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2005, "sense_id": "CONTEMPT", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2006, "sense_id": "CONTINGENT", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2007, "sense_id": "CONVALESCENCE", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2008, "sense_id": "COOCH", "choice": "none", "conf": "high", "modern_name": "Cooch Behar", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2009, "sense_id": "COOLOOR", "choice": "none", "conf": "high", "modern_name": "Kulur", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2010, "sense_id": "COOMTA", "choice": "none", "conf": "high", "modern_name": "Kumta", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2011, "sense_id": "COOPANG", "choice": "none", "conf": "high", "modern_name": "Kupang", "country": "Indonesia", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2012, "sense_id": "COOSERAH", "choice": "none", "conf": "high", "modern_name": "Kusaura", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2013, "sense_id": "COPIATA", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2014, "sense_id": "COPRAJA", "choice": "none", "conf": "low", "modern_name": "Pianosa", "country": "Italy", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2015, "sense_id": "CORACHIE", "choice": "none", "conf": "high", "modern_name": "Karachi", "country": "Pakistan", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2016, "sense_id": "CORADGE", "choice": "none", "conf": "high", "modern_name": "Nahr al-Kabir", "country": "Syria", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2017, "sense_id": "CORAN#1", "choice": "none", "conf": "high", "modern_name": "Kanauj", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2018, "sense_id": "CORAN#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2019, "sense_id": "CORBEIL#1", "choice": "none", "conf": "high", "modern_name": "Corbeil-Cerf", "country": "France", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2020, "sense_id": "CORBEY#1", "choice": "none", "conf": "high", "modern_name": "Corby", "country": "United Kingdom", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2021, "sense_id": "CORCORIS", "choice": "none", "conf": "high", "modern_name": "Kornati", "country": "Croatia", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2022, "sense_id": "CORDELERAS", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2023, "sense_id": "CORDOVA#1", "choice": "none", "conf": "high", "modern_name": "Córdoba", "country": "Spain", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2024, "sense_id": "CORFAU", "choice": "none", "conf": "medium", "modern_name": "Korfez", "country": "Turkey", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2025, "sense_id": "CORINJAH", "choice": "none", "conf": "high", "modern_name": "Korinjha", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2026, "sense_id": "CORMANDELCOAST", "choice": "none", "conf": "high", "modern_name": "Coromandel Coast", "country": "India", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2027, "sense_id": "CORNAVII", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2028, "sense_id": "CORNWAL#1", "choice": "none", "conf": "high", "modern_name": "Cornwall", "country": "United Kingdom", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2029, "sense_id": "CORNWAL#2", "choice": "none", "conf": "high", "modern_name": "Cornwall", "country": "United Kingdom", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2030, "sense_id": "CORONADOES", "choice": "none", "conf": "high", "modern_name": "Coronado Islands", "country": "Mexico", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2031, "sense_id": "CORONAE", "choice": "none", "conf": "high", "modern_name": "Koroneia", "country": "Greece", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2032, "sense_id": "CORONER", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2033, "sense_id": "CORPOREITY#1", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2034, "sense_id": "CORPOREITY#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2035, "sense_id": "CORPULENCY#1", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2036, "sense_id": "CORPULENCY#2", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2037, "sense_id": "CORRECTION", "choice": "not_place", "conf": "high", "modern_name": null, "country": null, "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2038, "sense_id": "CORREGGIO#3", "choice": "none", "conf": "high", "modern_name": "Correggio", "country": "Italy", "executor": "api:qwen/qwen3-235b-a22b-2507"}
+{"i": 2039, "sense_id": "CORRUISK", "choice": "none", "conf": "high", "modern_name": "Loch Coruisk", "country": "United Kingdom", "executor": "api:qwen/qwen3-235b-a22b-2507"}

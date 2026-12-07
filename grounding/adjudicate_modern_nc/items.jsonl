@@ -1,0 +1,2449 @@
+{"i": 0, "sense_id": "AASERDAL", "allowed": ["Q271275"]}
+{"i": 1, "sense_id": "ABAKANSKOI", "allowed": ["Q875"]}
+{"i": 2, "sense_id": "ABALLABA#2", "allowed": ["Q621540"]}
+{"i": 3, "sense_id": "ABANCAI", "allowed": ["Q205089"]}
+{"i": 4, "sense_id": "ABANTIAS", "allowed": ["Q173096"]}
+{"i": 5, "sense_id": "ABANY", "allowed": ["Q480421"]}
+{"i": 6, "sense_id": "ABBIAATE#1", "allowed": ["Q42777", "Q30021909"]}
+{"i": 7, "sense_id": "ABBIAATE#2", "allowed": ["Q42777", "Q30021909"]}
+{"i": 8, "sense_id": "ABBS", "allowed": ["Q5919733"]}
+{"i": 9, "sense_id": "ABCASES", "allowed": ["Q2914461", "Q23334"]}
+{"i": 10, "sense_id": "ABENSBURG#1", "allowed": ["Q261822", "Q31868383", "Q136348455"]}
+{"i": 11, "sense_id": "ABENSBURG#2", "allowed": ["Q261822", "Q31868383", "Q136348455"]}
+{"i": 12, "sense_id": "ABERBIJAN", "allowed": ["Q176081"]}
+{"i": 13, "sense_id": "ABERBROTHICK#1", "allowed": ["Q630668"]}
+{"i": 14, "sense_id": "ABERBROTHICK#2", "allowed": ["Q630668"]}
+{"i": 15, "sense_id": "ABERFFRAU", "allowed": ["Q319576", "Q25249946", "Q24674797"]}
+{"i": 16, "sense_id": "ABERGAVENY", "allowed": ["Q24663377"]}
+{"i": 17, "sense_id": "ABERYSWITH#1", "allowed": ["Q213154", "Q33225150"]}
+{"i": 18, "sense_id": "ABERYSWITH#2", "allowed": ["Q213154", "Q33225150"]}
+{"i": 19, "sense_id": "ABHEBBAD", "allowed": ["Q306194"]}
+{"i": 20, "sense_id": "ABIAD", "allowed": ["Q4814791"]}
+{"i": 21, "sense_id": "ABIAUL", "allowed": ["Q141258914", "Q321758"]}
+{"i": 22, "sense_id": "ABLAC", "allowed": ["Q322066"]}
+{"i": 23, "sense_id": "ABONITEICHOS", "allowed": ["Q282654", "Q2523477"]}
+{"i": 24, "sense_id": "ABORAS", "allowed": ["Q685344"]}
+{"i": 25, "sense_id": "ABORRHAS", "allowed": ["Q685344"]}
+{"i": 26, "sense_id": "ABRALHOS", "allowed": ["Q331529"]}
+{"i": 27, "sense_id": "ABROTONUM", "allowed": ["Q192918", "Q15052130", "Q127431150"]}
+{"i": 28, "sense_id": "ABRUGBANYA", "allowed": ["Q331577", "Q12075725", "Q16898071"]}
+{"i": 29, "sense_id": "ABUSUMBOL", "allowed": ["Q6655437", "Q134140"]}
+{"i": 30, "sense_id": "ACAMANTIS", "allowed": ["Q644636", "Q229"]}
+{"i": 31, "sense_id": "ACCERA", "allowed": ["Q71603", "Q30021924"]}
+{"i": 32, "sense_id": "ACCERRAE", "allowed": ["Q71603", "Q30021924"]}
+{"i": 33, "sense_id": "ACEQUARA", "allowed": ["Q80574", "Q30022279"]}
+{"i": 34, "sense_id": "ACEQUI", "allowed": ["Q17244"]}
+{"i": 35, "sense_id": "ACHAFALAYA", "allowed": ["Q753931"]}
+{"i": 36, "sense_id": "ACHLAR", "allowed": ["Q179751"]}
+{"i": 37, "sense_id": "ACIERNO", "allowed": ["Q52511", "Q30021921"]}
+{"i": 38, "sense_id": "ACOMAC#1", "allowed": ["Q49289"]}
+{"i": 39, "sense_id": "ACOMAC#2", "allowed": ["Q49289"]}
+{"i": 40, "sense_id": "ACQS", "allowed": ["Q321204"]}
+{"i": 41, "sense_id": "ACRIOUS", "allowed": ["Q203923"]}
+{"i": 42, "sense_id": "ADELSCHEIM", "allowed": ["Q355435", "Q31869969"]}
+{"i": 43, "sense_id": "ADELSE", "allowed": ["Q355577", "Q21667157", "Q29480507", "Q29480402", "Q29480544", "Q29480635", "Q29480527", "Q29480389"]}
+{"i": 44, "sense_id": "ADERBIJAN", "allowed": ["Q274536"]}
+{"i": 45, "sense_id": "ADERNO#2", "allowed": ["Q366574"]}
+{"i": 46, "sense_id": "ADGE", "allowed": ["Q191396"]}
+{"i": 47, "sense_id": "ADIRBEITSAN", "allowed": ["Q274536"]}
+{"i": 48, "sense_id": "ADJAZZO#2", "allowed": ["Q40104"]}
+{"i": 49, "sense_id": "ADOLLAM", "allowed": ["Q2914860"]}
+{"i": 50, "sense_id": "ADRIPALDA", "allowed": ["Q55001", "Q30022420"]}
+{"i": 51, "sense_id": "ADUACA", "allowed": ["Q190113", "Q31558934"]}
+{"i": 52, "sense_id": "AEBUDAE", "allowed": ["Q123377"]}
+{"i": 53, "sense_id": "AEGADES", "allowed": ["Q109576"]}
+{"i": 54, "sense_id": "AELTERE", "allowed": ["Q300970", "Q21770025", "Q66311898"]}
+{"i": 55, "sense_id": "AEOLIAE", "allowed": ["Q179883"]}
+{"i": 56, "sense_id": "AFIUM", "allowed": ["Q166824", "Q45220", "Q1911729"]}
+{"i": 57, "sense_id": "AFORT", "allowed": ["Q208314"]}
+{"i": 58, "sense_id": "AFWESTAD#2", "allowed": ["Q83682", "Q500071", "Q21743090", "Q31893767"]}
+{"i": 59, "sense_id": "AGGERHUUS#1", "allowed": ["Q2729021"]}
+{"i": 60, "sense_id": "AGGERHUUS#2", "allowed": ["Q2729021"]}
+{"i": 61, "sense_id": "AGGERSHERRED", "allowed": ["Q2729021"]}
+{"i": 62, "sense_id": "AGHRIM#2", "allowed": ["Q2642247", "Q2091051", "Q60553348", "Q60553346", "Q2807265", "Q104326948", "Q104293216", "Q104359094"]}
+{"i": 63, "sense_id": "AGONALIS", "allowed": ["Q18447193"]}
+{"i": 64, "sense_id": "AGUASBELLAS", "allowed": ["Q140066437", "Q140592009", "Q249783", "Q249788"]}
+{"i": 65, "sense_id": "AGUEPERSE", "allowed": ["Q333447", "Q1158006", "Q109570870"]}
+{"i": 66, "sense_id": "AGURANDE", "allowed": ["Q211643"]}
+{"i": 67, "sense_id": "AHRENSBOECK", "allowed": ["Q16104"]}
+{"i": 68, "sense_id": "AHRWEIL", "allowed": ["Q8596", "Q402921"]}
+{"i": 69, "sense_id": "AICHSTAT#1", "allowed": ["Q252772", "Q1302260", "Q117812237", "Q105636948", "Q122605064", "Q10491", "Q15807481", "Q127430169"]}
+{"i": 70, "sense_id": "AIDINELLI", "allowed": ["Q51614", "Q12824780"]}
+{"i": 71, "sense_id": "AIGUESPERSES#1", "allowed": ["Q333447", "Q1158006", "Q109570870"]}
+{"i": 72, "sense_id": "AIGUESPERSES#2", "allowed": ["Q333447", "Q1158006", "Q109570870"]}
+{"i": 73, "sense_id": "AIGURANDES", "allowed": ["Q211643"]}
+{"i": 74, "sense_id": "AIRESHIRE", "allowed": ["Q793283"]}
+{"i": 75, "sense_id": "AIRONO", "allowed": ["Q42391", "Q30022043"]}
+{"i": 76, "sense_id": "AJASALOUE", "allowed": ["Q47611", "Q64699469"]}
+{"i": 77, "sense_id": "AJAZZO#2", "allowed": ["Q705180"]}
+{"i": 78, "sense_id": "AJMEER#1", "allowed": ["Q1437"]}
+{"i": 79, "sense_id": "AJMEER#2", "allowed": ["Q200049", "Q1025468", "Q2722001", "Q413037", "Q16158529"]}
+{"i": 80, "sense_id": "AJMERE#1", "allowed": ["Q413037"]}
+{"i": 81, "sense_id": "AJMERE#2", "allowed": ["Q200049", "Q1025468", "Q2722001", "Q413037", "Q16158529"]}
+{"i": 82, "sense_id": "AKERMAN", "allowed": ["Q672990", "Q103842889", "Q2034651"]}
+{"i": 83, "sense_id": "AKHALZIKH", "allowed": ["Q212546", "Q2513568", "Q16365459", "Q12862245", "Q12862244"]}
+{"i": 84, "sense_id": "AKHISSAR", "allowed": ["Q209905", "Q4700755", "Q98105941", "Q6950504", "Q6950460", "Q6074360", "Q10731291", "Q10731293"]}
+{"i": 85, "sense_id": "AKHMETSCHEK#1", "allowed": ["Q19566", "Q2629692"]}
+{"i": 86, "sense_id": "AKHMETSCHEK#2", "allowed": ["Q19566", "Q2629692"]}
+{"i": 87, "sense_id": "AKISSAR#1", "allowed": ["Q209905", "Q4700755", "Q98105941", "Q6950504", "Q6950460", "Q6074360", "Q10731291", "Q10731293"]}
+{"i": 88, "sense_id": "AKISSAR#2", "allowed": ["Q209905", "Q4700755", "Q98105941", "Q6950504", "Q6950460", "Q6074360", "Q10731291", "Q10731293"]}
+{"i": 89, "sense_id": "AKISSAT", "allowed": ["Q209905", "Q4700755", "Q6950460", "Q6074360", "Q10731291", "Q10731293"]}
+{"i": 90, "sense_id": "ALAJOR", "allowed": ["Q847324", "Q23988662"]}
+{"i": 91, "sense_id": "ALANGUER", "allowed": ["Q988830", "Q31878333", "Q1704986", "Q17510713"]}
+{"i": 92, "sense_id": "ALASSONA", "allowed": ["Q940804"]}
+{"i": 93, "sense_id": "ALATAMAHA", "allowed": ["Q434188"]}
+{"i": 94, "sense_id": "ALATAMAHIA", "allowed": ["Q434188"]}
+{"i": 95, "sense_id": "ALBATERRA", "allowed": ["Q618585", "Q24008433"]}
+{"i": 96, "sense_id": "ALBLASSERWAERT", "allowed": ["Q2214132"]}
+{"i": 97, "sense_id": "ALCAUDET", "allowed": ["Q1613282", "Q1628617", "Q23988738"]}
+{"i": 98, "sense_id": "ALCAZER#1", "allowed": ["Q850697", "Q135208858"]}
+{"i": 99, "sense_id": "ALCMAER#1", "allowed": ["Q972", "Q16977290"]}
+{"i": 100, "sense_id": "ALCMAER#2", "allowed": ["Q972", "Q16977290"]}
+{"i": 101, "sense_id": "ALCOBACO", "allowed": ["Q651997", "Q3344440", "Q125145840", "Q509571"]}
+{"i": 102, "sense_id": "ALCOBAZA", "allowed": ["Q651997", "Q3344440", "Q125145840", "Q509571"]}
+{"i": 103, "sense_id": "ALCOYTIN", "allowed": ["Q1000041", "Q2652738", "Q31877608"]}
+{"i": 104, "sense_id": "ALDPORT", "allowed": ["Q18125", "Q21525592"]}
+{"i": 105, "sense_id": "ALDSTONMOOR", "allowed": ["Q2512942"]}
+{"i": 106, "sense_id": "ALDUABIS", "allowed": ["Q14372"]}
+{"i": 107, "sense_id": "ALENGNER", "allowed": ["Q988830", "Q31878333", "Q1704986", "Q17510713"]}
+{"i": 108, "sense_id": "ALEUTIAN#1", "allowed": ["Q119285"]}
+{"i": 109, "sense_id": "ALEUTIAN#2", "allowed": ["Q119285"]}
+{"i": 110, "sense_id": "ALGEZIRAS", "allowed": ["Q484552"]}
+{"i": 111, "sense_id": "ALHI", "allowed": ["Q451022", "Q30022124"]}
+{"i": 112, "sense_id": "ALICANTERILLA", "allowed": ["Q954542", "Q23988727", "Q120652875"]}
+{"i": 113, "sense_id": "ALICATA#1", "allowed": ["Q431760", "Q30026631"]}
+{"i": 114, "sense_id": "ALICATA#4", "allowed": ["Q431760", "Q30026631"]}
+{"i": 115, "sense_id": "ALISONIA", "allowed": ["Q450722"]}
+{"i": 116, "sense_id": "ALLAGNA", "allowed": ["Q24848", "Q30022052"]}
+{"i": 117, "sense_id": "ALLANCHES", "allowed": ["Q269862"]}
+{"i": 118, "sense_id": "ALLYGHUR#1", "allowed": ["Q201832", "Q766918", "Q41276"]}
+{"i": 119, "sense_id": "ALMAZARRON", "allowed": ["Q913277", "Q24012543"]}
+{"i": 120, "sense_id": "ALMISSA#1", "allowed": ["Q397600"]}
+{"i": 121, "sense_id": "ALMISSA#2", "allowed": ["Q397600"]}
+{"i": 122, "sense_id": "ALMORAH", "allowed": ["Q588817", "Q1805066"]}
+{"i": 123, "sense_id": "ALSOKUBIN", "allowed": ["Q589309", "Q665066"]}
+{"i": 124, "sense_id": "ALSONE", "allowed": ["Q196492"]}
+{"i": 125, "sense_id": "ALSTAHG", "allowed": ["Q217808"]}
+{"i": 126, "sense_id": "ALSTAHOU", "allowed": ["Q217808"]}
+{"i": 127, "sense_id": "ALTAYEFF", "allowed": ["Q182640"]}
+{"i": 128, "sense_id": "ALTENKIRCH", "allowed": ["Q488373", "Q8608", "Q437330", "Q301346", "Q559341", "Q437298", "Q437294", "Q34946899"]}
+{"i": 129, "sense_id": "ALTENNOTTING#1", "allowed": ["Q256669", "Q10533", "Q53314634"]}
+{"i": 130, "sense_id": "ALTENNOTTING#2", "allowed": ["Q256669", "Q53314634", "Q10533"]}
+{"i": 131, "sense_id": "ALTERDOCHAON", "allowed": ["Q438263", "Q49344178", "Q2259515"]}
+{"i": 132, "sense_id": "ALTMUL", "allowed": ["Q317060"]}
+{"i": 133, "sense_id": "ALTZHEIM", "allowed": ["Q450726", "Q137598482", "Q14565905", "Q31879237"]}
+{"i": 134, "sense_id": "ALVIDONA", "allowed": ["Q53823", "Q30022089"]}
+{"i": 135, "sense_id": "ALWUR", "allowed": ["Q2722762", "Q449690", "Q1553143"]}
+{"i": 136, "sense_id": "AMACUSA#1", "allowed": ["Q452622", "Q1132472", "Q4739177"]}
+{"i": 137, "sense_id": "AMADABAT", "allowed": ["Q1070", "Q401686"]}
+{"i": 138, "sense_id": "AMADANAGER", "allowed": ["Q223517", "Q1708155", "Q400998"]}
+{"i": 139, "sense_id": "AMASTA", "allowed": ["Q80036"]}
+{"i": 140, "sense_id": "AMAXICHI", "allowed": ["Q941736", "Q1812290", "Q12880150", "Q190138", "Q1248071"]}
+{"i": 141, "sense_id": "AMBERST", "allowed": ["Q49164", "Q2232720", "Q978696", "Q1375037", "Q2323115", "Q470592", "Q2239539", "Q2610159"]}
+{"i": 142, "sense_id": "AMBOURNAY", "allowed": ["Q192166", "Q1436278", "Q127729957"]}
+{"i": 143, "sense_id": "AMEDABAT", "allowed": ["Q1070", "Q401686"]}
+{"i": 144, "sense_id": "AMEDNUGGUR", "allowed": ["Q401744", "Q223517", "Q3607011"]}
+{"i": 145, "sense_id": "AMLWICH", "allowed": ["Q472667", "Q25280611", "Q24717063"]}
+{"i": 146, "sense_id": "AMMONITIS", "allowed": ["Q3805"]}
+{"i": 147, "sense_id": "AMORGO", "allowed": ["Q208587", "Q127429532"]}
+{"i": 148, "sense_id": "AMPEZO", "allowed": ["Q53214", "Q30022203"]}
+{"i": 149, "sense_id": "AMPHITHILL#1", "allowed": ["Q477350"]}
+{"i": 150, "sense_id": "AMRITSIR", "allowed": ["Q48403", "Q202822"]}
+{"i": 151, "sense_id": "ANAMOUR", "allowed": ["Q529237"]}
+{"i": 152, "sense_id": "ANAPIS", "allowed": ["Q486100"]}
+{"i": 153, "sense_id": "ANDAYE", "allowed": ["Q191754"]}
+{"i": 154, "sense_id": "ANDELY#1", "allowed": ["Q209770"]}
+{"i": 155, "sense_id": "ANDEUSE", "allowed": ["Q203293"]}
+{"i": 156, "sense_id": "ANDEZ", "allowed": ["Q167814"]}
+{"i": 157, "sense_id": "ANGAMALA", "allowed": ["Q530464"]}
+{"i": 158, "sense_id": "ANGEREMANIA", "allowed": ["Q209853"]}
+{"i": 159, "sense_id": "ANGERMANNIA#1", "allowed": ["Q209853"]}
+{"i": 160, "sense_id": "ANGERMANNLAND", "allowed": ["Q209853"]}
+{"i": 161, "sense_id": "ANGUIAN", "allowed": ["Q666238", "Q31578134"]}
+{"i": 162, "sense_id": "ANJENGO#1", "allowed": ["Q4752775"]}
+{"i": 163, "sense_id": "ANJENGO#2", "allowed": ["Q4752775"]}
+{"i": 164, "sense_id": "ANNOVER", "allowed": ["Q607669", "Q24017575"]}
+{"i": 165, "sense_id": "ANOSSI", "allowed": ["Q16045730"]}
+{"i": 166, "sense_id": "ANOTH", "allowed": ["Q566475"]}
+{"i": 167, "sense_id": "ANTALO", "allowed": ["Q5832", "Q139377"]}
+{"i": 168, "sense_id": "ANTEGO", "allowed": ["Q316390"]}
+{"i": 169, "sense_id": "ANTEOPOLIS", "allowed": ["Q287705"]}
+{"i": 170, "sense_id": "ANTEQUIERA#1", "allowed": ["Q572041", "Q24012632", "Q930932"]}
+{"i": 171, "sense_id": "ANTICOSTE", "allowed": ["Q575033"]}
+{"i": 172, "sense_id": "ANTILIBANUS", "allowed": ["Q243276"]}
+{"i": 173, "sense_id": "ANZERMA", "allowed": ["Q547678", "Q23696897"]}
+{"i": 174, "sense_id": "AOSTRA", "allowed": ["Q1222"]}
+{"i": 175, "sense_id": "APALACHIAN#1", "allowed": ["Q93332"]}
+{"i": 176, "sense_id": "APALACHIAN#2", "allowed": ["Q93332"]}
+{"i": 177, "sense_id": "APENNINE", "allowed": ["Q1285"]}
+{"i": 178, "sense_id": "APENNINUS", "allowed": ["Q1285"]}
+{"i": 179, "sense_id": "APHACA", "allowed": ["Q115683572"]}
+{"i": 180, "sense_id": "APINGADAM#1", "allowed": ["Q995"]}
+{"i": 181, "sense_id": "APINGADAM#2", "allowed": ["Q995"]}
+{"i": 182, "sense_id": "APOBATANA", "allowed": ["Q696193"]}
+{"i": 183, "sense_id": "APPALACHICOLA", "allowed": ["Q617414"]}
+{"i": 184, "sense_id": "APPENNINES", "allowed": ["Q1285"]}
+{"i": 185, "sense_id": "APTE", "allowed": ["Q207632", "Q333255", "Q132796897"]}
+{"i": 186, "sense_id": "AQUANEGRA", "allowed": ["Q43023", "Q30021939"]}
+{"i": 187, "sense_id": "AQUELEIA", "allowed": ["Q53216", "Q2859274", "Q18448267", "Q623285"]}
+{"i": 188, "sense_id": "ARAVULLI", "allowed": ["Q626690"]}
+{"i": 189, "sense_id": "ARBURG#1", "allowed": ["Q64165"]}
+{"i": 190, "sense_id": "ARDELAN", "allowed": ["Q5935288", "Q4787803"]}
+{"i": 191, "sense_id": "ARENZ", "allowed": ["Q12110", "Q126519679"]}
+{"i": 192, "sense_id": "AREQUIBA#1", "allowed": ["Q159273", "Q205068", "Q601118", "Q3321924"]}
+{"i": 193, "sense_id": "AREQUIBA#2", "allowed": ["Q159273", "Q205068", "Q601118", "Q3321924"]}
+{"i": 194, "sense_id": "ARGENTARIA#2", "allowed": ["Q130994"]}
+{"i": 195, "sense_id": "ARGENTORA", "allowed": ["Q6602", "Q127431322"]}
+{"i": 196, "sense_id": "ARGYROCASTRO", "allowed": ["Q173690", "Q16350087", "Q193454", "Q209749"]}
+{"i": 197, "sense_id": "ARHUSEN#1", "allowed": ["Q25319", "Q240262", "Q3934854", "Q3583039", "Q125121886"]}
+{"i": 198, "sense_id": "ARIANCOOPAN", "allowed": ["Q2861453", "Q4791192"]}
+{"i": 199, "sense_id": "ARIANNA", "allowed": ["Q627487", "Q233116"]}
+{"i": 200, "sense_id": "ARMADABAT", "allowed": ["Q1070", "Q401686"]}
+{"i": 201, "sense_id": "ARMUYDEN#1", "allowed": ["Q10084", "Q33512335"]}
+{"i": 202, "sense_id": "ARMUYDEN#2", "allowed": ["Q10084", "Q33512335"]}
+{"i": 203, "sense_id": "ARRACAN#1", "allowed": ["Q233838"]}
+{"i": 204, "sense_id": "ARRACAN#2", "allowed": ["Q1951490"]}
+{"i": 205, "sense_id": "ARRAGON", "allowed": ["Q199442", "Q4040", "Q22241387", "Q4783744", "Q99484672"]}
+{"i": 206, "sense_id": "ARRETUM", "allowed": ["Q13378", "Q18456217", "Q136055040", "Q16115"]}
+{"i": 207, "sense_id": "ARTOLICA", "allowed": ["Q35188", "Q30026440"]}
+{"i": 208, "sense_id": "ARUCI#2", "allowed": ["Q551662", "Q49286944", "Q1019751"]}
+{"i": 209, "sense_id": "ASAPH#2", "allowed": ["Q548248", "Q27573903", "Q110867955"]}
+{"i": 210, "sense_id": "ASAPH#3", "allowed": ["Q548248", "Q27573903", "Q110867955"]}
+{"i": 211, "sense_id": "ASCIBURGIIUM", "allowed": ["Q3132", "Q21039640", "Q1787409", "Q127430757"]}
+{"i": 212, "sense_id": "ASCOLI#3", "allowed": ["Q16117"]}
+{"i": 213, "sense_id": "ASCRIVIIUM", "allowed": ["Q171080", "Q4856305"]}
+{"i": 214, "sense_id": "ASHBORN#2", "allowed": ["Q2190607"]}
+{"i": 215, "sense_id": "ASHTONUNDERLINE#1", "allowed": ["Q659803"]}
+{"i": 216, "sense_id": "ASOPH", "allowed": ["Q102762", "Q3920805", "Q4451026"]}
+{"i": 217, "sense_id": "ASPHALTITES", "allowed": ["Q23883", "Q14913946"]}
+{"i": 218, "sense_id": "ASSUAY", "allowed": ["Q220451"]}
+{"i": 219, "sense_id": "ASSYE#1", "allowed": ["Q739902"]}
+{"i": 220, "sense_id": "ASSYE#2", "allowed": ["Q739902"]}
+{"i": 221, "sense_id": "ASSYNKALESI", "allowed": ["Q778224"]}
+{"i": 222, "sense_id": "ASSYNKALESSI", "allowed": ["Q778224"]}
+{"i": 223, "sense_id": "ASTRAKAN#1", "allowed": ["Q3927", "Q3941"]}
+{"i": 224, "sense_id": "ASTRAKAN#2", "allowed": ["Q3941"]}
+{"i": 225, "sense_id": "ASTURIA#1", "allowed": ["Q24004403", "Q3934", "Q17538728"]}
+{"i": 226, "sense_id": "ATABYRIS", "allowed": ["Q757912"]}
+{"i": 227, "sense_id": "ATARNEA", "allowed": ["Q194810", "Q64211631"]}
+{"i": 228, "sense_id": "ATCHAFALYA", "allowed": ["Q753931"]}
+{"i": 229, "sense_id": "ATHERSTON", "allowed": ["Q747778", "Q24286006"]}
+{"i": 230, "sense_id": "ATHESIS", "allowed": ["Q13696", "Q47487637"]}
+{"i": 231, "sense_id": "ATOCK#1", "allowed": ["Q1973073"]}
+{"i": 232, "sense_id": "ATOOL", "allowed": ["Q201026", "Q111517"]}
+{"i": 233, "sense_id": "ATTRUCK", "allowed": ["Q283622"]}
+{"i": 234, "sense_id": "AUCKLANDBISHOPS", "allowed": ["Q866339", "Q24671593"]}
+{"i": 235, "sense_id": "AUGSBURG#1", "allowed": ["Q2749", "Q135656981", "Q10414", "Q127429685"]}
+{"i": 236, "sense_id": "AUGUSTINA", "allowed": ["Q487988", "Q67932207"]}
+{"i": 237, "sense_id": "AULPS#2", "allowed": ["Q688183"]}
+{"i": 238, "sense_id": "AURENGABAD#1", "allowed": ["Q200713", "Q590550", "Q584916", "Q1924611", "Q120487800", "Q16869017", "Q12992459", "Q12992461"]}
+{"i": 239, "sense_id": "AURUNGABAD#2", "allowed": ["Q200713", "Q590550", "Q584916", "Q1924611", "Q120487800", "Q16869017", "Q12992459", "Q12992461"]}
+{"i": 240, "sense_id": "AURUNGABAD#3", "allowed": ["Q200713", "Q590550", "Q584916", "Q1924611", "Q120487800", "Q16869017", "Q12992459", "Q12992461"]}
+{"i": 241, "sense_id": "AUSONEUM", "allowed": ["Q37495"]}
+{"i": 242, "sense_id": "AUSSERHODEN", "allowed": ["Q12079"]}
+{"i": 243, "sense_id": "AUTURA", "allowed": ["Q23798"]}
+{"i": 244, "sense_id": "AVERANCE", "allowed": ["Q204430", "Q66370822"]}
+{"i": 245, "sense_id": "AXHOLM", "allowed": ["Q6083886"]}
+{"i": 246, "sense_id": "AXIACE", "allowed": ["Q850072", "Q107300567"]}
+{"i": 247, "sense_id": "AXUMA", "allowed": ["Q5832", "Q139377"]}
+{"i": 248, "sense_id": "AYRAINES", "allowed": ["Q30696"]}
+{"i": 249, "sense_id": "AZMER", "allowed": ["Q200049", "Q1025468", "Q2722001", "Q413037", "Q16158529"]}
+{"i": 250, "sense_id": "AZOPH#1", "allowed": ["Q35000"]}
+{"i": 251, "sense_id": "AZOTUS", "allowed": ["Q171639", "Q127429657"]}
+{"i": 252, "sense_id": "BABUYANES", "allowed": ["Q797807"]}
+{"i": 253, "sense_id": "BACASERAY", "allowed": ["Q158604"]}
+{"i": 254, "sense_id": "BACCASERAI", "allowed": ["Q158604"]}
+{"i": 255, "sense_id": "BACCEM", "allowed": ["Q1949022"]}
+{"i": 256, "sense_id": "BACHERAC", "allowed": ["Q523273", "Q31896245", "Q127429706"]}
+{"i": 257, "sense_id": "BACKERGUNGE#1", "allowed": ["Q1763301"]}
+{"i": 258, "sense_id": "BACKERGUNGE#2", "allowed": ["Q1763301"]}
+{"i": 259, "sense_id": "BACKSCHISARAI", "allowed": ["Q158604"]}
+{"i": 260, "sense_id": "BADAGSHAN#1", "allowed": ["Q165376", "Q32056"]}
+{"i": 261, "sense_id": "BADAJOZ#2", "allowed": ["Q81803"]}
+{"i": 262, "sense_id": "BAFFIN#1", "allowed": ["Q37040"]}
+{"i": 263, "sense_id": "BAFFIN#2", "allowed": ["Q37040"]}
+{"i": 264, "sense_id": "BAGAMADER", "allowed": ["Q814311"]}
+{"i": 265, "sense_id": "BAGMUTTY", "allowed": ["Q4461769"]}
+{"i": 266, "sense_id": "BAGNAGAR#2", "allowed": ["Q1361", "Q1240096", "Q15340", "Q4494730"]}
+{"i": 267, "sense_id": "BAGNIALACK", "allowed": ["Q131127"]}
+{"i": 268, "sense_id": "BAGNIALUCK", "allowed": ["Q131127"]}
+{"i": 269, "sense_id": "BAGNOLAS", "allowed": ["Q274183", "Q1112347"]}
+{"i": 270, "sense_id": "BAHAWULPOOR", "allowed": ["Q1249932"]}
+{"i": 271, "sense_id": "BAIANUS", "allowed": ["Q290097", "Q123158834"]}
+{"i": 272, "sense_id": "BAIBOUT", "allowed": ["Q211828", "Q16372844", "Q483063", "Q2474878"]}
+{"i": 273, "sense_id": "BAJADOR", "allowed": ["Q185222"]}
+{"i": 274, "sense_id": "BALAGATE#1", "allowed": ["Q4527"]}
+{"i": 275, "sense_id": "BALAGATE#2", "allowed": ["Q818666", "Q2983297"]}
+{"i": 276, "sense_id": "BALAGHAUT", "allowed": ["Q169966"]}
+{"i": 277, "sense_id": "BALASINORE", "allowed": ["Q624405"]}
+{"i": 278, "sense_id": "BALBRIGGEN", "allowed": ["Q804704", "Q104262344"]}
+{"i": 279, "sense_id": "BALDOC#1", "allowed": ["Q789348", "Q31118155"]}
+{"i": 280, "sense_id": "BALISORE", "allowed": ["Q641098", "Q2022279"]}
+{"i": 281, "sense_id": "BALKE", "allowed": ["Q182159", "Q121104", "Q6850536", "Q127429721"]}
+{"i": 282, "sense_id": "BALOGNES", "allowed": ["Q702381"]}
+{"i": 283, "sense_id": "BAMIFF", "allowed": ["Q806432"]}
+{"i": 284, "sense_id": "BANCOORA", "allowed": ["Q1949030", "Q60478172", "Q60755354", "Q2088458"]}
+{"i": 285, "sense_id": "BANGORYSCOED", "allowed": ["Q3404531"]}
+{"i": 286, "sense_id": "BANGUE", "allowed": ["Q1368627"]}
+{"i": 287, "sense_id": "BANIALUCH", "allowed": ["Q131127"]}
+{"i": 288, "sense_id": "BANNAGHER", "allowed": ["Q2282869", "Q4853778", "Q104333185", "Q104326401", "Q104279973", "Q104265109", "Q104325450", "Q104346762"]}
+{"i": 289, "sense_id": "BARBARIUM", "allowed": ["Q63378387"]}
+{"i": 290, "sense_id": "BARBARYSTATES", "allowed": ["Q4859490"]}
+{"i": 291, "sense_id": "BARCELONETTA#1", "allowed": ["Q207577"]}
+{"i": 292, "sense_id": "BARCELONETTA#3", "allowed": ["Q700581"]}
+{"i": 293, "sense_id": "BARGEMONT", "allowed": ["Q808155"]}
+{"i": 294, "sense_id": "BARKHAMSTEAD#1", "allowed": ["Q19784"]}
+{"i": 295, "sense_id": "BARKHAMSTEAD#2", "allowed": ["Q19784"]}
+{"i": 296, "sense_id": "BARTFELD", "allowed": ["Q27007", "Q265964"]}
+{"i": 297, "sense_id": "BARTFIELD", "allowed": ["Q27007", "Q265964"]}
+{"i": 298, "sense_id": "BASIGNANA", "allowed": ["Q17266", "Q30022654"]}
+{"i": 299, "sense_id": "BASKIRI", "allowed": ["Q5710", "Q1051637"]}
+{"i": 300, "sense_id": "BASSANI", "allowed": ["Q1949022"]}
+{"i": 301, "sense_id": "BASSTOIGNE", "allowed": ["Q34021", "Q25634689"]}
+{"i": 302, "sense_id": "BASTILE#1", "allowed": ["Q110605857"]}
+{"i": 303, "sense_id": "BATACALO#1", "allowed": ["Q810963", "Q7908192", "Q810960"]}
+{"i": 304, "sense_id": "BATACALO#2", "allowed": ["Q810963", "Q7908192", "Q810960"]}
+{"i": 305, "sense_id": "BATENBOURG", "allowed": ["Q2891187"]}
+{"i": 306, "sense_id": "BATINDA", "allowed": ["Q172488", "Q709319"]}
+{"i": 307, "sense_id": "BATTALAH", "allowed": ["Q709254"]}
+{"i": 308, "sense_id": "BATTANTA", "allowed": ["Q810729"]}
+{"i": 309, "sense_id": "BAUCONICA", "allowed": ["Q518690"]}
+{"i": 310, "sense_id": "BAYANKHARA", "allowed": ["Q619687"]}
+{"i": 311, "sense_id": "BAZADOIS", "allowed": ["Q2892380"]}
+{"i": 312, "sense_id": "BEARALSTON", "allowed": ["Q1241007"]}
+{"i": 313, "sense_id": "BEAUJOLOIS#1", "allowed": ["Q7179060", "Q616"]}
+{"i": 314, "sense_id": "BEAUJOLOIS#2", "allowed": ["Q7179060", "Q616"]}
+{"i": 315, "sense_id": "BEAUVIN#1", "allowed": ["Q1023635"]}
+{"i": 316, "sense_id": "BEBRYCIA", "allowed": ["Q373189"]}
+{"i": 317, "sense_id": "BECANGIL", "allowed": ["Q373189"]}
+{"i": 318, "sense_id": "BECCLIES#2", "allowed": ["Q813574"]}
+{"i": 319, "sense_id": "BECKENRIEDT", "allowed": ["Q69140", "Q22363690"]}
+{"i": 320, "sense_id": "BECZAU", "allowed": ["Q854597", "Q56413874"]}
+{"i": 321, "sense_id": "BEDA#1", "allowed": ["Q813810"]}
+{"i": 322, "sense_id": "BEDARRIEUX", "allowed": ["Q274412"]}
+{"i": 323, "sense_id": "BEDDIZOLLE", "allowed": ["Q103508", "Q30022677"]}
+{"i": 324, "sense_id": "BEDWINMAGNA", "allowed": ["Q995623", "Q24668528"]}
+{"i": 325, "sense_id": "BEEMAH", "allowed": ["Q854999"]}
+{"i": 326, "sense_id": "BEERALSTON", "allowed": ["Q1241007"]}
+{"i": 327, "sense_id": "BEGHERME", "allowed": ["Q2436725"]}
+{"i": 328, "sense_id": "BEIRALSTON", "allowed": ["Q1241007"]}
+{"i": 329, "sense_id": "BEJAPOUR#1", "allowed": ["Q3636023", "Q3639888", "Q15199237", "Q83821", "Q83108", "Q100164", "Q26791360"]}
+{"i": 330, "sense_id": "BELAZERO", "allowed": ["Q104764"]}
+{"i": 331, "sense_id": "BELBEIS", "allowed": ["Q393495"]}
+{"i": 332, "sense_id": "BELCHOE", "allowed": ["Q4882091"]}
+{"i": 333, "sense_id": "BELEZERO", "allowed": ["Q104764"]}
+{"i": 334, "sense_id": "BELGARDEN", "allowed": ["Q161919", "Q558784", "Q1344024"]}
+{"i": 335, "sense_id": "BELION", "allowed": ["Q14558"]}
+{"i": 336, "sense_id": "BELLAGGIO", "allowed": ["Q244095", "Q30022697"]}
+{"i": 337, "sense_id": "BELLES#2", "allowed": ["Q64044", "Q206164", "Q676504"]}
+{"i": 338, "sense_id": "BELLUNESE", "allowed": ["Q16126", "Q6558"]}
+{"i": 339, "sense_id": "BENDERMASSEN", "allowed": ["Q14182"]}
+{"i": 340, "sense_id": "BENJAR", "allowed": ["Q979518"]}
+{"i": 341, "sense_id": "BERCAEA", "allowed": ["Q201722", "Q15712213"]}
+{"i": 342, "sense_id": "BERGARAC", "allowed": ["Q187911", "Q700649"]}
+{"i": 343, "sense_id": "BERKHAMSTEAD", "allowed": ["Q19784"]}
+{"i": 344, "sense_id": "BERNCATEL", "allowed": ["Q1803083"]}
+{"i": 345, "sense_id": "BERSELLO#1", "allowed": ["Q111113", "Q30023130"]}
+{"i": 346, "sense_id": "BERSTEIN", "allowed": ["Q1803081"]}
+{"i": 347, "sense_id": "BESHESK", "allowed": ["Q104654"]}
+{"i": 348, "sense_id": "BESINGHEIM", "allowed": ["Q14853", "Q1345395"]}
+{"i": 349, "sense_id": "BESOUL", "allowed": ["Q700660"]}
+{"i": 350, "sense_id": "BESZPRIM", "allowed": ["Q188890", "Q950010"]}
+{"i": 351, "sense_id": "BETELFAGUI#1", "allowed": ["Q1369593", "Q6415938"]}
+{"i": 352, "sense_id": "BETHSAN", "allowed": ["Q3517238", "Q127431217"]}
+{"i": 353, "sense_id": "BETWAH", "allowed": ["Q1334522"]}
+{"i": 354, "sense_id": "BEUTELSPACH", "allowed": ["Q533019", "Q851341", "Q31911907"]}
+{"i": 355, "sense_id": "BEYAH#1", "allowed": ["Q319590"]}
+{"i": 356, "sense_id": "BEYAH#2", "allowed": ["Q319590"]}
+{"i": 357, "sense_id": "BEYHAR", "allowed": ["Q313640", "Q509572"]}
+{"i": 358, "sense_id": "BEYKANEER#1", "allowed": ["Q778996", "Q859966", "Q200718"]}
+{"i": 359, "sense_id": "BEYKANEER#2", "allowed": ["Q778996", "Q859966", "Q200718"]}
+{"i": 360, "sense_id": "BEYKANEER#3", "allowed": ["Q778996", "Q859966", "Q200718"]}
+{"i": 361, "sense_id": "BHADRINATH", "allowed": ["Q588804"]}
+{"i": 362, "sense_id": "BHAGMUTTY", "allowed": ["Q4461769"]}
+{"i": 363, "sense_id": "BHATGAN", "allowed": ["Q843138", "Q28451"]}
+{"i": 364, "sense_id": "BIALGRODKO", "allowed": ["Q639839"]}
+{"i": 365, "sense_id": "BIALOGOROD", "allowed": ["Q672990", "Q103842889", "Q2034651"]}
+{"i": 366, "sense_id": "BIALYSTOCK", "allowed": ["Q761", "Q4902919", "Q31915547", "Q1126261", "Q4985106", "Q31915550"]}
+{"i": 367, "sense_id": "BICANER", "allowed": ["Q79980", "Q4008679", "Q1321140", "Q2478439"]}
+{"i": 368, "sense_id": "BICCARINO", "allowed": ["Q51893", "Q30022831"]}
+{"i": 369, "sense_id": "BIDSCHOW", "allowed": ["Q16506", "Q753120", "Q8311385", "Q8311355", "Q8311335", "Q8311324", "Q8311330", "Q8311323"]}
+{"i": 370, "sense_id": "BIEDENCOPF", "allowed": ["Q552554", "Q1787214"]}
+{"i": 371, "sense_id": "BIELEFELD#1", "allowed": ["Q2112", "Q31912389", "Q127429762"]}
+{"i": 372, "sense_id": "BIJANAGUR", "allowed": ["Q48727106", "Q1611788", "Q167639"]}
+{"i": 373, "sense_id": "BILEDULGERID#1", "allowed": ["Q883399"]}
+{"i": 374, "sense_id": "BILEDULGERID#2", "allowed": ["Q883399"]}
+{"i": 375, "sense_id": "BILEVELT", "allowed": ["Q2112", "Q31912389", "Q127429762"]}
+{"i": 376, "sense_id": "BILLETON", "allowed": ["Q334771", "Q8164"]}
+{"i": 377, "sense_id": "BIMLIPATAN", "allowed": ["Q2483868"]}
+{"i": 378, "sense_id": "BIORNBURG", "allowed": ["Q180233"]}
+{"i": 379, "sense_id": "BIRBHOOM#1", "allowed": ["Q2088440"]}
+{"i": 380, "sense_id": "BIRBHOOM#2", "allowed": ["Q2088440"]}
+{"i": 381, "sense_id": "BIRLITZ", "allowed": ["Q4904511", "Q2628593", "Q4904515", "Q3526957", "Q4904514", "Q4904516"]}
+{"i": 382, "sense_id": "BISCARA#1", "allowed": ["Q312759", "Q402733", "Q458402", "Q943844"]}
+{"i": 383, "sense_id": "BISCARA#2", "allowed": ["Q312759", "Q402733", "Q458402", "Q943844"]}
+{"i": 384, "sense_id": "BISCEGLIA", "allowed": ["Q23178", "Q18508877", "Q30022850"]}
+{"i": 385, "sense_id": "BISERTA", "allowed": ["Q189546", "Q241129"]}
+{"i": 386, "sense_id": "BISNAGAR#1", "allowed": ["Q48727106", "Q1611788", "Q167639"]}
+{"i": 387, "sense_id": "BISTONIS", "allowed": ["Q431035"]}
+{"i": 388, "sense_id": "BISZTRITZ#2", "allowed": ["Q187205", "Q12087030", "Q12087028", "Q12087029", "Q16898125"]}
+{"i": 389, "sense_id": "BITUREX", "allowed": ["Q132404", "Q127730400"]}
+{"i": 390, "sense_id": "BLAISOIS", "allowed": ["Q12564"]}
+{"i": 391, "sense_id": "BLANK#6", "allowed": ["Q213290"]}
+{"i": 392, "sense_id": "BLAVIA", "allowed": ["Q202562", "Q902839", "Q109574828"]}
+{"i": 393, "sense_id": "BLAWBUREN", "allowed": ["Q505955", "Q62068346", "Q31915950"]}
+{"i": 394, "sense_id": "BLEKEDE", "allowed": ["Q567445", "Q31915999"]}
+{"i": 395, "sense_id": "BLEKING", "allowed": ["Q567445", "Q31915999"]}
+{"i": 396, "sense_id": "BLISSINGEN", "allowed": ["Q10084", "Q33512335"]}
+{"i": 397, "sense_id": "BLOCKZIEL", "allowed": ["Q59605"]}
+{"i": 398, "sense_id": "BLOCKZYL", "allowed": ["Q59605"]}
+{"i": 399, "sense_id": "BLONIC", "allowed": ["Q608376", "Q2104922", "Q3270537", "Q1022088", "Q2416500", "Q743053", "Q3546570", "Q5005629"]}
+{"i": 400, "sense_id": "BOBILEE", "allowed": ["Q861841"]}
+{"i": 401, "sense_id": "BOCAVENT", "allowed": ["Q574105"]}
+{"i": 402, "sense_id": "BOCAYRENT", "allowed": ["Q574105"]}
+{"i": 403, "sense_id": "BOGODUCHOW#1", "allowed": ["Q102474188", "Q2632375"]}
+{"i": 404, "sense_id": "BOGODUCHOW#2", "allowed": ["Q889930"]}
+{"i": 405, "sense_id": "BOGUTSCHAT", "allowed": ["Q105264"]}
+{"i": 406, "sense_id": "BOIORUM", "allowed": ["Q251246"]}
+{"i": 407, "sense_id": "BOLESIAFF", "allowed": ["Q156828", "Q2169150", "Q891331", "Q654865", "Q4939284", "Q636625", "Q31918465"]}
+{"i": 408, "sense_id": "BOLISLAW", "allowed": ["Q191805", "Q852468"]}
+{"i": 409, "sense_id": "BOLOGNESE", "allowed": ["Q16139"]}
+{"i": 410, "sense_id": "BOLSANE", "allowed": ["Q6526", "Q3641924", "Q49280504"]}
+{"i": 411, "sense_id": "BOLSCHAIA", "allowed": ["Q133476"]}
+{"i": 412, "sense_id": "BOLSCHERETSK", "allowed": ["Q7951"]}
+{"i": 413, "sense_id": "BOLSLAW", "allowed": ["Q191805", "Q852468"]}
+{"i": 414, "sense_id": "BONAWASI", "allowed": ["Q2427885", "Q12440411"]}
+{"i": 415, "sense_id": "BONESPERANCE", "allowed": ["Q4092"]}
+{"i": 416, "sense_id": "BOODROOM", "allowed": ["Q172267", "Q1960660"]}
+{"i": 417, "sense_id": "BOONDEE", "allowed": ["Q862612", "Q670405", "Q4997536", "Q26791410"]}
+{"i": 418, "sense_id": "BOORHANPOOR", "allowed": ["Q593193", "Q4998770", "Q2125592", "Q127431762"]}
+{"i": 419, "sense_id": "BOOROOJIRD", "allowed": ["Q605454", "Q1286028"]}
+{"i": 420, "sense_id": "BOOSHATTER", "allowed": ["Q27102003", "Q166523"]}
+{"i": 421, "sense_id": "BOOTAN#1", "allowed": ["Q917"]}
+{"i": 422, "sense_id": "BOOTAN#2", "allowed": ["Q917"]}
+{"i": 423, "sense_id": "BOPIART", "allowed": ["Q521148", "Q31918149"]}
+{"i": 424, "sense_id": "BORGOO", "allowed": ["Q893575"]}
+{"i": 425, "sense_id": "BORISSOW", "allowed": ["Q19313"]}
+{"i": 426, "sense_id": "BORNOO", "allowed": ["Q130626"]}
+{"i": 427, "sense_id": "BORROWSTOUNNESS#3", "allowed": ["Q896424", "Q68815014"]}
+{"i": 428, "sense_id": "BOSNASERAGO", "allowed": ["Q11194", "Q18276"]}
+{"i": 429, "sense_id": "BOSNASERAJO", "allowed": ["Q11194", "Q18276"]}
+{"i": 430, "sense_id": "BOSNASERRAGO", "allowed": ["Q11194", "Q18276"]}
+{"i": 431, "sense_id": "BOSNASKAGO", "allowed": ["Q11194", "Q18276"]}
+{"i": 432, "sense_id": "BOSTOX", "allowed": ["Q100", "Q2496879", "Q867496", "Q2911612", "Q3020365", "Q2883787", "Q4947696", "Q4947686"]}
+{"i": 433, "sense_id": "BOSWORTHMARKET", "allowed": ["Q744321"]}
+{"i": 434, "sense_id": "BOTTOSCHANY", "allowed": ["Q178855", "Q16898131", "Q178861"]}
+{"i": 435, "sense_id": "BOTZENBOURG", "allowed": ["Q160879"]}
+{"i": 436, "sense_id": "BOULOGNOIS", "allowed": ["Q63604"]}
+{"i": 437, "sense_id": "BOURBONARCHEVAULT", "allowed": ["Q184883", "Q953575", "Q22396", "Q1095819", "Q248708", "Q635660", "Q753350", "Q634376"]}
+{"i": 438, "sense_id": "BOURBONNOIS", "allowed": ["Q591233"]}
+{"i": 439, "sense_id": "BOURGENBRESS", "allowed": ["Q133069", "Q108921277"]}
+{"i": 440, "sense_id": "BOURGSURMER", "allowed": ["Q715671"]}
+{"i": 441, "sense_id": "BOVEYTRACY", "allowed": ["Q895361"]}
+{"i": 442, "sense_id": "BOVIUM", "allowed": ["Q2145305", "Q5179610", "Q110282112"]}
+{"i": 443, "sense_id": "BRACKLAU#1", "allowed": ["Q903241"]}
+{"i": 444, "sense_id": "BRACKLAW#1", "allowed": ["Q903241"]}
+{"i": 445, "sense_id": "BRAEM", "allowed": ["Q26654016", "Q56615703"]}
+{"i": 446, "sense_id": "BRAGM", "allowed": ["Q26654016", "Q56615703"]}
+{"i": 447, "sense_id": "BRAHMAPOOTRA#1", "allowed": ["Q45403"]}
+{"i": 448, "sense_id": "BRAHMAPOOTRA#2", "allowed": ["Q45403"]}
+{"i": 449, "sense_id": "BRAILOW#1", "allowed": ["Q2641183"]}
+{"i": 450, "sense_id": "BRAILOW#2", "allowed": ["Q188478", "Q16898152", "Q188503"]}
+{"i": 451, "sense_id": "BRAMPORE", "allowed": ["Q593193", "Q4998770", "Q2125592", "Q127431762"]}
+{"i": 452, "sense_id": "BRAMPOUR", "allowed": ["Q593193", "Q4998770", "Q2125592", "Q127431762"]}
+{"i": 453, "sense_id": "BRAMYARD", "allowed": ["Q2277559"]}
+{"i": 454, "sense_id": "BRANAU", "allowed": ["Q131128", "Q118399186", "Q255626", "Q21880244"]}
+{"i": 455, "sense_id": "BRAUNSBURG#2", "allowed": ["Q160814", "Q554876", "Q3230177", "Q31925715", "Q1164883"]}
+{"i": 456, "sense_id": "BRAUNSBURG#4", "allowed": ["Q160814", "Q554876", "Q3230177", "Q31925715", "Q1164883"]}
+{"i": 457, "sense_id": "BREHAR", "allowed": ["Q995227", "Q24668844"]}
+{"i": 458, "sense_id": "BREMERVHOIDE", "allowed": ["Q501875", "Q26715685", "Q33426057", "Q13188660"]}
+{"i": 459, "sense_id": "BRESLAW", "allowed": ["Q1799", "Q715974", "Q125774566"]}
+{"i": 460, "sense_id": "BRESSVIRE", "allowed": ["Q210760"]}
+{"i": 461, "sense_id": "BRESTS", "allowed": ["Q140147", "Q173822", "Q1888816"]}
+{"i": 462, "sense_id": "BRETVEIL#1", "allowed": ["Q379276", "Q467162", "Q28428086"]}
+{"i": 463, "sense_id": "BRETVEIL#2", "allowed": ["Q379276", "Q467162", "Q28428086"]}
+{"i": 464, "sense_id": "BRIEUC", "allowed": ["Q29234"]}
+{"i": 465, "sense_id": "BRIGANTINUS#1", "allowed": ["Q4127"]}
+{"i": 466, "sense_id": "BRIGANTINUS#2", "allowed": ["Q8757", "Q6063659", "Q20542506", "Q82119", "Q436147"]}
+{"i": 467, "sense_id": "BRIGHTHELMSTONE#1", "allowed": ["Q131491", "Q88196617", "Q4967561"]}
+{"i": 468, "sense_id": "BRISACH#2", "allowed": ["Q150039", "Q661319"]}
+{"i": 469, "sense_id": "BRISGAW", "allowed": ["Q690971"]}
+{"i": 470, "sense_id": "BRITANY", "allowed": ["Q327", "Q12130"]}
+{"i": 471, "sense_id": "BRIVESLAGAILLARDE", "allowed": ["Q6393"]}
+{"i": 472, "sense_id": "BROUERSHAVEN", "allowed": ["Q991009", "Q1963386"]}
+{"i": 473, "sense_id": "BRUTTII#2", "allowed": ["Q127429794"]}
+{"i": 474, "sense_id": "BRZEZANI", "allowed": ["Q793424", "Q4229859"]}
+{"i": 475, "sense_id": "BUCHORN", "allowed": ["Q4051", "Q32018553"]}
+{"i": 476, "sense_id": "BUCKBURG", "allowed": ["Q157035"]}
+{"i": 477, "sense_id": "BUDDESDALE#1", "allowed": ["Q2315208"]}
+{"i": 478, "sense_id": "BUDDESDALE#2", "allowed": ["Q2315208"]}
+{"i": 479, "sense_id": "BUDZIAC", "allowed": ["Q214662"]}
+{"i": 480, "sense_id": "BUENAIRE", "allowed": ["Q65433949", "Q25396"]}
+{"i": 481, "sense_id": "BUKHARIA#2", "allowed": ["Q5764", "Q487372", "Q127429798"]}
+{"i": 482, "sense_id": "BULTH", "allowed": ["Q1003123"]}
+{"i": 483, "sense_id": "BUMM#1", "allowed": ["Q106636", "Q5818077", "Q1278741"]}
+{"i": 484, "sense_id": "BUMM#2", "allowed": ["Q106636", "Q5818077", "Q1278741"]}
+{"i": 485, "sense_id": "BUNDELKUND", "allowed": ["Q851955"]}
+{"i": 486, "sense_id": "BUNDELUND", "allowed": ["Q851955"]}
+{"i": 487, "sense_id": "BUNDLECUND", "allowed": ["Q851955"]}
+{"i": 488, "sense_id": "BUNNASS", "allowed": ["Q2722701", "Q32446537", "Q32446521", "Q32446529"]}
+{"i": 489, "sense_id": "BUNTWALLA", "allowed": ["Q633136"]}
+{"i": 490, "sense_id": "BUNTZEL", "allowed": ["Q156828", "Q2169150", "Q891331", "Q654865", "Q4939284", "Q636625", "Q31918465"]}
+{"i": 491, "sense_id": "BURREGREG", "allowed": ["Q894940"]}
+{"i": 492, "sense_id": "BUSSORA", "allowed": ["Q48195", "Q193551"]}
+{"i": 493, "sense_id": "BUSVAGON", "allowed": ["Q1017796", "Q111393"]}
+{"i": 494, "sense_id": "BUTZAW", "allowed": ["Q536634", "Q667658", "Q15616348", "Q31926301", "Q32421380"]}
+{"i": 495, "sense_id": "BUZOT", "allowed": ["Q1749271", "Q23988030"]}
+{"i": 496, "sense_id": "BYCHOW", "allowed": ["Q954948", "Q537700"]}
+{"i": 497, "sense_id": "BYGHOF", "allowed": ["Q954948", "Q537700"]}
+{"i": 498, "sense_id": "CABALLINUS", "allowed": ["Q195848"]}
+{"i": 499, "sense_id": "CABULISTAN", "allowed": ["Q188933"]}
+{"i": 500, "sense_id": "CACHEO", "allowed": ["Q1002807", "Q780838", "Q25211102"]}
+{"i": 501, "sense_id": "CADAN", "allowed": ["Q158274", "Q110729890"]}
+{"i": 502, "sense_id": "CADEROUSE", "allowed": ["Q468578", "Q132796925"]}
+{"i": 503, "sense_id": "CADIACI", "allowed": ["Q932886", "Q337381", "Q3655964", "Q4821949", "Q10774986", "Q6652832", "Q1444557", "Q6345862"]}
+{"i": 504, "sense_id": "CADORINO", "allowed": ["Q1025312", "Q18505996"]}
+{"i": 505, "sense_id": "CADURCI", "allowed": ["Q23047"]}
+{"i": 506, "sense_id": "CAERFILLY#1", "allowed": ["Q748065", "Q909119", "Q110226301"]}
+{"i": 507, "sense_id": "CAERL", "allowed": ["Q242505", "Q30024609"]}
+{"i": 508, "sense_id": "CAERMARTHENSHIRE#1", "allowed": ["Q67287054", "Q217840"]}
+{"i": 509, "sense_id": "CAERMARTHENSHIRE#2", "allowed": ["Q67287054", "Q217840"]}
+{"i": 510, "sense_id": "CAERNARVAN", "allowed": ["Q428829", "Q42858164"]}
+{"i": 511, "sense_id": "CAHERAH", "allowed": ["Q85", "Q30805", "Q2737979", "Q127429832"]}
+{"i": 512, "sense_id": "CAIFONG", "allowed": ["Q208471", "Q591202"]}
+{"i": 513, "sense_id": "CAIFUM", "allowed": ["Q208471", "Q591202"]}
+{"i": 514, "sense_id": "CAIROAN", "allowed": ["Q179570", "Q6348298", "Q276574"]}
+{"i": 515, "sense_id": "CAJANABURG#2", "allowed": ["Q193180", "Q97202976", "Q296389"]}
+{"i": 516, "sense_id": "CAJARE", "allowed": ["Q660042"]}
+{"i": 517, "sense_id": "CALATAFINI", "allowed": ["Q18471755"]}
+{"i": 518, "sense_id": "CALATAGIRONE", "allowed": ["Q478258", "Q30023383"]}
+{"i": 519, "sense_id": "CALATAJUD#1", "allowed": ["Q496424", "Q24016460", "Q116522172", "Q2887617"]}
+{"i": 520, "sense_id": "CALATANISSETTA#1", "allowed": ["Q16150"]}
+{"i": 521, "sense_id": "CALATANISSETTA#2", "allowed": ["Q13680", "Q16150"]}
+{"i": 522, "sense_id": "CALATVOTURA", "allowed": ["Q491404", "Q30023386"]}
+{"i": 523, "sense_id": "CALENBURGCASTLE", "allowed": ["Q3933", "Q31929716", "Q5919", "Q127429894"]}
+{"i": 524, "sense_id": "CALKEN", "allowed": ["Q958430"]}
+{"i": 525, "sense_id": "CALLATABELLOTA", "allowed": ["Q431148", "Q30023382"]}
+{"i": 526, "sense_id": "CALLING#2", "allowed": ["Q60758921"]}
+{"i": 527, "sense_id": "CALLINGAPATAM", "allowed": ["Q6352885", "Q18171037"]}
+{"i": 528, "sense_id": "CALLVIZZANO", "allowed": ["Q71888", "Q30023422"]}
+{"i": 529, "sense_id": "CAMERETBAY", "allowed": ["Q383363"]}
+{"i": 530, "sense_id": "CAMIGTEN", "allowed": ["Q1028896", "Q20665624", "Q13769"]}
+{"i": 531, "sense_id": "CAMPDENCHIPPING", "allowed": ["Q767811", "Q24671147"]}
+{"i": 532, "sense_id": "CAMPEACHY#1", "allowed": ["Q61301", "Q2541946", "Q20211022", "Q20211023", "Q49978097", "Q80908"]}
+{"i": 533, "sense_id": "CAMROOP", "allowed": ["Q2247441"]}
+{"i": 534, "sense_id": "CANABAC", "allowed": ["Q1033251"]}
+{"i": 535, "sense_id": "CANANOR#3", "allowed": ["Q4789666", "Q2980652", "Q101205856"]}
+{"i": 536, "sense_id": "CANDISH", "allowed": ["Q598803"]}
+{"i": 537, "sense_id": "CANONOR", "allowed": ["Q1006282"]}
+{"i": 538, "sense_id": "CANSTADT#1", "allowed": ["Q656982"]}
+{"i": 539, "sense_id": "CANSTADT#2", "allowed": ["Q656982"]}
+{"i": 540, "sense_id": "CANSTAT", "allowed": ["Q656982"]}
+{"i": 541, "sense_id": "CANTIUM#2", "allowed": ["Q23298", "Q328818", "Q67479626", "Q21694674", "Q26381467"]}
+{"i": 542, "sense_id": "CAPEAUGUSTIN", "allowed": ["Q22016425"]}
+{"i": 543, "sense_id": "CAPRYKE", "allowed": ["Q12437", "Q21767157", "Q66311895"]}
+{"i": 544, "sense_id": "CAPSALI", "allowed": ["Q5397825", "Q21695748", "Q53631093"]}
+{"i": 545, "sense_id": "CARACCAS#2", "allowed": ["Q5848651", "Q3471598", "Q1027004"]}
+{"i": 546, "sense_id": "CARACCAS#3", "allowed": ["Q1533"]}
+{"i": 547, "sense_id": "CARAMNASSA", "allowed": ["Q2073020"]}
+{"i": 548, "sense_id": "CARAVACCA", "allowed": ["Q230368", "Q23986652"]}
+{"i": 549, "sense_id": "CARCAXENTE", "allowed": ["Q1771128", "Q23986665"]}
+{"i": 550, "sense_id": "CARELSCROON", "allowed": ["Q25789", "Q1128384", "Q29209500", "Q115796383"]}
+{"i": 551, "sense_id": "CARENTOIRE", "allowed": ["Q69481", "Q28211286", "Q34789980"]}
+{"i": 552, "sense_id": "CARIBBEE", "allowed": ["Q93259"]}
+{"i": 553, "sense_id": "CARLOPAGO", "allowed": ["Q775393"]}
+{"i": 554, "sense_id": "CARLSHAM", "allowed": ["Q54769", "Q510223", "Q21566294", "Q32263603", "Q10543839"]}
+{"i": 555, "sense_id": "CARLSHAMN", "allowed": ["Q54769", "Q510223", "Q21566294", "Q32263603", "Q10543839"]}
+{"i": 556, "sense_id": "CARLSKRONA#1", "allowed": ["Q25789", "Q1128384", "Q29209500", "Q115796383"]}
+{"i": 557, "sense_id": "CARLSKRONA#2", "allowed": ["Q102377"]}
+{"i": 558, "sense_id": "CARNAPRAYCEGA", "allowed": ["Q2314414"]}
+{"i": 559, "sense_id": "CARNAUL", "allowed": ["Q3635276", "Q15381"]}
+{"i": 560, "sense_id": "CAROLSTAT", "allowed": ["Q25457", "Q498453", "Q29842247", "Q29842299", "Q29842213", "Q29842256", "Q29842292", "Q29842200"]}
+{"i": 561, "sense_id": "CAROOR", "allowed": ["Q817218", "Q6373719", "Q12992924", "Q15182"]}
+{"i": 562, "sense_id": "CARPATHUS#1", "allowed": ["Q204757", "Q11874075", "Q21683539"]}
+{"i": 563, "sense_id": "CARPATHUS#2", "allowed": ["Q204757", "Q11874075", "Q21683539"]}
+{"i": 564, "sense_id": "CARTHAGENENA#1", "allowed": ["Q657461", "Q23696017", "Q127272402"]}
+{"i": 565, "sense_id": "CARTHAGENENA#2", "allowed": ["Q3408345"]}
+{"i": 566, "sense_id": "CASBIN", "allowed": ["Q181578", "Q1105893", "Q1291731"]}
+{"i": 567, "sense_id": "CASERTANOVA", "allowed": ["Q1906", "Q16153"]}
+{"i": 568, "sense_id": "CASHMIRE#1", "allowed": ["Q43100", "Q3712126", "Q60741773"]}
+{"i": 569, "sense_id": "CASHMIRE#2", "allowed": ["Q43100", "Q3712126", "Q60741773"]}
+{"i": 570, "sense_id": "CASSIMIRE#1", "allowed": ["Q170115", "Q2548709", "Q60616261", "Q60815091", "Q60624716", "Q60498127", "Q60626246", "Q60611523"]}
+{"i": 571, "sense_id": "CASSIMIRE#2", "allowed": ["Q43100", "Q3712126"]}
+{"i": 572, "sense_id": "CASSIMIRE#3", "allowed": ["Q43100", "Q3712126", "Q60741773"]}
+{"i": 573, "sense_id": "CASSUMBAZAR", "allowed": ["Q675531"]}
+{"i": 574, "sense_id": "CASTELAMARA#3", "allowed": ["Q481642", "Q30024194"]}
+{"i": 575, "sense_id": "CASTELARAGONESE", "allowed": ["Q233797", "Q30024320"]}
+{"i": 576, "sense_id": "CASTELETON", "allowed": ["Q2103060", "Q5050628", "Q5050623", "Q5050617", "Q5050616", "Q4620068", "Q5050624", "Q63519580"]}
+{"i": 577, "sense_id": "CASTELF#1", "allowed": ["Q12598", "Q24001936"]}
+{"i": 578, "sense_id": "CASTELGRANDOLFO", "allowed": ["Q242105", "Q30024117"]}
+{"i": 579, "sense_id": "CASTELN#1", "allowed": ["Q216903", "Q30024292"]}
+{"i": 580, "sense_id": "CASTELNOVODECARFAGNANA", "allowed": ["Q216903", "Q30024292"]}
+{"i": 581, "sense_id": "CASTELVETERANO", "allowed": ["Q481674", "Q30024340"]}
+{"i": 582, "sense_id": "CASTLEBLANEY", "allowed": ["Q2528834"]}
+{"i": 583, "sense_id": "CASTLECAREY#1", "allowed": ["Q1235842", "Q5050472"]}
+{"i": 584, "sense_id": "CASTLECAREY#2", "allowed": ["Q1235842", "Q5050472"]}
+{"i": 585, "sense_id": "CATALAUNI", "allowed": ["Q47135"]}
+{"i": 586, "sense_id": "CATARO", "allowed": ["Q171080", "Q4856305"]}
+{"i": 587, "sense_id": "CATHEM", "allowed": ["Q12191403", "Q847660"]}
+{"i": 588, "sense_id": "CATHNESS", "allowed": ["Q864668"]}
+{"i": 589, "sense_id": "CATTARO#1", "allowed": ["Q4856305", "Q171080"]}
+{"i": 590, "sense_id": "CATTARO#2", "allowed": ["Q171080", "Q4856305"]}
+{"i": 591, "sense_id": "CATZENELLIBOGEN", "allowed": ["Q636133", "Q32064155", "Q187249"]}
+{"i": 592, "sense_id": "CAUDETTE", "allowed": ["Q1606055", "Q23986797"]}
+{"i": 593, "sense_id": "CAUFIRISTAN", "allowed": ["Q167485"]}
+{"i": 594, "sense_id": "CAUFRISTAN", "allowed": ["Q167485"]}
+{"i": 595, "sense_id": "CAXAMALCA", "allowed": ["Q205119", "Q205078", "Q1431135", "Q3312431"]}
+{"i": 596, "sense_id": "CAYAGAN", "allowed": ["Q1025713", "Q155241"]}
+{"i": 597, "sense_id": "CELIBRIDGE", "allowed": ["Q104264213"]}
+{"i": 598, "sense_id": "CELLERFELD", "allowed": ["Q1613939", "Q504590", "Q15377069", "Q127431720"]}
+{"i": 599, "sense_id": "CENTORBI", "allowed": ["Q56202", "Q10752862", "Q30024528"]}
+{"i": 600, "sense_id": "CHALLONS#1", "allowed": ["Q47135"]}
+{"i": 601, "sense_id": "CHALONNE", "allowed": ["Q264416", "Q34791410"]}
+{"i": 602, "sense_id": "CHAMAS", "allowed": ["Q640829"]}
+{"i": 603, "sense_id": "CHAMBERRY#1", "allowed": ["Q165090"]}
+{"i": 604, "sense_id": "CHAMOND#1", "allowed": ["Q235739"]}
+{"i": 605, "sense_id": "CHANDPOOR", "allowed": ["Q16257679", "Q1429697", "Q3346357"]}
+{"i": 606, "sense_id": "CHANDREE", "allowed": ["Q860192"]}
+{"i": 607, "sense_id": "CHANTIBAN", "allowed": ["Q327730", "Q1015899"]}
+{"i": 608, "sense_id": "CHARONEA", "allowed": ["Q549874", "Q13574678"]}
+{"i": 609, "sense_id": "CHARTRE", "allowed": ["Q174251", "Q518200", "Q10860400"]}
+{"i": 610, "sense_id": "CHATEAUSALINES", "allowed": ["Q22745", "Q700954", "Q123186767"]}
+{"i": 611, "sense_id": "CHATEAUSONTIER", "allowed": ["Q214580"]}
+{"i": 612, "sense_id": "CHATTAOOCHEE", "allowed": ["Q1068297"]}
+{"i": 613, "sense_id": "CHATTIGAN", "allowed": ["Q376749", "Q158087", "Q1074991"]}
+{"i": 614, "sense_id": "CHAUXDEFOND", "allowed": ["Q68124", "Q661152"]}
+{"i": 615, "sense_id": "CHEASAPEAK", "allowed": ["Q216868"]}
+{"i": 616, "sense_id": "CHEASPEAKBAY", "allowed": ["Q216868"]}
+{"i": 617, "sense_id": "CHEESAPANY", "allowed": ["Q1960322", "Q1615894"]}
+{"i": 618, "sense_id": "CHEKAIM", "allowed": ["Q16967", "Q5089762"]}
+{"i": 619, "sense_id": "CHEKWALL", "allowed": ["Q1251473"]}
+{"i": 620, "sense_id": "CHEODLE", "allowed": ["Q1960322", "Q1615894"]}
+{"i": 621, "sense_id": "CHERBURG#1", "allowed": ["Q160199", "Q3667188"]}
+{"i": 622, "sense_id": "CHERBURG#2", "allowed": ["Q160199", "Q3667188"]}
+{"i": 623, "sense_id": "CHERONEIA", "allowed": ["Q549874", "Q13574678"]}
+{"i": 624, "sense_id": "CHERWEL", "allowed": ["Q1070474"]}
+{"i": 625, "sense_id": "CHESAPEAK#1", "allowed": ["Q216868"]}
+{"i": 626, "sense_id": "CHESAPEAK#2", "allowed": ["Q216868"]}
+{"i": 627, "sense_id": "CHESAPEAK#3", "allowed": ["Q216868"]}
+{"i": 628, "sense_id": "CHESWICKS", "allowed": ["Q2570025", "Q1070655"]}
+{"i": 629, "sense_id": "CHIARAMONTE#1", "allowed": ["Q34066", "Q30024665"]}
+{"i": 630, "sense_id": "CHIARAMONTE#2", "allowed": ["Q34066", "Q30024665"]}
+{"i": 631, "sense_id": "CHIARASCO", "allowed": ["Q19946", "Q30024653"]}
+{"i": 632, "sense_id": "CHICKLANA", "allowed": ["Q277302", "Q24011946"]}
+{"i": 633, "sense_id": "CHICUITOS#2", "allowed": ["Q1074668"]}
+{"i": 634, "sense_id": "CHILLIS", "allowed": ["Q206881", "Q110112099", "Q128978", "Q2468544"]}
+{"i": 635, "sense_id": "CHILTENHAM", "allowed": ["Q206988", "Q2962243", "Q20989092", "Q107032366"]}
+{"i": 636, "sense_id": "CHINHAE", "allowed": ["Q197712"]}
+{"i": 637, "sense_id": "CHINKIANGFU", "allowed": ["Q57958", "Q14383660", "Q11077812", "Q197715"]}
+{"i": 638, "sense_id": "CHISME", "allowed": ["Q217720", "Q1911051", "Q8077693", "Q109388085"]}
+{"i": 639, "sense_id": "CHISON", "allowed": ["Q1743701"]}
+{"i": 640, "sense_id": "CHITLEDROOG", "allowed": ["Q46415", "Q165264"]}
+{"i": 641, "sense_id": "CHITORE#1", "allowed": ["Q1075011"]}
+{"i": 642, "sense_id": "CHITORE#2", "allowed": ["Q41827", "Q1075011"]}
+{"i": 643, "sense_id": "CHODZESN", "allowed": ["Q51434", "Q556686", "Q133161", "Q33663525"]}
+{"i": 644, "sense_id": "CHOTEESGUR", "allowed": ["Q1168"]}
+{"i": 645, "sense_id": "CHOTZIM", "allowed": ["Q947568"]}
+{"i": 646, "sense_id": "CHRISTIANSTADT#2", "allowed": ["Q26937", "Q498857", "Q339637"]}
+{"i": 647, "sense_id": "CHRISTIANSTADT#3", "allowed": ["Q339637"]}
+{"i": 648, "sense_id": "CHRISTIANSUND", "allowed": ["Q109483", "Q3362082"]}
+{"i": 649, "sense_id": "CHUMBUL", "allowed": ["Q1060631"]}
+{"i": 650, "sense_id": "CHUMPANEER#1", "allowed": ["Q11913591"]}
+{"i": 651, "sense_id": "CHUNARGHUR", "allowed": ["Q1192683"]}
+{"i": 652, "sense_id": "CHUPRAH", "allowed": ["Q1755440"]}
+{"i": 653, "sense_id": "CHUSISTAN", "allowed": ["Q241119"]}
+{"i": 654, "sense_id": "CICACOLE#2", "allowed": ["Q671757", "Q7586386", "Q15395"]}
+{"i": 655, "sense_id": "CINALOA#2", "allowed": ["Q80252", "Q3501179", "Q766307", "Q20285332", "Q20285323", "Q49964508", "Q20285340", "Q20285325"]}
+{"i": 656, "sense_id": "CINOLOA", "allowed": ["Q211760", "Q2485095"]}
+{"i": 657, "sense_id": "CIOBAT", "allowed": ["Q231554", "Q127731004"]}
+{"i": 658, "sense_id": "CIOTAT#1", "allowed": ["Q231554", "Q127731004"]}
+{"i": 659, "sense_id": "CIOTAT#2", "allowed": ["Q231554", "Q127731004"]}
+{"i": 660, "sense_id": "CIRCARS#1", "allowed": ["Q15147029"]}
+{"i": 661, "sense_id": "CIRCARS#3", "allowed": ["Q15147029"]}
+{"i": 662, "sense_id": "CITUM", "allowed": ["Q1743884"]}
+{"i": 663, "sense_id": "CIVENCHEU", "allowed": ["Q68695", "Q1343801"]}
+{"i": 664, "sense_id": "CIVIDADDELASPALMAS", "allowed": ["Q11974", "Q23984578", "Q5755790"]}
+{"i": 665, "sense_id": "CIVIDADREAL", "allowed": ["Q15093", "Q56241563", "Q54932"]}
+{"i": 666, "sense_id": "CIVITAT", "allowed": ["Q242505", "Q30024609"]}
+{"i": 667, "sense_id": "CIVITATUREBINO", "allowed": ["Q242505", "Q30024609"]}
+{"i": 668, "sense_id": "CLARENNA", "allowed": ["Q503737"]}
+{"i": 669, "sense_id": "CLARIAC", "allowed": ["Q196524", "Q196543"]}
+{"i": 670, "sense_id": "CLARIUS", "allowed": ["Q1933754"]}
+{"i": 671, "sense_id": "CLAUSENBURG#1", "allowed": ["Q100188", "Q16898189"]}
+{"i": 672, "sense_id": "CLAUSENBURG#2", "allowed": ["Q100188", "Q16898189"]}
+{"i": 673, "sense_id": "CLEBURY", "allowed": ["Q2575384"]}
+{"i": 674, "sense_id": "CLEOPATRIS", "allowed": ["Q134514", "Q22931585", "Q31070"]}
+{"i": 675, "sense_id": "CLITUMNUS#1", "allowed": ["Q1101868"]}
+{"i": 676, "sense_id": "CLITUMNUS#2", "allowed": ["Q1101868"]}
+{"i": 677, "sense_id": "CLOACAE", "allowed": ["Q746102"]}
+{"i": 678, "sense_id": "CLOEBURYMORTIMER", "allowed": ["Q2575384"]}
+{"i": 679, "sense_id": "COAZZO", "allowed": ["Q9298", "Q18490250", "Q30024872"]}
+{"i": 680, "sense_id": "COBADONGA", "allowed": ["Q48977844", "Q17182111", "Q1018048", "Q131709003"]}
+{"i": 681, "sense_id": "COELIOBRIGA", "allowed": ["Q213242", "Q31910871"]}
+{"i": 682, "sense_id": "COELIOLUS", "allowed": ["Q216104"]}
+{"i": 683, "sense_id": "COGGLESHALL", "allowed": ["Q1013398"]}
+{"i": 684, "sense_id": "COHAHUILA", "allowed": ["Q53079", "Q20135850", "Q20276083", "Q20227655", "Q5775633", "Q15101593", "Q61249947", "Q49973904"]}
+{"i": 685, "sense_id": "COIMBETOOR#1", "allowed": ["Q15136"]}
+{"i": 686, "sense_id": "COIMBETOOR#2", "allowed": ["Q9885", "Q15136"]}
+{"i": 687, "sense_id": "COKENHAUSEN", "allowed": ["Q865682", "Q504681", "Q3801637"]}
+{"i": 688, "sense_id": "COLAIR", "allowed": ["Q3764964"]}
+{"i": 689, "sense_id": "COLAPIS", "allowed": ["Q211046"]}
+{"i": 690, "sense_id": "COLAPOOR", "allowed": ["Q1797312", "Q657946", "Q209698", "Q26788408"]}
+{"i": 691, "sense_id": "COLCHI", "allowed": ["Q1800", "Q5335670"]}
+{"i": 692, "sense_id": "COLDINGUEN", "allowed": ["Q27119", "Q21101"]}
+{"i": 693, "sense_id": "COLIOURE", "allowed": ["Q254829", "Q429620"]}
+{"i": 694, "sense_id": "COLLARASS", "allowed": ["Q509592"]}
+{"i": 695, "sense_id": "COLLEGAL", "allowed": ["Q2238928"]}
+{"i": 696, "sense_id": "COLLUMPTON", "allowed": ["Q668275"]}
+{"i": 697, "sense_id": "COLOCZA", "allowed": ["Q679249", "Q912473"]}
+{"i": 698, "sense_id": "COLOSWAR", "allowed": ["Q100188", "Q16898189"]}
+{"i": 699, "sense_id": "COMBOOCONAM", "allowed": ["Q913399", "Q6443697"]}
+{"i": 700, "sense_id": "COMILLAH", "allowed": ["Q1006296", "Q1480778"]}
+{"i": 701, "sense_id": "COMMACHIO", "allowed": ["Q95097", "Q30024993"]}
+{"i": 702, "sense_id": "COMMIEWINA", "allowed": ["Q1115486"]}
+{"i": 703, "sense_id": "COMMWEWINA", "allowed": ["Q1115486"]}
+{"i": 704, "sense_id": "COMORIN#3", "allowed": ["Q15158", "Q222267", "Q11735010"]}
+{"i": 705, "sense_id": "COMORRA", "allowed": ["Q210796", "Q586056"]}
+{"i": 706, "sense_id": "COMPEIGN", "allowed": ["Q180871"]}
+{"i": 707, "sense_id": "COMPEIGNE#2", "allowed": ["Q701038"]}
+{"i": 708, "sense_id": "COMPOSTELLA#1", "allowed": ["Q14314", "Q23992507"]}
+{"i": 709, "sense_id": "COMPOSTELLA#3", "allowed": ["Q2651919", "Q20133103", "Q20218682"]}
+{"i": 710, "sense_id": "COMPOSTELLA#4", "allowed": ["Q2651919", "Q20133103", "Q20218682", "Q20133098", "Q61294740"]}
+{"i": 711, "sense_id": "COMPOSTELLA#6", "allowed": ["Q14314", "Q23992507"]}
+{"i": 712, "sense_id": "COMUM#2", "allowed": ["Q1308", "Q61990538"]}
+{"i": 713, "sense_id": "CONDAPILLY#1", "allowed": ["Q3764920"]}
+{"i": 714, "sense_id": "CONDAPILLY#2", "allowed": ["Q3764920"]}
+{"i": 715, "sense_id": "CONDEIXA", "allowed": ["Q138830", "Q49282120", "Q1997884"]}
+{"i": 716, "sense_id": "CONDIVICNUM", "allowed": ["Q12191", "Q3335787"]}
+{"i": 717, "sense_id": "CONJEE", "allowed": ["Q15157", "Q4982333", "Q212332", "Q12993137"]}
+{"i": 718, "sense_id": "COOCH", "allowed": ["Q313640", "Q2728658", "Q509572"]}
+{"i": 719, "sense_id": "COOMTA", "allowed": ["Q2238911", "Q25566724"]}
+{"i": 720, "sense_id": "COOPANG", "allowed": ["Q14155", "Q23823589", "Q14141", "Q13094507", "Q12492975", "Q4260919", "Q12492971", "Q12492976"]}
+{"i": 721, "sense_id": "COPRAJA", "allowed": ["Q3593349", "Q2258864"]}
+{"i": 722, "sense_id": "CORACHIE", "allowed": ["Q8660"]}
+{"i": 723, "sense_id": "CORBEIL#1", "allowed": ["Q208812"]}
+{"i": 724, "sense_id": "CORCORIS", "allowed": ["Q13288"]}
+{"i": 725, "sense_id": "CORDELERAS", "allowed": ["Q5456", "Q267585", "Q4754284", "Q3472275", "Q491753", "Q2849196"]}
+{"i": 726, "sense_id": "CORDOVA#1", "allowed": ["Q5818", "Q101948176", "Q81972", "Q127430038"]}
+{"i": 727, "sense_id": "CORMANDELCOAST", "allowed": ["Q182561"]}
+{"i": 728, "sense_id": "CORNWAL#1", "allowed": ["Q23148", "Q22338583", "Q12112981", "Q127433145", "Q42566336", "Q104277054"]}
+{"i": 729, "sense_id": "CORNWAL#2", "allowed": ["Q23148", "Q22338583", "Q12112981", "Q127433145", "Q42566336", "Q104277054"]}
+{"i": 730, "sense_id": "CORONADOES", "allowed": ["Q1459297"]}
+{"i": 731, "sense_id": "CORREGGIO#3", "allowed": ["Q111176", "Q3694386", "Q18499584", "Q33669484"]}
+{"i": 732, "sense_id": "CORRUISK", "allowed": ["Q958388"]}
+{"i": 733, "sense_id": "CORTOMARCK", "allowed": ["Q822763", "Q21767292", "Q66311847"]}
+{"i": 734, "sense_id": "CORTOMARK", "allowed": ["Q822763", "Q21767292", "Q66311847"]}
+{"i": 735, "sense_id": "CORYGAUM", "allowed": ["Q2729341"]}
+{"i": 736, "sense_id": "CORYVREKAN#1", "allowed": ["Q1896641"]}
+{"i": 737, "sense_id": "CORYVREKAN#2", "allowed": ["Q1896641"]}
+{"i": 738, "sense_id": "CORZOLA", "allowed": ["Q13288"]}
+{"i": 739, "sense_id": "COSAH", "allowed": ["Q695610"]}
+{"i": 740, "sense_id": "COSLIN", "allowed": ["Q110011", "Q557449", "Q1340605"]}
+{"i": 741, "sense_id": "COSTARICCA", "allowed": ["Q800"]}
+{"i": 742, "sense_id": "COTBUS", "allowed": ["Q3214", "Q48046", "Q127430055"]}
+{"i": 743, "sense_id": "COTESTANDRE", "allowed": ["Q864123"]}
+{"i": 744, "sense_id": "COTRONA", "allowed": ["Q6681"]}
+{"i": 745, "sense_id": "COTZ", "allowed": ["Q3342"]}
+{"i": 746, "sense_id": "COVERDEN", "allowed": ["Q60453", "Q33430758"]}
+{"i": 747, "sense_id": "COVERIPANK", "allowed": ["Q2138569"]}
+{"i": 748, "sense_id": "COVERIPAUK", "allowed": ["Q2138569"]}
+{"i": 749, "sense_id": "COXACHIE", "allowed": ["Q5179975", "Q3460728"]}
+{"i": 750, "sense_id": "CREMUNITZ", "allowed": ["Q754776"]}
+{"i": 751, "sense_id": "CRICKHOWEL", "allowed": ["Q2536016", "Q110226459", "Q24663477"]}
+{"i": 752, "sense_id": "CROCCEUS", "allowed": ["Q7355"]}
+{"i": 753, "sense_id": "CRONOBERG", "allowed": ["Q104746"]}
+{"i": 754, "sense_id": "CRONSLOT", "allowed": ["Q155863"]}
+{"i": 755, "sense_id": "CULEMBACH#1", "allowed": ["Q157598", "Q10436", "Q11062860", "Q117035312"]}
+{"i": 756, "sense_id": "CUPARANGUS", "allowed": ["Q1012047", "Q68815265"]}
+{"i": 757, "sense_id": "CUPARFIFE", "allowed": ["Q1012047", "Q68815265"]}
+{"i": 758, "sense_id": "CURZOLA", "allowed": ["Q13288"]}
+{"i": 759, "sense_id": "CUTCH#1", "allowed": ["Q1063417"]}
+{"i": 760, "sense_id": "CUTHAH", "allowed": ["Q1096108"]}
+{"i": 761, "sense_id": "CYRENAICS", "allowed": ["Q165198"]}
+{"i": 762, "sense_id": "CYTHEREA", "allowed": ["Q207239", "Q1493246"]}
+{"i": 763, "sense_id": "CZACKTHURN", "allowed": ["Q167839"]}
+{"i": 764, "sense_id": "CZARNIKAU", "allowed": ["Q51438", "Q554207", "Q5201601", "Q33669785"]}
+{"i": 765, "sense_id": "CZASLAU#1", "allowed": ["Q341777", "Q11386168"]}
+{"i": 766, "sense_id": "CZASLAU#2", "allowed": ["Q341777", "Q11386168"]}
+{"i": 767, "sense_id": "CZASLAU#4", "allowed": ["Q341777", "Q11386168"]}
+{"i": 768, "sense_id": "CZASLAU#5", "allowed": ["Q341777", "Q11386168"]}
+{"i": 769, "sense_id": "CZEGLED", "allowed": ["Q214948", "Q851960"]}
+{"i": 770, "sense_id": "CZERNIGOF", "allowed": ["Q157053", "Q1708442"]}
+{"i": 771, "sense_id": "CZERNIKOU", "allowed": ["Q157053", "Q1708442"]}
+{"i": 772, "sense_id": "CZONGRODT", "allowed": ["Q649214", "Q853114", "Q874195"]}
+{"i": 773, "sense_id": "CZORTKOW", "allowed": ["Q148473"]}
+{"i": 774, "sense_id": "DABRINGSHAUSEN", "allowed": ["Q1156588"]}
+{"i": 775, "sense_id": "DAHGESTAN", "allowed": ["Q5118"]}
+{"i": 776, "sense_id": "DAIGESTAN", "allowed": ["Q5118"]}
+{"i": 777, "sense_id": "DAMAUN#1", "allowed": ["Q463252", "Q1158197"]}
+{"i": 778, "sense_id": "DAMMOODAH", "allowed": ["Q1971511"]}
+{"i": 779, "sense_id": "DANCALI", "allowed": ["Q217223"]}
+{"i": 780, "sense_id": "DAOUDCANDY", "allowed": ["Q105954951", "Q4155253", "Q5227878"]}
+{"i": 781, "sense_id": "DAOUDNAGUR", "allowed": ["Q1191619"]}
+{"i": 782, "sense_id": "DARIORIGUM", "allowed": ["Q6593", "Q63013", "Q920268", "Q919895", "Q49277117"]}
+{"i": 783, "sense_id": "DARKING", "allowed": ["Q540333"]}
+{"i": 784, "sense_id": "DARMAPOORAM", "allowed": ["Q9894", "Q1224758", "Q107406174", "Q13000305", "Q15152", "Q33158502"]}
+{"i": 785, "sense_id": "DAROCIA", "allowed": ["Q978587", "Q24001840"]}
+{"i": 786, "sense_id": "DARWAR#1", "allowed": ["Q2761728", "Q1790904"]}
+{"i": 787, "sense_id": "DARWAR#2", "allowed": ["Q1790904"]}
+{"i": 788, "sense_id": "DARWENT", "allowed": ["Q939664", "Q546983", "Q506996", "Q1200401"]}
+{"i": 789, "sense_id": "DAUPHINFORT", "allowed": ["Q526568", "Q2984257"]}
+{"i": 790, "sense_id": "DAUPHINY", "allowed": ["Q151999", "Q102173191", "Q2946095", "Q130873002"]}
+{"i": 791, "sense_id": "DAVANAGIRI", "allowed": ["Q519486"]}
+{"i": 792, "sense_id": "DEBRECZYN", "allowed": ["Q79880", "Q903107"]}
+{"i": 793, "sense_id": "DEBREZYN", "allowed": ["Q79880", "Q903107"]}
+{"i": 794, "sense_id": "DECISE", "allowed": ["Q217180"]}
+{"i": 795, "sense_id": "DECKENDORF", "allowed": ["Q16083", "Q34283818", "Q10485"]}
+{"i": 796, "sense_id": "DEEPING", "allowed": ["Q2212405"]}
+{"i": 797, "sense_id": "DEEPINGMARKET", "allowed": ["Q2212405"]}
+{"i": 798, "sense_id": "DEERLYK", "allowed": ["Q822771", "Q21768611", "Q66311852"]}
+{"i": 799, "sense_id": "DELFEZYL", "allowed": ["Q322986", "Q133131333"]}
+{"i": 800, "sense_id": "DEMBEA#1", "allowed": ["Q116685", "Q22695556"]}
+{"i": 801, "sense_id": "DEMBEA#2", "allowed": ["Q203009"]}
+{"i": 802, "sense_id": "DEMBEA#3", "allowed": ["Q116685", "Q22695556"]}
+{"i": 803, "sense_id": "DEMOTICA", "allowed": ["Q932648"]}
+{"i": 804, "sense_id": "DENDERMOND#1", "allowed": ["Q13122", "Q31565231"]}
+{"i": 805, "sense_id": "DENIZLEY", "allowed": ["Q170967", "Q6794116", "Q6794084", "Q82096", "Q1911954", "Q6794159", "Q6794204", "Q6710998"]}
+{"i": 806, "sense_id": "DESISE", "allowed": ["Q217180"]}
+{"i": 807, "sense_id": "DESTELBERGE", "allowed": ["Q3177595", "Q21768651", "Q66311901"]}
+{"i": 808, "sense_id": "DETHMOLD", "allowed": ["Q3922", "Q31951448", "Q7923", "Q127430118"]}
+{"i": 809, "sense_id": "DEVAPRAYAGA", "allowed": ["Q27832"]}
+{"i": 810, "sense_id": "DEWARCOTE", "allowed": ["Q199528", "Q1815740"]}
+{"i": 811, "sense_id": "DEYNSE#1", "allowed": ["Q499313", "Q31564462", "Q66311899"]}
+{"i": 812, "sense_id": "DEYNSE#2", "allowed": ["Q499313", "Q31564462", "Q66311899"]}
+{"i": 813, "sense_id": "DEYRAH", "allowed": ["Q199528", "Q1815740"]}
+{"i": 814, "sense_id": "DHOOLPOOR#1", "allowed": ["Q1264412", "Q1207709", "Q657861"]}
+{"i": 815, "sense_id": "DHOOLPOOR#2", "allowed": ["Q1264412", "Q1207709", "Q657861"]}
+{"i": 816, "sense_id": "DHROLE", "allowed": ["Q927778", "Q18111824"]}
+{"i": 817, "sense_id": "DIAMPER", "allowed": ["Q7877007"]}
+{"i": 818, "sense_id": "DIARBECK#1", "allowed": ["Q83387", "Q83081", "Q2738695"]}
+{"i": 819, "sense_id": "DIARBECK#2", "allowed": ["Q83081"]}
+{"i": 820, "sense_id": "DIARBECK#3", "allowed": ["Q83081"]}
+{"i": 821, "sense_id": "DIARBECK#4", "allowed": ["Q83387", "Q83081", "Q2738695"]}
+{"i": 822, "sense_id": "DIARBEKK", "allowed": ["Q83387", "Q83081", "Q2738695"]}
+{"i": 823, "sense_id": "DIEY#1", "allowed": ["Q34427"]}
+{"i": 824, "sense_id": "DIEY#2", "allowed": ["Q669792"]}
+{"i": 825, "sense_id": "DIMOTIKA", "allowed": ["Q932648"]}
+{"i": 826, "sense_id": "DINAGEPORE#1", "allowed": ["Q1985120"]}
+{"i": 827, "sense_id": "DINAGEPORE#2", "allowed": ["Q4161769", "Q1985120"]}
+{"i": 828, "sense_id": "DINAPOOR", "allowed": ["Q1022305", "Q136312307", "Q60784233"]}
+{"i": 829, "sense_id": "DINKELSPIEL", "allowed": ["Q491743", "Q116322252", "Q1207722"]}
+{"i": 830, "sense_id": "DITTEAH", "allowed": ["Q1192238", "Q2206266"]}
+{"i": 831, "sense_id": "DIVANDUROW", "allowed": ["Q26927"]}
+{"i": 832, "sense_id": "DIXMUDE#1", "allowed": ["Q215244", "Q21768668"]}
+{"i": 833, "sense_id": "DIZIER#2", "allowed": ["Q208310", "Q179418", "Q843254", "Q677241", "Q24660", "Q109573444"]}
+{"i": 834, "sense_id": "DJEBAIL", "allowed": ["Q173532"]}
+{"i": 835, "sense_id": "DJIDDA", "allowed": ["Q374365"]}
+{"i": 836, "sense_id": "DOBROUSCHA", "allowed": ["Q182660"]}
+{"i": 837, "sense_id": "DOFARY", "allowed": ["Q1207752"]}
+{"i": 838, "sense_id": "DOGMEIL", "allowed": ["Q3405138", "Q110724323"]}
+{"i": 839, "sense_id": "DOLGELLEY", "allowed": ["Q1235510", "Q110789392", "Q24671087"]}
+{"i": 840, "sense_id": "DONAWERT#1", "allowed": ["Q53742", "Q49277407", "Q1207655", "Q127430143"]}
+{"i": 841, "sense_id": "DONAWERTH", "allowed": ["Q53742", "Q1207655", "Q49277407", "Q127430143"]}
+{"i": 842, "sense_id": "DONGURPORE", "allowed": ["Q741991", "Q1265687", "Q973433"]}
+{"i": 843, "sense_id": "DOOSHAK", "allowed": ["Q183303", "Q13220172"]}
+{"i": 844, "sense_id": "DOROGOBUSH#1", "allowed": ["Q135446", "Q4166800"]}
+{"i": 845, "sense_id": "DOROGOBUSH#2", "allowed": ["Q135446", "Q4166800"]}
+{"i": 846, "sense_id": "DOROHOL", "allowed": ["Q756587", "Q16898132"]}
+{"i": 847, "sense_id": "DOULENS", "allowed": ["Q69055"]}
+{"i": 848, "sense_id": "DOWLETABAD", "allowed": ["Q4141623"]}
+{"i": 849, "sense_id": "DROHICYN#1", "allowed": ["Q2273114", "Q769631"]}
+{"i": 850, "sense_id": "DROHOBICZ", "allowed": ["Q158821"]}
+{"i": 851, "sense_id": "DRYATON", "allowed": ["Q576690"]}
+{"i": 852, "sense_id": "DSJOF", "allowed": ["Q328128"]}
+{"i": 853, "sense_id": "DUDERSTAT", "allowed": ["Q498596", "Q31976703", "Q1479133"]}
+{"i": 854, "sense_id": "DUMBLAIN#1", "allowed": ["Q614314", "Q68828283"]}
+{"i": 855, "sense_id": "DUMBOWITSKA", "allowed": ["Q188797"]}
+{"i": 856, "sense_id": "DUNNEGAL", "allowed": ["Q855330", "Q179424", "Q60554034", "Q104316669", "Q104302818", "Q104349453"]}
+{"i": 857, "sense_id": "DUPINASCHA", "allowed": ["Q405279", "Q2401780"]}
+{"i": 858, "sense_id": "DUPPA", "allowed": ["Q1229166"]}
+{"i": 859, "sense_id": "DURADSCH", "allowed": ["Q83285", "Q16350067", "Q192853", "Q37662"]}
+{"i": 860, "sense_id": "DURBUNGAH", "allowed": ["Q1136189", "Q49160", "Q1165685"]}
+{"i": 861, "sense_id": "DUROBRIVES", "allowed": ["Q507517", "Q609497"]}
+{"i": 862, "sense_id": "DURRESTEIN", "allowed": ["Q668600", "Q141104229", "Q112898120", "Q112898127"]}
+{"i": 863, "sense_id": "DUSKY#1", "allowed": ["Q1048789"]}
+{"i": 864, "sense_id": "DUSKY#2", "allowed": ["Q1048789"]}
+{"i": 865, "sense_id": "DUSSELDORF#3", "allowed": ["Q1718", "Q7926", "Q127430154"]}
+{"i": 866, "sense_id": "DUYVELAND", "allowed": ["Q1264309", "Q1264311"]}
+{"i": 867, "sense_id": "EASLOW", "allowed": ["Q1024896"]}
+{"i": 868, "sense_id": "EBERMANSTADT", "allowed": ["Q1575173", "Q504585", "Q31981646"]}
+{"i": 869, "sense_id": "EBUDAE", "allowed": ["Q123377"]}
+{"i": 870, "sense_id": "EBUDE#2", "allowed": ["Q123377"]}
+{"i": 871, "sense_id": "ECCLESALBIERLOW", "allowed": ["Q130525788"]}
+{"i": 872, "sense_id": "ECCLESIALL", "allowed": ["Q2123282"]}
+{"i": 873, "sense_id": "ECCLOO", "allowed": ["Q12440", "Q31575952"]}
+{"i": 874, "sense_id": "ECLIA", "allowed": ["Q273413", "Q23987299", "Q2642589", "Q749432"]}
+{"i": 875, "sense_id": "EDYSTONE#2", "allowed": ["Q4171798"]}
+{"i": 876, "sense_id": "EEKEREN", "allowed": ["Q1797837"]}
+{"i": 877, "sense_id": "EFFERDING", "allowed": ["Q255175", "Q32018887", "Q134007949", "Q47289"]}
+{"i": 878, "sense_id": "EGERMOND", "allowed": ["Q2486621", "Q5348255", "Q110420011", "Q24671551"]}
+{"i": 879, "sense_id": "EGLIA", "allowed": ["Q13280"]}
+{"i": 880, "sense_id": "EIMBECK#1", "allowed": ["Q47244", "Q31987379", "Q1769956", "Q127430170"]}
+{"i": 881, "sense_id": "EKATERINEBURG", "allowed": ["Q887"]}
+{"i": 882, "sense_id": "EKATERINOSLAY#2", "allowed": ["Q48256", "Q606937", "Q4163221"]}
+{"i": 883, "sense_id": "ELICHPOOR#1", "allowed": ["Q269899", "Q1771774"]}
+{"i": 884, "sense_id": "ELICHPOOR#2", "allowed": ["Q269899", "Q1771774"]}
+{"i": 885, "sense_id": "ELISABETGRAD", "allowed": ["Q158292"]}
+{"i": 886, "sense_id": "ELISABETPOL", "allowed": ["Q131290"]}
+{"i": 887, "sense_id": "ELLINGBOROUGH", "allowed": ["Q913499", "Q894099"]}
+{"i": 888, "sense_id": "ELSIMBURG", "allowed": ["Q25411", "Q487648", "Q29467837", "Q29467616", "Q29467846", "Q29467606"]}
+{"i": 889, "sense_id": "ELSINEUR", "allowed": ["Q26881", "Q511546"]}
+{"i": 890, "sense_id": "ELSLETH", "allowed": ["Q509939", "Q31994372"]}
+{"i": 891, "sense_id": "EMMERICK#1", "allowed": ["Q57006"]}
+{"i": 892, "sense_id": "EMOY#2", "allowed": ["Q68744"]}
+{"i": 893, "sense_id": "ENESEI", "allowed": ["Q78707"]}
+{"i": 894, "sense_id": "ENESEISK", "allowed": ["Q135686"]}
+{"i": 895, "sense_id": "ENFINE", "allowed": ["Q124281"]}
+{"i": 896, "sense_id": "ENGHIE", "allowed": ["Q666238", "Q31578134"]}
+{"i": 897, "sense_id": "ENGHIEU", "allowed": ["Q666238", "Q31578134"]}
+{"i": 898, "sense_id": "ENGRAINED", "allowed": ["Q1769929", "Q24017179"]}
+{"i": 899, "sense_id": "ENKHUYZEN#1", "allowed": ["Q9918"]}
+{"i": 900, "sense_id": "ENKHUYZEN#2", "allowed": ["Q9918"]}
+{"i": 901, "sense_id": "ENORE", "allowed": ["Q5379235"]}
+{"i": 902, "sense_id": "ENSHAM", "allowed": ["Q1006767"]}
+{"i": 903, "sense_id": "ENZELLI", "allowed": ["Q210885", "Q1291657"]}
+{"i": 904, "sense_id": "EOLIUM", "allowed": ["Q1536377"]}
+{"i": 905, "sense_id": "EPIDAUURUS", "allowed": ["Q233576"]}
+{"i": 906, "sense_id": "ERDUN", "allowed": ["Q154748", "Q580521", "Q1368088", "Q1626652", "Q3555817", "Q127731852"]}
+{"i": 907, "sense_id": "EREBRO", "allowed": ["Q104257"]}
+{"i": 908, "sense_id": "EREKLEE", "allowed": ["Q1012887", "Q996056", "Q985638", "Q15961692", "Q2308773", "Q6043829", "Q49277454"]}
+{"i": 909, "sense_id": "EREMIEU", "allowed": ["Q460800"]}
+{"i": 910, "sense_id": "ERIDANUS#2", "allowed": ["Q643"]}
+{"i": 911, "sense_id": "EROUAD", "allowed": ["Q9824", "Q15155"]}
+{"i": 912, "sense_id": "ERYMANTHUS#2", "allowed": ["Q1363703"]}
+{"i": 913, "sense_id": "ERYTHRAEUM", "allowed": ["Q23406", "Q310120"]}
+{"i": 914, "sense_id": "ESKIHISSAR", "allowed": ["Q1361187", "Q16330587"]}
+{"i": 915, "sense_id": "ESLINGEN", "allowed": ["Q3786", "Q1335770", "Q31999807"]}
+{"i": 916, "sense_id": "ESQUILIAE", "allowed": ["Q211233"]}
+{"i": 917, "sense_id": "ESQUILINE", "allowed": ["Q211233"]}
+{"i": 918, "sense_id": "ESSECK#1", "allowed": ["Q1640"]}
+{"i": 919, "sense_id": "ESSECK#2", "allowed": ["Q1640"]}
+{"i": 920, "sense_id": "ESTACHAR", "allowed": ["Q862251", "Q5792062"]}
+{"i": 921, "sense_id": "ESTREMOS", "allowed": ["Q625157", "Q49282912", "Q18468174"]}
+{"i": 922, "sense_id": "ESZEK", "allowed": ["Q1640"]}
+{"i": 923, "sense_id": "ETAWEH", "allowed": ["Q878237", "Q1815288"]}
+{"i": 924, "sense_id": "ETFU", "allowed": ["Q239107", "Q104538074", "Q22928827"]}
+{"i": 925, "sense_id": "ETIENNE#1", "allowed": ["Q702441"]}
+{"i": 926, "sense_id": "ETIENNE#2", "allowed": ["Q42716", "Q250037", "Q1171336", "Q3463618", "Q3463615", "Q109580140", "Q109571411", "Q109575273"]}
+{"i": 927, "sense_id": "EUBAEA#1", "allowed": ["Q173096"]}
+{"i": 928, "sense_id": "EUREUX", "allowed": ["Q171800"]}
+{"i": 929, "sense_id": "EURIPUS#1", "allowed": ["Q1137741"]}
+{"i": 930, "sense_id": "EURIPUS#3", "allowed": ["Q1137741"]}
+{"i": 931, "sense_id": "EUSTATIUS", "allowed": ["Q26180"]}
+{"i": 932, "sense_id": "EX#2", "allowed": ["Q1238790"]}
+{"i": 933, "sense_id": "EYSENACH", "allowed": ["Q7070", "Q567528", "Q31987614", "Q31987608", "Q31987624", "Q127430173"]}
+{"i": 934, "sense_id": "EZETOVA", "allowed": ["Q81555"]}
+{"i": 935, "sense_id": "FAENSA", "allowed": ["Q52981", "Q18426723", "Q30025591"]}
+{"i": 936, "sense_id": "FAKENHAMLANCASTER", "allowed": ["Q237650"]}
+{"i": 937, "sense_id": "FAMIA", "allowed": ["Q617550"]}
+{"i": 938, "sense_id": "FAREWELLCAPE", "allowed": ["Q128097"]}
+{"i": 939, "sense_id": "FAROE#2", "allowed": ["Q4628"]}
+{"i": 940, "sense_id": "FARTACH#2", "allowed": ["Q31281810", "Q133827274"]}
+{"i": 941, "sense_id": "FAUSSIGNY", "allowed": ["Q917751"]}
+{"i": 942, "sense_id": "FELANICHE", "allowed": ["Q743741", "Q23985849"]}
+{"i": 943, "sense_id": "FELEGYAZA", "allowed": ["Q171357", "Q1070345"]}
+{"i": 944, "sense_id": "FELEGYHAZA", "allowed": ["Q171357", "Q1070345"]}
+{"i": 945, "sense_id": "FELTRIA#1", "allowed": ["Q1465", "Q30025671"]}
+{"i": 946, "sense_id": "FELUDJE", "allowed": ["Q191170"]}
+{"i": 947, "sense_id": "FELUDSJE", "allowed": ["Q1392962", "Q127430235"]}
+{"i": 948, "sense_id": "FEMERN", "allowed": ["Q32002824"]}
+{"i": 949, "sense_id": "FERETINO", "allowed": ["Q50197", "Q30025675"]}
+{"i": 950, "sense_id": "FEROZPOOR", "allowed": ["Q1523132"]}
+{"i": 951, "sense_id": "FERRAH", "allowed": ["Q45313", "Q182844"]}
+{"i": 952, "sense_id": "FERRAJOPORTO", "allowed": ["Q157856", "Q30029093"]}
+{"i": 953, "sense_id": "FERTELAMILON", "allowed": ["Q454511"]}
+{"i": 954, "sense_id": "FESCENNIA#1", "allowed": ["Q161685", "Q18504719", "Q18503305", "Q30025962"]}
+{"i": 955, "sense_id": "FESCENNIA#2", "allowed": ["Q161685", "Q18504719", "Q18503305", "Q30025962"]}
+{"i": 956, "sense_id": "FEUCHTWANG", "allowed": ["Q1207744", "Q502418", "Q32004207"]}
+{"i": 957, "sense_id": "FIASCONE#1", "allowed": ["Q799934", "Q18487971", "Q18491442", "Q18492157", "Q18484051"]}
+{"i": 958, "sense_id": "FIASCONE#2", "allowed": ["Q799934", "Q18487971", "Q18491442", "Q18492157", "Q18484051"]}
+{"i": 959, "sense_id": "FICHELGEIRGE", "allowed": ["Q157728"]}
+{"i": 960, "sense_id": "FINAL", "allowed": ["Q270737", "Q30025729"]}
+{"i": 961, "sense_id": "FINNINGIA", "allowed": ["Q33", "Q62633"]}
+{"i": 962, "sense_id": "FLAMSTED", "allowed": ["Q2569452", "Q83559703"]}
+{"i": 963, "sense_id": "FLENSBURGH", "allowed": ["Q3798", "Q1787285", "Q127430246"]}
+{"i": 964, "sense_id": "FLOUR#1", "allowed": ["Q210763", "Q1224824", "Q136829617"]}
+{"i": 965, "sense_id": "FLOUR#2", "allowed": ["Q210763", "Q1224824", "Q136829617"]}
+{"i": 966, "sense_id": "FOCHEN", "allowed": ["Q68481", "Q363391"]}
+{"i": 967, "sense_id": "FOKSCHANI", "allowed": ["Q192265", "Q16898650"]}
+{"i": 968, "sense_id": "FONG", "allowed": ["Q44212"]}
+{"i": 969, "sense_id": "FONGYANG", "allowed": ["Q44212"]}
+{"i": 970, "sense_id": "FONTARABIA", "allowed": ["Q492312", "Q24000962", "Q28120317"]}
+{"i": 971, "sense_id": "FORCHEIM", "allowed": ["Q16116", "Q10445", "Q1436672", "Q1426865", "Q550804", "Q1436676", "Q17484003", "Q1436678"]}
+{"i": 972, "sense_id": "FORMIAE#2", "allowed": ["Q128086", "Q30025818"]}
+{"i": 973, "sense_id": "FORQUALQUIER", "allowed": ["Q282593"]}
+{"i": 974, "sense_id": "FORTUNATEISLANDS", "allowed": ["Q23988230", "Q5813", "Q85770160"]}
+{"i": 975, "sense_id": "FOSSOMBONE", "allowed": ["Q190646", "Q30025853"]}
+{"i": 976, "sense_id": "FOURNESS#1", "allowed": ["Q370209"]}
+{"i": 977, "sense_id": "FOUTCHEOU#1", "allowed": ["Q68481", "Q363391"]}
+{"i": 978, "sense_id": "FOUTCHEOU#2", "allowed": ["Q68481", "Q363391"]}
+{"i": 979, "sense_id": "FRANCAVILLA#1", "allowed": ["Q51866", "Q30025868"]}
+{"i": 980, "sense_id": "FRANCAVILLA#2", "allowed": ["Q51866", "Q30025868"]}
+{"i": 981, "sense_id": "FRANKFORTONTHEMAINE#1", "allowed": ["Q1794"]}
+{"i": 982, "sense_id": "FRANKFORTONTHEODER#1", "allowed": ["Q1794", "Q4024", "Q123143126", "Q122166308", "Q32016306"]}
+{"i": 983, "sense_id": "FRANKFORTONTHEODER#2", "allowed": ["Q1794", "Q4024", "Q123143126", "Q122166308", "Q32016306"]}
+{"i": 984, "sense_id": "FRANSTAT", "allowed": ["Q717938", "Q2619162", "Q318376"]}
+{"i": 985, "sense_id": "FREDERICKSBORG", "allowed": ["Q27425", "Q221394", "Q2218732"]}
+{"i": 986, "sense_id": "FREDERICKSHALD", "allowed": ["Q109042", "Q11494262"]}
+{"i": 987, "sense_id": "FREDERICKSTADT#2", "allowed": ["Q21065", "Q706005", "Q8909", "Q875774", "Q32018624", "Q105044470", "Q479250"]}
+{"i": 988, "sense_id": "FREDERICKSTADT#3", "allowed": ["Q107135", "Q10498783"]}
+{"i": 989, "sense_id": "FREYSTAT", "allowed": ["Q142101", "Q2326226", "Q1144547", "Q2875991", "Q6435684"]}
+{"i": 990, "sense_id": "FRIBURG#3", "allowed": ["Q12640"]}
+{"i": 991, "sense_id": "FRIBURGH", "allowed": ["Q2833", "Q32017471"]}
+{"i": 992, "sense_id": "FRIDERICA", "allowed": ["Q21181", "Q21145"]}
+{"i": 993, "sense_id": "FRIEDRICHSBORG", "allowed": ["Q27425", "Q221394", "Q2218732"]}
+{"i": 994, "sense_id": "FRISACH", "allowed": ["Q871601", "Q132862525", "Q141112280", "Q67205199", "Q91999525", "Q141112264", "Q21870800"]}
+{"i": 995, "sense_id": "FRISCHE", "allowed": ["Q5605"]}
+{"i": 996, "sense_id": "FROMES", "allowed": ["Q1242441", "Q16256739"]}
+{"i": 997, "sense_id": "FRONTINAC", "allowed": ["Q202973", "Q3197122", "Q3197132", "Q3365836", "Q25396206", "Q6413428", "Q115261925", "Q6413572"]}
+{"i": 998, "sense_id": "FUCINUS#1", "allowed": ["Q914789"]}
+{"i": 999, "sense_id": "FUCINUS#2", "allowed": ["Q914789"]}
+{"i": 1000, "sense_id": "FUENTERABIA#2", "allowed": ["Q492312", "Q24000962", "Q28120317"]}
+{"i": 1001, "sense_id": "FUENTESDEONORA", "allowed": ["Q927947", "Q24014114"]}
+{"i": 1002, "sense_id": "FULIGNO", "allowed": ["Q20436", "Q30025769"]}
+{"i": 1003, "sense_id": "FUNDY", "allowed": ["Q181857"]}
+{"i": 1004, "sense_id": "FUNKIRCHEN#1", "allowed": ["Q45779", "Q594019"]}
+{"i": 1005, "sense_id": "FUREEDPORE", "allowed": ["Q2561181", "Q4481238", "Q31581251", "Q2093552", "Q4481240"]}
+{"i": 1006, "sense_id": "FURRUCKABAD", "allowed": ["Q4549", "Q1897251"]}
+{"i": 1007, "sense_id": "FURSTENFIELD", "allowed": ["Q661272", "Q21882010", "Q136933585", "Q617779"]}
+{"i": 1008, "sense_id": "FUTTEHGHUR", "allowed": ["Q1023671", "Q5437416", "Q31794981"]}
+{"i": 1009, "sense_id": "FUTTEHGUR", "allowed": ["Q1023671", "Q5437416", "Q31794981"]}
+{"i": 1010, "sense_id": "FUTTEHPORE", "allowed": ["Q1525461", "Q2720811", "Q1524065", "Q17019956", "Q79482014", "Q2765084", "Q5437422", "Q15217446"]}
+{"i": 1011, "sense_id": "GALEOR#1", "allowed": ["Q158467", "Q2085310"]}
+{"i": 1012, "sense_id": "GALEOR#2", "allowed": ["Q158467", "Q2085310"]}
+{"i": 1013, "sense_id": "GALLIPAGOISLANDS", "allowed": ["Q38095", "Q117188122"]}
+{"i": 1014, "sense_id": "GALLOGRACIA", "allowed": ["Q26847"]}
+{"i": 1015, "sense_id": "GANDICOTTA", "allowed": ["Q3764632"]}
+{"i": 1016, "sense_id": "GANGOOTRI", "allowed": ["Q818612"]}
+{"i": 1017, "sense_id": "GANGPOOR", "allowed": ["Q16838406", "Q934062", "Q60499275", "Q60425746", "Q60423762"]}
+{"i": 1018, "sense_id": "GANKINGFOO", "allowed": ["Q16666", "Q10906766", "Q48880737", "Q1338324", "Q10906891"]}
+{"i": 1019, "sense_id": "GARROVILLAS", "allowed": ["Q904768", "Q24010193"]}
+{"i": 1020, "sense_id": "GATHOPHER", "allowed": ["Q5527338"]}
+{"i": 1021, "sense_id": "GATSHINA", "allowed": ["Q7436", "Q7455", "Q50735"]}
+{"i": 1022, "sense_id": "GAUDENS", "allowed": ["Q209777", "Q84590532", "Q84590628", "Q127731574"]}
+{"i": 1023, "sense_id": "GAZTELUGACHE", "allowed": ["Q1496690"]}
+{"i": 1024, "sense_id": "GEFLEBORG#1", "allowed": ["Q103699"]}
+{"i": 1025, "sense_id": "GEFLEBORG#2", "allowed": ["Q25748", "Q510010", "Q29349041", "Q29349045", "Q29349020", "Q29349005", "Q29349046", "Q29349019"]}
+{"i": 1026, "sense_id": "GELENHAUSEN#1", "allowed": ["Q494733", "Q1803172", "Q127430280"]}
+{"i": 1027, "sense_id": "GEMAPPE", "allowed": ["Q1686757"]}
+{"i": 1028, "sense_id": "GEMBLOURS", "allowed": ["Q223927", "Q31589725", "Q66312013"]}
+{"i": 1029, "sense_id": "GENEVRE", "allowed": ["Q933254"]}
+{"i": 1030, "sense_id": "GENTIAH#1", "allowed": ["Q1920789"]}
+{"i": 1031, "sense_id": "GENTIAH#2", "allowed": ["Q4159733", "Q6124105"]}
+{"i": 1032, "sense_id": "GERGONG", "allowed": ["Q4887014"]}
+{"i": 1033, "sense_id": "GERMAINENLAYE#1", "allowed": ["Q60847808", "Q185075"]}
+{"i": 1034, "sense_id": "GERMAINENLAYE#3", "allowed": ["Q60847808", "Q185075"]}
+{"i": 1035, "sense_id": "GERMANS", "allowed": ["Q1322462"]}
+{"i": 1036, "sense_id": "GERTRUDENBURG", "allowed": ["Q9834", "Q10639634"]}
+{"i": 1037, "sense_id": "GHAZEPORE", "allowed": ["Q1006321", "Q16891653", "Q1287993"]}
+{"i": 1038, "sense_id": "GHIZNI#1", "allowed": ["Q173731", "Q180415", "Q3694458"]}
+{"i": 1039, "sense_id": "GHIZNI#2", "allowed": ["Q180415"]}
+{"i": 1040, "sense_id": "GHIZNI#3", "allowed": ["Q173731", "Q180415", "Q3694458"]}
+{"i": 1041, "sense_id": "GHOORBUND", "allowed": ["Q1650493"]}
+{"i": 1042, "sense_id": "GIGGLEWICK#1", "allowed": ["Q2172976"]}
+{"i": 1043, "sense_id": "GIGGLEWICK#2", "allowed": ["Q2172976"]}
+{"i": 1044, "sense_id": "GINGEN", "allowed": ["Q80522", "Q32032326"]}
+{"i": 1045, "sense_id": "GIRGEH", "allowed": ["Q749187", "Q22930487"]}
+{"i": 1046, "sense_id": "GIRONS#1", "allowed": ["Q210776", "Q1007347", "Q739357", "Q83918"]}
+{"i": 1047, "sense_id": "GIRONS#2", "allowed": ["Q210776", "Q1007347", "Q739357", "Q83918"]}
+{"i": 1048, "sense_id": "GISBOROUGH#1", "allowed": ["Q952490"]}
+{"i": 1049, "sense_id": "GISBOROUGH#2", "allowed": ["Q952490"]}
+{"i": 1050, "sense_id": "GIURGEWO", "allowed": ["Q202351", "Q16898270", "Q193055"]}
+{"i": 1051, "sense_id": "GIUSTANDEL", "allowed": ["Q1223508", "Q1125333", "Q156258"]}
+{"i": 1052, "sense_id": "GLENDALAGH", "allowed": ["Q104319191"]}
+{"i": 1053, "sense_id": "GLOCESTERSHIRE", "allowed": ["Q23165", "Q67508687", "Q21694733", "Q644089"]}
+{"i": 1054, "sense_id": "GLOGAW#1", "allowed": ["Q66013", "Q2467328", "Q4275589", "Q631754", "Q33678407"]}
+{"i": 1055, "sense_id": "GLOGAW#3", "allowed": ["Q66013", "Q2467328", "Q4275589", "Q631754", "Q33678407"]}
+{"i": 1056, "sense_id": "GLOMMON", "allowed": ["Q214535"]}
+{"i": 1057, "sense_id": "GLUKSTADT", "allowed": ["Q377277", "Q33438844", "Q127430296"]}
+{"i": 1058, "sense_id": "GNESEN#1", "allowed": ["Q133166"]}
+{"i": 1059, "sense_id": "GNESEN#2", "allowed": ["Q51432", "Q555805", "Q133166", "Q33676383"]}
+{"i": 1060, "sense_id": "GOACH", "allowed": ["Q14601"]}
+{"i": 1061, "sense_id": "GODAVERY", "allowed": ["Q191314"]}
+{"i": 1062, "sense_id": "GOGGRAH#1", "allowed": ["Q390232"]}
+{"i": 1063, "sense_id": "GOGGRAH#2", "allowed": ["Q390232"]}
+{"i": 1064, "sense_id": "GOHUD#1", "allowed": ["Q1707618"]}
+{"i": 1065, "sense_id": "GOICUM", "allowed": ["Q244327", "Q33439227"]}
+{"i": 1066, "sense_id": "GOLDAPP", "allowed": ["Q947414", "Q555525", "Q780602"]}
+{"i": 1067, "sense_id": "GOMBRON", "allowed": ["Q115768043"]}
+{"i": 1068, "sense_id": "GOMERSALL", "allowed": ["Q3773203"]}
+{"i": 1069, "sense_id": "GOMORRO", "allowed": ["Q970", "Q634740"]}
+{"i": 1070, "sense_id": "GONFODE", "allowed": ["Q31174557", "Q3495996"]}
+{"i": 1071, "sense_id": "GONONG#2", "allowed": ["Q806237"]}
+{"i": 1072, "sense_id": "GONONG#3", "allowed": ["Q806237"]}
+{"i": 1073, "sense_id": "GOOMTY", "allowed": ["Q477676"]}
+{"i": 1074, "sense_id": "GOORACKPOOR#1", "allowed": ["Q1144349"]}
+{"i": 1075, "sense_id": "GOORACKPOOR#2", "allowed": ["Q5584396", "Q244415", "Q24928778", "Q26789481", "Q60443118", "Q1144349", "Q1957949"]}
+{"i": 1076, "sense_id": "GOORGAON", "allowed": ["Q238508"]}
+{"i": 1077, "sense_id": "GORCAH#1", "allowed": ["Q28476"]}
+{"i": 1078, "sense_id": "GORCAH#2", "allowed": ["Q262223", "Q28476"]}
+{"i": 1079, "sense_id": "GORTHO", "allowed": ["Q103011", "Q1363688", "Q127430042", "Q127430043"]}
+{"i": 1080, "sense_id": "GORUCKPORE", "allowed": ["Q5584396", "Q244415", "Q24928778", "Q26789481", "Q60443118", "Q1144349", "Q1957949"]}
+{"i": 1081, "sense_id": "GOTTENBURG#1", "allowed": ["Q25287"]}
+{"i": 1082, "sense_id": "GOTTENBURG#3", "allowed": ["Q25287"]}
+{"i": 1083, "sense_id": "GOTTLAND#1", "allowed": ["Q103738", "Q374794", "Q1027830", "Q32241267"]}
+{"i": 1084, "sense_id": "GOTTLAND#2", "allowed": ["Q1027830", "Q32241267", "Q103738", "Q374794"]}
+{"i": 1085, "sense_id": "GOYANNA", "allowed": ["Q1767210", "Q2007679", "Q22020517"]}
+{"i": 1086, "sense_id": "GOYT", "allowed": ["Q1540574"]}
+{"i": 1087, "sense_id": "GRAIES", "allowed": ["Q991532", "Q3115865"]}
+{"i": 1088, "sense_id": "GRANADILLOES", "allowed": ["Q503482", "Q2545297"]}
+{"i": 1089, "sense_id": "GRANDENTZ", "allowed": ["Q123511", "Q618420", "Q773215", "Q33677388"]}
+{"i": 1090, "sense_id": "GRANDOLLA", "allowed": ["Q986019", "Q49283602"]}
+{"i": 1091, "sense_id": "GRAUDENS", "allowed": ["Q123511", "Q618420", "Q773215", "Q33677388"]}
+{"i": 1092, "sense_id": "GREIFFENHAGEN#1", "allowed": ["Q558417"]}
+{"i": 1093, "sense_id": "GREIFFENHAGEN#2", "allowed": ["Q167744", "Q557183", "Q558417", "Q11764554"]}
+{"i": 1094, "sense_id": "GREIFSWALDE", "allowed": ["Q4098", "Q137912699", "Q32041909", "Q127430314"]}
+{"i": 1095, "sense_id": "GRINDSTEAD", "allowed": ["Q1277887", "Q136887945"]}
+{"i": 1096, "sense_id": "GROTSKAW#1", "allowed": ["Q941844", "Q2461246", "Q5612834"]}
+{"i": 1097, "sense_id": "GROTSKAW#2", "allowed": ["Q2667895", "Q691992", "Q57002811"]}
+{"i": 1098, "sense_id": "GROTTAMARE", "allowed": ["Q56071", "Q30026248"]}
+{"i": 1099, "sense_id": "GUADALAXARA#1", "allowed": ["Q11953", "Q12833394", "Q54925"]}
+{"i": 1100, "sense_id": "GUADALQUIVER", "allowed": ["Q14309"]}
+{"i": 1101, "sense_id": "GUADILQUIVIR", "allowed": ["Q14309"]}
+{"i": 1102, "sense_id": "GUALIOR", "allowed": ["Q158467", "Q2085310"]}
+{"i": 1103, "sense_id": "GUANAXUATO", "allowed": ["Q46475", "Q12363109", "Q61306", "Q20143441", "Q20259212", "Q20213827", "Q20143445", "Q20234172"]}
+{"i": 1104, "sense_id": "GUANCA", "allowed": ["Q1000333", "Q136580135", "Q505220", "Q2088859", "Q5925410"]}
+{"i": 1105, "sense_id": "GUANCAVELICA", "allowed": ["Q1000333", "Q136580135", "Q505220", "Q2088859", "Q5925410"]}
+{"i": 1106, "sense_id": "GUANUCO", "allowed": ["Q504394", "Q215221", "Q2100624", "Q933179"]}
+{"i": 1107, "sense_id": "GUANZAVELCA", "allowed": ["Q1000333", "Q136580135", "Q505220", "Q2088859", "Q5925410"]}
+{"i": 1108, "sense_id": "GUATIMALA#2", "allowed": ["Q1327687"]}
+{"i": 1109, "sense_id": "GUATIMALA#8", "allowed": ["Q1555", "Q25180112"]}
+{"i": 1110, "sense_id": "GUATIMALA#9", "allowed": ["Q212773", "Q65130425"]}
+{"i": 1111, "sense_id": "GUAXACA#1", "allowed": ["Q131429", "Q2000066"]}
+{"i": 1112, "sense_id": "GUAXACA#2", "allowed": ["Q34110", "Q2000066", "Q131429", "Q20289482", "Q20228262", "Q20257743", "Q20257747", "Q61296095"]}
+{"i": 1113, "sense_id": "GUAYRA#2", "allowed": ["Q873405", "Q205843"]}
+{"i": 1114, "sense_id": "GUELDRS", "allowed": ["Q16024"]}
+{"i": 1115, "sense_id": "GUELTERS", "allowed": ["Q16024"]}
+{"i": 1116, "sense_id": "GUIAQUIL#1", "allowed": ["Q43509", "Q1991935"]}
+{"i": 1117, "sense_id": "GUIAQUIL#2", "allowed": ["Q1991935", "Q43509"]}
+{"i": 1118, "sense_id": "GUIARA", "allowed": ["Q873405", "Q205843"]}
+{"i": 1119, "sense_id": "GUIMARAENS#1", "allowed": ["Q170903", "Q49283743", "Q1022654", "Q1022853"]}
+{"i": 1120, "sense_id": "GUIMARAENS#2", "allowed": ["Q170903", "Q49283743", "Q1022654", "Q1022853"]}
+{"i": 1121, "sense_id": "GUNDAMUK", "allowed": ["Q984094"]}
+{"i": 1122, "sense_id": "GUNDWANA", "allowed": ["Q1537074"]}
+{"i": 1123, "sense_id": "GUNTSSBERG", "allowed": ["Q489685", "Q10412", "Q32518590"]}
+{"i": 1124, "sense_id": "GURWAI", "allowed": ["Q1460406", "Q1381495"]}
+{"i": 1125, "sense_id": "GURWAL", "allowed": ["Q1460406", "Q1381495"]}
+{"i": 1126, "sense_id": "GUTHALUS", "allowed": ["Q552"]}
+{"i": 1127, "sense_id": "GUZNOGUR", "allowed": ["Q180415", "Q3694458", "Q173731"]}
+{"i": 1128, "sense_id": "GYARUS", "allowed": ["Q1147663", "Q127430323"]}
+{"i": 1129, "sense_id": "GYONGIOS", "allowed": ["Q134494", "Q1030726", "Q727910"]}
+{"i": 1130, "sense_id": "GYSHORN", "allowed": ["Q14813", "Q32031686", "Q6053"]}
+{"i": 1131, "sense_id": "HABELSCHWERT", "allowed": ["Q991022", "Q2463033"]}
+{"i": 1132, "sense_id": "HADRAMUT", "allowed": ["Q241135", "Q1517159"]}
+{"i": 1133, "sense_id": "HAEMUS#1", "allowed": ["Q170427", "Q21786708"]}
+{"i": 1134, "sense_id": "HAEMUS#2", "allowed": ["Q170427", "Q21786708"]}
+{"i": 1135, "sense_id": "HAEMUS#3", "allowed": ["Q170427", "Q21786708"]}
+{"i": 1136, "sense_id": "HAFF", "allowed": ["Q161385"]}
+{"i": 1137, "sense_id": "HAGENAU#1", "allowed": ["Q22730", "Q65953821", "Q127430334"]}
+{"i": 1138, "sense_id": "HAGENAU#3", "allowed": ["Q22730", "Q65953821", "Q127430334"]}
+{"i": 1139, "sense_id": "HAJYKAN", "allowed": ["Q10773634", "Q33398", "Q5687557"]}
+{"i": 1140, "sense_id": "HAJYPOOR", "allowed": ["Q1949403", "Q3782473", "Q26788930", "Q60784214", "Q60652975", "Q5640004", "Q60655480", "Q60379676"]}
+{"i": 1141, "sense_id": "HALITZ", "allowed": ["Q146450", "Q4132562"]}
+{"i": 1142, "sense_id": "HALLIFAX", "allowed": ["Q826561"]}
+{"i": 1143, "sense_id": "HALMSTADT", "allowed": ["Q26521", "Q504692", "Q21560088", "Q29365370", "Q29365358"]}
+{"i": 1144, "sense_id": "HALTWESEL", "allowed": ["Q947400"]}
+{"i": 1145, "sense_id": "HAMCHEU", "allowed": ["Q4970", "Q137593225", "Q11523764"]}
+{"i": 1146, "sense_id": "HAMMERFAST", "allowed": ["Q107351", "Q721374"]}
+{"i": 1147, "sense_id": "HAMMOND#1", "allowed": ["Q2795025"]}
+{"i": 1148, "sense_id": "HANGCHAUFOU", "allowed": ["Q4970", "Q137593225", "Q11523764"]}
+{"i": 1149, "sense_id": "HANGTCHEOTOU#2", "allowed": ["Q4970", "Q137593225", "Q11523764"]}
+{"i": 1150, "sense_id": "HANGTCHOOFOO", "allowed": ["Q4970", "Q137593225", "Q11523764"]}
+{"i": 1151, "sense_id": "HANGWELLE", "allowed": ["Q5651423"]}
+{"i": 1152, "sense_id": "HANSY", "allowed": ["Q1707791"]}
+{"i": 1153, "sense_id": "HANTCHONG", "allowed": ["Q515573"]}
+{"i": 1154, "sense_id": "HARBURGH", "allowed": ["Q503226", "Q1635", "Q3489", "Q566812", "Q32052561", "Q35610951", "Q5907"]}
+{"i": 1155, "sense_id": "HARDERWICK#1", "allowed": ["Q58931", "Q2133208", "Q13188385", "Q17204374"]}
+{"i": 1156, "sense_id": "HARDERWYK#1", "allowed": ["Q58931", "Q2133208", "Q13188385", "Q17204374"]}
+{"i": 1157, "sense_id": "HARDERWYK#2", "allowed": ["Q58931", "Q2133208", "Q13188385", "Q17204374"]}
+{"i": 1158, "sense_id": "HARESURY", "allowed": ["Q5749803"]}
+{"i": 1159, "sense_id": "HARLEBECK", "allowed": ["Q478797", "Q31824027", "Q66311853"]}
+{"i": 1160, "sense_id": "HAROU", "allowed": ["Q193197", "Q921226"]}
+{"i": 1161, "sense_id": "HARPSTED", "allowed": ["Q628274", "Q32052970", "Q455892"]}
+{"i": 1162, "sense_id": "HARSEFIELD", "allowed": ["Q503819", "Q32053117", "Q486785"]}
+{"i": 1163, "sense_id": "HARTFORDSHIRE", "allowed": ["Q3410", "Q67532100"]}
+{"i": 1164, "sense_id": "HASELMERE", "allowed": ["Q2449644"]}
+{"i": 1165, "sense_id": "HATRAS#1", "allowed": ["Q1709695", "Q1814892"]}
+{"i": 1166, "sense_id": "HAWLBOWLINE", "allowed": ["Q2662482"]}
+{"i": 1167, "sense_id": "HAZAREEBAGH", "allowed": ["Q1024667", "Q1945416"]}
+{"i": 1168, "sense_id": "HEBRUS#1", "allowed": ["Q204347"]}
+{"i": 1169, "sense_id": "HEDMORA", "allowed": ["Q1001183", "Q507684", "Q21743109", "Q32250368", "Q29252039", "Q29251937", "Q29252173", "Q29252055"]}
+{"i": 1170, "sense_id": "HEILEGENHAVE", "allowed": ["Q516540", "Q32055675"]}
+{"i": 1171, "sense_id": "HELIER", "allowed": ["Q147738"]}
+{"i": 1172, "sense_id": "HEMELHEMPESTED", "allowed": ["Q3532"]}
+{"i": 1173, "sense_id": "HENGTCHEOU", "allowed": ["Q144663", "Q28798606", "Q162588"]}
+{"i": 1174, "sense_id": "HERCOLE", "allowed": ["Q1394400"]}
+{"i": 1175, "sense_id": "HERENAUSEN", "allowed": ["Q63387763", "Q15114712"]}
+{"i": 1176, "sense_id": "HERFORDEN#2", "allowed": ["Q3971", "Q6234"]}
+{"i": 1177, "sense_id": "HERIURA", "allowed": ["Q1708067"]}
+{"i": 1178, "sense_id": "HERLING", "allowed": ["Q9286465"]}
+{"i": 1179, "sense_id": "HERMANSTADT#1", "allowed": ["Q83324", "Q16898517", "Q184797"]}
+{"i": 1180, "sense_id": "HERMANSTADT#3", "allowed": ["Q83324", "Q16898517", "Q184797"]}
+{"i": 1181, "sense_id": "HERSTAT", "allowed": ["Q211033", "Q31824031"]}
+{"i": 1182, "sense_id": "HESBIN", "allowed": ["Q467366", "Q1045858", "Q1022768"]}
+{"i": 1183, "sense_id": "HETTOWRA", "allowed": ["Q11285"]}
+{"i": 1184, "sense_id": "HEYTSBURY", "allowed": ["Q5749803"]}
+{"i": 1185, "sense_id": "HIJA", "allowed": ["Q1228427", "Q16558081", "Q5805442", "Q5906609"]}
+{"i": 1186, "sense_id": "HILBURGHAUSEN", "allowed": ["Q504348", "Q32058320", "Q7872"]}
+{"i": 1187, "sense_id": "HIMALEH#1", "allowed": ["Q5451"]}
+{"i": 1188, "sense_id": "HIMALEH#2", "allowed": ["Q5451"]}
+{"i": 1189, "sense_id": "HINZUAN", "allowed": ["Q231324"]}
+{"i": 1190, "sense_id": "HIRCHFELD", "allowed": ["Q554737", "Q645217", "Q178656", "Q17119", "Q56885943", "Q1620415", "Q31202349", "Q1146431"]}
+{"i": 1191, "sense_id": "HIRCHROX", "allowed": ["Q643634", "Q652121", "Q1258436", "Q32058875", "Q20580559"]}
+{"i": 1192, "sense_id": "HITBY", "allowed": ["Q852778", "Q125610530", "Q24668557"]}
+{"i": 1193, "sense_id": "HITCHEN", "allowed": ["Q19798", "Q134178876"]}
+{"i": 1194, "sense_id": "HITCHING", "allowed": ["Q19798", "Q134178876"]}
+{"i": 1195, "sense_id": "HITHIE", "allowed": ["Q967166", "Q5962455", "Q19462458"]}
+{"i": 1196, "sense_id": "HOAINGANFOO", "allowed": ["Q57818", "Q973193", "Q1196363"]}
+{"i": 1197, "sense_id": "HOAINGANFOU", "allowed": ["Q57818", "Q973193", "Q1196363"]}
+{"i": 1198, "sense_id": "HOANGNANFOU", "allowed": ["Q57818", "Q973193", "Q1196363"]}
+{"i": 1199, "sense_id": "HOGYESK", "allowed": ["Q427620"]}
+{"i": 1200, "sense_id": "HOHENELBE", "allowed": ["Q1008595", "Q56413109"]}
+{"i": 1201, "sense_id": "HOKIEN", "allowed": ["Q1601618"]}
+{"i": 1202, "sense_id": "HOLDSWORTHY", "allowed": ["Q100277619"]}
+{"i": 1203, "sense_id": "HOOGUESTRATTEN#2", "allowed": ["Q724638", "Q31824034", "Q66311768"]}
+{"i": 1204, "sense_id": "HOOKERY", "allowed": ["Q1755404"]}
+{"i": 1205, "sense_id": "HOSSODURGA", "allowed": ["Q317217", "Q1419703"]}
+{"i": 1206, "sense_id": "HOULSWORTHY#1", "allowed": ["Q100277619"]}
+{"i": 1207, "sense_id": "HOUTCHEOUFOU", "allowed": ["Q42664"]}
+{"i": 1208, "sense_id": "HUBELY", "allowed": ["Q2761728", "Q1707092"]}
+{"i": 1209, "sense_id": "HUCKNALLTORKARD", "allowed": ["Q1633759"]}
+{"i": 1210, "sense_id": "HUDDESFIELD", "allowed": ["Q201812"]}
+{"i": 1211, "sense_id": "HUDSONSRIVER", "allowed": ["Q3140", "Q5928826", "Q7056505"]}
+{"i": 1212, "sense_id": "HUEGLY", "allowed": ["Q123577720", "Q548518"]}
+{"i": 1213, "sense_id": "HUETTE", "allowed": ["Q1827689", "Q24011553"]}
+{"i": 1214, "sense_id": "HUGHLY#1", "allowed": ["Q123577720", "Q548518"]}
+{"i": 1215, "sense_id": "HULSONSBAY", "allowed": ["Q3040", "Q22648370", "Q1911477"]}
+{"i": 1216, "sense_id": "HUNNINGUEN", "allowed": ["Q83415"]}
+{"i": 1217, "sense_id": "HUNNOBY", "allowed": ["Q2003577"]}
+{"i": 1218, "sense_id": "HUQUAM", "allowed": ["Q45761", "Q13733250", "Q14274586"]}
+{"i": 1219, "sense_id": "HURREANAH", "allowed": ["Q1174", "Q3664614"]}
+{"i": 1220, "sense_id": "HUSTNAPORE", "allowed": ["Q459714"]}
+{"i": 1221, "sense_id": "HYDRAOTES", "allowed": ["Q317899"]}
+{"i": 1222, "sense_id": "HYMNETTUS", "allowed": ["Q1232266"]}
+{"i": 1223, "sense_id": "HYPHASIS", "allowed": ["Q171675", "Q34854414"]}
+{"i": 1224, "sense_id": "ICKENILDSTREET", "allowed": ["Q1656432"]}
+{"i": 1225, "sense_id": "IDDIN", "allowed": ["Q178531", "Q263709", "Q2012772"]}
+{"i": 1226, "sense_id": "IDRIA#1", "allowed": ["Q15875", "Q3441842"]}
+{"i": 1227, "sense_id": "IDRIA#2", "allowed": ["Q15875", "Q3441842"]}
+{"i": 1228, "sense_id": "IF", "allowed": ["Q292522"]}
+{"i": 1229, "sense_id": "IGLAW#1", "allowed": ["Q183111", "Q56412921", "Q852472"]}
+{"i": 1230, "sense_id": "IGLAW#2", "allowed": ["Q183111", "Q56412921", "Q852472"]}
+{"i": 1231, "sense_id": "IKENILD", "allowed": ["Q1656432"]}
+{"i": 1232, "sense_id": "IKERY", "allowed": ["Q2340123"]}
+{"i": 1233, "sense_id": "ILANCE", "allowed": ["Q64213", "Q29015165", "Q870364"]}
+{"i": 1234, "sense_id": "ILHEOS", "allowed": ["Q373705", "Q22042423"]}
+{"i": 1235, "sense_id": "ILISSUS#1", "allowed": ["Q1658567"]}
+{"i": 1236, "sense_id": "ILKUCH", "allowed": ["Q764943", "Q2619170", "Q1340613"]}
+{"i": 1237, "sense_id": "ILLEVILAINE", "allowed": ["Q12549"]}
+{"i": 1238, "sense_id": "ILVA", "allowed": ["Q45328"]}
+{"i": 1239, "sense_id": "IMBRO", "allowed": ["Q658437", "Q1559296", "Q49277523"]}
+{"i": 1240, "sense_id": "IMENSTAT", "allowed": ["Q506278", "Q124609121"]}
+{"i": 1241, "sense_id": "IMERETIA", "allowed": ["Q1069959", "Q200045"]}
+{"i": 1242, "sense_id": "IMERITIA#1", "allowed": ["Q1069959", "Q200045"]}
+{"i": 1243, "sense_id": "INGELSHEIM#1", "allowed": ["Q159548", "Q32062387"]}
+{"i": 1244, "sense_id": "INNERKEITHING", "allowed": ["Q1010422", "Q68815713"]}
+{"i": 1245, "sense_id": "INNISFALLEN", "allowed": ["Q497812"]}
+{"i": 1246, "sense_id": "INNISHIRKAN", "allowed": ["Q3750893"]}
+{"i": 1247, "sense_id": "INNISKILLING", "allowed": ["Q990109", "Q60554234", "Q104364641", "Q104368409"]}
+{"i": 1248, "sense_id": "IONIUM", "allowed": ["Q37495"]}
+{"i": 1249, "sense_id": "IRAKARABI", "allowed": ["Q796"]}
+{"i": 1250, "sense_id": "IRTIS", "allowed": ["Q128102"]}
+{"i": 1251, "sense_id": "ISELWORTH", "allowed": ["Q2432955", "Q6084293"]}
+{"i": 1252, "sense_id": "ISERLON", "allowed": ["Q1130", "Q1322719"]}
+{"i": 1253, "sense_id": "ISHNIK", "allowed": ["Q217125", "Q1911918"]}
+{"i": 1254, "sense_id": "ISKARDOL", "allowed": ["Q976955", "Q2291669"]}
+{"i": 1255, "sense_id": "ISMIK", "allowed": ["Q217125", "Q1911918"]}
+{"i": 1256, "sense_id": "ISNIC", "allowed": ["Q217125", "Q1911918"]}
+{"i": 1257, "sense_id": "ISSENGEAUX", "allowed": ["Q702836"]}
+{"i": 1258, "sense_id": "ISTAKHAR", "allowed": ["Q862251", "Q127430469"]}
+{"i": 1259, "sense_id": "JABNE", "allowed": ["Q4120556"]}
+{"i": 1260, "sense_id": "JACCA#1", "allowed": ["Q49581", "Q31917158"]}
+{"i": 1261, "sense_id": "JAFNA", "allowed": ["Q215277", "Q1520182"]}
+{"i": 1262, "sense_id": "JAFNAPATAN", "allowed": ["Q215277", "Q1520182"]}
+{"i": 1263, "sense_id": "JAGENDORF#1", "allowed": ["Q1789604", "Q55753849", "Q12031810"]}
+{"i": 1264, "sense_id": "JAGENDORF#2", "allowed": ["Q1789604", "Q55753849", "Q12031810"]}
+{"i": 1265, "sense_id": "JASQUES", "allowed": ["Q719781", "Q1280087"]}
+{"i": 1266, "sense_id": "JEBNA", "allowed": ["Q4120556"]}
+{"i": 1267, "sense_id": "JEHENABAD", "allowed": ["Q1948999", "Q49176"]}
+{"i": 1268, "sense_id": "JELALABAD", "allowed": ["Q183303", "Q13220172"]}
+{"i": 1269, "sense_id": "JELASIR", "allowed": ["Q2007607"]}
+{"i": 1270, "sense_id": "JELATMA#1", "allowed": ["Q102346", "Q15261375"]}
+{"i": 1271, "sense_id": "JELATMA#2", "allowed": ["Q102346", "Q15261375"]}
+{"i": 1272, "sense_id": "JELETZ", "allowed": ["Q102346", "Q15261375"]}
+{"i": 1273, "sense_id": "JELISAWETGRAD", "allowed": ["Q158292"]}
+{"i": 1274, "sense_id": "JEMPTERLAND", "allowed": ["Q103679", "Q211661"]}
+{"i": 1275, "sense_id": "JEMTERLAND", "allowed": ["Q103679", "Q211661"]}
+{"i": 1276, "sense_id": "JENCOPING", "allowed": ["Q25415", "Q504689", "Q103672", "Q29385406", "Q29385425", "Q29385427", "Q29385429", "Q29385410"]}
+{"i": 1277, "sense_id": "JENISA", "allowed": ["Q78707"]}
+{"i": 1278, "sense_id": "JENISKOI", "allowed": ["Q135686"]}
+{"i": 1279, "sense_id": "JENKOPING", "allowed": ["Q25415", "Q504689", "Q103672", "Q29385406", "Q29385425", "Q29385427", "Q29385429", "Q29385410"]}
+{"i": 1280, "sense_id": "JESSELMERE#1", "allowed": ["Q242898", "Q1419708", "Q1678784"]}
+{"i": 1281, "sense_id": "JESSELMERE#2", "allowed": ["Q1419708", "Q1678784", "Q242898"]}
+{"i": 1282, "sense_id": "JEYPOOR", "allowed": ["Q66485", "Q1134781", "Q6124144", "Q1134770", "Q25247424", "Q104153325"]}
+{"i": 1283, "sense_id": "JEZIRAULOMAR", "allowed": ["Q821363", "Q3961214"]}
+{"i": 1284, "sense_id": "JEZIREHELOMAR", "allowed": ["Q821363", "Q3961214"]}
+{"i": 1285, "sense_id": "JHYLUM", "allowed": ["Q214874"]}
+{"i": 1286, "sense_id": "JIBBEL", "allowed": ["Q62624"]}
+{"i": 1287, "sense_id": "JIBBELAUREZ", "allowed": ["Q62624"]}
+{"i": 1288, "sense_id": "JOANES", "allowed": ["Q193264", "Q18473942", "Q1123436"]}
+{"i": 1289, "sense_id": "JORJAN", "allowed": ["Q188155", "Q5860179", "Q5807368", "Q3110959", "Q1292686", "Q127430304"]}
+{"i": 1290, "sense_id": "JOUDPOOR#2", "allowed": ["Q200019", "Q1609645", "Q1434965", "Q6207845", "Q1572238"]}
+{"i": 1291, "sense_id": "JUDOIGNE#1", "allowed": ["Q670500", "Q31824038"]}
+{"i": 1292, "sense_id": "JUDOIGNE#2", "allowed": ["Q670500", "Q31824038"]}
+{"i": 1293, "sense_id": "JUGGERNATH", "allowed": ["Q207799"]}
+{"i": 1294, "sense_id": "JUGORA", "allowed": ["Q6320", "Q4533716"]}
+{"i": 1295, "sense_id": "JUMBASIER#1", "allowed": ["Q1154", "Q2982118"]}
+{"i": 1296, "sense_id": "JUMBASIER#2", "allowed": ["Q1154", "Q2982118"]}
+{"i": 1297, "sense_id": "JUNAGUR", "allowed": ["Q11864", "Q1797344", "Q14491604"]}
+{"i": 1298, "sense_id": "JUNGERAU", "allowed": ["Q15312"]}
+{"i": 1299, "sense_id": "JUNGEYPOOR", "allowed": ["Q2576052", "Q1981894", "Q1379788", "Q60654349", "Q116507713"]}
+{"i": 1300, "sense_id": "JUNIEN", "allowed": ["Q472922"]}
+{"i": 1301, "sense_id": "JUNKSEYLON", "allowed": ["Q1777775", "Q182565"]}
+{"i": 1302, "sense_id": "JUNNERE", "allowed": ["Q2445461"]}
+{"i": 1303, "sense_id": "JUTERBOCK", "allowed": ["Q486541", "Q127430493"]}
+{"i": 1304, "sense_id": "KABOUR", "allowed": ["Q685344"]}
+{"i": 1305, "sense_id": "KAHLORE", "allowed": ["Q860452", "Q860424", "Q795800", "Q3639927", "Q113903624", "Q26791366", "Q60470874", "Q60421049"]}
+{"i": 1306, "sense_id": "KAISARIYEH", "allowed": ["Q48338", "Q483472", "Q10778416"]}
+{"i": 1307, "sense_id": "KAKENHAUSEN", "allowed": ["Q107582", "Q97230394", "Q1989164", "Q845282", "Q11824485"]}
+{"i": 1308, "sense_id": "KAKETI", "allowed": ["Q169674"]}
+{"i": 1309, "sense_id": "KAKKABBAN", "allowed": ["Q4115317"]}
+{"i": 1310, "sense_id": "KALISH#1", "allowed": ["Q52842", "Q133178", "Q4976885", "Q9017094", "Q33682663"]}
+{"i": 1311, "sense_id": "KAMINIEC", "allowed": ["Q193965"]}
+{"i": 1312, "sense_id": "KANCHOOFOO", "allowed": ["Q363166", "Q539323"]}
+{"i": 1313, "sense_id": "KANGRAH#1", "allowed": ["Q727232"]}
+{"i": 1314, "sense_id": "KANISCA", "allowed": ["Q14424", "Q388398"]}
+{"i": 1315, "sense_id": "KANKHO", "allowed": ["Q1046685", "Q4120863"]}
+{"i": 1316, "sense_id": "KANTCHEOUFOU#2", "allowed": ["Q1209135"]}
+{"i": 1317, "sense_id": "KARASUBASAR", "allowed": ["Q158604"]}
+{"i": 1318, "sense_id": "KARGAPOL", "allowed": ["Q145261"]}
+{"i": 1319, "sense_id": "KARICAL", "allowed": ["Q277258", "Q639264"]}
+{"i": 1320, "sense_id": "KAROULY", "allowed": ["Q378646", "Q1419668", "Q6368814"]}
+{"i": 1321, "sense_id": "KARTUEL", "allowed": ["Q459875"]}
+{"i": 1322, "sense_id": "KASCHAU", "allowed": ["Q25409", "Q186295"]}
+{"i": 1323, "sense_id": "KASIMOW", "allowed": ["Q145457"]}
+{"i": 1324, "sense_id": "KATWYK", "allowed": ["Q208764", "Q609323"]}
+{"i": 1325, "sense_id": "KAUFBEUERN", "allowed": ["Q14805", "Q32067926", "Q131676361", "Q1803263"]}
+{"i": 1326, "sense_id": "KAUSBEUREN", "allowed": ["Q14805", "Q32067926", "Q131676361", "Q1803263"]}
+{"i": 1327, "sense_id": "KAWSCHANI", "allowed": ["Q503469", "Q2128882", "Q2442138", "Q5017472", "Q28920354"]}
+{"i": 1328, "sense_id": "KAZAMEEN", "allowed": ["Q311315"]}
+{"i": 1329, "sense_id": "KEDES", "allowed": ["Q2585161"]}
+{"i": 1330, "sense_id": "KEFIL", "allowed": ["Q4531376", "Q26840644"]}
+{"i": 1331, "sense_id": "KELENDRI", "allowed": ["Q1738167"]}
+{"i": 1332, "sense_id": "KENNERI", "allowed": ["Q6372431"]}
+{"i": 1333, "sense_id": "KERKOOK", "allowed": ["Q173310", "Q193268"]}
+{"i": 1334, "sense_id": "KEROWLEE", "allowed": ["Q378646", "Q1419668", "Q6368814"]}
+{"i": 1335, "sense_id": "KERREY", "allowed": ["Q184469", "Q110789407", "Q6394440"]}
+{"i": 1336, "sense_id": "KESMARK", "allowed": ["Q327977", "Q636864"]}
+{"i": 1337, "sense_id": "KETOIE", "allowed": ["Q132051"]}
+{"i": 1338, "sense_id": "KETSKEMET", "allowed": ["Q214948", "Q851960"]}
+{"i": 1339, "sense_id": "KEVERN", "allowed": ["Q3248904"]}
+{"i": 1340, "sense_id": "KEXHOLME", "allowed": ["Q7977", "Q14485452"]}
+{"i": 1341, "sense_id": "KHANIA", "allowed": ["Q182299", "Q12875801", "Q12885961", "Q21773179", "Q21590034", "Q21588907", "Q21540962", "Q21588283"]}
+{"i": 1342, "sense_id": "KHARTOOM", "allowed": ["Q1963", "Q121775100", "Q310385"]}
+{"i": 1343, "sense_id": "KHOEE", "allowed": ["Q179665", "Q115275"]}
+{"i": 1344, "sense_id": "KHOJEND", "allowed": ["Q373808"]}
+{"i": 1345, "sense_id": "KHOKAN#2", "allowed": ["Q489890"]}
+{"i": 1346, "sense_id": "KHOZDAR", "allowed": ["Q1250138"]}
+{"i": 1347, "sense_id": "KHUZISTAN", "allowed": ["Q241119"]}
+{"i": 1348, "sense_id": "KHYVAH", "allowed": ["Q486195"]}
+{"i": 1349, "sense_id": "KI", "allowed": ["Q1323403"]}
+{"i": 1350, "sense_id": "KIANGSEE#1", "allowed": ["Q57052", "Q10943512", "Q13725600"]}
+{"i": 1351, "sense_id": "KIANGSEE#2", "allowed": ["Q57052", "Q10943512", "Q13725600"]}
+{"i": 1352, "sense_id": "KIDDARE", "allowed": ["Q917865", "Q173332", "Q60554691", "Q104263099"]}
+{"i": 1353, "sense_id": "KIDWELLEY", "allowed": ["Q3395358", "Q24663363", "Q117355786"]}
+{"i": 1354, "sense_id": "KIGHLEY", "allowed": ["Q990168", "Q33158742"]}
+{"i": 1355, "sense_id": "KILARNEY#1", "allowed": ["Q623382", "Q60555026", "Q60555024", "Q104338925", "Q104265871", "Q104278613", "Q104308392"]}
+{"i": 1356, "sense_id": "KILARNEY#2", "allowed": ["Q623382", "Q60555026", "Q60555024", "Q104338925", "Q104265871", "Q104278613", "Q104308392"]}
+{"i": 1357, "sense_id": "KILLALA#2", "allowed": ["Q1741335", "Q60555002", "Q104332779", "Q104342938"]}
+{"i": 1358, "sense_id": "KILLILEAGH", "allowed": ["Q233539", "Q60555177"]}
+{"i": 1359, "sense_id": "KINGSWINTON", "allowed": ["Q6413749"]}
+{"i": 1360, "sense_id": "KIOLEN", "allowed": ["Q186547"]}
+{"i": 1361, "sense_id": "KIONGTCHOU", "allowed": ["Q189823", "Q11150403"]}
+{"i": 1362, "sense_id": "KIRBYLONSDALE", "allowed": ["Q1573543"]}
+{"i": 1363, "sense_id": "KIRBYSTEPHEN", "allowed": ["Q1838138"]}
+{"i": 1364, "sense_id": "KIRCHEIM", "allowed": ["Q14866"]}
+{"i": 1365, "sense_id": "KIRCUDBRIGHT", "allowed": ["Q17582096"]}
+{"i": 1366, "sense_id": "KIRCUDBRIGHTSHIRE", "allowed": ["Q17582096"]}
+{"i": 1367, "sense_id": "KIRILOW", "allowed": ["Q153453"]}
+{"i": 1368, "sense_id": "KIRKBYSTEVEN", "allowed": ["Q1838138"]}
+{"i": 1369, "sense_id": "KIRKKILLISSA", "allowed": ["Q206903", "Q131597", "Q13746545"]}
+{"i": 1370, "sense_id": "KIRKKLISIE", "allowed": ["Q206903", "Q131597", "Q13746545"]}
+{"i": 1371, "sense_id": "KIRKUDBRIGHT", "allowed": ["Q1011387", "Q17582096"]}
+{"i": 1372, "sense_id": "KIRTHIPOOR", "allowed": ["Q1517030"]}
+{"i": 1373, "sense_id": "KISCHENAU", "allowed": ["Q21197", "Q17176229"]}
+{"i": 1374, "sense_id": "KISCHINEFF", "allowed": ["Q21197", "Q17176229"]}
+{"i": 1375, "sense_id": "KISHENAGUR#2", "allowed": ["Q1006338", "Q6437460", "Q6437459", "Q24949757", "Q60654202", "Q60499172", "Q16893679", "Q60653956"]}
+{"i": 1376, "sense_id": "KISHENGUNGA", "allowed": ["Q3696512"]}
+{"i": 1377, "sense_id": "KISLOVODSKOI", "allowed": ["Q153676"]}
+{"i": 1378, "sense_id": "KISTNAPATAM", "allowed": ["Q6437584"]}
+{"i": 1379, "sense_id": "KITSINGEN", "allowed": ["Q269447", "Q117771516", "Q10459"]}
+{"i": 1380, "sense_id": "KIUNCHEUFOU", "allowed": ["Q189823", "Q11150403"]}
+{"i": 1381, "sense_id": "KIUTAIAH", "allowed": ["Q3640", "Q2297724", "Q127429552"]}
+{"i": 1382, "sense_id": "KIUTCHEOUFOU", "allowed": ["Q58235", "Q1196614"]}
+{"i": 1383, "sense_id": "KIZILERMAK", "allowed": ["Q257785", "Q97234235"]}
+{"i": 1384, "sense_id": "KIZILIER", "allowed": ["Q145810", "Q4220358", "Q4414850", "Q16638648"]}
+{"i": 1385, "sense_id": "KNOCTOPHER", "allowed": ["Q3778121", "Q60555608", "Q60496819"]}
+{"i": 1386, "sense_id": "KNOTTESFORD", "allowed": ["Q1470791", "Q33158778"]}
+{"i": 1387, "sense_id": "KOELTCHOO", "allowed": ["Q47097", "Q28831976", "Q11069446", "Q11069445"]}
+{"i": 1388, "sense_id": "KONIAH", "allowed": ["Q79857", "Q81551"]}
+{"i": 1389, "sense_id": "KONIGINGRATZ", "allowed": ["Q180139", "Q193295", "Q176082", "Q10816206", "Q78317883"]}
+{"i": 1390, "sense_id": "KOONDOOZ#2", "allowed": ["Q489890"]}
+{"i": 1391, "sense_id": "KORDOS", "allowed": ["Q103011", "Q1363688", "Q127430042", "Q127430043"]}
+{"i": 1392, "sense_id": "KOSZOG", "allowed": ["Q613813", "Q831516"]}
+{"i": 1393, "sense_id": "KOTBUS", "allowed": ["Q3214", "Q48046", "Q127430055"]}
+{"i": 1394, "sense_id": "KOTTBUS", "allowed": ["Q3214", "Q48046", "Q127430055"]}
+{"i": 1395, "sense_id": "KOUANGNANFOU", "allowed": ["Q1347069"]}
+{"i": 1396, "sense_id": "KOURLAND", "allowed": ["Q185072"]}
+{"i": 1397, "sense_id": "KOUZNETZK", "allowed": ["Q184147"]}
+{"i": 1398, "sense_id": "KRASNISTAW", "allowed": ["Q155088", "Q2158080", "Q772111", "Q33687312"]}
+{"i": 1399, "sense_id": "KRASNOEYARSK", "allowed": ["Q919", "Q18782170"]}
+{"i": 1400, "sense_id": "KRESTXY", "allowed": ["Q2630120"]}
+{"i": 1401, "sense_id": "KUFFSTEIN", "allowed": ["Q486341", "Q21881870", "Q125821771", "Q255141"]}
+{"i": 1402, "sense_id": "KUILNENBURG", "allowed": ["Q816699"]}
+{"i": 1403, "sense_id": "KUNDAPOOR", "allowed": ["Q721359"]}
+{"i": 1404, "sense_id": "KURIL", "allowed": ["Q80389"]}
+{"i": 1405, "sense_id": "KURNUL", "allowed": ["Q15381"]}
+{"i": 1406, "sense_id": "KURZOLA", "allowed": ["Q13288"]}
+{"i": 1407, "sense_id": "KUTTENBURG", "allowed": ["Q155975", "Q110162330", "Q268426"]}
+{"i": 1408, "sense_id": "KUTUBDEA", "allowed": ["Q21745646"]}
+{"i": 1409, "sense_id": "LABOONAN", "allowed": ["Q16508530", "Q214504"]}
+{"i": 1410, "sense_id": "LACINIUM", "allowed": ["Q34834411"]}
+{"i": 1411, "sense_id": "LACSHA", "allowed": ["Q311341"]}
+{"i": 1412, "sense_id": "LADRONE#3", "allowed": ["Q153732"]}
+{"i": 1413, "sense_id": "LAHDACK", "allowed": ["Q200667"]}
+{"i": 1414, "sense_id": "LAMJUNGH", "allowed": ["Q29275"]}
+{"i": 1415, "sense_id": "LAMPONG", "allowed": ["Q2110", "Q3217470", "Q49215"]}
+{"i": 1416, "sense_id": "LANBRYNMAIR", "allowed": ["Q3403507", "Q110790143"]}
+{"i": 1417, "sense_id": "LANCEROTA#1", "allowed": ["Q182432", "Q963387", "Q12770182"]}
+{"i": 1418, "sense_id": "LANCEROTA#2", "allowed": ["Q182432", "Q963387", "Q12770182"]}
+{"i": 1419, "sense_id": "LANDSCROON", "allowed": ["Q54352", "Q502298", "Q21560196", "Q10553941"]}
+{"i": 1420, "sense_id": "LANERK", "allowed": ["Q1002124", "Q68816013"]}
+{"i": 1421, "sense_id": "LANGESALZA", "allowed": ["Q57916", "Q1817612", "Q1817618", "Q1345977", "Q1817615", "Q1501479", "Q1776430", "Q32092963"]}
+{"i": 1422, "sense_id": "LANGETZ", "allowed": ["Q383360", "Q28335215"]}
+{"i": 1423, "sense_id": "LANGHEMARK", "allowed": ["Q726498"]}
+{"i": 1424, "sense_id": "LAODICAEA#1", "allowed": ["Q849709"]}
+{"i": 1425, "sense_id": "LAODICAEA#2", "allowed": ["Q11931162"]}
+{"i": 1426, "sense_id": "LARNICA", "allowed": ["Q171882", "Q59153", "Q55099871", "Q22991919"]}
+{"i": 1427, "sense_id": "LARREK", "allowed": ["Q967421"]}
+{"i": 1428, "sense_id": "LAURVIK", "allowed": ["Q156125", "Q2284798"]}
+{"i": 1429, "sense_id": "LAUSATIA", "allowed": ["Q32530"]}
+{"i": 1430, "sense_id": "LAVORI", "allowed": ["Q765893"]}
+{"i": 1431, "sense_id": "LAVORO", "allowed": ["Q765893"]}
+{"i": 1432, "sense_id": "LAWENBURG#3", "allowed": ["Q497148", "Q1145203", "Q33691912"]}
+{"i": 1433, "sense_id": "LE#2", "allowed": ["Q840597", "Q35713304"]}
+{"i": 1434, "sense_id": "LEACHLADE", "allowed": ["Q939609", "Q24664636"]}
+{"i": 1435, "sense_id": "LEAOTUNG", "allowed": ["Q326917"]}
+{"i": 1436, "sense_id": "LEBEDAN", "allowed": ["Q157447"]}
+{"i": 1437, "sense_id": "LEDGBURY#2", "allowed": ["Q665330", "Q7746592"]}
+{"i": 1438, "sense_id": "LEERWICK", "allowed": ["Q213485", "Q68816039"]}
+{"i": 1439, "sense_id": "LEGWARDI", "allowed": ["Q29971", "Q1999082", "Q183110"]}
+{"i": 1440, "sense_id": "LEIGHLIN", "allowed": ["Q3776314", "Q60556232", "Q104260482"]}
+{"i": 1441, "sense_id": "LEITOMISCHEL", "allowed": ["Q722732", "Q110206559"]}
+{"i": 1442, "sense_id": "LELEGEIS", "allowed": ["Q169460", "Q65074836"]}
+{"i": 1443, "sense_id": "LENCICIA", "allowed": ["Q325727", "Q2460694", "Q8081268", "Q8081273", "Q8081269", "Q8081272", "Q8081271", "Q104833991"]}
+{"i": 1444, "sense_id": "LENECIA", "allowed": ["Q325727", "Q2460694", "Q8081268", "Q8081273", "Q8081269", "Q8081272", "Q8081271", "Q104833991"]}
+{"i": 1445, "sense_id": "LEOBSHUTZ", "allowed": ["Q717947"]}
+{"i": 1446, "sense_id": "LERNICA", "allowed": ["Q171882", "Q59153", "Q55099871", "Q22991919"]}
+{"i": 1447, "sense_id": "LESCARD", "allowed": ["Q2019908", "Q5286987", "Q33159014"]}
+{"i": 1448, "sense_id": "LESSINA", "allowed": ["Q5993"]}
+{"i": 1449, "sense_id": "LESTOFF", "allowed": ["Q986007"]}
+{"i": 1450, "sense_id": "LESTWEITHEL#1", "allowed": ["Q723517", "Q33159026"]}
+{"i": 1451, "sense_id": "LESTWEITHEL#2", "allowed": ["Q723517", "Q33159026"]}
+{"i": 1452, "sense_id": "LESTWITHIEL", "allowed": ["Q723517", "Q33159026"]}
+{"i": 1453, "sense_id": "LETCHLADE#1", "allowed": ["Q939609", "Q24664636"]}
+{"i": 1454, "sense_id": "LETCHLADE#2", "allowed": ["Q939609", "Q24664636"]}
+{"i": 1455, "sense_id": "LETRIM#2", "allowed": ["Q107397"]}
+{"i": 1456, "sense_id": "LEUTMERITZ#2", "allowed": ["Q383415"]}
+{"i": 1457, "sense_id": "LEUTSCHAU#1", "allowed": ["Q462840", "Q756077"]}
+{"i": 1458, "sense_id": "LEUTSCHAU#2", "allowed": ["Q462840", "Q756077"]}
+{"i": 1459, "sense_id": "LEVANSO", "allowed": ["Q497357"]}
+{"i": 1460, "sense_id": "LEYRIA", "allowed": ["Q206933", "Q3348464", "Q244512", "Q2368485"]}
+{"i": 1461, "sense_id": "LIBAW", "allowed": ["Q167668", "Q843678", "Q33690190"]}
+{"i": 1462, "sense_id": "LICODIA", "allowed": ["Q478346", "Q30026636"]}
+{"i": 1463, "sense_id": "LIDFORD", "allowed": ["Q1026666", "Q2459827"]}
+{"i": 1464, "sense_id": "LIDNEY", "allowed": ["Q540012"]}
+{"i": 1465, "sense_id": "LIMFIORD", "allowed": ["Q3801"]}
+{"i": 1466, "sense_id": "LIMOSIN", "allowed": ["Q1190", "Q109653972"]}
+{"i": 1467, "sense_id": "LINDESFARN", "allowed": ["Q213804", "Q24256733", "Q354305"]}
+{"i": 1468, "sense_id": "LINNHE", "allowed": ["Q766872", "Q24659658"]}
+{"i": 1469, "sense_id": "LINTSING", "allowed": ["Q1207099", "Q8474481"]}
+{"i": 1470, "sense_id": "LIPSTADT", "allowed": ["Q3943"]}
+{"i": 1471, "sense_id": "LITINA", "allowed": ["Q2650950", "Q2473421"]}
+{"i": 1472, "sense_id": "LIXURI", "allowed": ["Q648399"]}
+{"i": 1473, "sense_id": "LLANBEBLICK", "allowed": ["Q13129604", "Q110853950"]}
+{"i": 1474, "sense_id": "LLANDILLO", "allowed": ["Q2204179"]}
+{"i": 1475, "sense_id": "LLANGADDOCK", "allowed": ["Q3401549", "Q110458519", "Q37761359"]}
+{"i": 1476, "sense_id": "LLANRHAIDARYNMOCHNANT", "allowed": ["Q110867900", "Q1026572"]}
+{"i": 1477, "sense_id": "LLANTRISAINT", "allowed": ["Q2330789", "Q11138487", "Q6661804", "Q110721872", "Q110867912"]}
+{"i": 1478, "sense_id": "LLANTRISSANT", "allowed": ["Q2330789", "Q11138487", "Q6661804", "Q110721872", "Q110867912"]}
+{"i": 1479, "sense_id": "LLANVILLING", "allowed": ["Q2588223", "Q110793114"]}
+{"i": 1480, "sense_id": "LLANYDLOES", "allowed": ["Q2741834", "Q110793128"]}
+{"i": 1481, "sense_id": "LLOUGHOR", "allowed": ["Q3359375", "Q110722041"]}
+{"i": 1482, "sense_id": "LOBESTEIN", "allowed": ["Q347"]}
+{"i": 1483, "sense_id": "LOCRIIS#2", "allowed": ["Q3836325", "Q54619", "Q33690727"]}
+{"i": 1484, "sense_id": "LOMBES", "allowed": ["Q253370"]}
+{"i": 1485, "sense_id": "LOUGHSTRANGFORD", "allowed": ["Q937070"]}
+{"i": 1486, "sense_id": "LUBN", "allowed": ["Q269517"]}
+{"i": 1487, "sense_id": "LUCARNO", "allowed": ["Q7024", "Q14418", "Q660612"]}
+{"i": 1488, "sense_id": "LUDEHAUNAH", "allowed": ["Q200123", "Q172482"]}
+{"i": 1489, "sense_id": "LUDENSCHIED", "allowed": ["Q3893"]}
+{"i": 1490, "sense_id": "LUGGERSHALL#1", "allowed": ["Q643318", "Q2324543"]}
+{"i": 1491, "sense_id": "LUGGERSHALL#2", "allowed": ["Q643318", "Q2324543"]}
+{"i": 1492, "sense_id": "LULALAPMARK", "allowed": ["Q103686"]}
+{"i": 1493, "sense_id": "LUMEZZANO", "allowed": ["Q105070", "Q30026772"]}
+{"i": 1494, "sense_id": "LUMGHANAT", "allowed": ["Q185442"]}
+{"i": 1495, "sense_id": "LYNNKING", "allowed": ["Q157341"]}
+{"i": 1496, "sense_id": "LYNNREGIS", "allowed": ["Q157341"]}
+{"i": 1497, "sense_id": "LYONNOIS", "allowed": ["Q1142571"]}
+{"i": 1498, "sense_id": "LYONOIS", "allowed": ["Q1142571"]}
+{"i": 1499, "sense_id": "MACAIRE", "allowed": ["Q471984", "Q1383616", "Q752503", "Q49365895", "Q26821"]}
+{"i": 1500, "sense_id": "MACHINLLETH", "allowed": ["Q675460", "Q110812555"]}
+{"i": 1501, "sense_id": "MACHYNLETH", "allowed": ["Q675460", "Q110812555"]}
+{"i": 1502, "sense_id": "MADEIRAS#1", "allowed": ["Q30188", "Q3628422", "Q26253", "Q1024440"]}
+{"i": 1503, "sense_id": "MADEIRAS#2", "allowed": ["Q30188", "Q3628422", "Q26253", "Q1024440"]}
+{"i": 1504, "sense_id": "MAESNIEL", "allowed": ["Q2333473"]}
+{"i": 1505, "sense_id": "MAGADOXO", "allowed": ["Q2449"]}
+{"i": 1506, "sense_id": "MAGEBOE", "allowed": ["Q829500", "Q49655987", "Q35298240", "Q49655993"]}
+{"i": 1507, "sense_id": "MAGINDANAO", "allowed": ["Q124873", "Q4294079"]}
+{"i": 1508, "sense_id": "MAGNETICAL", "allowed": ["Q765710", "Q21924186"]}
+{"i": 1509, "sense_id": "MAHANUDDY", "allowed": ["Q271044", "Q35452648", "Q35452662", "Q35452635"]}
+{"i": 1510, "sense_id": "MAHARAJPOOR", "allowed": ["Q12446036", "Q6733276", "Q60443355", "Q60655235", "Q60437717", "Q60755990", "Q60747554", "Q60471026"]}
+{"i": 1511, "sense_id": "MAHRISCHKROMAU", "allowed": ["Q761439"]}
+{"i": 1512, "sense_id": "MAHY", "allowed": ["Q542539"]}
+{"i": 1513, "sense_id": "MAILCOTTA", "allowed": ["Q2667680"]}
+{"i": 1514, "sense_id": "MAINSAC", "allowed": ["Q190945"]}
+{"i": 1515, "sense_id": "MAIXENT", "allowed": ["Q638680"]}
+{"i": 1516, "sense_id": "MALAMOCO", "allowed": ["Q1886727", "Q18503412"]}
+{"i": 1517, "sense_id": "MALDIVAISLANDS", "allowed": ["Q826"]}
+{"i": 1518, "sense_id": "MALDIVIA", "allowed": ["Q826"]}
+{"i": 1519, "sense_id": "MALICOY", "allowed": ["Q162448"]}
+{"i": 1520, "sense_id": "MALIVAGUNGA", "allowed": ["Q1518007"]}
+{"i": 1521, "sense_id": "MALOIJAROSLAWETZ", "allowed": ["Q158005"]}
+{"i": 1522, "sense_id": "MALOOR", "allowed": ["Q775609", "Q101205744"]}
+{"i": 1523, "sense_id": "MALWAH", "allowed": ["Q550691", "Q937879", "Q862587"]}
+{"i": 1524, "sense_id": "MANDAVEE#2", "allowed": ["Q2570689", "Q2768275"]}
+{"i": 1525, "sense_id": "MANGEEA", "allowed": ["Q1359323"]}
+{"i": 1526, "sense_id": "MANSURAH", "allowed": ["Q223587"]}
+{"i": 1527, "sense_id": "MANTANANE", "allowed": ["Q6751976"]}
+{"i": 1528, "sense_id": "MARENES#2", "allowed": ["Q501910", "Q376911", "Q35724615"]}
+{"i": 1529, "sense_id": "MARGHILAN", "allowed": ["Q261076"]}
+{"i": 1530, "sense_id": "MARIEAUXMINES", "allowed": ["Q500400"]}
+{"i": 1531, "sense_id": "MARINDUGERA", "allowed": ["Q6763977", "Q13846"]}
+{"i": 1532, "sense_id": "MARIVELAS", "allowed": ["Q54460", "Q28460481", "Q1161733"]}
+{"i": 1533, "sense_id": "MAROBUDUM", "allowed": ["Q1085", "Q973974", "Q2444636", "Q2598899", "Q2444921", "Q2750534", "Q106070574", "Q84947654"]}
+{"i": 1534, "sense_id": "MAROBUDUN", "allowed": ["Q1085", "Q973974", "Q2444636", "Q2598899", "Q2444921", "Q2750534", "Q106070574", "Q84947654"]}
+{"i": 1535, "sense_id": "MARORUDUN", "allowed": ["Q1085", "Q973974", "Q2444636", "Q2598899", "Q2444921", "Q2750534", "Q106070574", "Q84947654"]}
+{"i": 1536, "sense_id": "MARPURG#1", "allowed": ["Q1010", "Q3435104"]}
+{"i": 1537, "sense_id": "MARZION", "allowed": ["Q1892416"]}
+{"i": 1538, "sense_id": "MASSACHUSETCOLONY", "allowed": ["Q771"]}
+{"i": 1539, "sense_id": "MASSOUAH", "allowed": ["Q275635", "Q1992068"]}
+{"i": 1540, "sense_id": "MASULAPATAN", "allowed": ["Q845662", "Q6444220"]}
+{"i": 1541, "sense_id": "MASULI", "allowed": ["Q277552"]}
+{"i": 1542, "sense_id": "MATRONA", "allowed": ["Q41983"]}
+{"i": 1543, "sense_id": "MATTIACAE", "allowed": ["Q1721", "Q314243", "Q18334249"]}
+{"i": 1544, "sense_id": "MATTIACUM", "allowed": ["Q1721", "Q18334249", "Q314243"]}
+{"i": 1545, "sense_id": "MATTOGROSSO", "allowed": ["Q42824", "Q2078731", "Q116228362"]}
+{"i": 1546, "sense_id": "MATVIEIEF", "allowed": ["Q207677"]}
+{"i": 1547, "sense_id": "MAYOTTA", "allowed": ["Q17063"]}
+{"i": 1548, "sense_id": "MAYPU", "allowed": ["Q738867"]}
+{"i": 1549, "sense_id": "MAZAGONG", "allowed": ["Q5121900"]}
+{"i": 1550, "sense_id": "MAZZARA#1", "allowed": ["Q481730"]}
+{"i": 1551, "sense_id": "MAZZARA#2", "allowed": ["Q481730"]}
+{"i": 1552, "sense_id": "MEANEE", "allowed": ["Q3243626", "Q6827675"]}
+{"i": 1553, "sense_id": "MECHOACAN#1", "allowed": ["Q79861", "Q15204075", "Q20252321", "Q20148458", "Q20148464", "Q20148462", "Q20148456", "Q49957121"]}
+{"i": 1554, "sense_id": "MECHOACAN#3", "allowed": ["Q79861", "Q15204075", "Q20252321", "Q20148458", "Q20148464", "Q20148462", "Q20148456", "Q49957121"]}
+{"i": 1555, "sense_id": "MEDINADELRIOSECO", "allowed": ["Q1648251", "Q24017025"]}
+{"i": 1556, "sense_id": "MEDINATALNARI", "allowed": ["Q35484", "Q236027"]}
+{"i": 1557, "sense_id": "MEDIOMATRICI", "allowed": ["Q22690", "Q1146113", "Q372289", "Q3032422"]}
+{"i": 1558, "sense_id": "MEDUCK", "allowed": ["Q2330577", "Q15386"]}
+{"i": 1559, "sense_id": "MEGALEPOLIS", "allowed": ["Q823721", "Q36024972"]}
+{"i": 1560, "sense_id": "MEHIDPOOR", "allowed": ["Q2311223"]}
+{"i": 1561, "sense_id": "MEINUNGEN", "allowed": ["Q487278"]}
+{"i": 1562, "sense_id": "MEKLONG", "allowed": ["Q108319079", "Q17804336"]}
+{"i": 1563, "sense_id": "MEKRAM", "allowed": ["Q695111"]}
+{"i": 1564, "sense_id": "MELAPO", "allowed": ["Q924252", "Q1966485"]}
+{"i": 1565, "sense_id": "MELCOMBREGIS#2", "allowed": ["Q661619"]}
+{"i": 1566, "sense_id": "MELDAE", "allowed": ["Q207620"]}
+{"i": 1567, "sense_id": "MELDRE", "allowed": ["Q207620"]}
+{"i": 1568, "sense_id": "MELFORDLONG", "allowed": ["Q1016818", "Q24663288"]}
+{"i": 1569, "sense_id": "MELKAPOOR", "allowed": ["Q2631025", "Q2647760", "Q2647751", "Q6743866", "Q24932356", "Q13005712"]}
+{"i": 1570, "sense_id": "MELLER", "allowed": ["Q184492", "Q32294184"]}
+{"i": 1571, "sense_id": "MELTONMOUBRAY#1", "allowed": ["Q1018423"]}
+{"i": 1572, "sense_id": "MENANCABOW", "allowed": ["Q12498560", "Q13324"]}
+{"i": 1573, "sense_id": "MENDRISO", "allowed": ["Q69041", "Q869646"]}
+{"i": 1574, "sense_id": "MENEHOUD", "allowed": ["Q702451"]}
+{"i": 1575, "sense_id": "MENEHOULD", "allowed": ["Q213307", "Q127732100"]}
+{"i": 1576, "sense_id": "MEOTIS", "allowed": ["Q35000"]}
+{"i": 1577, "sense_id": "MERNS#1", "allowed": ["Q376914"]}
+{"i": 1578, "sense_id": "MERNS#2", "allowed": ["Q376914"]}
+{"i": 1579, "sense_id": "MERSEYI", "allowed": ["Q1922080"]}
+{"i": 1580, "sense_id": "MESCHITSCHOWSK", "allowed": ["Q158848"]}
+{"i": 1581, "sense_id": "MESEEN", "allowed": ["Q158775"]}
+{"i": 1582, "sense_id": "MESFAGNA", "allowed": ["Q51868", "Q30027480"]}
+{"i": 1583, "sense_id": "MEYRINGEN", "allowed": ["Q64123"]}
+{"i": 1584, "sense_id": "MEYWAR", "allowed": ["Q1518229"]}
+{"i": 1585, "sense_id": "MEZIERS#3", "allowed": ["Q47383"]}
+{"i": 1586, "sense_id": "MEZOKOVED", "allowed": ["Q933638", "Q14630116"]}
+{"i": 1587, "sense_id": "MIASSE", "allowed": ["Q642028"]}
+{"i": 1588, "sense_id": "MICHELDEAN", "allowed": ["Q587295"]}
+{"i": 1589, "sense_id": "MICONE", "allowed": ["Q190210"]}
+{"i": 1590, "sense_id": "MIDNAPOOR", "allowed": ["Q12447537", "Q2218824"]}
+{"i": 1591, "sense_id": "MIHIEL", "allowed": ["Q194932"]}
+{"i": 1592, "sense_id": "MILBOURNPORT", "allowed": ["Q2081145"]}
+{"i": 1593, "sense_id": "MILTHORP", "allowed": ["Q2570316"]}
+{"i": 1594, "sense_id": "MINCIUS", "allowed": ["Q936688"]}
+{"i": 1595, "sense_id": "MINDORA", "allowed": ["Q211800", "Q17079629"]}
+{"i": 1596, "sense_id": "MINERVINO", "allowed": ["Q23203", "Q30027548"]}
+{"i": 1597, "sense_id": "MINTURNE", "allowed": ["Q18170298"]}
+{"i": 1598, "sense_id": "MIRZAPORE", "allowed": ["Q888908", "Q60441601", "Q29027092", "Q60497714", "Q60625419", "Q60615330", "Q60654776", "Q60378979"]}
+{"i": 1599, "sense_id": "MISKOLCZ", "allowed": ["Q102397", "Q14630137"]}
+{"i": 1600, "sense_id": "MISSENDEN", "allowed": ["Q1817504"]}
+{"i": 1601, "sense_id": "MITWEIDA#1", "allowed": ["Q71170", "Q32138683", "Q1263770", "Q20253"]}
+{"i": 1602, "sense_id": "MITWEIDA#2", "allowed": ["Q71170", "Q32138683", "Q1263770", "Q20253"]}
+{"i": 1603, "sense_id": "MODAIN", "allowed": ["Q192541"]}
+{"i": 1604, "sense_id": "MODANIA", "allowed": ["Q856171", "Q2458104"]}
+{"i": 1605, "sense_id": "MOHILA", "allowed": ["Q271797", "Q27222296"]}
+{"i": 1606, "sense_id": "MOHILEV#3", "allowed": ["Q154835"]}
+{"i": 1607, "sense_id": "MOHURBUNGE", "allowed": ["Q1914546", "Q18127928"]}
+{"i": 1608, "sense_id": "MOLTON#1", "allowed": ["Q1247777", "Q7567972", "Q24667469"]}
+{"i": 1609, "sense_id": "MOLUCCA#2", "allowed": ["Q3827"]}
+{"i": 1610, "sense_id": "MOMBAS", "allowed": ["Q225641"]}
+{"i": 1611, "sense_id": "MOMBAZA#2", "allowed": ["Q225641"]}
+{"i": 1612, "sense_id": "MOMBAZA#3", "allowed": ["Q225641"]}
+{"i": 1613, "sense_id": "MONASTEER", "allowed": ["Q208715", "Q318102"]}
+{"i": 1614, "sense_id": "MONASTEREVAN", "allowed": ["Q522012", "Q60555969", "Q104262683"]}
+{"i": 1615, "sense_id": "MONAVAR", "allowed": ["Q1645615"]}
+{"i": 1616, "sense_id": "MONCOLIERI", "allowed": ["Q9474", "Q30027654"]}
+{"i": 1617, "sense_id": "MONFALOUT", "allowed": ["Q556095", "Q22929711"]}
+{"i": 1618, "sense_id": "MONGHIR", "allowed": ["Q77452", "Q258280", "Q36796"]}
+{"i": 1619, "sense_id": "MONOGLOSSUM", "allowed": ["Q127041"]}
+{"i": 1620, "sense_id": "MONTABOUR", "allowed": ["Q632991", "Q517731", "Q2137694", "Q32140521"]}
+{"i": 1621, "sense_id": "MONTANCHES", "allowed": ["Q1630109", "Q24010150"]}
+{"i": 1622, "sense_id": "MONTBELLIARD#2", "allowed": ["Q701773"]}
+{"i": 1623, "sense_id": "MONTEGO#2", "allowed": ["Q637555"]}
+{"i": 1624, "sense_id": "MONTEGULIANO", "allowed": ["Q192917", "Q2275983", "Q30025557"]}
+{"i": 1625, "sense_id": "MONTELMART#2", "allowed": ["Q234270"]}
+{"i": 1626, "sense_id": "MONTILLIA", "allowed": ["Q13156", "Q24011707"]}
+{"i": 1627, "sense_id": "MONTLIBER", "allowed": ["Q250024"]}
+{"i": 1628, "sense_id": "MOORSHEDABAD", "allowed": ["Q1017175", "Q1546240", "Q127430773"]}
+{"i": 1629, "sense_id": "MOREBAT", "allowed": ["Q1938064"]}
+{"i": 1630, "sense_id": "MORETONINTHEMARSH", "allowed": ["Q734743"]}
+{"i": 1631, "sense_id": "MORINORUM", "allowed": ["Q2712817"]}
+{"i": 1632, "sense_id": "MOROCO#1", "allowed": ["Q101625"]}
+{"i": 1633, "sense_id": "MOROCO#3", "allowed": ["Q101625"]}
+{"i": 1634, "sense_id": "MORSHANST", "allowed": ["Q159230"]}
+{"i": 1635, "sense_id": "MORUNG", "allowed": ["Q28083"]}
+{"i": 1636, "sense_id": "MOSAMBIQUE#2", "allowed": ["Q1029", "Q48969795"]}
+{"i": 1637, "sense_id": "MOSEIRAH", "allowed": ["Q1793853"]}
+{"i": 1638, "sense_id": "MOSHAISK", "allowed": ["Q159139"]}
+{"i": 1639, "sense_id": "MOUGDEN#1", "allowed": ["Q11720", "Q11138504"]}
+{"i": 1640, "sense_id": "MOUNTMELICK", "allowed": ["Q2014190", "Q124005212"]}
+{"i": 1641, "sense_id": "MOURZOUK#1", "allowed": ["Q526822", "Q48239"]}
+{"i": 1642, "sense_id": "MOURZOUK#2", "allowed": ["Q526822", "Q48239"]}
+{"i": 1643, "sense_id": "MOZUFFURNUGGUR", "allowed": ["Q2365710"]}
+{"i": 1644, "sense_id": "MSCYSLAW", "allowed": ["Q386487"]}
+{"i": 1645, "sense_id": "MULDAW", "allowed": ["Q131574", "Q111438873", "Q105404450"]}
+{"i": 1646, "sense_id": "MUNEEPPOOR", "allowed": ["Q1193", "Q60616562", "Q60292682", "Q60398002", "Q60397878", "Q60497948", "Q60460854", "Q60460321"]}
+{"i": 1647, "sense_id": "MUNNIPORE", "allowed": ["Q208097"]}
+{"i": 1648, "sense_id": "MURVIEDRO", "allowed": ["Q47483", "Q47497", "Q31923541"]}
+{"i": 1649, "sense_id": "MYCONE", "allowed": ["Q190210"]}
+{"i": 1650, "sense_id": "MYCONUS", "allowed": ["Q190210"]}
+{"i": 1651, "sense_id": "MYHERE", "allowed": ["Q999297", "Q747140"]}
+{"i": 1652, "sense_id": "MYNPOOREE", "allowed": ["Q1816657", "Q2287173"]}
+{"i": 1653, "sense_id": "MYRTOUM", "allowed": ["Q840427"]}
+{"i": 1654, "sense_id": "MYSTIA#1", "allowed": ["Q622319"]}
+{"i": 1655, "sense_id": "MYSTIA#2", "allowed": ["Q622319"]}
+{"i": 1656, "sense_id": "NAARDA", "allowed": ["Q337751"]}
+{"i": 1657, "sense_id": "NABLOUS", "allowed": ["Q1074138", "Q7951237", "Q214178"]}
+{"i": 1658, "sense_id": "NACHITSCHEVAN", "allowed": ["Q908"]}
+{"i": 1659, "sense_id": "NACHITSHEVAN#1", "allowed": ["Q908"]}
+{"i": 1660, "sense_id": "NACHITSHEVAN#2", "allowed": ["Q230104", "Q131083"]}
+{"i": 1661, "sense_id": "NACKSHIEVAN", "allowed": ["Q230104", "Q131083"]}
+{"i": 1662, "sense_id": "NADED", "allowed": ["Q855122", "Q692389"]}
+{"i": 1663, "sense_id": "NAERDEN", "allowed": ["Q9949", "Q106364214"]}
+{"i": 1664, "sense_id": "NAFF", "allowed": ["Q496952"]}
+{"i": 1665, "sense_id": "NAGAMANGATAM", "allowed": ["Q2475066", "Q25566576"]}
+{"i": 1666, "sense_id": "NAGYBEGSKEREK", "allowed": ["Q201125", "Q655019", "Q12760049"]}
+{"i": 1667, "sense_id": "NAGYKAROLI", "allowed": ["Q754725", "Q16898498"]}
+{"i": 1668, "sense_id": "NAMACUL", "allowed": ["Q9923", "Q15187"]}
+{"i": 1669, "sense_id": "NANDAPRAYAGA", "allowed": ["Q2450927"]}
+{"i": 1670, "sense_id": "NANGASAKI", "allowed": ["Q11652305", "Q38234", "Q1696900", "Q11652583", "Q17173617", "Q11652580"]}
+{"i": 1671, "sense_id": "NANHUNG", "allowed": ["Q934465"]}
+{"i": 1672, "sense_id": "NANPAREH", "allowed": ["Q2307991"]}
+{"i": 1673, "sense_id": "NANSAMUND", "allowed": ["Q16982388"]}
+{"i": 1674, "sense_id": "NANTCHANGFOU", "allowed": ["Q171943", "Q28794779", "Q279604", "Q1373106"]}
+{"i": 1675, "sense_id": "NAPAKIANG", "allowed": ["Q181966"]}
+{"i": 1676, "sense_id": "NAPLOUS", "allowed": ["Q214178", "Q1074138"]}
+{"i": 1677, "sense_id": "NARAINGUNGE", "allowed": ["Q1990163", "Q2208354"]}
+{"i": 1678, "sense_id": "NARBARTH", "allowed": ["Q177165", "Q65066706", "Q110723234", "Q6965586", "Q24670653"]}
+{"i": 1679, "sense_id": "NARNOUL", "allowed": ["Q2341892"]}
+{"i": 1680, "sense_id": "NARSIPOOR", "allowed": ["Q379516", "Q13000654", "Q6966363", "Q3422551"]}
+{"i": 1681, "sense_id": "NARVAR", "allowed": ["Q2317356"]}
+{"i": 1682, "sense_id": "NATUNAS#1", "allowed": ["Q24854716"]}
+{"i": 1683, "sense_id": "NATUNAS#2", "allowed": ["Q24854716"]}
+{"i": 1684, "sense_id": "NEFERN", "allowed": ["Q1936328", "Q110723241"]}
+{"i": 1685, "sense_id": "NEGAPATAN#1", "allowed": ["Q695585", "Q15185"]}
+{"i": 1686, "sense_id": "NEGAPATAN#2", "allowed": ["Q695585", "Q15185"]}
+{"i": 1687, "sense_id": "NEGROESISLAND", "allowed": ["Q212777"]}
+{"i": 1688, "sense_id": "NEHOW", "allowed": ["Q68740", "Q19462237", "Q782"]}
+{"i": 1689, "sense_id": "NEHRUNG#1", "allowed": ["Q5595"]}
+{"i": 1690, "sense_id": "NEHRUNG#2", "allowed": ["Q5601"]}
+{"i": 1691, "sense_id": "NEITRA", "allowed": ["Q184548", "Q1993942"]}
+{"i": 1692, "sense_id": "NEJIN#1", "allowed": ["Q157053", "Q1708442"]}
+{"i": 1693, "sense_id": "NEJIN#2", "allowed": ["Q157053", "Q1708442"]}
+{"i": 1694, "sense_id": "NEMAUSIS", "allowed": ["Q42807", "Q2914723"]}
+{"i": 1695, "sense_id": "NEOCESARIA", "allowed": ["Q513980", "Q5512183"]}
+{"i": 1696, "sense_id": "NEOMAGUS#2", "allowed": ["Q6829", "Q1803471", "Q49278241"]}
+{"i": 1697, "sense_id": "NEOMAGUS#4", "allowed": ["Q188743"]}
+{"i": 1698, "sense_id": "NEOMAGUS#5", "allowed": ["Q209810"]}
+{"i": 1699, "sense_id": "NEOTS#1", "allowed": ["Q1018225", "Q49584305"]}
+{"i": 1700, "sense_id": "NEOTS#2", "allowed": ["Q2722353"]}
+{"i": 1701, "sense_id": "NERTSHINSK", "allowed": ["Q146043"]}
+{"i": 1702, "sense_id": "NESVISH", "allowed": ["Q201230"]}
+{"i": 1703, "sense_id": "NEUCHATTEL#1", "allowed": ["Q12738"]}
+{"i": 1704, "sense_id": "NEUCHATTEL#3", "allowed": ["Q12738"]}
+{"i": 1705, "sense_id": "NEUCHATTEL#4", "allowed": ["Q69345", "Q14375", "Q12738", "Q511990", "Q15836575", "Q127430828"]}
+{"i": 1706, "sense_id": "NEUGRADISKA", "allowed": ["Q58342"]}
+{"i": 1707, "sense_id": "NEUSTADTLANDERWAAG", "allowed": ["Q376987", "Q282702"]}
+{"i": 1708, "sense_id": "NEUTITSCHIN#1", "allowed": ["Q3584", "Q56413476", "Q517427"]}
+{"i": 1709, "sense_id": "NEUTITSCHIN#2", "allowed": ["Q3584", "Q56413476", "Q517427"]}
+{"i": 1710, "sense_id": "NEUTRA", "allowed": ["Q26397", "Q184548", "Q761574"]}
+{"i": 1711, "sense_id": "NEWCASTLEU", "allowed": ["Q868642", "Q894089"]}
+{"i": 1712, "sense_id": "NEWCASTLEUNDERLINE#1", "allowed": ["Q868642", "Q894089"]}
+{"i": 1713, "sense_id": "NEWHAUSEL", "allowed": ["Q276362", "Q31926901", "Q730722"]}
+{"i": 1714, "sense_id": "NEWINGTONSTOKE", "allowed": ["Q7618474", "Q2483346"]}
+{"i": 1715, "sense_id": "NEWPORTPAGNEL", "allowed": ["Q1020231", "Q33159113"]}
+{"i": 1716, "sense_id": "NEWTONARDS", "allowed": ["Q2192709", "Q20712989"]}
+{"i": 1717, "sense_id": "NEWTONBUSHEL", "allowed": ["Q660484"]}
+{"i": 1718, "sense_id": "NEYTRECHT", "allowed": ["Q26397", "Q184548", "Q761574"]}
+{"i": 1719, "sense_id": "NGANKINGFOU", "allowed": ["Q360374"]}
+{"i": 1720, "sense_id": "NICANDRO", "allowed": ["Q51955", "Q18447679"]}
+{"i": 1721, "sense_id": "NICHOLSBURG", "allowed": ["Q682544", "Q1934144", "Q27645092"]}
+{"i": 1722, "sense_id": "NICOA", "allowed": ["Q33959", "Q1726500", "Q1726511", "Q1726507", "Q1726510", "Q1726509", "Q1726503", "Q136387113"]}
+{"i": 1723, "sense_id": "NICOBARS", "allowed": ["Q157286"]}
+{"i": 1724, "sense_id": "NICOLO#1", "allowed": ["Q1089148", "Q45362925", "Q3689576", "Q120525650"]}
+{"i": 1725, "sense_id": "NICOLO#2", "allowed": ["Q1231074", "Q127431436"]}
+{"i": 1726, "sense_id": "NICOPPING", "allowed": ["Q54356", "Q500267", "Q29954647", "Q29954957", "Q29954949", "Q29954470", "Q29954514", "Q29955258"]}
+{"i": 1727, "sense_id": "NIDEGH", "allowed": ["Q194146", "Q155219", "Q2184900"]}
+{"i": 1728, "sense_id": "NIGDEH", "allowed": ["Q194146", "Q155219", "Q2184900"]}
+{"i": 1729, "sense_id": "NIJARYHUEBRO", "allowed": ["Q1110355", "Q23982180"]}
+{"i": 1730, "sense_id": "NIJIBABAD", "allowed": ["Q2543489"]}
+{"i": 1731, "sense_id": "NINGPOFOU#1", "allowed": ["Q42780"]}
+{"i": 1732, "sense_id": "NINGPOFOU#2", "allowed": ["Q42780"]}
+{"i": 1733, "sense_id": "NINIA", "allowed": ["Q2324039", "Q68816558"]}
+{"i": 1734, "sense_id": "NIONS", "allowed": ["Q209810"]}
+{"i": 1735, "sense_id": "NIRMUL", "allowed": ["Q2087729", "Q125373174"]}
+{"i": 1736, "sense_id": "NISHAPOOR#1", "allowed": ["Q121157", "Q5825875", "Q1270617"]}
+{"i": 1737, "sense_id": "NISHAPOOR#2", "allowed": ["Q121157", "Q5825875", "Q1270617"]}
+{"i": 1738, "sense_id": "NISHEGOROD", "allowed": ["Q536319"]}
+{"i": 1739, "sense_id": "NISNA", "allowed": ["Q891"]}
+{"i": 1740, "sense_id": "NITRACHT", "allowed": ["Q26397", "Q184548", "Q761574"]}
+{"i": 1741, "sense_id": "NIVERNOIS", "allowed": ["Q1468519"]}
+{"i": 1742, "sense_id": "NIWEGAL", "allowed": ["Q7018043"]}
+{"i": 1743, "sense_id": "NIXABOUR", "allowed": ["Q131350", "Q5674665"]}
+{"i": 1744, "sense_id": "NO#2", "allowed": ["Q130514", "Q30797"]}
+{"i": 1745, "sense_id": "NOIRMOUTIERS", "allowed": ["Q656458"]}
+{"i": 1746, "sense_id": "NOMENEY", "allowed": ["Q688130"]}
+{"i": 1747, "sense_id": "NOND", "allowed": ["Q3349"]}
+{"i": 1748, "sense_id": "NOOLDROOG", "allowed": ["Q2572967"]}
+{"i": 1749, "sense_id": "NORKOPING#1", "allowed": ["Q25724", "Q504676", "Q29933975", "Q29933980", "Q29933987"]}
+{"i": 1750, "sense_id": "NORKOPING#3", "allowed": ["Q25724", "Q504676", "Q29933975", "Q29933980", "Q29933987"]}
+{"i": 1751, "sense_id": "NORTHAUSEN", "allowed": ["Q7033", "Q1998023", "Q136804728", "Q1998020", "Q32192592", "Q7858", "Q127430858"]}
+{"i": 1752, "sense_id": "NORTHLEECH", "allowed": ["Q1242893"]}
+{"i": 1753, "sense_id": "NOTTEBURG#1", "allowed": ["Q15339"]}
+{"i": 1754, "sense_id": "NOTTEBURG#2", "allowed": ["Q15339"]}
+{"i": 1755, "sense_id": "NOVGORODSIEVERSK", "allowed": ["Q147758"]}
+{"i": 1756, "sense_id": "NOVOGOROD#2", "allowed": ["Q2235"]}
+{"i": 1757, "sense_id": "NOVOGOROD#3", "allowed": ["Q2240"]}
+{"i": 1758, "sense_id": "NOVOGOROD#4", "allowed": ["Q2235"]}
+{"i": 1759, "sense_id": "NOVOGORODECK", "allowed": ["Q278743"]}
+{"i": 1760, "sense_id": "NOVOGRODECK", "allowed": ["Q278743"]}
+{"i": 1761, "sense_id": "NOVOREDONDO", "allowed": ["Q911191", "Q216972"]}
+{"i": 1762, "sense_id": "NOVOTSCHERKASK", "allowed": ["Q175452", "Q4326201"]}
+{"i": 1763, "sense_id": "NOWADAH", "allowed": ["Q1929549", "Q60444557", "Q60817003", "Q60377103", "Q60292849", "Q100067"]}
+{"i": 1764, "sense_id": "NOWOGOROD#1", "allowed": ["Q2240"]}
+{"i": 1765, "sense_id": "NOWOGOROD#2", "allowed": ["Q2235"]}
+{"i": 1766, "sense_id": "NOWOGOROD#3", "allowed": ["Q147758"]}
+{"i": 1767, "sense_id": "NOWOSILL", "allowed": ["Q175258"]}
+{"i": 1768, "sense_id": "NUDDEA#1", "allowed": ["Q60616240", "Q1143880"]}
+{"i": 1769, "sense_id": "NUDDEA#2", "allowed": ["Q1143880"]}
+{"i": 1770, "sense_id": "NURENBURG", "allowed": ["Q2090", "Q116874675", "Q1803365", "Q127430862"]}
+{"i": 1771, "sense_id": "NURPOOR#1", "allowed": ["Q2391202", "Q55627138", "Q24943033", "Q60444530", "Q60816852", "Q60616493", "Q60751748", "Q60424302"]}
+{"i": 1772, "sense_id": "NUSSEERABAD", "allowed": ["Q3870501", "Q60653871"]}
+{"i": 1773, "sense_id": "NYBURG", "allowed": ["Q30013", "Q3530435", "Q528352"]}
+{"i": 1774, "sense_id": "NYSLOT#1", "allowed": ["Q683512"]}
+{"i": 1775, "sense_id": "NYSLOT#2", "allowed": ["Q102158"]}
+{"i": 1776, "sense_id": "OBERNAY", "allowed": ["Q22727"]}
+{"i": 1777, "sense_id": "OBERNIK", "allowed": ["Q639212", "Q555741", "Q133213"]}
+{"i": 1778, "sense_id": "OBSCAIA", "allowed": ["Q745945"]}
+{"i": 1779, "sense_id": "OCHRIDA", "allowed": ["Q1223508", "Q1125333", "Q156258"]}
+{"i": 1780, "sense_id": "OCKZAKOFF", "allowed": ["Q850072", "Q107300567"]}
+{"i": 1781, "sense_id": "OCZAKOW#1", "allowed": ["Q850072", "Q107300567"]}
+{"i": 1782, "sense_id": "OCZAKOW#2", "allowed": ["Q850072", "Q107300567"]}
+{"i": 1783, "sense_id": "ODENSWALD", "allowed": ["Q8359"]}
+{"i": 1784, "sense_id": "ODEPOOR", "allowed": ["Q612721"]}
+{"i": 1785, "sense_id": "ODEYPOOR#2", "allowed": ["Q200340", "Q25247863", "Q18008735", "Q1321577"]}
+{"i": 1786, "sense_id": "OFFANTO", "allowed": ["Q841550"]}
+{"i": 1787, "sense_id": "OGECHEE", "allowed": ["Q130012"]}
+{"i": 1788, "sense_id": "OGYGIA#2", "allowed": ["Q5760", "Q12875678", "Q11225429", "Q127431406"]}
+{"i": 1789, "sense_id": "OHRDRUFF", "allowed": ["Q502714", "Q131852"]}
+{"i": 1790, "sense_id": "OKEHAM#1", "allowed": ["Q1001942", "Q7073883", "Q24670695"]}
+{"i": 1791, "sense_id": "OLDENZEL", "allowed": ["Q10016", "Q13188727"]}
+{"i": 1792, "sense_id": "OLEKMINSK", "allowed": ["Q176348", "Q20628220", "Q23898810"]}
+{"i": 1793, "sense_id": "OLESCO", "allowed": ["Q2019437", "Q4333661"]}
+{"i": 1794, "sense_id": "OLPAR", "allowed": ["Q2726258"]}
+{"i": 1795, "sense_id": "OMERCOTE", "allowed": ["Q2625910"]}
+{"i": 1796, "sense_id": "OMMON", "allowed": ["Q842"]}
+{"i": 1797, "sense_id": "OMOIA", "allowed": ["Q520386"]}
+{"i": 1798, "sense_id": "ON", "allowed": ["Q191687", "Q2739389"]}
+{"i": 1799, "sense_id": "ONESIAE", "allowed": ["Q208264", "Q582305"]}
+{"i": 1800, "sense_id": "ONTINIENTE", "allowed": ["Q973641", "Q23982250"]}
+{"i": 1801, "sense_id": "OOJAIN", "allowed": ["Q200119", "Q892641", "Q2095236"]}
+{"i": 1802, "sense_id": "OOJEIN", "allowed": ["Q200119", "Q892641", "Q2095236"]}
+{"i": 1803, "sense_id": "OOMRAWUTTEE", "allowed": ["Q269899", "Q1771774"]}
+{"i": 1804, "sense_id": "OOTAKAMUND", "allowed": ["Q9888"]}
+{"i": 1805, "sense_id": "ORAVICZA", "allowed": ["Q383085", "Q16898179"]}
+{"i": 1806, "sense_id": "ORFAH", "allowed": ["Q133118", "Q388469", "Q2339523"]}
+{"i": 1807, "sense_id": "ORIZAVA", "allowed": ["Q993904", "Q20270903", "Q20291252", "Q20291248", "Q20291245", "Q20291240", "Q20291257", "Q20291236"]}
+{"i": 1808, "sense_id": "ORLEANOIS#1", "allowed": ["Q1425908"]}
+{"i": 1809, "sense_id": "ORLEANOIS#2", "allowed": ["Q1425908"]}
+{"i": 1810, "sense_id": "ORONOKO#1", "allowed": ["Q131792"]}
+{"i": 1811, "sense_id": "OROTAVA#1", "allowed": ["Q920391", "Q24014653"]}
+{"i": 1812, "sense_id": "OROTAVA#2", "allowed": ["Q920391", "Q24014653"]}
+{"i": 1813, "sense_id": "OROTAVA#3", "allowed": ["Q920391", "Q24014653"]}
+{"i": 1814, "sense_id": "ORSKAIA", "allowed": ["Q47166", "Q115945739"]}
+{"i": 1815, "sense_id": "ORTFORD", "allowed": ["Q2426311", "Q7108541"]}
+{"i": 1816, "sense_id": "ORTNAU#1", "allowed": ["Q8191", "Q373448"]}
+{"i": 1817, "sense_id": "ORTONE", "allowed": ["Q51256", "Q30028417"]}
+{"i": 1818, "sense_id": "OSKOLSTAROI", "allowed": ["Q196486"]}
+{"i": 1819, "sense_id": "OSTIOUG#2", "allowed": ["Q111048"]}
+{"i": 1820, "sense_id": "OSTROGOSHSK", "allowed": ["Q177737"]}
+{"i": 1821, "sense_id": "OSWEIZEN", "allowed": ["Q7342", "Q1532946", "Q7116816", "Q1147618"]}
+{"i": 1822, "sense_id": "OTABALO", "allowed": ["Q3656211", "Q1020794"]}
+{"i": 1823, "sense_id": "OTCHEOU", "allowed": ["Q151958", "Q1356554"]}
+{"i": 1824, "sense_id": "OTTAJANO", "allowed": ["Q72293", "Q30028468"]}
+{"i": 1825, "sense_id": "OUDEMARDE#2", "allowed": ["Q12992", "Q31824126"]}
+{"i": 1826, "sense_id": "OUDEYPOOR", "allowed": ["Q1321577", "Q1457519", "Q200340", "Q2248438", "Q25247863", "Q18008735"]}
+{"i": 1827, "sense_id": "OULNEY", "allowed": ["Q2454052", "Q55452923", "Q55628905", "Q63528761", "Q112869589"]}
+{"i": 1828, "sense_id": "OULZ", "allowed": ["Q9527", "Q30028473"]}
+{"i": 1829, "sense_id": "OUROOMIA#2", "allowed": ["Q179665", "Q115275"]}
+{"i": 1830, "sense_id": "OUSTIOUG#2", "allowed": ["Q111048"]}
+{"i": 1831, "sense_id": "OUTCHEOU", "allowed": ["Q571652", "Q10101562"]}
+{"i": 1832, "sense_id": "OVERYSSEL#2", "allowed": ["Q773"]}
+{"i": 1833, "sense_id": "OZORKOV", "allowed": ["Q628460", "Q2460198", "Q33705137"]}
+{"i": 1834, "sense_id": "PACCALONGAN", "allowed": ["Q11026", "Q24847153", "Q10623", "Q4187562", "Q11259269", "Q14655395", "Q4268703", "Q11055809"]}
+{"i": 1835, "sense_id": "PACHAMAC#1", "allowed": ["Q3315350", "Q430563"]}
+{"i": 1836, "sense_id": "PADDERBORN", "allowed": ["Q2971", "Q6224", "Q1787449", "Q127430923"]}
+{"i": 1837, "sense_id": "PADUANO", "allowed": ["Q16226"]}
+{"i": 1838, "sense_id": "PAGAHM", "allowed": ["Q29317"]}
+{"i": 1839, "sense_id": "PAGNANI", "allowed": ["Q81263", "Q18505221", "Q949102"]}
+{"i": 1840, "sense_id": "PAHLUNPORE", "allowed": ["Q7126720", "Q949907"]}
+{"i": 1841, "sense_id": "PAIMBEUF#1", "allowed": ["Q1165216"]}
+{"i": 1842, "sense_id": "PAIMBEUF#2", "allowed": ["Q1165216"]}
+{"i": 1843, "sense_id": "PALAEPAPHOS", "allowed": ["Q930838", "Q6434534"]}
+{"i": 1844, "sense_id": "PALICAUD", "allowed": ["Q1006240", "Q1535742"]}
+{"i": 1845, "sense_id": "PALICAUDCHERRY", "allowed": ["Q1006240", "Q1535742"]}
+{"i": 1846, "sense_id": "PALIMBAM", "allowed": ["Q8131", "Q12497929", "Q12502258"]}
+{"i": 1847, "sense_id": "PALPAH", "allowed": ["Q28440"]}
+{"i": 1848, "sense_id": "PAMBOUK#1", "allowed": ["Q420157", "Q15924669", "Q3892919"]}
+{"i": 1849, "sense_id": "PANAROOCAN", "allowed": ["Q8167730", "Q13542894", "Q4210740", "Q24849754"]}
+{"i": 1850, "sense_id": "PANCOVA#2", "allowed": ["Q205432", "Q1041943", "Q12750202", "Q110046184", "Q110046161"]}
+{"i": 1851, "sense_id": "PANEEPUT#1", "allowed": ["Q2086163"]}
+{"i": 1852, "sense_id": "PANEEPUT#2", "allowed": ["Q139706", "Q2086163"]}
+{"i": 1853, "sense_id": "PANNAH", "allowed": ["Q593695", "Q60749720", "Q60379477", "Q2341630", "Q1588594"]}
+{"i": 1854, "sense_id": "PANNARIA", "allowed": ["Q654105"]}
+{"i": 1855, "sense_id": "PANNIPUT", "allowed": ["Q139706", "Q2086163"]}
+{"i": 1856, "sense_id": "PANTELLARIA", "allowed": ["Q1249309"]}
+{"i": 1857, "sense_id": "PAOOM", "allowed": ["Q1812964"]}
+{"i": 1858, "sense_id": "PAOTING", "allowed": ["Q58584"]}
+{"i": 1859, "sense_id": "PAOTINGFOU", "allowed": ["Q58584"]}
+{"i": 1860, "sense_id": "PAPENHEIM", "allowed": ["Q503763", "Q117661499"]}
+{"i": 1861, "sense_id": "PARAHIBA#1", "allowed": ["Q38088", "Q167436", "Q2065255", "Q767395"]}
+{"i": 1862, "sense_id": "PARAHIBA#2", "allowed": ["Q167436", "Q32130373", "Q2667093", "Q67203216"]}
+{"i": 1863, "sense_id": "PARAHIBA#3", "allowed": ["Q1807293", "Q2743394", "Q3432585"]}
+{"i": 1864, "sense_id": "PARAHIBADOSUL", "allowed": ["Q1807293"]}
+{"i": 1865, "sense_id": "PARNAHIBA#1", "allowed": ["Q1643864"]}
+{"i": 1866, "sense_id": "PARNAHIBA#2", "allowed": ["Q1419084"]}
+{"i": 1867, "sense_id": "PARSHORE", "allowed": ["Q767858"]}
+{"i": 1868, "sense_id": "PARUPANADA", "allowed": ["Q7135756"]}
+{"i": 1869, "sense_id": "PASSAMAN", "allowed": ["Q6048"]}
+{"i": 1870, "sense_id": "PASSAROUANG", "allowed": ["Q11449", "Q11115", "Q12503686", "Q12503690", "Q12503687"]}
+{"i": 1871, "sense_id": "PATANY", "allowed": ["Q236781", "Q1025966", "Q1199751"]}
+{"i": 1872, "sense_id": "PATOMACK", "allowed": ["Q179444"]}
+{"i": 1873, "sense_id": "PATOWMAC", "allowed": ["Q179444"]}
+{"i": 1874, "sense_id": "PATRINGTON#2", "allowed": ["Q776662"]}
+{"i": 1875, "sense_id": "PATTEALAH", "allowed": ["Q208162", "Q172391", "Q917553"]}
+{"i": 1876, "sense_id": "PAYS", "allowed": ["Q12689"]}
+{"i": 1877, "sense_id": "PEDDAPORE", "allowed": ["Q25562337", "Q12932528", "Q2734067"]}
+{"i": 1878, "sense_id": "PEDIR#1", "allowed": ["Q5751", "Q9384886"]}
+{"i": 1879, "sense_id": "PEDIR#2", "allowed": ["Q5751", "Q9384886"]}
+{"i": 1880, "sense_id": "PELESTRINA", "allowed": ["Q3898938"]}
+{"i": 1881, "sense_id": "PELWORM", "allowed": ["Q20837", "Q493285"]}
+{"i": 1882, "sense_id": "PENESTICA", "allowed": ["Q1034", "Q667757", "Q15788526", "Q56448968", "Q141855191", "Q141827148", "Q141827560", "Q141823911"]}
+{"i": 1883, "sense_id": "PENIGK", "allowed": ["Q71145", "Q32220454"]}
+{"i": 1884, "sense_id": "PENMANMAWR", "allowed": ["Q13130685"]}
+{"i": 1885, "sense_id": "PENNISTON", "allowed": ["Q2010576", "Q24669341"]}
+{"i": 1886, "sense_id": "PENSANCE", "allowed": ["Q208209"]}
+{"i": 1887, "sense_id": "PEREASLAW#1", "allowed": ["Q639839"]}
+{"i": 1888, "sense_id": "PEREASLAW#2", "allowed": ["Q639839"]}
+{"i": 1889, "sense_id": "PERGAMA", "allowed": ["Q22647", "Q11705096"]}
+{"i": 1890, "sense_id": "PERNAGOA", "allowed": ["Q2089339"]}
+{"i": 1891, "sense_id": "PERSICUS", "allowed": ["Q34675"]}
+{"i": 1892, "sense_id": "PERUGINO", "allowed": ["Q16240"]}
+{"i": 1893, "sense_id": "PERUVIANA", "allowed": ["Q18"]}
+{"i": 1894, "sense_id": "PERUWELS", "allowed": ["Q668630", "Q21764327"]}
+{"i": 1895, "sense_id": "PERWUTTUN", "allowed": ["Q2269015"]}
+{"i": 1896, "sense_id": "PESTUM", "allowed": ["Q329967", "Q16896941"]}
+{"i": 1897, "sense_id": "PETAU", "allowed": ["Q15906", "Q3441808"]}
+{"i": 1898, "sense_id": "PETCHELEEE", "allowed": ["Q21208", "Q708195", "Q31853604", "Q11174658", "Q11141399", "Q11141432", "Q11141401", "Q11141396"]}
+{"i": 1899, "sense_id": "PETCHELI", "allowed": ["Q21208", "Q708195", "Q31853604", "Q11174658", "Q11141399", "Q11141432", "Q11141401", "Q11141396"]}
+{"i": 1900, "sense_id": "PETERHOFF", "allowed": ["Q178310", "Q1258473"]}
+{"i": 1901, "sense_id": "PETHORA", "allowed": ["Q1945425", "Q2249870"]}
+{"i": 1902, "sense_id": "PETITGAVES", "allowed": ["Q2009853"]}
+{"i": 1903, "sense_id": "PETLAHWAD", "allowed": ["Q2720761"]}
+{"i": 1904, "sense_id": "PETRINIA", "allowed": ["Q396512"]}
+{"i": 1905, "sense_id": "PETROPAULOVSKI#1", "allowed": ["Q7951"]}
+{"i": 1906, "sense_id": "PETROPAULOVSKI#2", "allowed": ["Q488379"]}
+{"i": 1907, "sense_id": "PETROSOWODSK", "allowed": ["Q1895"]}
+{"i": 1908, "sense_id": "PETTAW", "allowed": ["Q15906", "Q3441808"]}
+{"i": 1909, "sense_id": "PETZKA", "allowed": ["Q276132", "Q12757250"]}
+{"i": 1910, "sense_id": "PHAEACIA", "allowed": ["Q121378", "Q12875675", "Q127430041"]}
+{"i": 1911, "sense_id": "PHALEREUS", "allowed": ["Q534927"]}
+{"i": 1912, "sense_id": "PHILIPPOPEL", "allowed": ["Q459", "Q4365146", "Q187874"]}
+{"i": 1913, "sense_id": "PHILIPPOPOLI", "allowed": ["Q459", "Q4365146", "Q187874"]}
+{"i": 1914, "sense_id": "PHILIPSBURGH", "allowed": ["Q541161", "Q32223510"]}
+{"i": 1915, "sense_id": "PHILIPSTAT", "allowed": ["Q503204", "Q847769", "Q21704792"]}
+{"i": 1916, "sense_id": "PHOCEA", "allowed": ["Q428732"]}
+{"i": 1917, "sense_id": "PHUGWANA", "allowed": ["Q338696"]}
+{"i": 1918, "sense_id": "PHULOWDEE", "allowed": ["Q2718721"]}
+{"i": 1919, "sense_id": "PIAUHI", "allowed": ["Q42722", "Q62015004"]}
+{"i": 1920, "sense_id": "PIAUHY", "allowed": ["Q42722", "Q62015004"]}
+{"i": 1921, "sense_id": "PILLEEBHEET", "allowed": ["Q1197824", "Q2980705"]}
+{"i": 1922, "sense_id": "PILLIBEET", "allowed": ["Q1197824", "Q2980705"]}
+{"i": 1923, "sense_id": "PINDDADUNKHAN", "allowed": ["Q7194979", "Q3246252"]}
+{"i": 1924, "sense_id": "PINGLEANG#1", "allowed": ["Q533985", "Q11061054"]}
+{"i": 1925, "sense_id": "PINGLEANGFOU", "allowed": ["Q533985", "Q11061054"]}
+{"i": 1926, "sense_id": "PIRAEEUS#1", "allowed": ["Q58976", "Q12875755", "Q845827", "Q1784863", "Q13426467"]}
+{"i": 1927, "sense_id": "PIRAEEUS#2", "allowed": ["Q58976", "Q12875755", "Q845827", "Q1784863", "Q13426467"]}
+{"i": 1928, "sense_id": "PISCADORE", "allowed": ["Q918799"]}
+{"i": 1929, "sense_id": "PISTICCIO", "allowed": ["Q52326", "Q30028916"]}
+{"i": 1930, "sense_id": "PISTOJA#1", "allowed": ["Q13376", "Q16245"]}
+{"i": 1931, "sense_id": "PISTOJA#2", "allowed": ["Q13376", "Q16245"]}
+{"i": 1932, "sense_id": "PLATEAE", "allowed": ["Q742538"]}
+{"i": 1933, "sense_id": "PLAUVEN", "allowed": ["Q3952", "Q8949", "Q32227563"]}
+{"i": 1934, "sense_id": "PLOCKSKO#2", "allowed": ["Q949201", "Q11405685"]}
+{"i": 1935, "sense_id": "PLOCSKOW", "allowed": ["Q104725", "Q947495", "Q33709706"]}
+{"i": 1936, "sense_id": "POICTIERS#1", "allowed": ["Q6616"]}
+{"i": 1937, "sense_id": "POKHURN", "allowed": ["Q1779576"]}
+{"i": 1938, "sense_id": "POLESINO", "allowed": ["Q16270"]}
+{"i": 1939, "sense_id": "POLESINODEROVIGO", "allowed": ["Q16270"]}
+{"i": 1940, "sense_id": "POLICASTRO#2", "allowed": ["Q81338", "Q30028984"]}
+{"i": 1941, "sense_id": "POLLOCKSHAWS", "allowed": ["Q7225723"]}
+{"i": 1942, "sense_id": "POLOCSKI#1", "allowed": ["Q200797"]}
+{"i": 1943, "sense_id": "POLOTZK", "allowed": ["Q200797"]}
+{"i": 1944, "sense_id": "PONANY", "allowed": ["Q1006240", "Q1535742"]}
+{"i": 1945, "sense_id": "PONDICERRY#1", "allowed": ["Q639421", "Q66743", "Q984035"]}
+{"i": 1946, "sense_id": "PONTIANA", "allowed": ["Q14168", "Q14163", "Q24847536", "Q3700918", "Q24578522"]}
+{"i": 1947, "sense_id": "POONAKHA", "allowed": ["Q826112", "Q587062"]}
+{"i": 1948, "sense_id": "POOR", "allowed": ["Q628731"]}
+{"i": 1949, "sense_id": "POORBUNDER#1", "allowed": ["Q6419912", "Q33473477", "Q1772815", "Q14552167", "Q33159195"]}
+{"i": 1950, "sense_id": "POORBUNDER#2", "allowed": ["Q6419912", "Q33473477", "Q1772815", "Q14552167", "Q33159195"]}
+{"i": 1951, "sense_id": "POOSHKUR", "allowed": ["Q749170"]}
+{"i": 1952, "sense_id": "POOTELLAM", "allowed": ["Q3088741", "Q1665318"]}
+{"i": 1953, "sense_id": "POPERINGHE#1", "allowed": ["Q499588", "Q31475234", "Q66311848"]}
+{"i": 1954, "sense_id": "PORAMUSHIR", "allowed": ["Q818749"]}
+{"i": 1955, "sense_id": "PORTOF#2", "allowed": ["Q157856", "Q30029093"]}
+{"i": 1956, "sense_id": "PORTOFARINA", "allowed": ["Q2618068"]}
+{"i": 1957, "sense_id": "PORTOFARRAIO", "allowed": ["Q157856", "Q30029093"]}
+{"i": 1958, "sense_id": "PORTRERU", "allowed": ["Q68256", "Q659764", "Q22553629", "Q127431057"]}
+{"i": 1959, "sense_id": "PORTUMNA#2", "allowed": ["Q303163", "Q104324859"]}
+{"i": 1960, "sense_id": "POSEGA", "allowed": ["Q273114"]}
+{"i": 1961, "sense_id": "PRACELS", "allowed": ["Q5874429"]}
+{"i": 1962, "sense_id": "PRATUS", "allowed": ["Q698931"]}
+{"i": 1963, "sense_id": "PRERAU", "allowed": ["Q470380", "Q838324"]}
+{"i": 1964, "sense_id": "PREST#2", "allowed": ["Q1976655", "Q24664499"]}
+{"i": 1965, "sense_id": "PREVESA", "allowed": ["Q213898", "Q7780449"]}
+{"i": 1966, "sense_id": "PRINCIPATO#3", "allowed": ["Q16271"]}
+{"i": 1967, "sense_id": "PRISREND", "allowed": ["Q200061", "Q1048331"]}
+{"i": 1968, "sense_id": "PRIVITZ", "allowed": ["Q208750", "Q614140"]}
+{"i": 1969, "sense_id": "PROBOLINGO", "allowed": ["Q11450", "Q11121"]}
+{"i": 1970, "sense_id": "PROSZNITZ", "allowed": ["Q470445", "Q56414772", "Q837629", "Q12047220"]}
+{"i": 1971, "sense_id": "PRUSIAS#1", "allowed": ["Q1012887", "Q996056", "Q985638", "Q15961692", "Q2308773", "Q6043829", "Q49277454"]}
+{"i": 1972, "sense_id": "PRUYM", "allowed": ["Q253696", "Q33473896", "Q1803394", "Q822400", "Q127431080"]}
+{"i": 1973, "sense_id": "PRZIBRAM", "allowed": ["Q841296", "Q852457", "Q11878955", "Q939754"]}
+{"i": 1974, "sense_id": "PRZRYMYS", "allowed": ["Q208473", "Q2325412", "Q7253421", "Q679412"]}
+{"i": 1975, "sense_id": "PUBNA", "allowed": ["Q1004048", "Q1083505", "Q4341198"]}
+{"i": 1976, "sense_id": "PUNDERPOOR#1", "allowed": ["Q1779418", "Q3893141"]}
+{"i": 1977, "sense_id": "PUNDERPOOR#2", "allowed": ["Q1779418", "Q3893141"]}
+{"i": 1978, "sense_id": "PUNDUAH", "allowed": ["Q2227534", "Q60378931", "Q60655228", "Q60443435", "Q60748797", "Q7130759"]}
+{"i": 1979, "sense_id": "PUNGANOOR", "allowed": ["Q2566460"]}
+{"i": 1980, "sense_id": "PUNNAH", "allowed": ["Q2341630", "Q593695", "Q1588594", "Q60749720", "Q60379477"]}
+{"i": 1981, "sense_id": "PURNEAH#1", "allowed": ["Q100082"]}
+{"i": 1982, "sense_id": "PURNEAH#2", "allowed": ["Q100082"]}
+{"i": 1983, "sense_id": "PURNEAH#3", "allowed": ["Q1771762", "Q60424241", "Q100082", "Q1790115"]}
+{"i": 1984, "sense_id": "PUTEOLI#2", "allowed": ["Q72425", "Q30029127"]}
+{"i": 1985, "sense_id": "PUTIWL", "allowed": ["Q1075057"]}
+{"i": 1986, "sense_id": "PUTTEEALA", "allowed": ["Q208162", "Q172391", "Q917553"]}
+{"i": 1987, "sense_id": "PUTTUN", "allowed": ["Q80484", "Q579702", "Q3788531", "Q3786789", "Q3787512", "Q14906871", "Q26780819", "Q60789741"]}
+{"i": 1988, "sense_id": "PUUDUCOTTA", "allowed": ["Q921719", "Q110811998", "Q15190", "Q3535371"]}
+{"i": 1989, "sense_id": "PUYDEDOMLE", "allowed": ["Q12694"]}
+{"i": 1990, "sense_id": "PUZZUOLI", "allowed": ["Q72425", "Q30029127"]}
+{"i": 1991, "sense_id": "QUANGPING", "allowed": ["Q1332278"]}
+{"i": 1992, "sense_id": "QUANGPINGFOU", "allowed": ["Q1332278"]}
+{"i": 1993, "sense_id": "QUARNARO", "allowed": ["Q20826436"]}
+{"i": 1994, "sense_id": "QUARTU", "allowed": ["Q284516", "Q30029233"]}
+{"i": 1995, "sense_id": "QUEILING", "allowed": ["Q189633", "Q11111628"]}
+{"i": 1996, "sense_id": "QUEILINGFOU", "allowed": ["Q189633", "Q11111628"]}
+{"i": 1997, "sense_id": "QUENTCHEOU", "allowed": ["Q42635", "Q28835585"]}
+{"i": 1998, "sense_id": "QUERCI", "allowed": ["Q1895719"]}
+{"i": 1999, "sense_id": "QUESALTENANGO", "allowed": ["Q334577", "Q25178215", "Q844502"]}
+{"i": 2000, "sense_id": "QUINHONE", "allowed": ["Q36081"]}
+{"i": 2001, "sense_id": "RABAT#2", "allowed": ["Q3551", "Q21657011", "Q966104", "Q127431104"]}
+{"i": 2002, "sense_id": "RABOGH", "allowed": ["Q97291030", "Q27274"]}
+{"i": 2003, "sense_id": "RACHORE", "allowed": ["Q916838", "Q1430830"]}
+{"i": 2004, "sense_id": "RACONIGHI", "allowed": ["Q20376", "Q30029254"]}
+{"i": 2005, "sense_id": "RACZKEVE", "allowed": ["Q755701", "Q538324"]}
+{"i": 2006, "sense_id": "RADHUNPOOR#1", "allowed": ["Q2068178", "Q18164260"]}
+{"i": 2007, "sense_id": "RADHUNPOOR#2", "allowed": ["Q18164260", "Q2068178"]}
+{"i": 2008, "sense_id": "RAEGANJ", "allowed": ["Q2304045"]}
+{"i": 2009, "sense_id": "RAGUSEN", "allowed": ["Q1722"]}
+{"i": 2010, "sense_id": "RAISEEN", "allowed": ["Q1815223"]}
+{"i": 2011, "sense_id": "RAJAHMUNDY", "allowed": ["Q15338"]}
+{"i": 2012, "sense_id": "RAJAMUNDY#2", "allowed": ["Q1639492"]}
+{"i": 2013, "sense_id": "RAJEGHUR", "allowed": ["Q2468221", "Q2231162", "Q3813160", "Q3813162", "Q24939311", "Q1833306", "Q2128715", "Q3813222"]}
+{"i": 2014, "sense_id": "RAJEMAL#1", "allowed": ["Q2355927"]}
+{"i": 2015, "sense_id": "RAJEMAL#2", "allowed": ["Q2355927"]}
+{"i": 2016, "sense_id": "RAJPEEPLA", "allowed": ["Q918204", "Q1816866", "Q2770223"]}
+{"i": 2017, "sense_id": "RAJPOOR", "allowed": ["Q963674", "Q61989325", "Q7285760", "Q26254192", "Q60436532", "Q60478044", "Q60611337", "Q60625831"]}
+{"i": 2018, "sense_id": "RAJPOOTANA", "allowed": ["Q1437"]}
+{"i": 2019, "sense_id": "RAJSHAYE", "allowed": ["Q2344697"]}
+{"i": 2020, "sense_id": "RAMATHMIZPE", "allowed": ["Q2006096"]}
+{"i": 2021, "sense_id": "RAMATHMIZRAH", "allowed": ["Q2006096"]}
+{"i": 2022, "sense_id": "RAMESSES", "allowed": ["Q937930"]}
+{"i": 2023, "sense_id": "RAMGONGA", "allowed": ["Q1850806", "Q15682249"]}
+{"i": 2024, "sense_id": "RAMNAD", "allowed": ["Q775255", "Q12449676", "Q15191"]}
+{"i": 2025, "sense_id": "RAMNAGUR", "allowed": ["Q2669058", "Q1749044", "Q2228976", "Q3929900", "Q1748733", "Q3929894", "Q11645658", "Q28179386"]}
+{"i": 2026, "sense_id": "RAMPOOR#1", "allowed": ["Q1487593", "Q2566469", "Q18393399", "Q7290054", "Q28405817", "Q123684823", "Q7290055", "Q26159652"]}
+{"i": 2027, "sense_id": "RAMPOOR#3", "allowed": ["Q3454186"]}
+{"i": 2028, "sense_id": "RAPPAHANOCK", "allowed": ["Q1333499"]}
+{"i": 2029, "sense_id": "RAPPERSCHWEIL", "allowed": ["Q688539", "Q67577"]}
+{"i": 2030, "sense_id": "RAPPOLSTEIN", "allowed": ["Q148483", "Q867512"]}
+{"i": 2031, "sense_id": "RASAY", "allowed": ["Q969065"]}
+{"i": 2032, "sense_id": "RASEBURG", "allowed": ["Q633371", "Q1191746"]}
+{"i": 2033, "sense_id": "RASSOVA", "allowed": ["Q160173", "Q2652929", "Q1251933"]}
+{"i": 2034, "sense_id": "RATHENAU", "allowed": ["Q525425", "Q32247316"]}
+{"i": 2035, "sense_id": "RATOLFZEL", "allowed": ["Q16113", "Q32244519"]}
+{"i": 2036, "sense_id": "RATTIBOR", "allowed": ["Q25302", "Q554313", "Q7279618", "Q33709994"]}
+{"i": 2037, "sense_id": "RAUJESHY", "allowed": ["Q379382"]}
+{"i": 2038, "sense_id": "RAUKOKE", "allowed": ["Q1464465", "Q4388970"]}
+{"i": 2039, "sense_id": "RAURICUM", "allowed": ["Q610371"]}
+{"i": 2040, "sense_id": "RAVENGLAS#1", "allowed": ["Q173933"]}
+{"i": 2041, "sense_id": "RAVEY", "allowed": ["Q317899"]}
+{"i": 2042, "sense_id": "RAVILPANDY", "allowed": ["Q93230", "Q24440"]}
+{"i": 2043, "sense_id": "RAWANKRAD", "allowed": ["Q628327"]}
+{"i": 2044, "sense_id": "RAYPOOR", "allowed": ["Q2353077"]}
+{"i": 2045, "sense_id": "RAYUN", "allowed": ["Q498130"]}
+{"i": 2046, "sense_id": "REDDYGOODUM", "allowed": ["Q7305612", "Q13008315"]}
+{"i": 2047, "sense_id": "REGALMUTO", "allowed": ["Q432337", "Q30029253"]}
+{"i": 2048, "sense_id": "REGULBIUM", "allowed": ["Q3307700"]}
+{"i": 2049, "sense_id": "REITRA", "allowed": ["Q140180", "Q21879677", "Q110910286"]}
+{"i": 2050, "sense_id": "REMISCHID", "allowed": ["Q3097"]}
+{"i": 2051, "sense_id": "RESCHET", "allowed": ["Q178373"]}
+{"i": 2052, "sense_id": "RETIMO#1", "allowed": ["Q200908", "Q210446", "Q17317934"]}
+{"i": 2053, "sense_id": "RETIMO#2", "allowed": ["Q200908", "Q210446", "Q17317934"]}
+{"i": 2054, "sense_id": "RETUSARI", "allowed": ["Q1132553"]}
+{"i": 2055, "sense_id": "REUTLINGEN#1", "allowed": ["Q505967", "Q15126125", "Q1652617", "Q32257655", "Q130543244"]}
+{"i": 2056, "sense_id": "REWARY", "allowed": ["Q1949364", "Q2228734", "Q2301759"]}
+{"i": 2057, "sense_id": "REYGATE", "allowed": ["Q1018418", "Q7310079"]}
+{"i": 2058, "sense_id": "REZAN", "allowed": ["Q2746", "Q4402698", "Q16023140"]}
+{"i": 2059, "sense_id": "REZANSKOE", "allowed": ["Q2746", "Q4402698", "Q16023140"]}
+{"i": 2060, "sense_id": "RHADEN", "allowed": ["Q6896", "Q33475227"]}
+{"i": 2061, "sense_id": "RHINEGAU", "allowed": ["Q2147656", "Q212376"]}
+{"i": 2062, "sense_id": "RHIO", "allowed": ["Q28519583", "Q1948643"]}
+{"i": 2063, "sense_id": "RIASAN", "allowed": ["Q2753"]}
+{"i": 2064, "sense_id": "RIBAUILLER", "allowed": ["Q148483", "Q867512"]}
+{"i": 2065, "sense_id": "RIBEAVILLE", "allowed": ["Q148483", "Q867512"]}
+{"i": 2066, "sense_id": "RICHLIEU#1", "allowed": ["Q659955", "Q117813609", "Q17309944"]}
+{"i": 2067, "sense_id": "RIESENGBIRGE#1", "allowed": ["Q214644"]}
+{"i": 2068, "sense_id": "RIPHEAN", "allowed": ["Q35600"]}
+{"i": 2069, "sense_id": "ROANOAK#1", "allowed": ["Q1636839"]}
+{"i": 2070, "sense_id": "ROANOAK#2", "allowed": ["Q1584933"]}
+{"i": 2071, "sense_id": "ROCHEFOUCAULT", "allowed": ["Q58635368"]}
+{"i": 2072, "sense_id": "ROERMOND#2", "allowed": ["Q9783", "Q8167972"]}
+{"i": 2073, "sense_id": "ROHILCUND#1", "allowed": ["Q2512323"]}
+{"i": 2074, "sense_id": "ROLPAH", "allowed": ["Q28597"]}
+{"i": 2075, "sense_id": "ROSALGATE", "allowed": ["Q1329208"]}
+{"i": 2076, "sense_id": "ROSKILD#1", "allowed": ["Q26563", "Q510810", "Q283305"]}
+{"i": 2077, "sense_id": "ROSTAK", "allowed": ["Q542678"]}
+{"i": 2078, "sense_id": "ROSTOF", "allowed": ["Q908", "Q193342", "Q3573", "Q4071792"]}
+{"i": 2079, "sense_id": "ROTHERAM#1", "allowed": ["Q217039", "Q1878732"]}
+{"i": 2080, "sense_id": "ROUSSELAER", "allowed": ["Q211037", "Q12374162"]}
+{"i": 2081, "sense_id": "ROXENT", "allowed": ["Q169175"]}
+{"i": 2082, "sense_id": "ROXENTCAPE", "allowed": ["Q169175"]}
+{"i": 2083, "sense_id": "RSHEVWLADIMIROV", "allowed": ["Q191465", "Q7385785"]}
+{"i": 2084, "sense_id": "RSHOW", "allowed": ["Q191465", "Q7385785"]}
+{"i": 2085, "sense_id": "RUDGELEY", "allowed": ["Q1816620", "Q24667144"]}
+{"i": 2086, "sense_id": "RUDRAPRAYAGA", "allowed": ["Q1805059", "Q2087566"]}
+{"i": 2087, "sense_id": "RUGENWALD", "allowed": ["Q497138", "Q557608", "Q33670459"]}
+{"i": 2088, "sense_id": "RUNGPOOR#1", "allowed": ["Q994514", "Q876023", "Q2344570"]}
+{"i": 2089, "sense_id": "RUNGPOOR#2", "allowed": ["Q2344570"]}
+{"i": 2090, "sense_id": "RUSCSUK", "allowed": ["Q160173", "Q2652929", "Q1251933"]}
+{"i": 2091, "sense_id": "RUTLAMGUR", "allowed": ["Q652376", "Q2299164", "Q1604981"]}
+{"i": 2092, "sense_id": "RUTNAGHERRY", "allowed": ["Q1771768"]}
+{"i": 2093, "sense_id": "RUYSSELEDE", "allowed": ["Q696982", "Q66311874", "Q21764643"]}
+{"i": 2094, "sense_id": "RYACOTTA", "allowed": ["Q2349951", "Q12449859"]}
+{"i": 2095, "sense_id": "RYDROOG", "allowed": ["Q2562532"]}
+{"i": 2096, "sense_id": "RYLST", "allowed": ["Q193425"]}
+{"i": 2097, "sense_id": "RZECZICA", "allowed": ["Q909612", "Q2471864", "Q6532326", "Q13134022", "Q6532314", "Q31213448", "Q6532338"]}
+{"i": 2098, "sense_id": "SAADE", "allowed": ["Q991395", "Q275732", "Q4117548", "Q12226779"]}
+{"i": 2099, "sense_id": "SAATZ", "allowed": ["Q393426", "Q324818", "Q10271372"]}
+{"i": 2100, "sense_id": "SABBIONETTA", "allowed": ["Q43014"]}
+{"i": 2101, "sense_id": "SACCAI", "allowed": ["Q193428", "Q990342", "Q1203337", "Q11428087", "Q7402759", "Q11424917", "Q7402758", "Q11578394"]}
+{"i": 2102, "sense_id": "SACCATOO", "allowed": ["Q600524"]}
+{"i": 2103, "sense_id": "SACMARA", "allowed": ["Q649527"]}
+{"i": 2104, "sense_id": "SADERASAPATAN", "allowed": ["Q4992182"]}
+{"i": 2105, "sense_id": "SAFFY", "allowed": ["Q183405", "Q637778"]}
+{"i": 2106, "sense_id": "SAGOR#1", "allowed": ["Q3518805"]}
+{"i": 2107, "sense_id": "SAHARUNPORE", "allowed": ["Q1797326"]}
+{"i": 2108, "sense_id": "SALAYR", "allowed": ["Q3289762", "Q14619"]}
+{"i": 2109, "sense_id": "SALIBABO", "allowed": ["Q15844", "Q17056608"]}
+{"i": 2110, "sense_id": "SALIFORD", "allowed": ["Q47952", "Q1142118", "Q2017916", "Q1520944"]}
+{"i": 2111, "sense_id": "SALINES", "allowed": ["Q820042"]}
+{"i": 2112, "sense_id": "SALOOR", "allowed": ["Q2563482"]}
+{"i": 2113, "sense_id": "SALWATTY", "allowed": ["Q975927"]}
+{"i": 2114, "sense_id": "SAMAKOV", "allowed": ["Q388070", "Q2011302", "Q12292928"]}
+{"i": 2115, "sense_id": "SAMANAP", "allowed": ["Q11773508", "Q11137"]}
+{"i": 2116, "sense_id": "SAMARRAH", "allowed": ["Q170047", "Q127431181"]}
+{"i": 2117, "sense_id": "SAMBASS", "allowed": ["Q4198288", "Q14164", "Q1895349"]}
+{"i": 2118, "sense_id": "SAMOTHRACIA", "allowed": ["Q203175"]}
+{"i": 2119, "sense_id": "SAMSOON#1", "allowed": ["Q160450", "Q483040", "Q6579983"]}
+{"i": 2120, "sense_id": "SAMSOON#2", "allowed": ["Q160450", "Q483040", "Q6579983"]}
+{"i": 2121, "sense_id": "SAMULCOTTA", "allowed": ["Q2563400"]}
+{"i": 2122, "sense_id": "SANDELWOOD", "allowed": ["Q206368", "Q3053279"]}
+{"i": 2123, "sense_id": "SANDPU", "allowed": ["Q45403"]}
+{"i": 2124, "sense_id": "SANGORA", "allowed": ["Q235574", "Q795595"]}
+{"i": 2125, "sense_id": "SAPAROUA", "allowed": ["Q1584814", "Q7420921", "Q4195369", "Q19747650"]}
+{"i": 2126, "sense_id": "SARANGPOOR#1", "allowed": ["Q2548329", "Q60816366", "Q61412548", "Q60818700", "Q60653630"]}
+{"i": 2127, "sense_id": "SARANGPOOR#2", "allowed": ["Q2548329", "Q60816366", "Q61412548", "Q60818700", "Q60653630"]}
+{"i": 2128, "sense_id": "SARFEND", "allowed": ["Q3473299"]}
+{"i": 2129, "sense_id": "SARMATTA", "allowed": ["Q14544403"]}
+{"i": 2130, "sense_id": "SASERAM", "allowed": ["Q1949410"]}
+{"i": 2131, "sense_id": "SATGONG", "allowed": ["Q3346510", "Q38249854"]}
+{"i": 2132, "sense_id": "SATORALLYAUJHELY", "allowed": ["Q116417", "Q630821"]}
+{"i": 2133, "sense_id": "SAVOLAXIA", "allowed": ["Q853706"]}
+{"i": 2134, "sense_id": "SAWUNT", "allowed": ["Q18164343", "Q1130165"]}
+{"i": 2135, "sense_id": "SAYANSKIE", "allowed": ["Q203239"]}
+{"i": 2136, "sense_id": "SCHAMACHI", "allowed": ["Q388224", "Q330839"]}
+{"i": 2137, "sense_id": "SCHAMACHIA", "allowed": ["Q388224", "Q330839"]}
+{"i": 2138, "sense_id": "SCHANCK", "allowed": ["Q21902287"]}
+{"i": 2139, "sense_id": "SCHANTARSKIJA", "allowed": ["Q338279"]}
+{"i": 2140, "sense_id": "SCHASSBURG", "allowed": ["Q193001", "Q16898419"]}
+{"i": 2141, "sense_id": "SCHAUNBURG", "allowed": ["Q5966", "Q2232027", "Q33942980"]}
+{"i": 2142, "sense_id": "SCHAUNBURGLIPPE", "allowed": ["Q1803439"]}
+{"i": 2143, "sense_id": "SCHENECTIDA", "allowed": ["Q331380"]}
+{"i": 2144, "sense_id": "SCHLEITZ", "allowed": ["Q506738", "Q32285667", "Q12831146"]}
+{"i": 2145, "sense_id": "SCHMOLNITZ", "allowed": ["Q462840", "Q756077"]}
+{"i": 2146, "sense_id": "SCHWARTSBURGSONDERHAUSEN", "allowed": ["Q630163"]}
+{"i": 2147, "sense_id": "SCHWATS", "allowed": ["Q583485", "Q21879839", "Q125821964", "Q266685"]}
+{"i": 2148, "sense_id": "SCHWEITZ#1", "allowed": ["Q12433"]}
+{"i": 2149, "sense_id": "SCILAVONIA", "allowed": ["Q681964"]}
+{"i": 2150, "sense_id": "SCIRO#1", "allowed": ["Q208566"]}
+{"i": 2151, "sense_id": "SCIRO#2", "allowed": ["Q208566"]}
+{"i": 2152, "sense_id": "SCLAVONIA#1", "allowed": ["Q681964"]}
+{"i": 2153, "sense_id": "SCLAVONIA#2", "allowed": ["Q681964"]}
+{"i": 2154, "sense_id": "SEATONCARROW", "allowed": ["Q7442007"]}
+{"i": 2155, "sense_id": "SEDGMOOR", "allowed": ["Q104314841"]}
+{"i": 2156, "sense_id": "SEEGBUNGE", "allowed": ["Q4523583", "Q2606645", "Q281551"]}
+{"i": 2157, "sense_id": "SEERDHUNA", "allowed": ["Q2307984", "Q7423788"]}
+{"i": 2158, "sense_id": "SEETACOOND", "allowed": ["Q15277980", "Q3346765"]}
+{"i": 2159, "sense_id": "SEGALIEN", "allowed": ["Q7792"]}
+{"i": 2160, "sense_id": "SEGESWAE", "allowed": ["Q193001", "Q16898419"]}
+{"i": 2161, "sense_id": "SEGRA", "allowed": ["Q23145"]}
+{"i": 2162, "sense_id": "SEGWIN", "allowed": ["Q1505", "Q3960459"]}
+{"i": 2163, "sense_id": "SEISTAN", "allowed": ["Q757169"]}
+{"i": 2164, "sense_id": "SELMAST", "allowed": ["Q765806", "Q522238"]}
+{"i": 2165, "sense_id": "SEMENDRA", "allowed": ["Q190774", "Q2041723"]}
+{"i": 2166, "sense_id": "SERINAGUR#2", "allowed": ["Q170115", "Q2548709", "Q60616261", "Q60815091", "Q60624716", "Q60498127", "Q60626246", "Q60611523"]}
+{"i": 2167, "sense_id": "SERINGHAM", "allowed": ["Q2304639", "Q7586516"]}
+{"i": 2168, "sense_id": "SERONGE", "allowed": ["Q720147"]}
+{"i": 2169, "sense_id": "SERPUCHOV", "allowed": ["Q194067", "Q4417798"]}
+{"i": 2170, "sense_id": "SETIMO", "allowed": ["Q10304", "Q30030680"]}
+{"i": 2171, "sense_id": "SETUBAL#1", "allowed": ["Q173699", "Q274109", "Q3344648", "Q2443270", "Q980847"]}
+{"i": 2172, "sense_id": "SHAHJEHANPOOR#2", "allowed": ["Q1812557"]}
+{"i": 2173, "sense_id": "SHATULARAB", "allowed": ["Q166966"]}
+{"i": 2174, "sense_id": "SHAWABAD", "allowed": ["Q7461412"]}
+{"i": 2175, "sense_id": "SHEERGOTTA", "allowed": ["Q2560001"]}
+{"i": 2176, "sense_id": "SHEFFNEL", "allowed": ["Q2569297", "Q24670666"]}
+{"i": 2177, "sense_id": "SHEIKPOOR", "allowed": ["Q2341756", "Q100093"]}
+{"i": 2178, "sense_id": "SHEIR", "allowed": ["Q286843", "Q4117645", "Q12225530"]}
+{"i": 2179, "sense_id": "SHERENESS", "allowed": ["Q2598092"]}
+{"i": 2180, "sense_id": "SHIFFNAL#1", "allowed": ["Q2569297", "Q24670666"]}
+{"i": 2181, "sense_id": "SHIFFNAL#2", "allowed": ["Q2569297", "Q24670666"]}
+{"i": 2182, "sense_id": "SHIJASHROTAN", "allowed": ["Q1138833"]}
+{"i": 2183, "sense_id": "SHOLAPOOR#1", "allowed": ["Q237847", "Q1797263"]}
+{"i": 2184, "sense_id": "SHOLAPOOR#2", "allowed": ["Q1797263"]}
+{"i": 2185, "sense_id": "SHOLAPOOR#3", "allowed": ["Q237847", "Q1797263"]}
+{"i": 2186, "sense_id": "SHOLAVANDEN", "allowed": ["Q2543146"]}
+{"i": 2187, "sense_id": "SHOUMSHU", "allowed": ["Q838500"]}
+{"i": 2188, "sense_id": "SHUSTER#1", "allowed": ["Q643386", "Q1279468"]}
+{"i": 2189, "sense_id": "SHUSTER#2", "allowed": ["Q1279468"]}
+{"i": 2190, "sense_id": "SHUSTER#3", "allowed": ["Q643386", "Q1279468"]}
+{"i": 2191, "sense_id": "SIMFEROPOI", "allowed": ["Q19566", "Q2629692"]}
+{"i": 2192, "sense_id": "SINDY", "allowed": ["Q37211"]}
+{"i": 2193, "sense_id": "SIPHANTO#1", "allowed": ["Q212029"]}
+{"i": 2194, "sense_id": "SIPHANTO#2", "allowed": ["Q212029"]}
+{"i": 2195, "sense_id": "SIPONTUM#1", "allowed": ["Q19286", "Q30027178"]}
+{"i": 2196, "sense_id": "SIPONTUM#2", "allowed": ["Q19286", "Q30027178"]}
+{"i": 2197, "sense_id": "SIRANAGER", "allowed": ["Q170115", "Q2548709", "Q1506029"]}
+{"i": 2198, "sense_id": "SIREENNUGGUR", "allowed": ["Q170115", "Q2548709", "Q60616261", "Q60815091", "Q60624716", "Q60498127", "Q60626246", "Q60611523"]}
+{"i": 2199, "sense_id": "SIRGOOJAH", "allowed": ["Q1805075"]}
+{"i": 2200, "sense_id": "SKIROS", "allowed": ["Q211230", "Q127431346"]}
+{"i": 2201, "sense_id": "SLUCZK#2", "allowed": ["Q201243"]}
+{"i": 2202, "sense_id": "SLUTTELBURG", "allowed": ["Q15339"]}
+{"i": 2203, "sense_id": "SMOAKY", "allowed": ["Q2937110"]}
+{"i": 2204, "sense_id": "SMOLENSKO#1", "allowed": ["Q2337", "Q2347"]}
+{"i": 2205, "sense_id": "SMOLENSKO#3", "allowed": ["Q2347"]}
+{"i": 2206, "sense_id": "SMOLENSKO#4", "allowed": ["Q2347"]}
+{"i": 2207, "sense_id": "SNARES", "allowed": ["Q41455"]}
+{"i": 2208, "sense_id": "SNOWDONHILL", "allowed": ["Q217142"]}
+{"i": 2209, "sense_id": "SOHAGEPOOR", "allowed": ["Q2546550", "Q60784563", "Q123944246"]}
+{"i": 2210, "sense_id": "SOIGNES", "allowed": ["Q462985", "Q21764852"]}
+{"i": 2211, "sense_id": "SOLFATERRA", "allowed": ["Q943209"]}
+{"i": 2212, "sense_id": "SOLYMANIA", "allowed": ["Q191204", "Q213182"]}
+{"i": 2213, "sense_id": "SOMMEANY", "allowed": ["Q25247416", "Q2165025"]}
+{"i": 2214, "sense_id": "SOMNAUTH", "allowed": ["Q518791", "Q7237228", "Q117078437"]}
+{"i": 2215, "sense_id": "SONDRI", "allowed": ["Q6274"]}
+{"i": 2216, "sense_id": "SONEPOUR", "allowed": ["Q1026366", "Q1666538", "Q1473957"]}
+{"i": 2217, "sense_id": "SONGKIANG", "allowed": ["Q662380"]}
+{"i": 2218, "sense_id": "SONUH", "allowed": ["Q2557903"]}
+{"i": 2219, "sense_id": "SOONERGONG", "allowed": ["Q3350313", "Q3345715"]}
+{"i": 2220, "sense_id": "SOSNITZA", "allowed": ["Q1718330", "Q4272877"]}
+{"i": 2221, "sense_id": "SOUFFRIERE", "allowed": ["Q493030", "Q1472841"]}
+{"i": 2222, "sense_id": "SOUITCHEOU", "allowed": ["Q427265", "Q1200280"]}
+{"i": 2223, "sense_id": "SOURABAYA", "allowed": ["Q11462", "Q24228221", "Q11212291", "Q12518097", "Q12518098", "Q12518095", "Q14749642", "Q12518093"]}
+{"i": 2224, "sense_id": "SOUTCHEOUFOU", "allowed": ["Q42622", "Q360643", "Q10935365", "Q131962", "Q15940612", "Q10919741"]}
+{"i": 2225, "sense_id": "SOUTHMOULTON", "allowed": ["Q1247777", "Q7567972", "Q24667469"]}
+{"i": 2226, "sense_id": "SOUTHMOUTON", "allowed": ["Q1247777", "Q7567972", "Q24667469"]}
+{"i": 2227, "sense_id": "SPACAFORNO", "allowed": ["Q34092", "Q30026401"]}
+{"i": 2228, "sense_id": "SPALATRO#1", "allowed": ["Q1663", "Q9340352"]}
+{"i": 2229, "sense_id": "SPALATRO#2", "allowed": ["Q1663", "Q9340352"]}
+{"i": 2230, "sense_id": "SPALATRO#3", "allowed": ["Q1663", "Q9340352"]}
+{"i": 2231, "sense_id": "SPARTIVENTO", "allowed": ["Q2136958", "Q2937113", "Q55421094"]}
+{"i": 2232, "sense_id": "SPOLETTO#1", "allowed": ["Q20571", "Q30030891"]}
+{"i": 2233, "sense_id": "SPOLETTO#2", "allowed": ["Q2829270"]}
+{"i": 2234, "sense_id": "SRAVANA", "allowed": ["Q1026193"]}
+{"i": 2235, "sense_id": "ST#3", "allowed": ["Q141873", "Q112836780", "Q21009423", "Q113068749", "Q22382377"]}
+{"i": 2236, "sense_id": "STAMPALIA", "allowed": ["Q216768"]}
+{"i": 2237, "sense_id": "STAMPHALIA", "allowed": ["Q216768"]}
+{"i": 2238, "sense_id": "STARITZA", "allowed": ["Q196481", "Q4439933", "Q15378325"]}
+{"i": 2239, "sense_id": "STIVIERE", "allowed": ["Q42890", "Q30024361"]}
+{"i": 2240, "sense_id": "STOCKTONUPONTEES", "allowed": ["Q989418", "Q894094"]}
+{"i": 2241, "sense_id": "STONEYSTRATFORD", "allowed": ["Q787279"]}
+{"i": 2242, "sense_id": "STOWEYNETHER", "allowed": ["Q2399305"]}
+{"i": 2243, "sense_id": "STRATON", "allowed": ["Q1626529", "Q2152236", "Q25685288"]}
+{"i": 2244, "sense_id": "STUHLWEISSENBURG#1", "allowed": ["Q130212", "Q853167"]}
+{"i": 2245, "sense_id": "STUHLWEISSENBURG#2", "allowed": ["Q130212", "Q853167"]}
+{"i": 2246, "sense_id": "STURMINSTER", "allowed": ["Q693064", "Q16897303"]}
+{"i": 2247, "sense_id": "STURMINSTERMARSHAL", "allowed": ["Q5376089"]}
+{"i": 2248, "sense_id": "SUBUNREEKA", "allowed": ["Q3822918"]}
+{"i": 2249, "sense_id": "SUCHUEN", "allowed": ["Q19770"]}
+{"i": 2250, "sense_id": "SUENHOA", "allowed": ["Q10949833", "Q1363262", "Q1196658"]}
+{"i": 2251, "sense_id": "SUFEID", "allowed": ["Q2367275", "Q21484455", "Q21791321", "Q21821085", "Q21812185", "Q21748241", "Q21793016", "Q21748242"]}
+{"i": 2252, "sense_id": "SUFFETULA", "allowed": ["Q6471038", "Q1536583"]}
+{"i": 2253, "sense_id": "SULTANHISSAR", "allowed": ["Q1858565"]}
+{"i": 2254, "sense_id": "SUMBHULPORE#1", "allowed": ["Q1267306", "Q876483", "Q60443351", "Q60443237", "Q60794918"]}
+{"i": 2255, "sense_id": "SUMBHULPORE#2", "allowed": ["Q1267306", "Q876483", "Q60443351", "Q60443237", "Q60794918"]}
+{"i": 2256, "sense_id": "SUNDEEP", "allowed": ["Q724079", "Q7417108"]}
+{"i": 2257, "sense_id": "SUNDELLA", "allowed": ["Q2717875"]}
+{"i": 2258, "sense_id": "SUNTGOW", "allowed": ["Q108564999"]}
+{"i": 2259, "sense_id": "SUTRIUM", "allowed": ["Q177741", "Q30030977"]}
+{"i": 2260, "sense_id": "SUTULEGE", "allowed": ["Q171675", "Q34854414"]}
+{"i": 2261, "sense_id": "SWERIN", "allowed": ["Q1709", "Q564340", "Q1615217", "Q1689273", "Q32293124", "Q48101", "Q32293144", "Q127431208"]}
+{"i": 2262, "sense_id": "SYMPHEROPOLE", "allowed": ["Q19566", "Q2629692"]}
+{"i": 2263, "sense_id": "SZARRAS", "allowed": ["Q843014", "Q14629803"]}
+{"i": 2264, "sense_id": "SZEXARD", "allowed": ["Q189761", "Q668323"]}
+{"i": 2265, "sense_id": "TABRISTAN", "allowed": ["Q308864"]}
+{"i": 2266, "sense_id": "TAGAL", "allowed": ["Q11027", "Q10705", "Q12520265", "Q10961312"]}
+{"i": 2267, "sense_id": "TAGOLANDA", "allowed": ["Q3513864", "Q4195772"]}
+{"i": 2268, "sense_id": "TAHNESIR", "allowed": ["Q2088448"]}
+{"i": 2269, "sense_id": "TAPROBANA", "allowed": ["Q854", "Q4526612"]}
+{"i": 2270, "sense_id": "TARAGON", "allowed": ["Q15088", "Q116423012", "Q98392", "Q3064521", "Q99461912", "Q99438873"]}
+{"i": 2271, "sense_id": "TARDEBIG", "allowed": ["Q7685713"]}
+{"i": 2272, "sense_id": "TARENTAIS", "allowed": ["Q1106016", "Q110599070"]}
+{"i": 2273, "sense_id": "TARPEIAN", "allowed": ["Q752553", "Q110122550"]}
+{"i": 2274, "sense_id": "TARQUIN#4", "allowed": ["Q179999", "Q3515797", "Q21580466"]}
+{"i": 2275, "sense_id": "TASHKEND", "allowed": ["Q269", "Q487585", "Q127431366"]}
+{"i": 2276, "sense_id": "TASSISUDON", "allowed": ["Q9270", "Q254889"]}
+{"i": 2277, "sense_id": "TCHANGTCHEOU", "allowed": ["Q68814"]}
+{"i": 2278, "sense_id": "TCHANGTE", "allowed": ["Q416544", "Q11087598", "Q103924011"]}
+{"i": 2279, "sense_id": "TCHAOKING", "allowed": ["Q59164"]}
+{"i": 2280, "sense_id": "TCHEBOKSARI", "allowed": ["Q5470"]}
+{"i": 2281, "sense_id": "TCHERNIKEH", "allowed": ["Q203018", "Q3439134", "Q6499982"]}
+{"i": 2282, "sense_id": "TCHINGTCHEOU", "allowed": ["Q71247", "Q11090033", "Q1198838", "Q1207712"]}
+{"i": 2283, "sense_id": "TCHINGTING", "allowed": ["Q197678"]}
+{"i": 2284, "sense_id": "TCHUGUJEV", "allowed": ["Q889618"]}
+{"i": 2285, "sense_id": "TCINAN", "allowed": ["Q170247", "Q6201762", "Q14067748", "Q1337069", "Q1152186"]}
+{"i": 2286, "sense_id": "TCINTCHEOU", "allowed": ["Q372791", "Q28955"]}
+{"i": 2287, "sense_id": "TCITCICAR", "allowed": ["Q205922"]}
+{"i": 2288, "sense_id": "TEDZEN", "allowed": ["Q8505"]}
+{"i": 2289, "sense_id": "TELINGANA", "allowed": ["Q677037"]}
+{"i": 2290, "sense_id": "TENGALLE", "allowed": ["Q598658"]}
+{"i": 2291, "sense_id": "TERCERA", "allowed": ["Q215074"]}
+{"i": 2292, "sense_id": "TERGOVISTA", "allowed": ["Q188673", "Q18892", "Q16898233"]}
+{"i": 2293, "sense_id": "TERGOWISCO", "allowed": ["Q188673", "Q18892", "Q16898233"]}
+{"i": 2294, "sense_id": "TESHOO", "allowed": ["Q71229"]}
+{"i": 2295, "sense_id": "TETICACO", "allowed": ["Q35342"]}
+{"i": 2296, "sense_id": "TEZUCO", "allowed": ["Q1141799", "Q2115196", "Q20287926", "Q20287930", "Q20287923", "Q61296120"]}
+{"i": 2297, "sense_id": "THANASIR", "allowed": ["Q2088448"]}
+{"i": 2298, "sense_id": "THESSA", "allowed": ["Q101583"]}
+{"i": 2299, "sense_id": "THIELT", "allowed": ["Q651811", "Q2846929", "Q31555423"]}
+{"i": 2300, "sense_id": "THOROUT", "allowed": ["Q270633", "Q31559193", "Q66311842"]}
+{"i": 2301, "sense_id": "THOULOSE", "allowed": ["Q7880", "Q1470517", "Q60845861"]}
+{"i": 2302, "sense_id": "THRASYMENUS", "allowed": ["Q188487"]}
+{"i": 2303, "sense_id": "THURI", "allowed": ["Q602564"]}
+{"i": 2304, "sense_id": "THURROCKGRAYS", "allowed": ["Q991532", "Q3115865"]}
+{"i": 2305, "sense_id": "TIBUR", "allowed": ["Q159605", "Q18471335", "Q18438752", "Q33721330"]}
+{"i": 2306, "sense_id": "TICHEFIELD#1", "allowed": ["Q748514", "Q136827978"]}
+{"i": 2307, "sense_id": "TICINUS", "allowed": ["Q14366"]}
+{"i": 2308, "sense_id": "TINGTCHEOU", "allowed": ["Q1062151"]}
+{"i": 2309, "sense_id": "TIPERAH", "allowed": ["Q1480778"]}
+{"i": 2310, "sense_id": "TIPPERAH", "allowed": ["Q1480778"]}
+{"i": 2311, "sense_id": "TIRHOOT#1", "allowed": ["Q2307495"]}
+{"i": 2312, "sense_id": "TIRHOOT#2", "allowed": ["Q2307495"]}
+{"i": 2313, "sense_id": "TIVERTON#1", "allowed": ["Q637298", "Q1908537", "Q662238", "Q63530360", "Q7810402", "Q24663008"]}
+{"i": 2314, "sense_id": "TIZE", "allowed": ["Q5556931"]}
+{"i": 2315, "sense_id": "TLEMECEN", "allowed": ["Q185134", "Q233632", "Q3019927"]}
+{"i": 2316, "sense_id": "TOCKAY#1", "allowed": ["Q582209", "Q547193"]}
+{"i": 2317, "sense_id": "TOCKAY#2", "allowed": ["Q582209", "Q547193"]}
+{"i": 2318, "sense_id": "TOMBUCTOO#1", "allowed": ["Q9427", "Q15240719"]}
+{"i": 2319, "sense_id": "TOMBUCTOO#2", "allowed": ["Q9427", "Q15240719"]}
+{"i": 2320, "sense_id": "TOMINIE", "allowed": ["Q1507546"]}
+{"i": 2321, "sense_id": "TONGATABOO", "allowed": ["Q620452", "Q49296865", "Q10383165"]}
+{"i": 2322, "sense_id": "TONGTCHANG", "allowed": ["Q373564"]}
+{"i": 2323, "sense_id": "TONNERE", "allowed": ["Q498854"]}
+{"i": 2324, "sense_id": "TONTING", "allowed": ["Q216083"]}
+{"i": 2325, "sense_id": "TOOBOUAI", "allowed": ["Q514626", "Q598544"]}
+{"i": 2326, "sense_id": "TOOFOA", "allowed": ["Q1414448"]}
+{"i": 2327, "sense_id": "TOOLJAPOOR", "allowed": ["Q2724627"]}
+{"i": 2328, "sense_id": "TOOMBUDDRA", "allowed": ["Q949183"]}
+{"i": 2329, "sense_id": "TORCELLA", "allowed": ["Q13573", "Q23991223"]}
+{"i": 2330, "sense_id": "TRAJECTUS", "allowed": ["Q803", "Q776", "Q39297398", "Q3040539", "Q18772258", "Q127431667"]}
+{"i": 2331, "sense_id": "TRALOS", "allowed": ["Q115824128"]}
+{"i": 2332, "sense_id": "TRALOSMONTES", "allowed": ["Q115824128"]}
+{"i": 2333, "sense_id": "TREBISOND", "allowed": ["Q45301", "Q388995"]}
+{"i": 2334, "sense_id": "TREVISIO#1", "allowed": ["Q16292"]}
+{"i": 2335, "sense_id": "TREVISIO#2", "allowed": ["Q5475", "Q16292"]}
+{"i": 2336, "sense_id": "TREVOU", "allowed": ["Q244565", "Q622482", "Q592010"]}
+{"i": 2337, "sense_id": "TRINGANG", "allowed": ["Q189701"]}
+{"i": 2338, "sense_id": "TRINOMALEE", "allowed": ["Q207754", "Q9087360", "Q15201"]}
+{"i": 2339, "sense_id": "TRIPOLE", "allowed": ["Q168954", "Q111387243", "Q2484819"]}
+{"i": 2340, "sense_id": "TRIPOLITZA#2", "allowed": ["Q193409"]}
+{"i": 2341, "sense_id": "TROLLHATTEN", "allowed": ["Q54339", "Q28532", "Q21567634", "Q29920026", "Q29568450", "Q29568369", "Q29568356", "Q29568332"]}
+{"i": 2342, "sense_id": "TROPPAU#2", "allowed": ["Q156080", "Q838320", "Q20160397"]}
+{"i": 2343, "sense_id": "TSCHERNIGOW#1", "allowed": ["Q167874"]}
+{"i": 2344, "sense_id": "TSCHERNIGOW#2", "allowed": ["Q157053", "Q1708442"]}
+{"i": 2345, "sense_id": "TSONGMING", "allowed": ["Q378223"]}
+{"i": 2346, "sense_id": "TULWUNDY", "allowed": ["Q2353077"]}
+{"i": 2347, "sense_id": "TWENTYFOUR#1", "allowed": ["Q2308319"]}
+{"i": 2348, "sense_id": "TWENTYFOUR#3", "allowed": ["Q3821954"]}
+{"i": 2349, "sense_id": "TYRHOOT", "allowed": ["Q2307495"]}
+{"i": 2350, "sense_id": "TZULIM", "allowed": ["Q1634768"]}
+{"i": 2351, "sense_id": "UCUMAN", "allowed": ["Q44829"]}
+{"i": 2352, "sense_id": "UDIPU", "allowed": ["Q584295", "Q1483337"]}
+{"i": 2353, "sense_id": "UKIPEN", "allowed": ["Q2018698", "Q130310947"]}
+{"i": 2354, "sense_id": "UMMERAPOOR", "allowed": ["Q454949"]}
+{"i": 2355, "sense_id": "UNDERWALD", "allowed": ["Q214069", "Q664959", "Q141838723"]}
+{"i": 2356, "sense_id": "UNGHVAB", "allowed": ["Q156711"]}
+{"i": 2357, "sense_id": "UNIEH", "allowed": ["Q1012887", "Q996056", "Q985638", "Q15961692", "Q2308773", "Q6043829", "Q49277454"]}
+{"i": 2358, "sense_id": "UNITEDSTATES#2", "allowed": ["Q30", "Q1545509"]}
+{"i": 2359, "sense_id": "URALIAN#1", "allowed": ["Q35600"]}
+{"i": 2360, "sense_id": "USTJUGWELIKI", "allowed": ["Q111048", "Q4478690"]}
+{"i": 2361, "sense_id": "USTJUSHNA", "allowed": ["Q197006"]}
+{"i": 2362, "sense_id": "UTOXETER", "allowed": ["Q2086137", "Q24663311"]}
+{"i": 2363, "sense_id": "VAAG", "allowed": ["Q202598", "Q31927367"]}
+{"i": 2364, "sense_id": "VAGEEO", "allowed": ["Q1323418"]}
+{"i": 2365, "sense_id": "VALDEPENAS#1", "allowed": ["Q898563", "Q23978603", "Q4570695"]}
+{"i": 2366, "sense_id": "VALLENGIN", "allowed": ["Q70194", "Q56261091"]}
+{"i": 2367, "sense_id": "VAUCI", "allowed": ["Q12792", "Q212444", "Q907338", "Q109576343"]}
+{"i": 2368, "sense_id": "VAYPEN", "allowed": ["Q3139226"]}
+{"i": 2369, "sense_id": "VENCATIGHERRY", "allowed": ["Q719838", "Q16346537"]}
+{"i": 2370, "sense_id": "VERAGUA#2", "allowed": ["Q685509", "Q3711454"]}
+{"i": 2371, "sense_id": "VERVEIERS", "allowed": ["Q202954", "Q31571899", "Q66311945"]}
+{"i": 2372, "sense_id": "VETTEREN", "allowed": ["Q643980", "Q31584348", "Q66311892"]}
+{"i": 2373, "sense_id": "VICRAVANDY", "allowed": ["Q2540928"]}
+{"i": 2374, "sense_id": "VIENTE#2", "allowed": ["Q702768"]}
+{"i": 2375, "sense_id": "VILVOORDEN", "allowed": ["Q318418", "Q31573419"]}
+{"i": 2376, "sense_id": "VINNITZA", "allowed": ["Q157144", "Q2996129"]}
+{"i": 2377, "sense_id": "VIZIADROOG", "allowed": ["Q14862297"]}
+{"i": 2378, "sense_id": "VIZIANAGUR", "allowed": ["Q3619248", "Q15392"]}
+{"i": 2379, "sense_id": "VIZIERABAD", "allowed": ["Q1026613"]}
+{"i": 2380, "sense_id": "VOIGHTLAND", "allowed": ["Q6337", "Q708317", "Q2530311"]}
+{"i": 2381, "sense_id": "WANDIWASH", "allowed": ["Q2465640"]}
+{"i": 2382, "sense_id": "WANKANEER", "allowed": ["Q2006496", "Q2548416"]}
+{"i": 2383, "sense_id": "WARANKUL", "allowed": ["Q25563103", "Q15399", "Q213077"]}
+{"i": 2384, "sense_id": "WARARSDIN", "allowed": ["Q57967", "Q1059359", "Q5420"]}
+{"i": 2385, "sense_id": "WARASDIN", "allowed": ["Q5420", "Q57967", "Q1059359"]}
+{"i": 2386, "sense_id": "WARDHUY", "allowed": ["Q108983", "Q7915572"]}
+{"i": 2387, "sense_id": "WARSOVIA", "allowed": ["Q643843"]}
+{"i": 2388, "sense_id": "WELCHPOLE", "allowed": ["Q1024911", "Q110812596"]}
+{"i": 2389, "sense_id": "WELIKIJOLUKI", "allowed": ["Q101825"]}
+{"i": 2390, "sense_id": "WELLINBOROUGH", "allowed": ["Q913499", "Q894099"]}
+{"i": 2391, "sense_id": "WEOBLY", "allowed": ["Q1998959"]}
+{"i": 2392, "sense_id": "WERGELAND", "allowed": ["Q106789", "Q211638"]}
+{"i": 2393, "sense_id": "WERTURIAN", "allowed": ["Q35600"]}
+{"i": 2394, "sense_id": "WESTERAS", "allowed": ["Q105075"]}
+{"i": 2395, "sense_id": "WESTMANIA", "allowed": ["Q105075", "Q321430"]}
+{"i": 2396, "sense_id": "WETTERAVIA", "allowed": ["Q7910", "Q702755", "Q61021253"]}
+{"i": 2397, "sense_id": "WHIDAH", "allowed": ["Q850031", "Q31550580"]}
+{"i": 2398, "sense_id": "WHYMEA#1", "allowed": ["Q5945173", "Q49394672"]}
+{"i": 2399, "sense_id": "WIBURG#1", "allowed": ["Q21176", "Q502962", "Q756891"]}
+{"i": 2400, "sense_id": "WIBURG#2", "allowed": ["Q14657"]}
+{"i": 2401, "sense_id": "WICKOMB", "allowed": ["Q64116", "Q2409230"]}
+{"i": 2402, "sense_id": "WIGTONSHIRE", "allowed": ["Q550606"]}
+{"i": 2403, "sense_id": "WILEIKA", "allowed": ["Q2061377"]}
+{"i": 2404, "sense_id": "WILKOMERS", "allowed": ["Q213127", "Q68929"]}
+{"i": 2405, "sense_id": "WILLIAMSFORT", "allowed": ["Q22494407"]}
+{"i": 2406, "sense_id": "WILLIAMSTADT#1", "allowed": ["Q76937", "Q5054799", "Q2110458"]}
+{"i": 2407, "sense_id": "WIMBORNMINSTER", "allowed": ["Q535233", "Q24664742"]}
+{"i": 2408, "sense_id": "WIMONDHAM", "allowed": ["Q1787230", "Q8039986", "Q24664470"]}
+{"i": 2409, "sense_id": "WIRSWORTH", "allowed": ["Q1612220", "Q24667040"]}
+{"i": 2410, "sense_id": "WITEPSKI", "allowed": ["Q102217", "Q185700", "Q1587133"]}
+{"i": 2411, "sense_id": "WITTLESEYMERE", "allowed": ["Q16903306"]}
+{"i": 2412, "sense_id": "WIVELSCOMB", "allowed": ["Q1225663"]}
+{"i": 2413, "sense_id": "WIVELSCOMBE", "allowed": ["Q1225663"]}
+{"i": 2414, "sense_id": "WLODZIMIRZ", "allowed": ["Q103819926", "Q980009"]}
+{"i": 2415, "sense_id": "WNAAD", "allowed": ["Q1364427"]}
+{"i": 2416, "sense_id": "WOAHOO#1", "allowed": ["Q131347"]}
+{"i": 2417, "sense_id": "WOAHOO#2", "allowed": ["Q131347"]}
+{"i": 2418, "sense_id": "WOLKOWSKA", "allowed": ["Q739491"]}
+{"i": 2419, "sense_id": "WOLODOMIR", "allowed": ["Q33544", "Q980009"]}
+{"i": 2420, "sense_id": "WOODBIDGE#1", "allowed": ["Q1021350", "Q8032398", "Q107174557", "Q105336001"]}
+{"i": 2421, "sense_id": "WOODBIDGE#2", "allowed": ["Q1021350", "Q8032398", "Q107174557", "Q105336001"]}
+{"i": 2422, "sense_id": "WOOKY", "allowed": ["Q3397589"]}
+{"i": 2423, "sense_id": "WORONESH", "allowed": ["Q3447"]}
+{"i": 2424, "sense_id": "WORSTED", "allowed": ["Q2227805", "Q24666327"]}
+{"i": 2425, "sense_id": "WOTTONBASSET", "allowed": ["Q665001"]}
+{"i": 2426, "sense_id": "WRINTON", "allowed": ["Q1825419", "Q24663622"]}
+{"i": 2427, "sense_id": "WURTSBURG#1", "allowed": ["Q13427044"]}
+{"i": 2428, "sense_id": "WURTSBURG#2", "allowed": ["Q13427044"]}
+{"i": 2429, "sense_id": "WURTZBURG#2", "allowed": ["Q13427044"]}
+{"i": 2430, "sense_id": "WUSSIM", "allowed": ["Q2299018", "Q1804858"]}
+{"i": 2431, "sense_id": "XACA", "allowed": ["Q432681"]}
+{"i": 2432, "sense_id": "XANSI", "allowed": ["Q47974", "Q46913", "Q9574531"]}
+{"i": 2433, "sense_id": "XENSI", "allowed": ["Q47974"]}
+{"i": 2434, "sense_id": "YAKOUTSK#2", "allowed": ["Q6610"]}
+{"i": 2435, "sense_id": "YAMOUTH", "allowed": ["Q237253", "Q921984"]}
+{"i": 2436, "sense_id": "YANGTCHEOU", "allowed": ["Q57906", "Q60989520", "Q11145577"]}
+{"i": 2437, "sense_id": "YARKAND#1", "allowed": ["Q12832321", "Q857618"]}
+{"i": 2438, "sense_id": "YARUM", "allowed": ["Q2462654"]}
+{"i": 2439, "sense_id": "YENNGAN", "allowed": ["Q515388", "Q11142901", "Q11064985", "Q11174422", "Q13825799"]}
+{"i": 2440, "sense_id": "YEZD", "allowed": ["Q182394", "Q170568", "Q1292178", "Q127431709"]}
+{"i": 2441, "sense_id": "YRIEIX", "allowed": ["Q523015"]}
+{"i": 2442, "sense_id": "ZALAND", "allowed": ["Q26589"]}
+{"i": 2443, "sense_id": "ZBU", "allowed": ["Q6447129", "Q13786"]}
+{"i": 2444, "sense_id": "ZEMBLA#2", "allowed": ["Q80413", "Q64144284"]}
+{"i": 2445, "sense_id": "ZIEGENHAM", "allowed": ["Q1292904", "Q198800", "Q198792", "Q105103124", "Q198791"]}
+{"i": 2446, "sense_id": "ZIRCHNITZER", "allowed": ["Q205836"]}
+{"i": 2447, "sense_id": "ZIRCHNITZERSEE", "allowed": ["Q205836"]}
+{"i": 2448, "sense_id": "ZNAYM", "allowed": ["Q853969"]}
