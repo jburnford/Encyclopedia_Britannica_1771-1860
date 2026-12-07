@@ -222,3 +222,53 @@ index it assigns.
 Article references (`file:line`) are lines of the `article_data/*.jsonl` files as committed in 7c25d76
 ("Article data: repairs made since 1 August"); a later change to those files that adds or removes lines moves
 them.
+
+## Commodities: articles linked to the trade vocabulary (2026-12-07)
+
+`scripts/ground_commodities.py` links the commodities of the Open Empire trade vocabulary (`htc:` concepts,
+from `human_trade/layer1_human/grounding/commodity_gazetteer.tsv` in spark-drive-archive) to articles. No
+Wikidata is involved: the concept is the target, and the question is how an article relates to it.
+
+**Candidates from names only.** A commodity's preferred and other labels match a lineage key in full
+(`full_name`, 558 pairs), with the trade qualifier dropped (`name_less_qualifier`, 225: "Hemp Rough or
+Undressed" → HEMP), by the genus of its Latin names (`genus`, 329: Oats → AVENA), or by one word of a longer
+name (`one_word`, 2,168: Linseed Oil Pure → OIL, only to articles tagged `thing` or `species_taxon`).
+Cross-references, records under 40 characters and compound headwords filed under the lineage (BLACK SEA under
+BLACK) are dropped.
+
+**Unit: the article version.** The records of one lineage whose openings agree (first 70 letters) are one
+version, judged once, so a headword that changes subject between editions is judged edition by edition (MACE:
+the spice 1771–1860, the weapon 1797–1823) and a reprinted text is not judged eight times. 2,077 commodities
+reach 14,878 (commodity, version) candidates over 4,360 versions of 1,077 lineages.
+
+**Decision.** Qwen4 35B-A3B (OpenRouter, reasoning effort `low`, strict JSON schema) gives each candidate one
+relation, with `conf` high, medium or low: `about` (the article is about this good), `broader` (a wider class
+of goods: WINE for Hock), `narrower` (one sort of it), `source` (the plant, animal or mineral it comes from:
+NICOTIANA for tobacco) or `other` (a homonym or unrelated: COTTON the poet, FERULA the schoolmaster's slice).
+Article ids allowed in a decision are those of the commodity's own candidates. A pilot of 40 sampled
+commodities (305 candidates) was read in full before the run: right in about nine cases of ten, with errors
+where a trade name joins two goods ("Naphtha or Methylic Alcohol" → mineral NAPHTHA) and in edition-to-edition
+swings on a broader article (Bismuth Ochre → BISMUTH). Full run: 95 batches, none failed, 2 of 14,573
+candidates without a decision; spend US$ 0.35 for pilot and run together.
+
+**Results.** Relations given (versions): about 3,034 high / 389 medium / 55 low; broader 1,281 / 1,013 / 317;
+narrower 133 / 232 / 104; source 1,437 / 271 / 68; other 4,812 / 1,506 / 223. Accepted (high and medium) →
+`commodity_links.tsv`, **14,683 rows (one per commodity and article record), 1,854 commodities, 4,647
+articles**; 1,114 commodities have an `about` article, the rest only broader, narrower or source ones. Low →
+`commodity_links_review.tsv`, 1,057 rows, 252 commodities. Rows by edition year: 1771 1,653 · 1778 2,058 · 1797
+2,108 · 1801 231 · 1810 2,084 · 1815 2,138 · 1823 2,011 · 1824 55 · 1842 1,199 · 1860 1,146.
+
+**Spot-check** of 67 accepted and rejected versions drawn at random: source and other all right; about 23 of 25
+(GLOBE the geometric sphere for Globes; Rose-DIAMOND as about rather than narrower); narrower is weakest on
+qualified headwords (BREAD, SACRAMENTAL as a sort of bread). Use `conf` and `via` (one_word is the loosest
+lead) when the precision matters.
+
+**Not reached.** 521 commodities have no name in common with a headword, and 223 more have candidates but no
+accepted link. Trade articles under period names the vocabulary lacks (ARRACK, CYDER, KERSEY, TOKAY, PETROLEUM)
+are not candidates; a second pass from those articles is the next step.
+
+**In git:** the script; `commodities/items.jsonl` (index → commodity and its candidate versions with their
+refs and openings), `commodities/decisions.jsonl` (every decision, with the model), `commodities/usage.jsonl`
+(tokens and cost per batch); `commodity_links.tsv` and `commodity_links_review.tsv`. Rebuild with
+`ground_commodities.py candidates`, then `apply`; `candidates` must see the same article data and gazetteer,
+because decisions are keyed by the index it assigns.

@@ -52,3 +52,6 @@ grounding/place_record_qids.tsv
 grounding/place_record_qids_llm.tsv
 grounding/place_record_qids_tier3.tsv
 grounding/place_review_queue.tsv
+# commodity linking: batches are rebuilt from grounding/commodities/items.jsonl
+grounding/commodities/batches/
+grounding/commodities/*.log
