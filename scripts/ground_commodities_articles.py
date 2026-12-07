@@ -19,6 +19,8 @@ first-pass link reached.
   python3 scripts/ground_commodities_articles.py b-batches
   python3 scripts/ground_commodities_articles.py b-run --reasoning low
   python3 scripts/ground_commodities_articles.py apply
+  python3 scripts/ground_commodities_articles.py b-regroup  # leads already in the vocabulary: match again in
+  python3 scripts/ground_commodities_articles.py b-run --only <printed names> ; then apply again  # their group
 Work files in grounding/commodities_articles/.
 """
 import argparse
@@ -196,6 +198,37 @@ def cmd_b_batches(args):
     print(f"{n} batches, {sum(len(v) for v in by_g.values())} (group, article) pairs in {len(by_g)} groups")
 
 
+def cmd_b_regroup(args):
+    """Leads whose name is already a form of a concept: step A read the article into another group, so step B
+    never saw that concept. Match those articles again, in the concept's own group."""
+    groups = concepts_by_group(args.gazetteer)
+    group_of = {c: g for g, cs in groups.items() for c in cs}
+    pool = {p["a"]: p for p in load(wdir(args) / "pool.jsonl")}
+    goods = {d["a"]: d for d in load(wdir(args) / "a_decisions.jsonl")}
+    done = {(d["group"], d["a"]) for d in load(wdir(args) / "b_decisions.jsonl")}
+    by_g = defaultdict(list)
+    for r in csv.DictReader(open(Path(args.workdir) / "commodity_new_goods.tsv"), delimiter="\t"):
+        if not r["in_vocabulary_as"]:
+            continue
+        g = group_of[r["in_vocabulary_as"].split()[0]]
+        for a in r["versions"].split("; "):
+            if (g, a) not in done and a not in {x["a"] for x in by_g[g]}:
+                p = pool[a]
+                by_g[g].append({"a": a, "headword": p["headword"], "years": p["years"], "kind": goods[a]["kind"],
+                                "goods": goods[a]["goods"], "opening": p["opening"]})
+    bdir = wdir(args) / "b_batches"
+    bdir.mkdir(exist_ok=True)
+    names = []
+    for g in sorted(by_g):
+        name = f"{g}__regroup"
+        (bdir / f"{name}.json").write_text(json.dumps(
+            {"group": g, "concepts": sorted(groups[g].values(), key=lambda c: c["label"]), "articles": by_g[g]},
+            ensure_ascii=False))
+        names.append(name)
+    print(f"{len(names)} batches, {sum(len(v) for v in by_g.values())} (group, article) pairs")
+    print("--only " + ",".join(names))
+
+
 def run(args, stage):
     from concurrent.futures import ThreadPoolExecutor
     key = os.environ.get("OPENROUTER_API_KEY") or Path(args.key_file).expanduser().read_text().strip()
@@ -260,6 +293,10 @@ def run(args, stage):
     print(dict(tot))
 
 
+# read by hand: decisions refused (group, version prefix) -> reason
+REFUSED = {("customs_residuals", "GADUS~"): "the cod genus taken as 'about' Whiting (htc:2039, fish or chalk "
+                                          "unknown) and Oil N.E.S.; a genus is a source, never the good"}
+
 LINK_COLUMNS = ["concept_id", "commodity", "relation", "conf", "group", "goods_named", "edition", "year",
                 "headword", "version", "version_chars", "ref", "article_url", "executor"]
 
@@ -274,6 +311,9 @@ def cmd_apply(args):
     rows[False] = []
     for d in load(wdir(args) / "b_decisions.jsonl"):
         p = pool[d["a"]]
+        if any(d["group"] == g and d["a"].startswith(v) for g, v in REFUSED):
+            st["refused_by_hand"] += 1
+            continue
         for l in d["links"]:
             st[f"{l['rel']}:{l['conf']}"] += 1
             for ref in p["refs"]:
@@ -290,6 +330,9 @@ def cmd_apply(args):
                         "linked_concepts": "; ".join(f"{l['concept']} {l['rel']}" for l in d["links"]),
                         "version": d["a"], "article_url": article_url(p["refs"][-1]),
                         "opening": p["opening"][:200]})
+    accepted = defaultdict(set)  # version -> concepts linked at an accepted confidence
+    for r in rows[True]:
+        accepted[r["version"]].add(r["concept_id"])
     for ok, name in ((True, "commodity_links_from_articles.tsv"), (False, "commodity_links_from_articles_review.tsv")):
         rs = sorted(rows[ok], key=lambda r: (r["concept_id"], r["relation"], r["headword"], r["year"]))
         with open(Path(args.workdir) / name, "w", newline="") as fh:
@@ -314,8 +357,12 @@ def cmd_apply(args):
         m["years"].update(r["years"].split(","))
         m["linked_concepts"].update(x for x in r["linked_concepts"].split("; ") if x)
         m["versions"].append(r["version"])
-    out = []
+    out, resolved = [], []
     for m in merged.values():
+        cid = m["in_vocabulary_as"].split()[0] if m["in_vocabulary_as"] else None
+        if cid and all(cid in accepted[a] for a in m["versions"]):
+            resolved.append(m["new_good"])  # the regroup step linked every article that names it
+            continue
         out.append({**m, "groups": "; ".join(sorted(m["groups"])), "headwords": "; ".join(sorted(m["headwords"])),
                     "years": ",".join(sorted(m["years"])), "linked_concepts": "; ".join(sorted(m["linked_concepts"])),
                     "versions": "; ".join(sorted(set(m["versions"])))})
@@ -327,7 +374,8 @@ def cmd_apply(args):
         w.writeheader()
         w.writerows(out)
     print(f"commodity_new_goods.tsv: {len(out)} goods named ({sum(1 for r in out if r['in_vocabulary_as'])} "
-          f"already in the gazetteer under that name), from {len(new)} (group, article) rows")
+          f"already in the gazetteer under that name), from {len(new)} (group, article) rows; "
+          f"{len(resolved)} names left out, linked to their concept by the regroup step: {sorted(resolved)}")
     print(dict(sorted(st.items())))
 
 
@@ -340,7 +388,7 @@ def cmd_status(args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["pool", "a-batches", "a-run", "b-batches", "b-run", "apply", "status"])
+    ap.add_argument("cmd", choices=["pool", "a-batches", "a-run", "b-batches", "b-regroup", "b-run", "apply", "status"])
     ap.add_argument("--workdir", default=str(ROOT / "grounding"))
     ap.add_argument("--gazetteer", default=str(GAZ))
     ap.add_argument("--sample", type=int, default=0)
@@ -355,7 +403,7 @@ def main():
     ap.add_argument("--accept", default="high,medium")
     args = ap.parse_args()
     {"pool": cmd_pool, "a-batches": cmd_a_batches, "b-batches": cmd_b_batches, "apply": cmd_apply,
-     "status": cmd_status, "a-run": lambda a: run(a, "a"), "b-run": lambda a: run(a, "b")}[args.cmd](args)
+     "status": cmd_status, "b-regroup": cmd_b_regroup, "a-run": lambda a: run(a, "a"), "b-run": lambda a: run(a, "b")}[args.cmd](args)
 
 
 if __name__ == "__main__":

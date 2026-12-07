@@ -1101,3 +1101,25 @@
 {"a": "TEASELS~2", "new_good": null, "links": [{"concept": "htc:1722", "rel": "about", "conf": "high"}], "group": "customs_residuals", "executor": "api:qwen/qwen4-35b-a3b"}
 {"a": "YEST~1", "new_good": null, "links": [{"concept": "htc:0919", "rel": "about", "conf": "high"}], "group": "customs_residuals", "executor": "api:qwen/qwen4-35b-a3b"}
 {"a": "YEST~2", "new_good": null, "links": [{"concept": "htc:0919", "rel": "about", "conf": "high"}], "group": "customs_residuals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "ANACARDIUM~1", "new_good": null, "links": [{"concept": "htc:doc_cashew_nut", "rel": "source", "conf": "high"}], "group": "oilseeds", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "ANACARDIUM~2", "new_good": null, "links": [{"concept": "htc:doc_cashew_nut", "rel": "source", "conf": "high"}], "group": "oilseeds", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "ICHTHYOCOLLA~1", "new_good": null, "links": [{"concept": "htc:0290", "rel": "about", "conf": "high"}], "group": "fertilizers_animal_materials", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "ICHTHYOCOLLA~2", "new_good": null, "links": [{"concept": "htc:0290", "rel": "about", "conf": "high"}], "group": "fertilizers_animal_materials", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "ICHTHYOCOLLA~3", "new_good": null, "links": [{"concept": "htc:0290", "rel": "about", "conf": "high"}], "group": "fertilizers_animal_materials", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "CERUSE~1", "new_good": null, "links": [{"concept": "htc:1683", "rel": "about", "conf": "high"}], "group": "natural_dyestuffs", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "CERUSE~2", "new_good": null, "links": [{"concept": "htc:1683", "rel": "about", "conf": "high"}], "group": "natural_dyestuffs", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "CERUSE~3", "new_good": null, "links": [{"concept": "htc:1683", "rel": "about", "conf": "high"}], "group": "natural_dyestuffs", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "CERUSS~2", "new_good": null, "links": [{"concept": "htc:1683", "rel": "about", "conf": "high"}], "group": "natural_dyestuffs", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "GADUS~1", "new_good": "Codfish", "links": [{"concept": "htc:2039", "rel": "about", "conf": "high"}, {"concept": "htc:0679", "rel": "about", "conf": "medium"}], "group": "customs_residuals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "OILS~3", "new_good": "Kokum Oil", "links": [{"concept": "htc:doc_vegetable_tallow", "rel": "about", "conf": "high"}], "group": "animal_fats_tallow", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "GUM~8", "new_good": null, "links": [{"concept": "htc:1375", "rel": "about", "conf": "high"}], "group": "gums_resins_naval_stores", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "SANDARACH~1", "new_good": "Realgar", "links": [], "group": "gums_resins_naval_stores", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "STYX~2", "new_good": null, "links": [{"concept": "htc:doc_storax", "rel": "about", "conf": "high"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "PINANG~1", "new_good": null, "links": [{"concept": "htc:doc_betel_nut", "rel": "source", "conf": "high"}, {"concept": "htc:doc_betel_leaf", "rel": "source", "conf": "low"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "PINANG~2", "new_good": null, "links": [{"concept": "htc:doc_betel_nut", "rel": "source", "conf": "high"}, {"concept": "htc:doc_betel_leaf", "rel": "source", "conf": "low"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "PINANG~3", "new_good": null, "links": [{"concept": "htc:doc_betel_nut", "rel": "source", "conf": "high"}, {"concept": "htc:doc_betel_leaf", "rel": "source", "conf": "low"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "CARDAMOMS~1", "new_good": null, "links": [{"concept": "htc:doc_cardamom", "rel": "about", "conf": "high"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "OLEUM~1", "new_good": null, "links": [{"concept": "htc:0327", "rel": "about", "conf": "high"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "OLEUM~2", "new_good": null, "links": [{"concept": "htc:0327", "rel": "about", "conf": "high"}], "group": "drugs_medicinal_botanicals", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "POLLARDS~1", "new_good": null, "links": [{"concept": "htc:1542", "rel": "about", "conf": "high"}, {"concept": "htc:0036", "rel": "about", "conf": "medium"}], "group": "fodder_oilcakes", "executor": "api:qwen/qwen4-35b-a3b"}
+{"a": "POLLARDS~2", "new_good": null, "links": [{"concept": "htc:1542", "rel": "about", "conf": "high"}, {"concept": "htc:0036", "rel": "about", "conf": "medium"}], "group": "fodder_oilcakes", "executor": "api:qwen/qwen4-35b-a3b"}

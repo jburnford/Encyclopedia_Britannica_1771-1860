@@ -294,25 +294,32 @@ pairs, 62 batches) are matched against that group's concepts only, with the rela
 with no concept that is the same good is named in `new_good`. Relations given: about 325 high / 139 medium / 35
 low; broader 38 / 210 / 198; narrower 154 / 169 / 119; source 194 / 42 / 37.
 
+**Regroup.** A good step A named whose name is already a form of a concept (Myrrh, Storax, Isinglass) had been
+read into another group, so step B never saw that concept. `b-regroup` matches those articles again in the
+concept's own group (22 group–article pairs, US$ 0.002): all linked to the named concept except SANDARACH (the
+vocabulary's Sandarac is the resin, the article's the mineral, rightly left) and GADUS, the cod genus taken as
+"about" Whiting, refused by hand in the script (`REFUSED`). STYX~2 (1797) is linked to Storax: the record filed
+under STYX is a passage on "this fragrant resin", a slip of the article data. A lead whose every article is now
+linked to its concept leaves the leads list.
+
 **Results.** `commodity_links_from_articles.tsv` (high and medium, same columns as `commodity_links.tsv` plus the
-group and the goods step A named): **2,369 rows, 817 versions, 346 concepts, 69 of them not reached by the first
-pass** (1,923 concepts reached by either). Low: `commodity_links_from_articles_review.tsv`, 799 rows. A random
+group and the goods step A named): **2,408 rows, 831 versions, 356 concepts, 69 of them not reached by the first
+pass** (1,923 concepts reached by either). Low: `commodity_links_from_articles_review.tsv`, 804 rows. A random
 reading of 30 links found them right (KERSEY → Woollen Manufactures Cloths, narrower; MUSCADINE → Wine, narrower;
 ADATAIS → Piece Goods of India Muslin; AMBERGREASE → Ambergris; SANDARACH → Realgar, the old name of the mineral;
 MALALEUCA → Cajeput Oil, source).
 
-`commodity_new_goods.tsv` lists the goods the model found no concept for, one row per name (261 names from 619
-group–article rows), with the headwords, editions, versions and any concepts it linked as broader. It is a list of
+`commodity_new_goods.tsv` lists the goods the model found no concept for, one row per name (241 names from 621
+group–article rows, after the regroup), with the headwords, editions, versions and any concepts it linked as broader. It is a list of
 leads for the vocabulary, mostly period sorts of cloth (batiste, cassimeres, rateen, abrokani), drugs and earths
-(Terra Lemnia, elaterium), drinks (usquebaugh, rack, stum) and minerals (corundum). 22 names are already in the
-gazetteer (`in_vocabulary_as`): step A put those articles in another group (Myrrh, Storax, Isinglass), so step B
-never saw the concept; a rerun in the right group would link them. Other names will be in the vocabulary under
-another spelling (Areca Nuts as Betel Nut). Read it before adding anything.
+(Terra Lemnia, elaterium), drinks (usquebaugh, rack, stum) and minerals (corundum). Two names are still marked
+`in_vocabulary_as`, both rightly unlinked (Whiting, Sandarach; see Regroup). Other names will be in the
+vocabulary under another spelling. Read it before adding anything.
 
-Spend for the second pass: US$ 0.60 (pilots included).
+Spend for the second pass: US$ 0.60 (pilots and regroup included).
 
 **In git (second pass):** the script; `commodities_articles/pool.jsonl` (versions with refs and openings),
 `a_decisions.jsonl`, `b_decisions.jsonl` (keyed by version id, and group for B), the bare-groups pilot,
 `usage.jsonl`; the three TSVs. Batches and logs are ignored. Rebuild with `pool`, `a-batches`, `a-run`,
-`b-batches`, `b-run`, `apply`; `pool` must see the same article data and first-pass links, because version ids
+`b-batches`, `b-run`, `apply`, then `b-regroup`, `b-run --only …`, `apply`; `pool` must see the same article data and first-pass links, because version ids
 follow the records of each lineage.
