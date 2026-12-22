@@ -1,0 +1,1871 @@
+{
+ "pointers": {
+  "ABBEYBOYLE": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "BOYLE",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:671",
+     "vol": 4,
+     "page": 356,
+     "mentions": 1,
+     "chars": 1054
+    }
+   ],
+   "eighth_pointed_to": "BOYLE"
+  },
+  "ABELLINUM": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "AVELLINO",
+     "ref": "ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl:46",
+     "vol": 3,
+     "page": 53,
+     "mentions": 2,
+     "chars": 1510
+    }
+   ],
+   "eighth_pointed_to": "AVELLINO"
+  },
+  "ADELME": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ALDHELM",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:1006",
+     "vol": 1,
+     "page": 535,
+     "mentions": 15,
+     "chars": 9352
+    }
+   ],
+   "eighth_pointed_to": "ALDHELM"
+  },
+  "ADRAZZO": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "AJACCIO",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:811",
+     "vol": 1,
+     "page": 451,
+     "mentions": 2,
+     "chars": 2006
+    }
+   ],
+   "eighth_pointed_to": "AJACCIO"
+  },
+  "AILESURY": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "AYLESBURY",
+     "ref": "ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl:109",
+     "vol": 3,
+     "page": 72,
+     "mentions": 2,
+     "chars": 2987
+    }
+   ],
+   "eighth_pointed_to": "AYLESBURY"
+  },
+  "ALIMENTARY": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ALIMENTARY CANAL",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:1149",
+     "vol": 1,
+     "page": 663,
+     "mentions": 18,
+     "chars": 50478
+    }
+   ],
+   "eighth_pointed_to": "ANATOMY"
+  },
+  "ALMAZARRON": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "MAZARRÓN",
+     "ref": "ED11_ed11_v17_LORDCHAMBERL-MECKLENBURG_ed11v17.jsonl:1473",
+     "vol": 17,
+     "page": 941,
+     "mentions": 1,
+     "chars": 562
+    }
+   ],
+   "eighth_pointed_to": "MAZARRON"
+  },
+  "ALTORF": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ALTDORF",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:1321",
+     "vol": 1,
+     "page": 763,
+     "mentions": 1,
+     "chars": 1668
+    }
+   ],
+   "eighth_pointed_to": "ALTDORF"
+  },
+  "ALZIRA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ALCIRA",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:978",
+     "vol": 1,
+     "page": 523,
+     "mentions": 2,
+     "chars": 466
+    }
+   ],
+   "eighth_pointed_to": "ALCIRA"
+  },
+  "AMBRESBURY": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "AMESBURY",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:1470",
+     "vol": 1,
+     "page": 851,
+     "mentions": 3,
+     "chars": 2369
+    }
+   ],
+   "eighth_pointed_to": "AMESBURY"
+  },
+  "ARMILLARY": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ARMILLA",
+     "ref": "ED11_ed11_v02_ANDROS-AUSTRIA_ed11v02.jsonl:715",
+     "vol": 2,
+     "page": 575,
+     "mentions": 8,
+     "chars": 2758
+    }
+   ],
+   "eighth_pointed_to": "GEOGRAPHY"
+  },
+  "BALLENDEN": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "BELLENDEN (BALLANTYNE or BANNATYNE), JOHN",
+     "ref": "ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl:1275",
+     "vol": 3,
+     "page": 698,
+     "mentions": 2,
+     "chars": 2360
+    }
+   ],
+   "eighth_pointed_to": "BELLENDEN"
+  },
+  "BALSOVER": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "BOLSOVER",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:332",
+     "vol": 4,
+     "page": 179,
+     "mentions": 1,
+     "chars": 805
+    }
+   ],
+   "eighth_pointed_to": "BOLSOVER"
+  },
+  "CAFFA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "THEODOSIA",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:877",
+     "vol": 26,
+     "page": 769,
+     "mentions": 3,
+     "chars": 3906
+    }
+   ],
+   "eighth_pointed_to": "KAFFA"
+  },
+  "CARNAUL": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "KURNOOL",
+     "ref": "ED11_ed11_v15_ITALY-KYSHTYM_ed11v15.jsonl:1563",
+     "vol": 15,
+     "page": 952,
+     "mentions": 2,
+     "chars": 2489
+    }
+   ],
+   "eighth_pointed_to": "KURNOOL"
+  },
+  "CERIGO": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "CYTHERA",
+     "ref": "ED11_ed11_v07_CONSTANTINEP-DEMIDOV_ed11v07.jsonl:964",
+     "vol": 7,
+     "page": 709,
+     "mentions": 1,
+     "chars": 3104
+    }
+   ],
+   "eighth_pointed_to": "IONIANISLANDS"
+  },
+  "CORVORANT": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "CORMORANT",
+     "ref": "ED11_ed11_v07_CONSTANTINEP-DEMIDOV_ed11v07.jsonl:203",
+     "vol": 7,
+     "page": 161,
+     "mentions": 9,
+     "chars": 5624
+    }
+   ],
+   "eighth_pointed_to": "ORNITHOLOGY"
+  },
+  "COULAN": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "QUILON",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:953",
+     "vol": 22,
+     "page": 751,
+     "mentions": 3,
+     "chars": 1182
+    }
+   ],
+   "eighth_pointed_to": "QUILON"
+  },
+  "CYDER": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "CIDER",
+     "ref": "ED11_ed11_v06_CHATELET-CONSTANTINE_ed11v06.jsonl:420",
+     "vol": 6,
+     "page": 362,
+     "mentions": 14,
+     "chars": 11812
+    }
+   ],
+   "eighth_pointed_to": "CIDER"
+  },
+  "DIADEM": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "CROWN and CORONET",
+     "ref": "ED11_ed11_v07_CONSTANTINEP-DEMIDOV_ed11v07.jsonl:713",
+     "vol": 7,
+     "page": 515,
+     "mentions": 12,
+     "chars": 21915
+    }
+   ],
+   "eighth_pointed_to": "CROWN"
+  },
+  "DREDGING": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "DREDGE AND DREDGING",
+     "ref": "ED11_ed11_v08_DEMIJOHN-EDWARD_ed11v08.jsonl:780",
+     "vol": 8,
+     "page": 562,
+     "mentions": 411,
+     "chars": 104495
+    }
+   ],
+   "eighth_pointed_to": "NAVIGATION"
+  },
+  "ESQUIMAUX": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ESKIMO",
+     "ref": "ED11_ed11_v09_EDWARDESSIRH-EVANGELICALA_ed11v09.jsonl:601",
+     "vol": 9,
+     "page": 769,
+     "mentions": 43,
+     "chars": 15862
+    }
+   ],
+   "eighth_pointed_to": "AMERICA"
+  },
+  "FISHING": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "FISHERIES",
+     "ref": "ED11_ed11_v10_EVANGELICALC-FRANCISJOSEP_ed11v10.jsonl:670",
+     "vol": 10,
+     "page": 429,
+     "mentions": 200,
+     "chars": 39735
+    }
+   ],
+   "eighth_pointed_to": "ANGLING"
+  },
+  "GLENDALAGH": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "GLENDALOUGH, VALE OF",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:192",
+     "vol": 12,
+     "page": 120,
+     "mentions": 1,
+     "chars": 2942
+    }
+   ],
+   "eighth_pointed_to": "WICKLOW"
+  },
+  "GOTHARD": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ST GOTTHARD PASS",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:23",
+     "vol": 24,
+     "page": 6,
+     "mentions": 3,
+     "chars": 1930
+    }
+   ],
+   "eighth_pointed_to": "ALPS"
+  },
+  "ILERDA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "LÉRIDA",
+     "ref": "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:829",
+     "vol": 16,
+     "page": 483,
+     "mentions": 1,
+     "chars": 3100
+    }
+   ],
+   "eighth_pointed_to": "LERIDA"
+  },
+  "INSECTS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "HEXAPODA",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:676",
+     "vol": 13,
+     "page": 418,
+     "mentions": 197,
+     "chars": 143077
+    }
+   ],
+   "eighth_pointed_to": "ENTOMOLOGY"
+  },
+  "JUDEA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "JUDAEA",
+     "ref": "ED11_ed11_v15_ITALY-KYSHTYM_ed11v15.jsonl:577",
+     "vol": 15,
+     "page": 535,
+     "mentions": 6,
+     "chars": 734
+    }
+   ],
+   "eighth_pointed_to": "PALESTINE"
+  },
+  "LACEDEMON": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "LACEDAEMON",
+     "ref": "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:49",
+     "vol": 16,
+     "page": 48,
+     "mentions": 2,
+     "chars": 558
+    }
+   ],
+   "eighth_pointed_to": "SPARTA"
+  },
+  "LEANDER": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "HERO AND LEANDER",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:589",
+     "vol": 13,
+     "page": 378,
+     "mentions": 7,
+     "chars": 1286
+    }
+   ],
+   "eighth_pointed_to": "HERO"
+  },
+  "LIBANUS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "LEBANON",
+     "ref": "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:586",
+     "vol": 16,
+     "page": 346,
+     "mentions": 11,
+     "chars": 27827
+    }
+   ],
+   "eighth_pointed_to": "SYRIA"
+  },
+  "LORDS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PARLIAMENT",
+     "ref": "ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl:981",
+     "vol": 20,
+     "page": 835,
+     "mentions": 65,
+     "chars": 135601
+    }
+   ],
+   "eighth_pointed_to": "PARLIAMENT"
+  },
+  "MOGULS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "MOGUL",
+     "ref": "ED11_ed11_v18_MEDAL-MUMPS_ed11v18.jsonl:730",
+     "vol": 18,
+     "page": 646,
+     "mentions": 3,
+     "chars": 407
+    }
+   ],
+   "eighth_pointed_to": "ASIA"
+  },
+  "NANGASAKI": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "NAGASAKI",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:203",
+     "vol": 19,
+     "page": 151,
+     "mentions": 3,
+     "chars": 2790
+    }
+   ],
+   "eighth_pointed_to": "NAGASAKI"
+  },
+  "NERVES": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "NERVE",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:503",
+     "vol": 19,
+     "page": 394,
+     "mentions": 223,
+     "chars": 40909
+    }
+   ],
+   "eighth_pointed_to": "ANATOMY"
+  },
+  "OTAHEITE": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "TAHITI",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:355",
+     "vol": 26,
+     "page": 356,
+     "mentions": 6,
+     "chars": 17198
+    }
+   ],
+   "eighth_pointed_to": "TAHITI"
+  },
+  "PAPPUS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "PAPPUS OF ALEXANDRIA",
+     "ref": "ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl:879",
+     "vol": 20,
+     "page": 740,
+     "mentions": 7,
+     "chars": 12008
+    }
+   ],
+   "eighth_pointed_to": "GEOMETRY"
+  },
+  "PHAEBUS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "PHOEBUS",
+     "ref": "ED11_ed11_v21_PAYNEPETER-POLKLEONIDAS_ed11v21.jsonl:585",
+     "vol": 21,
+     "page": 449,
+     "mentions": 1,
+     "chars": 230
+    }
+   ],
+   "eighth_pointed_to": "APOLLO"
+  },
+  "PLAYHOUSE": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "THEATRE",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:841",
+     "vol": 26,
+     "page": 729,
+     "mentions": 1,
+     "chars": 90570
+    }
+   ],
+   "eighth_pointed_to": "THEATRE"
+  },
+  "POTASH": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "POTASSIUM",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:286",
+     "vol": 22,
+     "page": 197,
+     "mentions": 45,
+     "chars": 32042
+    }
+   ],
+   "eighth_pointed_to": "CHEMISTRY"
+  },
+  "POULTRY": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "POULTRY AND POULTRY-FARMING",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:327",
+     "vol": 22,
+     "page": 213,
+     "mentions": 60,
+     "chars": 68282
+    }
+   ],
+   "eighth_pointed_to": "AGRICULTURE"
+  },
+  "PREDICATE": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "PREDICATION",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:407",
+     "vol": 22,
+     "page": 276,
+     "mentions": 11,
+     "chars": 1684
+    }
+   ],
+   "eighth_pointed_to": "LOGIC"
+  },
+  "QUEUE": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "QUEUE or CUE",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:938",
+     "vol": 22,
+     "page": 745,
+     "mentions": 4,
+     "chars": 1761
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "REFLECTION": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "REFLECTION OF LIGHT",
+     "ref": "ED11_ed11_v23_REFECTORY-STEANNEDEBEA_ed11v23.jsonl:3",
+     "vol": 23,
+     "page": 2,
+     "mentions": 24,
+     "chars": 15379
+    }
+   ],
+   "eighth_pointed_to": "OPTICS"
+  },
+  "ROSICRUCIANS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "ROSICRUCIANISM",
+     "ref": "ED11_ed11_v23_REFECTORY-STEANNEDEBEA_ed11v23.jsonl:756",
+     "vol": 23,
+     "page": 737,
+     "mentions": 11,
+     "chars": 4465
+    }
+   ],
+   "eighth_pointed_to": "MYSTICISM"
+  },
+  "SALOP": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SHROPSHIRE",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:1504",
+     "vol": 24,
+     "page": 1020,
+     "mentions": 8,
+     "chars": 26074
+    }
+   ],
+   "eighth_pointed_to": "SHROPSHIRE"
+  },
+  "SIGNALS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SIGNAL",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:71",
+     "vol": 25,
+     "page": 70,
+     "mentions": 10,
+     "chars": 60621
+    }
+   ],
+   "eighth_pointed_to": "SEAMANSHIP"
+  },
+  "SIWAH": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SIWA",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:230",
+     "vol": 25,
+     "page": 163,
+     "mentions": 13,
+     "chars": 3313
+    }
+   ],
+   "eighth_pointed_to": "AMMON"
+  },
+  "SLESWICK": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SCHLESWIG",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:704",
+     "vol": 24,
+     "page": 334,
+     "mentions": 8,
+     "chars": 2496
+    }
+   ],
+   "eighth_pointed_to": "SCHLESWIG"
+  },
+  "SODA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SODIUM",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:438",
+     "vol": 25,
+     "page": 340,
+     "mentions": 38,
+     "chars": 21328
+    }
+   ],
+   "eighth_pointed_to": "CHEMISTRY"
+  },
+  "SODOM": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SODOM AND GOMORRAH",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:439",
+     "vol": 25,
+     "page": 342,
+     "mentions": 3,
+     "chars": 1688
+    }
+   ],
+   "eighth_pointed_to": "PALESTINE"
+  },
+  "SOUDAN": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SUDAN",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:11",
+     "vol": 26,
+     "page": 9,
+     "mentions": 4,
+     "chars": 92510
+    }
+   ],
+   "eighth_pointed_to": "NIGERIA"
+  },
+  "SPECIFIC": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "DENSITY",
+     "ref": "ED11_ed11_v08_DEMIJOHN-EDWARD_ed11v08.jsonl:51",
+     "vol": 8,
+     "page": 46,
+     "mentions": 9,
+     "chars": 38247
+    }
+   ],
+   "eighth_pointed_to": "HYDRODYNAMICS"
+  },
+  "SUPPER": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "EUCHARIST",
+     "ref": "ED11_ed11_v09_EDWARDESSIRH-EVANGELICALA_ed11v09.jsonl:706",
+     "vol": 9,
+     "page": 868,
+     "mentions": 13,
+     "chars": 79599
+    }
+   ],
+   "eighth_pointed_to": "THEOLOGY"
+  },
+  "TESTAMENT": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "WILL",
+     "ref": "ED11_ed11_v28_VETCH-ZYMOTICDISEA_ed11v28.jsonl:1008",
+     "vol": 28,
+     "page": 654,
+     "mentions": 80,
+     "chars": 41438
+    }
+   ],
+   "eighth_pointed_to": "WILLS"
+  },
+  "THEOSOPHISTS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "THEOSOPHY",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:893",
+     "vol": 26,
+     "page": 788,
+     "mentions": 50,
+     "chars": 29325
+    }
+   ],
+   "eighth_pointed_to": "MYSTICISM"
+  },
+  "TINTERN": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "TINTERN ABBEY",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:1162",
+     "vol": 26,
+     "page": 1001,
+     "mentions": 2,
+     "chars": 717
+    }
+   ],
+   "eighth_pointed_to": "MONMOUTH"
+  },
+  "TORIES": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "WHIG AND TORY",
+     "ref": "ED11_ed11_v28_VETCH-ZYMOTICDISEA_ed11v28.jsonl:878",
+     "vol": 28,
+     "page": 588,
+     "mentions": 9,
+     "chars": 7163
+    }
+   ],
+   "eighth_pointed_to": "ENGLAND"
+  },
+  "TRANSMIGRATION": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "METEMPSYCHOSIS",
+     "ref": "ED11_ed11_v18_MEDAL-MUMPS_ed11v18.jsonl:323",
+     "vol": 18,
+     "page": 259,
+     "mentions": 5,
+     "chars": 9900
+    }
+   ],
+   "eighth_pointed_to": "METEMPSYCHOSIS"
+  },
+  "TROUBADOURS": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "TROUBADOUR",
+     "ref": "ED11_ed11_v27_TONALITE-VESUVIUS_ed11v27.jsonl:363",
+     "vol": 27,
+     "page": 308,
+     "mentions": 66,
+     "chars": 27825
+    }
+   ],
+   "eighth_pointed_to": "POETRY"
+  },
+  "TYROL": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "TIROL",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:1186",
+     "vol": 26,
+     "page": 1010,
+     "mentions": 9,
+     "chars": 13633
+    }
+   ],
+   "eighth_pointed_to": "AUSTRIA"
+  },
+  "VALETTA": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "VALLETTA",
+     "ref": "ED11_ed11_v27_TONALITE-VESUVIUS_ed11v27.jsonl:847",
+     "vol": 27,
+     "page": 863,
+     "mentions": 4,
+     "chars": 4216
+    }
+   ],
+   "eighth_pointed_to": "MALTA"
+  },
+  "ZETLAND": {
+   "kind": "own",
+   "to": [
+    {
+     "headword": "SHETLAND",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:1382",
+     "vol": 24,
+     "page": 853,
+     "mentions": 2,
+     "chars": 22366
+    }
+   ],
+   "eighth_pointed_to": "SHETLAND"
+  },
+  "ADVOWEE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ADVOWSON",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:510",
+     "vol": 1,
+     "page": 242,
+     "mentions": 22,
+     "chars": 10830
+    }
+   ],
+   "eighth_pointed_to": "ADVOCATE"
+  },
+  "BRIDGETOWN": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BARBADOS",
+     "ref": "ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl:595",
+     "vol": 3,
+     "page": 380,
+     "mentions": 2,
+     "chars": 11774
+    }
+   ],
+   "eighth_pointed_to": "BARBADOS"
+  },
+  "BULAC": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "CAIRO",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:1686",
+     "vol": 4,
+     "page": 953,
+     "mentions": 7,
+     "chars": 32102
+    }
+   ],
+   "eighth_pointed_to": "CAIRO"
+  },
+  "CALIPPIC": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "CALENDAR",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:1749",
+     "vol": 4,
+     "page": 987,
+     "mentions": 5,
+     "chars": 125994
+    }
+   ],
+   "eighth_pointed_to": "CALENDAR"
+  },
+  "CAMROOP": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ASSAM",
+     "ref": "ED11_ed11_v02_ANDROS-AUSTRIA_ed11v02.jsonl:975",
+     "vol": 2,
+     "page": 770,
+     "mentions": 5,
+     "chars": 38596
+    }
+   ],
+   "eighth_pointed_to": "ASSAM"
+  },
+  "CLYTEMNESTRA": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "AGAMEMNON",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:620",
+     "vol": 1,
+     "page": 363,
+     "mentions": 4,
+     "chars": 3962
+    }
+   ],
+   "eighth_pointed_to": "AGAMEMNON"
+  },
+  "COCCOLITE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "DIOPSIDE",
+     "ref": "ED11_ed11_v08_DEMIJOHN-EDWARD_ed11v08.jsonl:410",
+     "vol": 8,
+     "page": 288,
+     "mentions": 1,
+     "chars": 2645
+    }
+   ],
+   "eighth_pointed_to": "MINERALOGY"
+  },
+  "COMBAT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "DUEL",
+     "ref": "ED11_ed11_v08_DEMIJOHN-EDWARD_ed11v08.jsonl:897",
+     "vol": 8,
+     "page": 638,
+     "mentions": 12,
+     "chars": 39872
+    }
+   ],
+   "eighth_pointed_to": "BATTLE"
+  },
+  "CONSCIOUSNESS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PSYCHOLOGY",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:687",
+     "vol": 22,
+     "page": 547,
+     "mentions": 211,
+     "chars": 533321
+    }
+   ],
+   "eighth_pointed_to": "METAPHYSICS"
+  },
+  "CORYZA": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "CATARRH",
+     "ref": "ED11_ed11_v05_CALHOUNJOHNC-CHATELAINE_ed11v05.jsonl:736",
+     "vol": 5,
+     "page": 504,
+     "mentions": 1,
+     "chars": 2570
+    }
+   ],
+   "eighth_pointed_to": "CATARRH"
+  },
+  "DOMINANT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HARMONY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:0",
+     "vol": 13,
+     "page": 1,
+     "mentions": 84,
+     "chars": 70978
+    }
+   ],
+   "eighth_pointed_to": "MUSIC"
+  },
+  "FIN": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ICHTHYOLOGY",
+     "ref": "ED11_ed11_v14_HUSBAND-ITALIC_ed11v14.jsonl:173",
+     "vol": 14,
+     "page": 243,
+     "mentions": 104,
+     "chars": 211399
+    }
+   ],
+   "eighth_pointed_to": "ICHTHYOLOGY"
+  },
+  "FRACTURE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BONE",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:367",
+     "vol": 4,
+     "page": 200,
+     "mentions": 36,
+     "chars": 20686
+    }
+   ],
+   "eighth_pointed_to": "SURGERY"
+  },
+  "FUNDAMENTAL": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HARMONY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:0",
+     "vol": 13,
+     "page": 1,
+     "mentions": 2,
+     "chars": 70978
+    }
+   ],
+   "eighth_pointed_to": "MUSIC"
+  },
+  "GARDENING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HORTICULTURE",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:1151",
+     "vol": 13,
+     "page": 741,
+     "mentions": 330,
+     "chars": 375216
+    }
+   ],
+   "eighth_pointed_to": "HORTICULTURE"
+  },
+  "GENDER": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 13,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "GERMINATION": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PLANTS",
+     "ref": "ED11_ed11_v21_PAYNEPETER-POLKLEONIDAS_ed11v21.jsonl:899",
+     "vol": 21,
+     "page": 728,
+     "mentions": 10,
+     "chars": 529704
+    }
+   ],
+   "eighth_pointed_to": "BOTANY"
+  },
+  "GRAFTING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HORTICULTURE",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:1151",
+     "vol": 13,
+     "page": 741,
+     "mentions": 38,
+     "chars": 375216
+    }
+   ],
+   "eighth_pointed_to": "BOTANY"
+  },
+  "HELLAS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GREECE",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:726",
+     "vol": 12,
+     "page": 425,
+     "mentions": 11,
+     "chars": 406347
+    }
+   ],
+   "eighth_pointed_to": "GREECE"
+  },
+  "HISPANIA": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "SPAIN",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:643",
+     "vol": 25,
+     "page": 527,
+     "mentions": 1,
+     "chars": 583092
+    }
+   ],
+   "eighth_pointed_to": "SPAIN"
+  },
+  "IDES": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "CALENDAR",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:1749",
+     "vol": 4,
+     "page": 987,
+     "mentions": 12,
+     "chars": 125994
+    }
+   ],
+   "eighth_pointed_to": "CALENDAR"
+  },
+  "INLAND": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "CANAL",
+     "ref": "ED11_ed11_v05_CALHOUNJOHNC-CHATELAINE_ed11v05.jsonl:183",
+     "vol": 5,
+     "page": 168,
+     "mentions": 6,
+     "chars": 30393
+    }
+   ],
+   "eighth_pointed_to": "NAVIGATION"
+  },
+  "JUDAS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "MACCABEES",
+     "ref": "ED11_ed11_v17_LORDCHAMBERL-MECKLENBURG_ed11v17.jsonl:383",
+     "vol": 17,
+     "page": 197,
+     "mentions": 10,
+     "chars": 11931
+    }
+   ],
+   "eighth_pointed_to": "JEWS"
+  },
+  "MORESQUE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ARABESQUE",
+     "ref": "ED11_ed11_v02_ANDROS-AUSTRIA_ed11v02.jsonl:428",
+     "vol": 2,
+     "page": 253,
+     "mentions": 2,
+     "chars": 6987
+    }
+   ],
+   "eighth_pointed_to": "ARABESQUE"
+  },
+  "NEREIDS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "NEREUS",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:497",
+     "vol": 19,
+     "page": 388,
+     "mentions": 3,
+     "chars": 1083
+    }
+   ],
+   "eighth_pointed_to": "NYMPHS"
+  },
+  "NIPHON": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "JAPAN",
+     "ref": "ED11_ed11_v15_ITALY-KYSHTYM_ed11v15.jsonl:179",
+     "vol": 15,
+     "page": 156,
+     "mentions": 15,
+     "chars": 1121857
+    }
+   ],
+   "eighth_pointed_to": "JAPAN"
+  },
+  "NORTHWEST": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "POLAR REGIONS",
+     "ref": "ED11_ed11_v21_PAYNEPETER-POLKLEONIDAS_ed11v21.jsonl:1047",
+     "vol": 21,
+     "page": 938,
+     "mentions": 15,
+     "chars": 283431
+    },
+    {
+     "headword": "NORTH-WEST TERRITORIES",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:987",
+     "vol": 19,
+     "page": 796,
+     "mentions": 2,
+     "chars": 2958
+    }
+   ],
+   "eighth_pointed_to": "POLARREGIONS"
+  },
+  "PASIPHAE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "MINOS",
+     "ref": "ED11_ed11_v18_MEDAL-MUMPS_ed11v18.jsonl:591",
+     "vol": 18,
+     "page": 554,
+     "mentions": 2,
+     "chars": 3418
+    }
+   ],
+   "eighth_pointed_to": "MINOS"
+  },
+  "PASSANT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 9,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "PERPENDICULAR": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GEOMETRY",
+     "ref": "ED11_ed11_v11_FRANCISCANS-GIBSONWILLIA_ed11v11.jsonl:777",
+     "vol": 11,
+     "page": 675,
+     "mentions": 189,
+     "chars": 556255
+    }
+   ],
+   "eighth_pointed_to": "GEOMETRY"
+  },
+  "PETALISM": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "OSTRACISM",
+     "ref": "ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl:473",
+     "vol": 20,
+     "page": 360,
+     "mentions": 1,
+     "chars": 6779
+    }
+   ],
+   "eighth_pointed_to": "OSTRACISM"
+  },
+  "PICTS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "SCOTLAND",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:842",
+     "vol": 24,
+     "page": 412,
+     "mentions": 21,
+     "chars": 430524
+    }
+   ],
+   "eighth_pointed_to": "CALEDONIA"
+  },
+  "PICTURE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PAINTING",
+     "ref": "ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl:673",
+     "vol": 20,
+     "page": 459,
+     "mentions": 246,
+     "chars": 506913
+    }
+   ],
+   "eighth_pointed_to": "PAINTING"
+  },
+  "PINCHBECK": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BRASS",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:786",
+     "vol": 4,
+     "page": 433,
+     "mentions": 2,
+     "chars": 3843
+    }
+   ],
+   "eighth_pointed_to": "BRASS"
+  },
+  "POLEMARCHUS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ARCHON",
+     "ref": "ED11_ed11_v02_ANDROS-AUSTRIA_ed11v02.jsonl:559",
+     "vol": 2,
+     "page": 444,
+     "mentions": 8,
+     "chars": 12652
+    }
+   ],
+   "eighth_pointed_to": "ARCHON"
+  },
+  "POLICY": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "INSURANCE",
+     "ref": "ED11_ed11_v14_HUSBAND-ITALIC_ed11v14.jsonl:455",
+     "vol": 14,
+     "page": 656,
+     "mentions": 184,
+     "chars": 227820
+    }
+   ],
+   "eighth_pointed_to": "INSURANCE"
+  },
+  "POLITICAL": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "STATISTICS",
+     "ref": "ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl:906",
+     "vol": 25,
+     "page": 806,
+     "mentions": 6,
+     "chars": 45670
+    }
+   ],
+   "eighth_pointed_to": "INSURANCE"
+  },
+  "POLLEN": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "POLLINATION",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:6",
+     "vol": 22,
+     "page": 2,
+     "mentions": 36,
+     "chars": 20638
+    }
+   ],
+   "eighth_pointed_to": "BOTANY"
+  },
+  "PREPOSITION": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 7,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "PRETERITE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 2,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "PRONOUN": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 15,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "PROPONTIS": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "MARMORA, SEA OF",
+     "ref": "ED11_ed11_v17_LORDCHAMBERL-MECKLENBURG_ed11v17.jsonl:1119",
+     "vol": 17,
+     "page": 745,
+     "mentions": 1,
+     "chars": 888
+    }
+   ],
+   "eighth_pointed_to": "MARMORA"
+  },
+  "PUTREFACTION": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "FERMENTATION",
+     "ref": "ED11_ed11_v10_EVANGELICALC-FRANCISJOSEP_ed11v10.jsonl:453",
+     "vol": 10,
+     "page": 275,
+     "mentions": 4,
+     "chars": 26448
+    }
+   ],
+   "eighth_pointed_to": "FERMENTATION"
+  },
+  "PYTHIA": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "DELPHI",
+     "ref": "ED11_ed11_v07_CONSTANTINEP-DEMIDOV_ed11v07.jsonl:1405",
+     "vol": 7,
+     "page": 973,
+     "mentions": 1,
+     "chars": 14033
+    }
+   ],
+   "eighth_pointed_to": "DELPHI"
+  },
+  "QUADRATIC": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "ALGEBRA",
+     "ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:1113",
+     "vol": 1,
+     "page": 599,
+     "mentions": 11,
+     "chars": 169590
+    }
+   ],
+   "eighth_pointed_to": "ALGEBRA"
+  },
+  "QUARTERING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 17,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "RAMPANT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 21,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "RATIO": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GEOMETRY",
+     "ref": "ED11_ed11_v11_FRANCISCANS-GIBSONWILLIA_ed11v11.jsonl:777",
+     "vol": 11,
+     "page": 675,
+     "mentions": 276,
+     "chars": 556255
+    }
+   ],
+   "eighth_pointed_to": "GEOMETRY"
+  },
+  "RECKONING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "NAVIGATION",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:371",
+     "vol": 19,
+     "page": 284,
+     "mentions": 7,
+     "chars": 137051
+    }
+   ],
+   "eighth_pointed_to": "NAVIGATION"
+  },
+  "REDEMPTION": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "THEOLOGY",
+     "ref": "ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl:882",
+     "vol": 26,
+     "page": 772,
+     "mentions": 10,
+     "chars": 120128
+    }
+   ],
+   "eighth_pointed_to": "THEOLOGY"
+  },
+  "REGARDANT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 3,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "SAILING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "NAVIGATION",
+     "ref": "ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl:371",
+     "vol": 19,
+     "page": 284,
+     "mentions": 13,
+     "chars": 137051
+    }
+   ],
+   "eighth_pointed_to": "NAVIGATION"
+  },
+  "SECANT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GEOMETRY",
+     "ref": "ED11_ed11_v11_FRANCISCANS-GIBSONWILLIA_ed11v11.jsonl:777",
+     "vol": 11,
+     "page": 675,
+     "mentions": 26,
+     "chars": 556255
+    }
+   ],
+   "eighth_pointed_to": "GEOMETRY"
+  },
+  "SECUTORES": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GLADIATORS",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:139",
+     "vol": 12,
+     "page": 63,
+     "mentions": 2,
+     "chars": 15984
+    }
+   ],
+   "eighth_pointed_to": "GLADIATORS"
+  },
+  "SEMICOLON": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PUNCTUATION",
+     "ref": "ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl:754",
+     "vol": 22,
+     "page": 649,
+     "mentions": 2,
+     "chars": 2861
+    }
+   ],
+   "eighth_pointed_to": "PUNCTUATION"
+  },
+  "SINISTER": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 15,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "SMELTING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "IRON AND STEEL",
+     "ref": "ED11_ed11_v14_HUSBAND-ITALIC_ed11v14.jsonl:563",
+     "vol": 14,
+     "page": 801,
+     "mentions": 8,
+     "chars": 284530
+    }
+   ],
+   "eighth_pointed_to": "IRON"
+  },
+  "SPONDEE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "VERSE",
+     "ref": "ED11_ed11_v27_TONALITE-VESUVIUS_ed11v27.jsonl:1087",
+     "vol": 27,
+     "page": 1041,
+     "mentions": 4,
+     "chars": 51994
+    }
+   ],
+   "eighth_pointed_to": "FOOT"
+  },
+  "TANNING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "LEATHER",
+     "ref": "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:580",
+     "vol": 16,
+     "page": 330,
+     "mentions": 73,
+     "chars": 139896
+    }
+   ],
+   "eighth_pointed_to": "LEATHER"
+  },
+  "TAWING": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "LEATHER",
+     "ref": "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:580",
+     "vol": 16,
+     "page": 330,
+     "mentions": 10,
+     "chars": 139896
+    }
+   ],
+   "eighth_pointed_to": "LEATHER"
+  },
+  "TENSE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 9,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "VELLUM": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "PARCHMENT",
+     "ref": "ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl:931",
+     "vol": 20,
+     "page": 798,
+     "mentions": 12,
+     "chars": 9805
+    }
+   ],
+   "eighth_pointed_to": "PARCHMENT"
+  },
+  "VERT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "HERALDRY",
+     "ref": "ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl:514",
+     "vol": 13,
+     "page": 311,
+     "mentions": 15,
+     "chars": 125476
+    }
+   ],
+   "eighth_pointed_to": "HERALDRY"
+  },
+  "VERULAM": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BACON, FRANCIS",
+     "ref": "ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl:205",
+     "vol": 3,
+     "page": 135,
+     "mentions": 8,
+     "chars": 149456
+    }
+   ],
+   "eighth_pointed_to": "BACON"
+  },
+  "VIADUCT": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BRIDGES",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:912",
+     "vol": 4,
+     "page": 533,
+     "mentions": 11,
+     "chars": 156752
+    }
+   ],
+   "eighth_pointed_to": "RAILWAYS"
+  },
+  "VOCATIVE": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "GRAMMAR",
+     "ref": "ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl:597",
+     "vol": 12,
+     "page": 326,
+     "mentions": 2,
+     "chars": 53632
+    }
+   ],
+   "eighth_pointed_to": "GRAMMAR"
+  },
+  "VOLUME": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "BOOK",
+     "ref": "ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl:409",
+     "vol": 4,
+     "page": 214,
+     "mentions": 2,
+     "chars": 19340
+    }
+   ],
+   "eighth_pointed_to": "BOOK"
+  },
+  "YELL": {
+   "kind": "in",
+   "to": [
+    {
+     "headword": "SHETLAND",
+     "ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:1382",
+     "vol": 24,
+     "page": 853,
+     "mentions": 9,
+     "chars": 22366
+    }
+   ],
+   "eighth_pointed_to": "SHETLAND"
+  }
+ },
+ "matches": {
+  "ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl:580": {
+   "to": "EB.16_ed8_v13_Jonah-MAG_193916150.jsonl:526",
+   "status": "reviewed",
+   "why": "8th and 11th both treat the manufacture (tanning 115 and 175 times); 7th is trade statistics"
+  }
+ },
+ "left_out": {
+  "COMMENDAM": "Benefice never mentions it; only passing uses elsewhere",
+  "CONFUSION": "one passing mention in Tongues, Gift of; nothing substantial",
+  "CONTINUED": "Music does not treat it; brief uses in Harmony only",
+  "COUCHE": "heraldic sense not certain in the 11th's text",
+  "EARTHS": "old chemical class; no single successor article",
+  "ELECTIVE": "phrase absent from the 11th",
+  "INCOMBUSTIBLE": "Amianthus does not mention the cloth",
+  "DEGREES": "Universities mentions degrees but does not treat them as a subject",
+  "DISEASE": "spread over Pathology, Medicine and many disease articles",
+  "POSSESSIVE": "one passing mention in Grammar",
+  "PROPOSITION": "the 11th's nearest treatment (geometry or logic) is a judgement call",
+  "QUINDECIMVIRI": "Decemviri does not mention it",
+  "SEJANT": "absent from Heraldry",
+  "SLUICE": "Navigation does not treat it; Hydraulics is about flow",
+  "SOPHISM": "Fallacy: to be judged with the index",
+  "THEURGY": "word absent from Mysticism"
+ }
+}

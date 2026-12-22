@@ -1,0 +1,2203 @@
+{
+"volumes": {
+"EB.1": {
+"1": {
+"n": 5602,
+"name": null,
+"first": [
+"EB.1_ed1_v01_A-B_144133901.jsonl",
+0,
+"A"
+],
+"range": "A – B",
+"last": "ERRATA"
+},
+"2": {
+"n": 7219,
+"name": null,
+"first": [
+"EB.1_ed1_v02_C-L_144133902.jsonl",
+0,
+"CAABA"
+],
+"range": "C – L",
+"last": "LYTHRUM"
+},
+"3": {
+"n": 6213,
+"name": null,
+"first": [
+"EB.1_ed1_v03_M-Z_144133903.jsonl",
+0,
+"MACAO"
+],
+"range": "M – Z",
+"last": "ZYGOPHYLLUM"
+}
+},
+"EB.4": {
+"1": {
+"n": 3195,
+"name": null,
+"first": [
+"EB.4_ed2_v01_A-AST_144850370.jsonl",
+0,
+"A"
+],
+"range": "A – AST",
+"last": "ASTRONOMICAL Sector"
+},
+"2": {
+"n": 2998,
+"name": null,
+"first": [
+"EB.4_ed2_v02_Astronomy-BZO_144850373.jsonl",
+0,
+"ASTRONOMY"
+],
+"range": "ASTRONOMY – BZO",
+"last": "BZOVIVUS"
+},
+"3": {
+"n": 3562,
+"name": null,
+"first": [
+"EB.4_ed2_v03_C_144850374.jsonl",
+0,
+"CAA-ARIA"
+],
+"range": "C",
+"last": "CZONGRODT"
+},
+"4": {
+"n": 2761,
+"name": null,
+"first": [
+"EB.4_ed2_v04_D-F_144850375.jsonl",
+0,
+"D"
+],
+"range": "D – F",
+"last": "FUZILEERS"
+},
+"5": {
+"n": 2426,
+"name": null,
+"first": [
+"EB.4_ed2_v05_G-J_144850376.jsonl",
+0,
+"GABARA"
+],
+"range": "G – J",
+"last": "JYNX"
+},
+"6": {
+"n": 1621,
+"name": null,
+"first": [
+"EB.4_ed2_v06_K-Medicine_144850377.jsonl",
+0,
+"KÆMPFERIA"
+],
+"range": "K – MEDICINE",
+"last": "MEDICINE"
+},
+"7": {
+"n": 1338,
+"name": null,
+"first": [
+"EB.4_ed2_v07_Medicines-Optics_144850378.jsonl",
+0,
+"MEDICINES"
+],
+"range": "MEDICINES – OPTICS",
+"last": "OPTICS"
+},
+"8": {
+"n": 1196,
+"name": null,
+"first": [
+"EB.4_ed2_v08_Optics-Poetry_144850379.jsonl",
+0,
+"OPTICS"
+],
+"range": "OPTICS – POETRY",
+"last": "POETRY"
+},
+"9": {
+"n": 1828,
+"name": null,
+"first": [
+"EB.4_ed2_v09_POI-SCU_190273289.jsonl",
+1,
+"POICTIERS"
+],
+"range": "POI – SCU",
+"last": "SCUDERY"
+},
+"10": {
+"n": 3308,
+"name": null,
+"first": [
+"EB.4_ed2_v10_SCU-Appendix_190273290.jsonl",
+0,
+"SCUM"
+],
+"range": "SCU – ZYM",
+"last": "ZYGOPHYLLUM"
+}
+},
+"EB.5": {
+"1": {
+"n": 2237,
+"name": null,
+"first": [
+"EB.5_ed3_v01_A-ANG_190273291.jsonl",
+0,
+"A"
+],
+"range": "A – ANG",
+"last": "ANGER"
+},
+"2": {
+"n": 2227,
+"name": null,
+"first": [
+"EB.5_ed3_v02_ANG-BAR_149977338.jsonl",
+0,
+"ANGEREMANIA"
+],
+"range": "ANG – BAR",
+"last": "BARBAROSSA"
+},
+"3": {
+"n": 2521,
+"name": null,
+"first": [
+"EB.5_ed3_v03_BAR-BZO_149977873.jsonl",
+0,
+"BARBARUS"
+],
+"range": "BAR – BZO",
+"last": "ERRATA in ASTRONOMY, VOL. II. Part II"
+},
+"4": {
+"n": 2052,
+"name": null,
+"first": [
+"EB.5_ed3_v04_CAA-CIC_149978642.jsonl",
+0,
+"CAABA"
+],
+"range": "CAA – CIC",
+"last": "ERRATA"
+},
+"5": {
+"n": 2703,
+"name": null,
+"first": [
+"EB.5_ed3_v05_CIC-DIA_149979156.jsonl",
+0,
+"CICERO"
+],
+"range": "CIC – DIA",
+"last": "DIAMETER"
+},
+"6": {
+"n": 1476,
+"name": null,
+"first": [
+"EB.5_ed3_v06_DIA-ETH_149979622.jsonl",
+0,
+"DIAMOND"
+],
+"range": "DIA – ETH",
+"last": "ETHIOPIA"
+},
+"7": {
+"n": 1961,
+"name": null,
+"first": [
+"EB.5_ed3_v07_ETM-GOA_149981189.jsonl",
+5,
+"ETMULLER"
+],
+"range": "ETM – GOA",
+"last": "GOAT-Sucker"
+},
+"8": {
+"n": 1676,
+"name": null,
+"first": [
+"EB.5_ed3_v08_GOB-HYD_149981670.jsonl",
+0,
+"GOBBO"
+],
+"range": "GOB – HYD",
+"last": "HYDROSCOPE"
+},
+"9": {
+"n": 1837,
+"name": null,
+"first": [
+"EB.5_ed3_v09_Hydrostatics-LES_149982181.jsonl",
+0,
+"HYDROSTATICS"
+],
+"range": "HYDROSTATICS – LES",
+"last": "LESSONS"
+},
+"10": {
+"n": 1413,
+"name": null,
+"first": [
+"EB.5_ed3_v10_LES-MEC_149982692.jsonl",
+1,
+"L'ESTRANGE"
+],
+"range": "LES – MEC",
+"last": "MECONIUM"
+},
+"11": {
+"n": 349,
+"name": null,
+"first": [
+"EB.5_ed3_v11_Medals-Midwifery_149983206.jsonl",
+0,
+"MEDALS"
+],
+"range": "MEDALS – MIDWIFERY",
+"last": "MIDWIFERY"
+},
+"12": {
+"n": 1020,
+"name": null,
+"first": [
+"EB.5_ed3_v12_MIE-NEG_190273372.jsonl",
+0,
+"MIEL"
+],
+"range": "MIE – NEG",
+"last": "NEGROPONT"
+},
+"13": {
+"n": 1358,
+"name": null,
+"first": [
+"EB.5_ed3_v13_NEH-PAS_191253798.jsonl",
+0,
+"NEHEMIAH"
+],
+"range": "NEH – PAS",
+"last": "PASSERES"
+},
+"14": {
+"n": 947,
+"name": null,
+"first": [
+"EB.5_ed3_v14_PAS-PLA_192200061.jsonl",
+5,
+"PASSIONS"
+],
+"range": "PAS – PLA",
+"last": "PLANISPHERE"
+},
+"15": {
+"n": 1206,
+"name": null,
+"first": [
+"EB.5_ed3_v15_PLA-RAM_191253799.jsonl",
+10,
+"PLANTA"
+],
+"range": "PLA – RAM",
+"last": "RANA"
+},
+"16": {
+"n": 1247,
+"name": null,
+"first": [
+"EB.5_ed3_v16_RAN-SCO_191319917.jsonl",
+0,
+"RANA"
+],
+"range": "RAN – SCO",
+"last": "SCOTLAND"
+},
+"17": {
+"n": 1252,
+"name": null,
+"first": [
+"EB.5_ed3_v17_SCO-STR_191253800.jsonl",
+0,
+"SCOTOMIA"
+],
+"range": "SCO – STR",
+"last": "STRAWBERRY"
+},
+"18": {
+"n": 2021,
+"name": null,
+"first": [
+"EB.5_ed3_v18_STR-ZYM_191253817.jsonl",
+0,
+"STRENGTHENERS, or CORROBORANTS"
+],
+"range": "STR – ZYM",
+"last": "ZYMOSIMETER"
+}
+},
+"EB.7": {
+"1": {
+"n": 521,
+"name": null,
+"first": [
+"EB.7_suppl_v01_ABE-IMP_191253807.jsonl",
+3,
+"ABERRATION"
+],
+"range": "ABE – IMP",
+"last": "PRINTED BY JOHN BROWN"
+},
+"2": {
+"n": 678,
+"name": null,
+"first": [
+"EB.7_suppl_v02_IND-ZEM_191253808.jsonl",
+1,
+"INDETERMINATE PROBLEM"
+],
+"range": "IND – ZEM",
+"last": "WOOL-COMBINING"
+}
+},
+"EB.9": {
+"1": {
+"n": 2012,
+"name": null,
+"first": [
+"EB.9_ed4_v01_Part1_A-Agriculture_191253818.jsonl",
+0,
+"A"
+],
+"range": "A – AME",
+"last": "IN ALGEBRA"
+},
+"2": {
+"n": 1698,
+"name": null,
+"first": [
+"EB.9_ed4_v02_Part1_AME-ANS_192545783.jsonl",
+2,
+"AMERICA"
+],
+"range": "AME – ASS",
+"last": "ASSITHMENT"
+},
+"3": {
+"n": 2477,
+"name": null,
+"first": [
+"EB.9_ed4_v03_Part1_ASS-BAR_191809865.jsonl",
+0,
+"ASSOCIATION"
+],
+"range": "ASS – BOO",
+"last": "BOOK"
+},
+"4": {
+"n": 880,
+"name": null,
+"first": [
+"EB.9_ed4_v04_Part1_Book-keeping-BRE_191253825.jsonl",
+1,
+"BOOKSELLER"
+],
+"range": "BOOK KEEPING – BUR",
+"last": "BURIDAN"
+},
+"5": {
+"n": 2080,
+"name": null,
+"first": [
+"EB.9_ed4_v05_Part1_BUR-CHA_191320556.jsonl",
+0,
+"BURKE"
+],
+"range": "BUR – CHI",
+"last": "CHIMPANZEE"
+},
+"6": {
+"n": 2090,
+"name": null,
+"first": [
+"EB.9_ed4_v06_Part1_CHI-Conchology_192547776.jsonl",
+15,
+"CHINA"
+],
+"range": "CHI – CRYSTALLIZATION",
+"last": "CRYSTALLIZATION"
+},
+"7": {
+"n": 1841,
+"name": null,
+"first": [
+"EB.9_ed4_v07_Part1_CTE-Dyeing_192692191.jsonl",
+1,
+"CTESIAS"
+],
+"range": "CTE – ELECTRICITY",
+"last": "ELECTRICITY"
+},
+"8": {
+"n": 1547,
+"name": null,
+"first": [
+"EB.9_ed4_v08_Part1_ELE-FAI_191320560.jsonl",
+0,
+"ELECTRIDES"
+],
+"range": "ELE – FOR",
+"last": "FORDWICH"
+},
+"9": {
+"n": 1140,
+"name": null,
+"first": [
+"EB.9_ed4_v09_Part1_FOR-Gardening_193109110.jsonl",
+0,
+"FORDYCE"
+],
+"range": "FOR – GOT",
+"last": "GOTHS"
+},
+"10": {
+"n": 1556,
+"name": null,
+"first": [
+"EB.9_ed4_v10_Part1_GOT-Heraldry_192692192.jsonl",
+0,
+"GOTHOFRED"
+],
+"range": "GOT – HYDRODYNAMICS",
+"last": "HYDRODYNAMICS"
+},
+"11": {
+"n": 2013,
+"name": null,
+"first": [
+"EB.9_ed4_v11_Part1_HYD-JUN_191679019.jsonl",
+0,
+"HYDROGRAPHICAL"
+],
+"range": "HYD – LIE",
+"last": "LIGEX-Poullie"
+},
+"12": {
+"n": 1148,
+"name": null,
+"first": [
+"EB.9_ed4_v12_Part1_LIE-MAG_192545785.jsonl",
+0,
+"LIEGE"
+],
+"range": "LIE – MATERIA MEDICA",
+"last": "MATERIA MEDICA"
+},
+"13": {
+"n": 403,
+"name": null,
+"first": [
+"EB.9_ed4_v13_Part1_Mathematics-Medicine_191678902.jsonl",
+0,
+"MATHEMATICS"
+],
+"range": "MATHEMATICS – MIC",
+"last": "MICROPUS, BASTARD CUDWEED"
+},
+"14": {
+"n": 991,
+"name": null,
+"first": [
+"EB.9_ed4_v14_Part1_MIC-Moral-philosophy_191253838.jsonl",
+5,
+"MICROSCOPICOBJECTS"
+],
+"range": "MIC – NIC",
+"last": "NICÆA"
+},
+"15": {
+"n": 1188,
+"name": null,
+"first": [
+"EB.9_ed4_v15_Part1_NIC-ORB_191253836.jsonl",
+0,
+"NICANDER"
+],
+"range": "NIC – PAR",
+"last": "PARTHENIUM"
+},
+"16": {
+"n": 1140,
+"name": null,
+"first": [
+"EB.9_ed4_v16_Part1_PAR-PHL_191689060.jsonl",
+0,
+"PARTIALITY"
+],
+"range": "PAR – POETRY",
+"last": "POETRY"
+},
+"17": {
+"n": 1572,
+"name": null,
+"first": [
+"EB.9_ed4_v17_Part1_Poetry-Projectiles_191320559.jsonl",
+0,
+"POETRY"
+],
+"range": "POETRY – RHI",
+"last": "RHIZOBALUS"
+},
+"18": {
+"n": 834,
+"name": null,
+"first": [
+"EB.9_ed4_v18_Part1_RHI-RUS_192692194.jsonl",
+0,
+"RHIZOPHORA"
+],
+"range": "RHI – SCR",
+"last": "SCRIBONIUS"
+},
+"19": {
+"n": 1503,
+"name": null,
+"first": [
+"EB.9_ed4_v19_Part1_SCR-SLE_193108316.jsonl",
+0,
+"SCRIVENER"
+],
+"range": "SCR – SUG",
+"last": "SUGILLATION"
+},
+"20": {
+"n": 1909,
+"name": null,
+"first": [
+"EB.9_ed4_v20_Part1_SUI-THE_191678900.jsonl",
+0,
+"SUICIDE"
+],
+"range": "SUI – ZYM",
+"last": "ZYMOSIMETER"
+}
+},
+"EB.10": {
+"1": {
+"n": 2102,
+"name": null,
+"first": [
+"EB.10_ed5_v01_A-AME_192016229.jsonl",
+4,
+"A"
+],
+"range": "A – AME",
+"last": "AMERCEMENT"
+},
+"2": {
+"n": 1743,
+"name": null,
+"first": [
+"EB.10_ed5_v02_AME-ASS_191689063.jsonl",
+3,
+"AMERICA"
+],
+"range": "AME – ASS",
+"last": "ASSITHMENT"
+},
+"3": {
+"n": 2649,
+"name": null,
+"first": [
+"EB.10_ed5_v03_ASS-BOO_193108318.jsonl",
+7,
+"ASSOILZIE"
+],
+"range": "ASS – BOO",
+"last": "BOOK"
+},
+"4": {
+"n": 934,
+"name": null,
+"first": [
+"EB.10_ed5_v04_Book-keeping-BUR_191679033.jsonl",
+1,
+"BOOKSELLER"
+],
+"range": "BOOK KEEPING – BUR",
+"last": "BURIDAN"
+},
+"5": {
+"n": 2106,
+"name": null,
+"first": [
+"EB.10_ed5_v05_BUR-CHI_192984254.jsonl",
+0,
+"BURKE"
+],
+"range": "BUR – CHI",
+"last": "CHIMPANZEE"
+},
+"6": {
+"n": 2124,
+"name": null,
+"first": [
+"EB.10_ed5_v06_CHI-Crystallization_192984255.jsonl",
+0,
+"CHINA-Root"
+],
+"range": "CHI – CRYSTALLIZATION",
+"last": "CRYSTALLIZATION"
+},
+"7": {
+"n": 1909,
+"name": null,
+"first": [
+"EB.10_ed5_v07_CTE-Electricity_191678897.jsonl",
+1,
+"CTESIAS"
+],
+"range": "CTE – ELECTRICITY",
+"last": "ELECTRICITY"
+},
+"8": {
+"n": 1588,
+"name": null,
+"first": [
+"EB.10_ed5_v08_ELE-FOR_191678898.jsonl",
+0,
+"ELECTRIDES"
+],
+"range": "ELE – FOR",
+"last": "FORDWICH"
+},
+"9": {
+"n": 1141,
+"name": null,
+"first": [
+"EB.10_ed5_v09_FOR-GOT_193109108.jsonl",
+3,
+"FORDYCE, David"
+],
+"range": "FOR – GOT",
+"last": "GOTHS"
+},
+"10": {
+"n": 1661,
+"name": null,
+"first": [
+"EB.10_ed5_v10_GOT-Hydrodynamics_193109109.jsonl",
+0,
+"GOTHOFRED"
+],
+"range": "GOT – HYDRODYNAMICS",
+"last": "HYDRODYNAMICS"
+},
+"11": {
+"n": 2090,
+"name": null,
+"first": [
+"EB.10_ed5_v11_HYD-LIE_192547785.jsonl",
+0,
+"HYDROGRAPHICAL"
+],
+"range": "HYD – LIE",
+"last": "LIEGE-POUSTIE"
+},
+"12": {
+"n": 1187,
+"name": null,
+"first": [
+"EB.10_ed5_v12_LIE-Materia-medica_192200901.jsonl",
+0,
+"LIEGE"
+],
+"range": "LIE – MATERIA MEDICA",
+"last": "MATERIA MEDICA"
+},
+"13": {
+"n": 406,
+"name": null,
+"first": [
+"EB.10_ed5_v13_MAT-MIC_192200898.jsonl",
+0,
+"MATERIALISTS"
+],
+"range": "MAT – MIC",
+"last": "MICROPUS, BASTARD CUDWEED;"
+},
+"14": {
+"n": 1055,
+"name": null,
+"first": [
+"EB.10_ed5_v14_MIC-NIC_192200900.jsonl",
+0,
+"MICROSCOPE"
+],
+"range": "MIC – NIC",
+"last": "NICÆA"
+},
+"15": {
+"n": 1184,
+"name": null,
+"first": [
+"EB.10_ed5_v15_NIC-PAR_192200897.jsonl",
+0,
+"NICANDER"
+],
+"range": "NIC – PAR",
+"last": "PARTHENIUM"
+},
+"16": {
+"n": 1152,
+"name": null,
+"first": [
+"EB.10_ed5_v16_PAR-Poetry_192692638.jsonl",
+0,
+"PARTIALITY"
+],
+"range": "PAR – POETRY",
+"last": "POETRY"
+},
+"17": {
+"n": 1585,
+"name": null,
+"first": [
+"EB.10_ed5_v17_Poetry-RHI_191689062.jsonl",
+0,
+"POETRY"
+],
+"range": "POETRY – RHI",
+"last": "RHIZOBALUS"
+},
+"18": {
+"n": 853,
+"name": null,
+"first": [
+"EB.10_ed5_v18_RHI-SCR_192984256.jsonl",
+0,
+"RHIZOPHORA"
+],
+"range": "RHI – SCR",
+"last": "SCRIPTURE"
+},
+"19": {
+"n": 1506,
+"name": null,
+"first": [
+"EB.10_ed5_v19_Scripture-SUG_192200899.jsonl",
+1,
+"SCROBICULUS CORDIS"
+],
+"range": "SCRIPTURE – SUG",
+"last": "SUGILLATION"
+},
+"20": {
+"n": 1909,
+"name": null,
+"first": [
+"EB.10_ed5_v20_SUI-ZYM_191678899.jsonl",
+0,
+"SUICIDE"
+],
+"range": "SUI – ZYM",
+"last": "ZYMOSIMETER"
+}
+},
+"EB.11": {
+"1": {
+"n": 2106,
+"name": null,
+"first": [
+"EB.11_ed6_v01_A-AME_192547781.jsonl",
+1,
+"A"
+],
+"range": "A – AME",
+"last": "AMERCEMENT"
+},
+"2": {
+"n": 1733,
+"name": null,
+"first": [
+"EB.11_ed6_v02_America-ASS_192015835.jsonl",
+0,
+"AMERICA"
+],
+"range": "AMERICA – ASS",
+"last": "ASSITHMENT"
+},
+"3": {
+"n": 2615,
+"name": null,
+"first": [
+"EB.11_ed6_v03_ASS-BOO_193696080.jsonl",
+2,
+"ASSOILZIE"
+],
+"range": "ASS – BOO",
+"last": "BOOK"
+},
+"4": {
+"n": 908,
+"name": null,
+"first": [
+"EB.11_ed6_v04_BOO-BUR_192200662.jsonl",
+0,
+"BOOK"
+],
+"range": "BOO – BUR",
+"last": "BURIDAN"
+},
+"5": {
+"n": 2076,
+"name": null,
+"first": [
+"EB.11_ed6_v05_BUR-CHI_192692756.jsonl",
+0,
+"BURKE"
+],
+"range": "BUR – CHI",
+"last": "CHIMPANZEE"
+},
+"6": {
+"n": 2132,
+"name": null,
+"first": [
+"EB.11_ed6_v06_CHI-Crystallization_192200322.jsonl",
+0,
+"CHINA-Ware"
+],
+"range": "CHI – CRYSTALLIZATION",
+"last": "CRYSTALLIZATION"
+},
+"7": {
+"n": 1866,
+"name": null,
+"first": [
+"EB.11_ed6_v07_CTE-Electricity_192015838.jsonl",
+1,
+"CTESIAS"
+],
+"range": "CTE – ELECTRICITY",
+"last": "ELECTRICITY"
+},
+"8": {
+"n": 1598,
+"name": null,
+"first": [
+"EB.11_ed6_v08_ELE-FOR_192015836.jsonl",
+0,
+"ELECTRIDES"
+],
+"range": "ELE – FOR",
+"last": "FORDWICH"
+},
+"9": {
+"n": 1097,
+"name": null,
+"first": [
+"EB.11_ed6_v09_FOR-GOT_192547782.jsonl",
+0,
+"FORDYCE, DAVID"
+],
+"range": "FOR – GOT",
+"last": "GOTHS"
+},
+"10": {
+"n": 1615,
+"name": null,
+"first": [
+"EB.11_ed6_v10_GOT-Hydrodynamics_191679036.jsonl",
+0,
+"GOTHOFRED"
+],
+"range": "GOT – HYDRODYNAMICS",
+"last": "HYDRODYNAMICS"
+},
+"11": {
+"n": 2052,
+"name": null,
+"first": [
+"EB.11_ed6_v11_HYD-LIE_192984257.jsonl",
+0,
+"HYDROGRAPHICAL CHARTS"
+],
+"range": "HYD – LIE",
+"last": "LIEGE-POUSTIE"
+},
+"12": {
+"n": 1150,
+"name": null,
+"first": [
+"EB.11_ed6_v12_LIE-Materia-medica_191689064.jsonl",
+2,
+"LIEGE"
+],
+"range": "LIE – MATERIA MEDICA",
+"last": "MATERIA MEDICA"
+},
+"13": {
+"n": 409,
+"name": null,
+"first": [
+"EB.11_ed6_v13_MAT-MIC_192200323.jsonl",
+0,
+"MATERIAL"
+],
+"range": "MAT – MIC",
+"last": "MICROPUS"
+},
+"14": {
+"n": 1040,
+"name": null,
+"first": [
+"EB.11_ed6_v14_MIC-NIC_191689065.jsonl",
+0,
+"MICROSCOPE"
+],
+"range": "MIC – NIC",
+"last": "NICÆA"
+},
+"15": {
+"n": 1191,
+"name": null,
+"first": [
+"EB.11_ed6_v15_NIC-PAR_192015837.jsonl",
+0,
+"NICANDER"
+],
+"range": "NIC – PAR",
+"last": "PARTHENIUM"
+},
+"16": {
+"n": 1126,
+"name": null,
+"first": [
+"EB.11_ed6_v16_PAR-Poetry_192547783.jsonl",
+0,
+"PARTHIA"
+],
+"range": "PAR – POETRY",
+"last": "POETRY"
+},
+"17": {
+"n": 1561,
+"name": null,
+"first": [
+"EB.11_ed6_v17_Poetry-RHI_192547784.jsonl",
+0,
+"POETRY"
+],
+"range": "POETRY – RHI",
+"last": "RHIZOBALUS"
+},
+"18": {
+"n": 827,
+"name": null,
+"first": [
+"EB.11_ed6_v18_RHI-Scripture_192015834.jsonl",
+0,
+"RHIZOPHORA"
+],
+"range": "RHI – SCRIPTURE",
+"last": "SCRIPTURE"
+},
+"19": {
+"n": 1464,
+"name": null,
+"first": [
+"EB.11_ed6_v19_Scripture-SUG_193057497.jsonl",
+0,
+"SCRIPTURE"
+],
+"range": "SCRIPTURE – SUG",
+"last": "SUGILLATION"
+},
+"20": {
+"n": 1885,
+"name": null,
+"first": [
+"EB.11_ed6_v20_SUI-ZYM_193696081.jsonl",
+0,
+"SUICIDE"
+],
+"range": "SUI – ZYM",
+"last": "ZYMOSIMETER"
+}
+},
+"EB.12": {
+"1": {
+"n": 191,
+"name": null,
+"first": [
+"EB.12_suppl_v01_193057498.jsonl",
+3,
+"AAA"
+],
+"range": "",
+"last": "EPINUS"
+},
+"2": {
+"n": 148,
+"name": null,
+"first": [
+"EB.12_suppl_v02_193108319.jsonl",
+0,
+"AUSTRALASIA"
+],
+"range": "",
+"last": "CEYLON"
+},
+"3": {
+"n": 87,
+"name": null,
+"first": [
+"EB.12_suppl_v03_192016360.jsonl",
+0,
+"AND HURST"
+],
+"range": "",
+"last": "ECONOMISTS"
+},
+"4": {
+"n": 71,
+"name": null,
+"first": [
+"EB.12_suppl_v04_192146221.jsonl",
+0,
+"DISSERTATIONSECOND"
+],
+"range": "",
+"last": "HORTICULTURE"
+},
+"5": {
+"n": 85,
+"name": null,
+"first": [
+"EB.12_suppl_v05_192547786.jsonl",
+0,
+"FOURTH"
+],
+"range": "",
+"last": "MYSORE"
+},
+"6": {
+"n": 116,
+"name": null,
+"first": [
+"EB.12_suppl_v06_192547787.jsonl",
+0,
+"NAIRNSHIRE"
+],
+"range": "",
+"last": "ZEALAND"
+}
+},
+"EB.15": {
+"1": {
+"n": 4,
+"name": "Preliminary dissertations",
+"first": [
+"EB.15_ed7_v01_Preliminary-dissertations_192984258.jsonl",
+0,
+"DISSERTATION FIRST"
+],
+"range": "",
+"last": "DISSERTATION FOURTH"
+},
+"2": {
+"n": 2133,
+"name": null,
+"first": [
+"EB.15_ed7_v02_A-Anatomy_192984259.jsonl",
+2,
+"AAHUS"
+],
+"range": "A – ANATOMY",
+"last": "ANATOMY"
+},
+"3": {
+"n": 1004,
+"name": null,
+"first": [
+"EB.15_ed7_v03_Anatomy-Astronomy_193057500.jsonl",
+4,
+"ANATOMY"
+],
+"range": "ANATOMY – ASTRONOMY",
+"last": "ASTRONOMY"
+},
+"4": {
+"n": 1818,
+"name": null,
+"first": [
+"EB.15_ed7_v04_Astronomy-BOR_193108322.jsonl",
+4,
+"ASTRONOMY"
+],
+"range": "ASTRONOMY – BOR",
+"last": "BORGOO"
+},
+"5": {
+"n": 808,
+"name": null,
+"first": [
+"EB.15_ed7_v05_BOR-CAL_193696083.jsonl",
+0,
+"BORISSOGLEBSK"
+],
+"range": "BOR – CAL",
+"last": "CALDERWOOD"
+},
+"6": {
+"n": 1720,
+"name": null,
+"first": [
+"EB.15_ed7_v06_CAL-Clock_193322690.jsonl",
+0,
+"CALDIERO"
+],
+"range": "CAL – CLOCK",
+"last": "CLOCKANDWATCHWORK"
+},
+"7": {
+"n": 1814,
+"name": null,
+"first": [
+"EB.15_ed7_v07_CLO-Dialling_193819043.jsonl",
+0,
+"CLODIUS, PUBLIUS"
+],
+"range": "CLO – DIALLING",
+"last": "DIALLING"
+},
+"8": {
+"n": 1074,
+"name": null,
+"first": [
+"EB.15_ed7_v08_DIA-England_193322688.jsonl",
+0,
+"DIALOGISM"
+],
+"range": "DIA – ENGLAND",
+"last": "ENGLAND"
+},
+"9": {
+"n": 1090,
+"name": null,
+"first": [
+"EB.15_ed7_v09_England-FRA_193696084.jsonl",
+0,
+"ENGLAND"
+],
+"range": "ENGLAND – FRA",
+"last": "SUCTORIA"
+},
+"10": {
+"n": 892,
+"name": null,
+"first": [
+"EB.15_ed7_v10_France-GRO_193469090.jsonl",
+0,
+"FRANCE"
+],
+"range": "FRANCE – GRO",
+"last": "GROTESQUE"
+},
+"11": {
+"n": 1170,
+"name": null,
+"first": [
+"EB.15_ed7_v11_Grotius-HYD_193638940.jsonl",
+0,
+"GROTIUS"
+],
+"range": "GROTIUS – HYD",
+"last": "HYDROCEPHALUS"
+},
+"12": {
+"n": 1457,
+"name": null,
+"first": [
+"EB.15_ed7_v12_Hydrodynamics-KYR_192693199.jsonl",
+0,
+"HYDRODYNAMICS"
+],
+"range": "HYDRODYNAMICS – KYR",
+"last": "KYREEGHUR"
+},
+"13": {
+"n": 1143,
+"name": null,
+"first": [
+"EB.15_ed7_v13_LAB-Magnetism_193108323.jsonl",
+1,
+"LABADIE"
+],
+"range": "LAB – MAGNETISM",
+"last": "MAGNETISM"
+},
+"14": {
+"n": 782,
+"name": null,
+"first": [
+"EB.15_ed7_v14_Magnetism-Mexico_193322689.jsonl",
+0,
+"MAGNETISM, ANIMAL"
+],
+"range": "MAGNETISM – MEXICO",
+"last": "MEXICO"
+},
+"15": {
+"n": 797,
+"name": null,
+"first": [
+"EB.15_ed7_v15_MEY-Navigation_193819044.jsonl",
+0,
+"MEYAHOOON"
+],
+"range": "MEY – NAVIGATION",
+"last": "NAVIGATION"
+},
+"16": {
+"n": 1163,
+"name": null,
+"first": [
+"EB.15_ed7_v16_Navigation-PAN_194474782.jsonl",
+0,
+"NAVIGATION,INLAND"
+],
+"range": "NAVIGATION – PAN",
+"last": "PANTIKU"
+},
+"17": {
+"n": 840,
+"name": null,
+"first": [
+"EB.15_ed7_v17_PAN-Plastic-nature_193469091.jsonl",
+0,
+"PANTOGRAPH"
+],
+"range": "PAN – PLASTIC NATURE",
+"last": "PLASTIC Nature"
+},
+"18": {
+"n": 819,
+"name": null,
+"first": [
+"EB.15_ed7_v18_PLA-QUI_193469092.jsonl",
+0,
+"PLATEAE"
+],
+"range": "PLA – QUI",
+"last": "QUOTIENT"
+},
+"19": {
+"n": 1248,
+"name": null,
+"first": [
+"EB.15_ed7_v19_RAB-SCU_193057501.jsonl",
+2,
+"RABANA"
+],
+"range": "RAB – SCU",
+"last": "SCULPONEÆ"
+},
+"20": {
+"n": 1199,
+"name": null,
+"first": [
+"EB.15_ed7_v20_Sculpture-SUR_193913444.jsonl",
+0,
+"SCULPTURE"
+],
+"range": "SCULPTURE – SUR",
+"last": "SURSUITY"
+},
+"21": {
+"n": 1850,
+"name": null,
+"first": [
+"EB.15_ed7_v21_Surveying-ZYM_193819045.jsonl",
+0,
+"SURVEYING"
+],
+"range": "SURVEYING – ZYM",
+"last": "ZYMOSIMETER"
+}
+},
+"EB.16": {
+"1": {
+"n": 5,
+"name": "Preliminary dissertations",
+"first": [
+"EB.16_ed8_v01_Dissertations_192984260.jsonl",
+0,
+"DISSERTATION FIRST"
+],
+"range": "",
+"last": "DISSERTATION FIFTH"
+},
+"2": {
+"n": 2053,
+"name": null,
+"first": [
+"EB.16_ed8_v02_A-Anatomy_193322698.jsonl",
+2,
+"AACHEN"
+],
+"range": "A – ANATOMY",
+"last": "ANATOMY"
+},
+"3": {
+"n": 1052,
+"name": null,
+"first": [
+"EB.16_ed8_v03_Anatomy-Astronomy_193696085.jsonl",
+1,
+"ANATOMY"
+],
+"range": "ANATOMY – ASTRONOMY",
+"last": "ASTRONOMY"
+},
+"4": {
+"n": 1722,
+"name": null,
+"first": [
+"EB.16_ed8_v04_Astronomy-BOM_193696086.jsonl",
+2,
+"ASTRONOMY"
+],
+"range": "ASTRONOMY – BOM",
+"last": "BOMBAX"
+},
+"5": {
+"n": 751,
+"name": null,
+"first": [
+"EB.16_ed8_v05_Bombay-BUR_193108324.jsonl",
+0,
+"BOMBAY"
+],
+"range": "BOMBAY – BUR",
+"last": "BURNING"
+},
+"6": {
+"n": 1810,
+"name": null,
+"first": [
+"EB.16_ed8_v06_Burning-glasses-Climate_193109113.jsonl",
+0,
+"BURNINGGLASSES"
+],
+"range": "BURNING GLASSES – CLIMATE",
+"last": "CLIMATE"
+},
+"7": {
+"n": 1778,
+"name": null,
+"first": [
+"EB.16_ed8_v07_CLI-DIA_193109114.jsonl",
+0,
+"CLIMAX"
+],
+"range": "CLI – DIA",
+"last": "DIAMETER"
+},
+"8": {
+"n": 1009,
+"name": null,
+"first": [
+"EB.16_ed8_v08_Diamond-Entail_193108325.jsonl",
+0,
+"DIAMOND"
+],
+"range": "DIAMOND – ENTAIL",
+"last": "ENTAIL"
+},
+"9": {
+"n": 964,
+"name": null,
+"first": [
+"EB.16_ed8_v09_Entomology-FRA_193322700.jsonl",
+0,
+"ENTOMOLOGY"
+],
+"range": "ENTOMOLOGY – FRA",
+"last": "SUCTORIA"
+},
+"10": {
+"n": 839,
+"name": null,
+"first": [
+"EB.16_ed8_v10_France-GRA_193109115.jsonl",
+0,
+"FRANCE"
+],
+"range": "FRANCE – GRA",
+"last": "GRANULATION of metals"
+},
+"11": {
+"n": 958,
+"name": null,
+"first": [
+"EB.16_ed8_v11_GRA-HUM_193469392.jsonl",
+0,
+"GRANVILLE"
+],
+"range": "GRA – HUM",
+"last": "HUMBOLDT"
+},
+"12": {
+"n": 396,
+"name": null,
+"first": [
+"EB.16_ed8_v12_Hume-JOM_193696087.jsonl",
+0,
+"HUME"
+],
+"range": "HUME – JOM",
+"last": "JOMELLI"
+},
+"13": {
+"n": 1081,
+"name": null,
+"first": [
+"EB.16_ed8_v13_Jonah-MAG_193916150.jsonl",
+1,
+"JONES"
+],
+"range": "JONAH – MAG",
+"last": "MAGNESIA"
+},
+"14": {
+"n": 633,
+"name": null,
+"first": [
+"EB.16_ed8_v14_Magnetism-MIH_193696088.jsonl",
+3,
+"MAGNETISM"
+],
+"range": "MAGNETISM – MIH",
+"last": "MIHIEL"
+},
+"15": {
+"n": 590,
+"name": null,
+"first": [
+"EB.16_ed8_v15_Milan-NAV_193592632.jsonl",
+28,
+"MILAN"
+],
+"range": "MILAN – NAV",
+"last": "NAVARRETE"
+},
+"16": {
+"n": 599,
+"name": null,
+"first": [
+"EB.16_ed8_v16_Navigation-Ornithology_193322699.jsonl",
+0,
+"NAVIGATION"
+],
+"range": "NAVIGATION – ORNITHOLOGY",
+"last": "ORNITHOLOGY"
+},
+"17": {
+"n": 851,
+"name": null,
+"first": [
+"EB.16_ed8_v17_ORO-Plato_193819046.jsonl",
+16,
+"OROBIO, BALTASAR"
+],
+"range": "ORO – PLATO",
+"last": "PLATO"
+},
+"18": {
+"n": 755,
+"name": null,
+"first": [
+"EB.16_ed8_v18_PLA-REI_193108326.jsonl",
+0,
+"PLATOMETER"
+],
+"range": "PLA – REI",
+"last": "REICHENBERG"
+},
+"19": {
+"n": 771,
+"name": null,
+"first": [
+"EB.16_ed8_v19_Reid-Scythia_193322701.jsonl",
+0,
+"REID"
+],
+"range": "REID – SCYTHIA",
+"last": "SCYTHIA"
+},
+"20": {
+"n": 820,
+"name": null,
+"first": [
+"EB.16_ed8_v20_Seamanship-SZO_193469393.jsonl",
+0,
+"SEAMANSHIP"
+],
+"range": "SEAMANSHIP – SZO",
+"last": "SZOLNOK"
+},
+"21": {
+"n": 1202,
+"name": null,
+"first": [
+"EB.16_ed8_v21_T-ZWO_193819047.jsonl",
+0,
+"T"
+],
+"range": "T – ZWO",
+"last": "ZWOLLE"
+}
+},
+"ED11": {
+"1": {
+"n": 1694,
+"name": null,
+"first": [
+"ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl",
+0,
+"A"
+],
+"range": "A – ANDROPHAGI",
+"last": "ANDROPHAGI"
+},
+"2": {
+"n": 1253,
+"name": null,
+"first": [
+"ED11_ed11_v02_ANDROS-AUSTRIA_ed11v02.jsonl",
+0,
+"ANDROS"
+],
+"range": "ANDROS – AUSTRIA",
+"last": "AUSTRIA"
+},
+"3": {
+"n": 1807,
+"name": null,
+"first": [
+"ED11_ed11_v03_AUSTRIALOWER-BISECTRIX_ed11v03.jsonl",
+0,
+"AUSTRIA, LOWER"
+],
+"range": "AUSTRIA – BISECTRIX",
+"last": "BISECTRIX"
+},
+"4": {
+"n": 1743,
+"name": null,
+"first": [
+"ED11_ed11_v04_BISHARIN-CALGARY_ed11v04.jsonl",
+0,
+"BISHĀRĪN"
+],
+"range": "BISHĀRĪN – CALGARY",
+"last": "CALGARY"
+},
+"5": {
+"n": 1293,
+"name": null,
+"first": [
+"ED11_ed11_v05_CALHOUNJOHNC-CHATELAINE_ed11v05.jsonl",
+0,
+"CALHOUN, JOHN CALDWELL"
+],
+"range": "CALHOUN – CHATELAINE",
+"last": "CHATELAINE"
+},
+"6": {
+"n": 1280,
+"name": null,
+"first": [
+"ED11_ed11_v06_CHATELET-CONSTANTINE_ed11v06.jsonl",
+0,
+"CHÂTELET"
+],
+"range": "CHÂTELET – CONSTANTINE",
+"last": "CONSTANTINE"
+},
+"7": {
+"n": 1418,
+"name": null,
+"first": [
+"ED11_ed11_v07_CONSTANTINEP-DEMIDOV_ed11v07.jsonl",
+1,
+"CONSTANTINE"
+],
+"range": "CONSTANTINE – DEMIDOV",
+"last": "DEMIDOV"
+},
+"8": {
+"n": 1302,
+"name": null,
+"first": [
+"ED11_ed11_v08_DEMIJOHN-EDWARD_ed11v08.jsonl",
+0,
+"DEMIJOHN"
+],
+"range": "DEMIJOHN – EDWARD",
+"last": "EDWARD"
+},
+"9": {
+"n": 775,
+"name": null,
+"first": [
+"ED11_ed11_v09_EDWARDESSIRH-EVANGELICALA_ed11v09.jsonl",
+0,
+"EDWARDES, SIR HERBERT BENJAMIN"
+],
+"range": "EDWARDES – EVANGELICAL",
+"last": "EVANGELICAL ASSOCIATION"
+},
+"10": {
+"n": 1141,
+"name": null,
+"first": [
+"ED11_ed11_v10_EVANGELICALC-FRANCISJOSEP_ed11v10.jsonl",
+0,
+"EVANGELICAL CHURCH CONFERENCE"
+],
+"range": "EVANGELICAL – FRANCIS",
+"last": "FRANCIS (FRANÇOIS) OF SALES, ST"
+},
+"11": {
+"n": 931,
+"name": null,
+"first": [
+"ED11_ed11_v11_FRANCISCANS-GIBSONWILLIA_ed11v11.jsonl",
+0,
+"FRANCISCANS"
+],
+"range": "FRANCISCANS – GIBSON",
+"last": "GIBSON, WILLIAM HAMILTON"
+},
+"12": {
+"n": 1547,
+"name": null,
+"first": [
+"ED11_ed11_v12_GICHTELJOHAN-HARMONIUM_ed11v12.jsonl",
+0,
+"GICHTEL, JOHANN GEORG"
+],
+"range": "GICHTEL – HARMONIUM",
+"last": "HARMONIUM"
+},
+"13": {
+"n": 1411,
+"name": null,
+"first": [
+"ED11_ed11_v13_HARMONY-HURSTMONCEAU_ed11v13.jsonl",
+0,
+"HARMONY"
+],
+"range": "HARMONY – HURSTMONCEAUX",
+"last": "HURSTMONCEAUX"
+},
+"14": {
+"n": 640,
+"name": null,
+"first": [
+"ED11_ed11_v14_HUSBAND-ITALIC_ed11v14.jsonl",
+0,
+"HUSBAND"
+],
+"range": "HUSBAND – ITALIC",
+"last": "ITALIC"
+},
+"15": {
+"n": 1587,
+"name": null,
+"first": [
+"ED11_ed11_v15_ITALY-KYSHTYM_ed11v15.jsonl",
+0,
+"ITALY"
+],
+"range": "ITALY – KYSHTYM",
+"last": "KYSHTYM"
+},
+"16": {
+"n": 1405,
+"name": null,
+"first": [
+"ED11_ed11_v16_L-LORDJOHN_ed11v16.jsonl",
+0,
+"L"
+],
+"range": "L – LORD",
+"last": "LORD, JOHN"
+},
+"17": {
+"n": 1497,
+"name": null,
+"first": [
+"ED11_ed11_v17_LORDCHAMBERL-MECKLENBURG_ed11v17.jsonl",
+0,
+"LORD CHAMBERLAIN"
+],
+"range": "LORD – MECKLENBURG",
+"last": "MECKLENBURG"
+},
+"18": {
+"n": 1338,
+"name": null,
+"first": [
+"ED11_ed11_v18_MEDAL-MUMPS_ed11v18.jsonl",
+0,
+"MEDAL"
+],
+"range": "MEDAL – MUMPS",
+"last": "MUMPS"
+},
+"19": {
+"n": 1201,
+"name": null,
+"first": [
+"ED11_ed11_v19_MUNADRIENALB-ODDFELLOWSOR_ed11v19.jsonl",
+0,
+"MUN, ADRIEN ALBERT MARIE DE"
+],
+"range": "MUN – ODDFELLOWS",
+"last": "ODDFELLOWS, ORDER OF"
+},
+"20": {
+"n": 1141,
+"name": null,
+"first": [
+"ED11_ed11_v20_ODE-PAYMENTOFMEM_ed11v20.jsonl",
+0,
+"ODE"
+],
+"range": "ODE – PAYMENT",
+"last": "PAYMENT OF MEMBERS"
+},
+"21": {
+"n": 1047,
+"name": null,
+"first": [
+"ED11_ed11_v21_PAYNEPETER-POLKLEONIDAS_ed11v21.jsonl",
+1,
+"PAYN, JAMES"
+],
+"range": "PAYN – POLK",
+"last": "POLK, LEONIDAS"
+},
+"22": {
+"n": 1342,
+"name": null,
+"first": [
+"ED11_ed11_v22_POLL-REEVESJOHNSI_ed11v22.jsonl",
+0,
+"POLL"
+],
+"range": "POLL – REEVES",
+"last": "REEVES, JOHN SIMS"
+},
+"23": {
+"n": 1165,
+"name": null,
+"first": [
+"ED11_ed11_v23_REFECTORY-STEANNEDEBEA_ed11v23.jsonl",
+0,
+"REFECTORY"
+],
+"range": "REFECTORY – STE",
+"last": "STE ANNE DE BEAUPRE"
+},
+"24": {
+"n": 1453,
+"name": null,
+"first": [
+"ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl",
+0,
+"SAINTE-CLAIRE DEVILLE, ÉTIENNE HENRI"
+],
+"range": "SAINTE-CLAIRE – SHUTTLE",
+"last": "SHUTTLE"
+},
+"25": {
+"n": 1252,
+"name": null,
+"first": [
+"ED11_ed11_v25_SHUVALOVSOME-SUBLIMINALSE_ed11v25.jsonl",
+0,
+"SHUVÁLOV (sometimes written SCHOUVALOFF), PETER ANDREIVICH"
+],
+"range": "SHUVÁLOV – SUBLIMINAL",
+"last": "SUBLIMINAL SELF"
+},
+"26": {
+"n": 1255,
+"name": null,
+"first": [
+"ED11_ed11_v26_SUBMARINEMIN-TOMTOM_ed11v26.jsonl",
+0,
+"SUBMARINE MINES"
+],
+"range": "SUBMARINE – TOM-TOM",
+"last": "TOM-TOM"
+},
+"27": {
+"n": 1099,
+"name": null,
+"first": [
+"ED11_ed11_v27_TONALITE-VESUVIUS_ed11v27.jsonl",
+0,
+"TONALITE"
+],
+"range": "TONALITE – VESUVIUS",
+"last": "VESUVIUS"
+},
+"28": {
+"n": 1674,
+"name": null,
+"first": [
+"ED11_ed11_v28_VETCH-ZYMOTICDISEA_ed11v28.jsonl",
+0,
+"VETCH"
+],
+"range": "VETCH – ZYMOTIC",
+"last": "ZYMOTIC DISEASES"
+}
+}
+},
+"lines": {
+"AGRICULTURE": {
+"EB.1": {
+"ref": "EB.1_ed1_v01_A-B_144133901.jsonl:1147",
+"vol": 1,
+"page": 40,
+"chars": 178609
+},
+"EB.4": {
+"ref": "EB.4_ed2_v01_A-AST_144850370.jsonl:1053",
+"vol": 1,
+"page": 123,
+"chars": 326694
+},
+"EB.5": {
+"ref": "EB.5_ed3_v01_A-ANG_190273291.jsonl:1123",
+"vol": 1,
+"page": 243,
+"chars": 543267
+},
+"EB.9": {
+"ref": "EB.9_ed4_v01_Part2_Agriculture-AME_191253819.jsonl:0",
+"vol": 1,
+"page": 401,
+"chars": 901339
+},
+"EB.10": {
+"ref": "EB.10_ed5_v01_A-AME_192016229.jsonl:1296",
+"vol": 1,
+"page": 288,
+"chars": 1649598
+},
+"EB.11": {
+"ref": "EB.11_ed6_v01_A-AME_192547781.jsonl:1293",
+"vol": 1,
+"page": 288,
+"chars": 1642136
+},
+"EB.12": {
+"ref": "EB.12_suppl_v01_193057498.jsonl:91",
+"vol": 1,
+"page": 113,
+"chars": 600479
+},
+"EB.15": {
+"ref": "EB.15_ed7_v02_A-Anatomy_192984259.jsonl:1146",
+"vol": 2,
+"page": 253,
+"chars": 758426
+},
+"EB.16": {
+"ref": "EB.16_ed8_v02_A-Anatomy_193322698.jsonl:1072",
+"vol": 2,
+"page": 248,
+"chars": 949395
+},
+"ED11": {
+"ref": "ED11_ed11_v01_A-ANDROPHAGI_ed11v01.jsonl:703",
+"vol": 1,
+"page": 388,
+"chars": 274534
+}
+},
+"CHEMISTRY": {
+"EB.1": {
+"ref": "EB.1_ed1_v02_C-L_144133902.jsonl:1058",
+"vol": 2,
+"page": 66,
+"chars": 728732
+},
+"EB.4": {
+"ref": "EB.4_ed2_v03_C_144850374.jsonl:1534",
+"vol": 3,
+"page": 1804,
+"chars": 611983
+},
+"EB.5": {
+"ref": "EB.5_ed3_v04_CAA-CIC_149978642.jsonl:1771",
+"vol": 4,
+"page": 374,
+"chars": 1805917
+},
+"EB.7": {
+"ref": "EB.7_suppl_v01_ABE-IMP_191253807.jsonl:182",
+"vol": 1,
+"page": 210,
+"chars": 1110366
+},
+"EB.9": {
+"ref": "EB.9_ed4_v05_Part2_CHA-CHI_191320557.jsonl:109",
+"vol": 5,
+"page": 420,
+"chars": 2101732
+},
+"EB.10": {
+"ref": "EB.10_ed5_v05_BUR-CHI_192984254.jsonl:2011",
+"vol": 5,
+"page": 420,
+"chars": 2103157
+},
+"EB.11": {
+"ref": "EB.11_ed6_v05_BUR-CHI_192692756.jsonl:1976",
+"vol": 5,
+"page": 420,
+"chars": 2089403
+},
+"EB.12": {
+"ref": "EB.12_suppl_v03_192016360.jsonl:3",
+"vol": 3,
+"page": 2,
+"chars": 282748
+},
+"EB.15": {
+"ref": "EB.15_ed7_v06_CAL-Clock_193322690.jsonl:1292",
+"vol": 6,
+"page": 341,
+"chars": 1089424
+},
+"EB.16": {
+"ref": "EB.16_ed8_v06_Burning-glasses-Climate_193109113.jsonl:1408",
+"vol": 6,
+"page": 437,
+"chars": 681596
+},
+"ED11": {
+"ref": "ED11_ed11_v06_CHATELET-CONSTANTINE_ed11v06.jsonl:58",
+"vol": 6,
+"page": 33,
+"chars": 382951
+}
+},
+"ELECTRICITY": {
+"EB.1": {
+"ref": "EB.1_ed1_v02_C-L_144133902.jsonl:3762",
+"vol": 2,
+"page": 471,
+"chars": 93853
+},
+"EB.4": {
+"ref": "EB.4_ed2_v04_D-F_144850375.jsonl:1228",
+"vol": 4,
+"page": 2658,
+"chars": 396922
+},
+"EB.5": {
+"ref": "EB.5_ed3_v06_DIA-ETH_149979622.jsonl:950",
+"vol": 6,
+"page": 418,
+"chars": 846659
+},
+"EB.7": {
+"ref": "EB.7_suppl_v01_ABE-IMP_191253807.jsonl:324",
+"vol": 1,
+"page": 559,
+"chars": 413130
+},
+"EB.9": {
+"ref": "EB.9_ed4_v07_Part2_Dyeing-Electricity_192692190.jsonl:249",
+"vol": 7,
+"page": 645,
+"chars": 1055312
+},
+"EB.10": {
+"ref": "EB.10_ed5_v07_CTE-Electricity_191678897.jsonl:1908",
+"vol": 7,
+"page": 645,
+"chars": 1081409
+},
+"EB.11": {
+"ref": "EB.11_ed6_v07_CTE-Electricity_192015838.jsonl:1865",
+"vol": 7,
+"page": 645,
+"chars": 1100556
+},
+"EB.12": {
+"ref": "EB.12_suppl_v04_192146221.jsonl:8",
+"vol": 4,
+"page": 76,
+"chars": 102781
+},
+"EB.15": {
+"ref": "EB.15_ed7_v08_DIA-England_193322688.jsonl:909",
+"vol": 8,
+"page": 565,
+"chars": 698316
+},
+"EB.16": {
+"ref": "EB.16_ed8_v08_Diamond-Entail_193108325.jsonl:829",
+"vol": 8,
+"page": 523,
+"chars": 789309
+},
+"ED11": {
+"ref": "ED11_ed11_v09_EDWARDESSIRH-EVANGELICALA_ed11v09.jsonl:113",
+"vol": 9,
+"page": 179,
+"chars": 118128
+}
+},
+"MEDICINE": {
+"EB.1": {
+"ref": "EB.1_ed1_v03_M-Z_144133903.jsonl:288",
+"vol": 3,
+"page": 58,
+"chars": 702456
+},
+"EB.4": {
+"ref": "EB.4_ed2_v06_K-Medicine_144850377.jsonl:1620",
+"vol": 6,
+"page": 4572,
+"chars": 1956081
+},
+"EB.5": {
+"ref": "EB.5_ed3_v11_Medals-Midwifery_149983206.jsonl:11",
+"vol": 11,
+"page": 50,
+"chars": 1966700
+},
+"EB.9": {
+"ref": "EB.9_ed4_v13_Part1_Mathematics-Medicine_191678902.jsonl:112",
+"vol": 13,
+"page": 187,
+"chars": 1352347
+},
+"EB.10": {
+"ref": "EB.10_ed5_v13_MAT-MIC_192200898.jsonl:118",
+"vol": 13,
+"page": 187,
+"chars": 1895063
+},
+"EB.11": {
+"ref": "EB.11_ed6_v13_MAT-MIC_192200323.jsonl:114",
+"vol": 13,
+"page": 187,
+"chars": 1898388
+},
+"EB.15": {
+"ref": "EB.15_ed7_v14_Magnetism-Mexico_193322689.jsonl:547",
+"vol": 14,
+"page": 513,
+"chars": 125627
+},
+"EB.16": {
+"ref": "EB.16_ed8_v14_Magnetism-MIH_193696088.jsonl:410",
+"vol": 14,
+"page": 449,
+"chars": 135269
+},
+"ED11": {
+"ref": "ED11_ed11_v18_MEDAL-MUMPS_ed11v18.jsonl:18",
+"vol": 18,
+"page": 41,
+"chars": 222351
+}
+},
+"SCOTLAND": {
+"EB.1": {
+"ref": "EB.1_ed1_v03_M-Z_144133903.jsonl:3673",
+"vol": 3,
+"page": 571,
+"chars": 670
+},
+"EB.4": {
+"ref": "EB.4_ed2_v09_POI-SCU_190273289.jsonl:1806",
+"vol": 9,
+"page": 6988,
+"chars": 1289802
+},
+"EB.5": {
+"ref": "EB.5_ed3_v16_RAN-SCO_191319917.jsonl:1246",
+"vol": 16,
+"page": 722,
+"chars": 515102
+},
+"EB.9": {
+"ref": "EB.9_ed4_v18_Part2_RUS-SCR_192692195.jsonl:494",
+"vol": 18,
+"page": 580,
+"chars": 1312551
+},
+"EB.10": {
+"ref": "EB.10_ed5_v18_RHI-SCR_192984256.jsonl:838",
+"vol": 18,
+"page": 580,
+"chars": 1352898
+},
+"EB.11": {
+"ref": "EB.11_ed6_v18_RHI-Scripture_192015834.jsonl:812",
+"vol": 18,
+"page": 580,
+"chars": 1297027
+},
+"EB.12": {
+"ref": "EB.12_suppl_v06_192547787.jsonl:62",
+"vol": 6,
+"page": 482,
+"chars": 111447
+},
+"EB.15": {
+"ref": "EB.15_ed7_v19_RAB-SCU_193057501.jsonl:1228",
+"vol": 19,
+"page": 695,
+"chars": 582292
+},
+"EB.16": {
+"ref": "EB.16_ed8_v19_Reid-Scythia_193322701.jsonl:753",
+"vol": 19,
+"page": 741,
+"chars": 678830
+},
+"ED11": {
+"ref": "ED11_ed11_v24_SAINTECLAIRE-SHUTTLE_ed11v24.jsonl:842",
+"vol": 24,
+"page": 412,
+"chars": 430524
+}
+}
+}
+}

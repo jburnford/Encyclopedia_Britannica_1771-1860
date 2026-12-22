@@ -36,6 +36,9 @@ EDITION_LABEL = {
 # from a supplement is not a DROP signal)
 MAIN_EDITIONS = ["EB.1", "EB.4", "EB.5", "EB.9", "EB.10", "EB.11", "EB.15", "EB.16"]
 ORD = {eb: i for i, eb in enumerate(EDITION_ORDER)}
+# editions after the 8th, added only with --later (absent data would otherwise
+# read as every topic being dropped)
+LATER_LABEL = {"ED11": "11th (1910-11)"}
 
 
 def norm_headword(s: str) -> str:
@@ -57,13 +60,23 @@ def main():
     ap.add_argument("--variant-merges", default=None,
                     help="JSON list from variant_merge_detect.py; folds OCR "
                          "variant lineages into their canonical key")
+    ap.add_argument("--later", default="", help="comma list of later editions, e.g. ED11")
+    ap.add_argument("--later-dir", default=None, help="article dir for --later editions")
     args = ap.parse_args()
+    for eb in filter(None, args.later.split(",")):
+        EDITION_ORDER.append(eb)
+        MAIN_EDITIONS.append(eb)
+        EDITION_LABEL[eb] = LATER_LABEL[eb]
+        ORD[eb] = len(ORD)
 
     members = defaultdict(list)       # norm key -> member dicts
     redirects = defaultdict(list)     # norm source -> [(eb, norm target, display source)]
     n_records = 0
 
-    for path in sorted(Path(args.article_dir).glob("*.jsonl")):
+    paths = sorted(Path(args.article_dir).glob("*.jsonl"))
+    if args.later_dir:
+        paths += sorted(Path(args.later_dir).glob("*.jsonl"))
+    for path in paths:
         with path.open() as fh:
             for lineno, line in enumerate(fh):
                 r = json.loads(line)

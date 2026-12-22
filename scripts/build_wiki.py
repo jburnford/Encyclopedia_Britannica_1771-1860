@@ -33,6 +33,8 @@ import zlib
 from collections import defaultdict
 from pathlib import Path
 
+import site_design
+
 EDITION_ORDER = ["EB.1", "EB.4", "EB.5", "EB.7", "EB.9", "EB.10", "EB.11",
                  "EB.12", "EB.15", "EB.16"]
 EDITION_LABEL = {
@@ -41,6 +43,9 @@ EDITION_LABEL = {
     "EB.11": "6th ed. (1823)", "EB.12": "Suppl. 4–6th (1824)",
     "EB.15": "7th ed. (1842)", "EB.16": "8th ed. (1853–60)",
 }
+# first publication year per edition-unit (JSON-LD datePublished)
+EDITION_YEAR = {eb: re.search(r"\d{4}", lbl).group(0)
+                for eb, lbl in EDITION_LABEL.items()}
 MAIN_EDITIONS = ["EB.1", "EB.4", "EB.5", "EB.9", "EB.10", "EB.11", "EB.15", "EB.16"]
 ORD = {eb: i for i, eb in enumerate(EDITION_ORDER)}
 K = 256  # bottom-k sketch size
@@ -67,6 +72,40 @@ SITE_ARTICLES = {
     "EB.16": "https://jimclifford.ca/britannica-articles-4",
 }
 DEPLOY = False  # set by --deploy
+
+# Editions after the 8th, switched on by --later. Codes are ED<n>, not EB.<n>:
+# EB.9 and EB.11 are shelfmarks for the 4th and 6th editions.
+LATER = {
+    "ED11": {"label": "11th ed. (1910–11)", "short": "11th", "year": "1910",
+             "site": "https://jimclifford.ca/britannica-articles-5"},
+}
+LATER_ON = []
+LATER_CSS = """
+.notice{border-left:3px solid #B98A2E;padding:.4rem .8rem;margin:.8rem 0;font-size:.92rem}
+.article-body img.fig{max-width:100%;height:auto}
+.article-body img.glyph{max-height:5em;vertical-align:middle}
+.article-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.article-body td,.article-body th{padding:.15rem .5rem;vertical-align:top}
+.article-body math[display=block]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.article-body .footnotes{font-size:.9rem}
+.article-body h2,.article-body h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+"""
+NUM = {8: "eight", 9: "nine", 10: "ten", 11: "eleven"}
+
+
+def enable_later(codes):
+    for eb in codes:
+        d = LATER[eb]
+        ORD[eb] = len(ORD)
+        EDITION_ORDER.append(eb)
+        MAIN_EDITIONS.append(eb)
+        EDITION_LABEL[eb], ED_SHORT[eb] = d["label"], d["short"]
+        EDITION_YEAR[eb], SITE_ARTICLES[eb] = d["year"], d["site"]
+        LATER_ON.append(eb)
+
+
+def span():
+    return "1771–1911" if LATER_ON else "1771–1860"
 
 
 def norm_headword(s: str) -> str:
@@ -152,6 +191,7 @@ def strip_html(chars_by_ed, vclass_by_ed, redirect_eds, small=False, labels=Fals
 # in-text linking: proper-name tokens -> lineage pages (build_gazetteer.py).
 # First occurrence per article only; never the article's own headword.
 LINK_TOKENS = {}
+TOPIC_KEYS = set()  # every topic with a page
 ALIAS_KEYS = {}  # norm(display/variant) -> lineage key, filled once lineages load
 if Path("link_tokens.json").exists():
     LINK_TOKENS = json.load(open("link_tokens.json"))
@@ -184,6 +224,8 @@ def _link_text(text, self_key, seen, lead, escfn):
             joined = norm_headword(" ".join(m.group(0) for m in ch[j:]))
             key = (ALIAS_KEYS.get(joined) if len(ch) - j > 1
                    else LINK_TOKENS.get(joined))
+            if key and TOPIC_KEYS and key not in TOPIC_KEYS:
+                key = ALIAS_KEYS.get(key)   # gazetteer token for a merged topic
             if key:
                 hit = (j, key)
                 break
@@ -237,102 +279,44 @@ FOOTER = ('<footer class="site">Page images digitised by the National Library of
           '</footer>')
 
 
+LATER_FOOTER = ('<footer class="site">Text transcribed by '
+                '<a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica">Wikisource</a> '
+                'volunteers, from the <a href="https://britannica11.org/">britannica11.org</a> corpus; '
+                'reformatted here · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
+                ' · Images: Wikimedia Commons · <a href="ABOUTHREF">About &amp; method</a> · '
+                '<a href="https://github.com/jburnford/britannica-wiki/issues">Suggest a correction</a>'
+                '</footer>')
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
-CSS = """FONTFACES
-:root{--paper:#F2EFE8;--paper-2:#EAE6DC;--ink:#26201B;--ink-soft:#5A5147;
---prussian:#1D4E68;--slate:#8E9AA0;--ochre:#B98A2E;--sienna:#A85423;--madder:#8E2318;--hairline:#D8D2C4}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Literata,Georgia,serif;font-size:17px;line-height:1.55}
-a{color:var(--prussian);text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--prussian);outline-offset:2px}
-.mono{font-family:"IBM Plex Mono",monospace}
-.tchip{font-family:"IBM Plex Mono",monospace;color:var(--ink-soft);font-size:.85em}
-.article-body table{border-collapse:collapse;margin:1.2rem 0;font-size:.9em;display:block;overflow-x:auto;max-width:100%}
-.article-body td,.article-body th{border:1px solid var(--hairline);padding:.18rem .55rem;vertical-align:top}
-.article-body math{font-size:1.05em}
-.wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
-.crumb{padding:1.1rem 0 .7rem;border-bottom:1px solid var(--ink);margin-bottom:1.8rem}
-.crumb a{font-family:"Libre Caslon Text",serif;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;color:var(--ink)}
-header.site{border-bottom:1px solid var(--ink);padding:2.2rem 0 1.2rem;margin-bottom:2.5rem}
-.site-title{font-family:"Libre Caslon Text",serif;font-size:clamp(1.4rem,3.5vw,2.2rem);letter-spacing:.38em;text-transform:uppercase;margin:0;font-weight:400}
-.site-sub{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:.5rem 0 0}
-.strip{display:inline-flex;align-items:flex-end;gap:3px;height:44px}
-.strip .c{width:26px;height:100%;position:relative;border:1px solid var(--hairline);background:var(--paper-2)}
-.strip .c i{position:absolute;left:0;right:0;bottom:0;display:block}
-.strip .c[data-ed]:hover::after{content:attr(data-ed);position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);font:500 .62rem/1.6 "IBM Plex Mono",monospace;letter-spacing:.05em;background:var(--ink);color:var(--paper);padding:0 .5em;white-space:nowrap;z-index:2}
-.strip.small{height:20px}.strip.small .c{width:11px}
-.v-none i{background:transparent}
-.v-first i{background:#6B6156}
-.v-reprint i{background:var(--slate)}
-.v-revised i{background:var(--ochre)}
-.v-subst i{background:var(--sienna)}
-.v-rewritten i{background:var(--madder)}
-.c.redir{border-style:dashed}
-.striplabels{display:flex;gap:3px;margin-top:4px}
-.striplabels span{width:26px;text-align:center;font:400 .58rem/1 "IBM Plex Mono",monospace;color:var(--ink-soft)}
-.specimen{border:1px solid var(--ink);padding:1.8rem 2rem 1.4rem;margin:0 0 2.5rem;display:flex;gap:2.5rem;flex-wrap:wrap;align-items:flex-end;background:linear-gradient(0deg,var(--paper),#F6F3EC)}
-.specimen h2{font-family:"Libre Caslon Text",serif;font-weight:400;letter-spacing:.3em;font-size:1.5rem;margin:0 0 .8rem;border:none}
-.specimen .note{max-width:22rem;font-size:.85rem;color:var(--ink-soft);font-style:italic}
-.legend{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;font:400 .68rem/1.6 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--ink-soft);font-style:normal}
-.legend b{display:inline-block;width:.75em;height:.75em;margin-right:.45em;vertical-align:-1px}
-.legend .l1 b{background:var(--slate)}.legend .l2 b{background:var(--ochre)}
-.legend .l3 b{background:var(--sienna)}.legend .l4 b{background:var(--madder)}
-.legend .l0 b{background:var(--paper-2);border:1px solid var(--hairline)}
-.legend .l5 b{background:#6B6156}
-.eyebrow{font:500 .7rem/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--prussian);margin:2rem 0 .8rem}
-h1.headword{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:clamp(1.5rem,4vw,2.2rem);margin:.2rem 0 .6rem}
-h1.headword.spaced{letter-spacing:.3em}
-h1.headword.spaced::after{content:".";letter-spacing:0}
-h2{font-family:"Libre Caslon Text",serif;font-weight:400;border-bottom:1px solid var(--hairline);padding-bottom:.3rem}
-table.timeline{border-collapse:collapse;width:100%;margin-top:1rem;font-size:.92rem}
-.timeline th{font:500 .68rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);text-align:left;border-bottom:1px solid var(--ink);padding:.4rem .7rem .4rem 0}
-.timeline td{padding:.55rem .7rem .55rem 0;border-bottom:1px solid var(--hairline);vertical-align:baseline}
-.timeline .num,.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.8rem}
-.verdict{font:500 .68rem/1 "IBM Plex Mono",monospace;letter-spacing:.05em;padding:.2em .5em;border:1px solid;white-space:nowrap}
-.verdict.reprint{color:var(--slate);border-color:var(--slate)}
-.verdict.revised{color:var(--ochre);border-color:var(--ochre)}
-.verdict.subst{color:var(--sienna);border-color:var(--sienna)}
-.verdict.rewritten{color:var(--madder);border-color:var(--madder)}
-.lineage-grid{display:grid;grid-template-columns:1fr 11rem;gap:2.5rem}
-.gloss{font-size:.8rem;font-style:italic;color:var(--ink-soft);border-left:2px solid var(--hairline);padding-left:.9rem;margin-bottom:1.1rem}
-.gloss .mono{font-style:normal;font-size:.68rem;letter-spacing:.08em;color:var(--prussian);display:block}
-@media(max-width:52rem){.lineage-grid{grid-template-columns:1fr}.gloss{border-left:none;padding-left:0}}
-.ixrow{display:flex;align-items:center;gap:1.2rem;padding:.45rem 0;border-bottom:1px solid var(--hairline)}
-.ixrow .t{flex:1;font-size:.98rem}
-.ixrow .n{font:400 .72rem/1 "IBM Plex Mono",monospace;color:var(--ink-soft);min-width:6.5rem;text-align:right}
-.folio{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid var(--ink);padding:1.1rem 0 .5rem;font-family:"Libre Caslon Text",serif;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase;margin-bottom:1.8rem}
-.folio a{color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:30%}
-.folio .pg{font-family:"IBM Plex Mono",monospace;letter-spacing:.05em;color:var(--ink-soft);text-align:center}
-.article-body{max-width:42rem;font-size:1.05rem;line-height:1.68}
-.article-body p{margin:0 0 .9em}
-.provenance{font:400 .72rem/1.7 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:1.6rem;text-transform:uppercase}
-.provenance a{text-transform:none}
-.meta{color:var(--ink-soft);font-size:.88em}
-main h2{font-family:"Libre Caslon Text",serif;font-weight:400;letter-spacing:.12em;font-size:1.02rem;margin:2.2rem 0 .6rem;text-transform:uppercase}
-footer.site{margin-top:4rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--hairline);font:400 .72rem/1.8 "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--ink-soft)}
-@media (prefers-reduced-motion: reduce){*{transition:none!important}}
-"""
-
-
-def page(title, body_html, depth, pagefind=False, filters=None, home=None, crumb=True):
+def page(title, body_html, depth, pagefind=False, filters=None, home=None, crumb=True,
+         canonical=None, description=None, jsonld=None, noindex=False, footer=None):
     rel = "../" * depth
     f = "".join(f' data-pagefind-filter="{k}:{esc(v)}"' for k, v in (filters or {}).items())
     pf = f' data-pagefind-body{f}' if pagefind else ""
     home = home or f"{rel}index.html"
-    top = (f'<div class="crumb"><a href="{home}">Encyclopædia Britannica '
-           f'1771–1860</a></div>') if crumb else ""
+    about = (SITE_WIKI + "/about.html") if DEPLOY else rel + "about.html"
+    top = site_design.header(home if crumb else "./", about)
+    head_extra = ""
+    if noindex:
+        head_extra += '<meta name="robots" content="noindex">'
+    if canonical:
+        head_extra += f'<link rel="canonical" href="{esc(canonical)}">'
+    if description:
+        head_extra += f'<meta name="description" content="{esc(description)}">'
+    if jsonld:
+        head_extra += ('<script type="application/ld+json">'
+                       + json.dumps(jsonld, ensure_ascii=False) + '</script>')
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{esc(title)}</title>'
-            f'<link rel="stylesheet" href="{rel}style.css"></head>'
-            f'<body><div class="wrap">{top}'
+            f'<title>{esc(title)}</title>' + head_extra +
+            site_design.head_links(rel) + '</head>'
+            f'<body>{top}<div class="wrap">'
             f'<main{pf}>{body_html}</main>'
-            + FOOTER.replace("ABOUTHREF", (SITE_WIKI + "/about.html") if DEPLOY
-                             else rel + "about.html")
+            + (footer or FOOTER).replace("ABOUTHREF", about)
             + '</div></body></html>')
 
 
@@ -352,6 +336,85 @@ def ident_of(ref):
     return ref.split(":")[0].rsplit("_", 1)[-1].split(".jsonl")[0]
 
 
+# curated teaching page: excerpts frozen in analysis/class_readings.json
+# (refs + verbatim quote text), so the page is deterministic and survives
+# OCR-repair passes to article_data without silently changing what students
+# are assigned. Regenerate the JSON only deliberately.
+
+
+def build_readings(out):
+    """readings.html — course excerpt anthology; returns front-page link html."""
+    src = Path("analysis/class_readings.json")
+    if not src.exists():
+        return ""
+    d = json.load(src.open())
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    toc, secs = [], []
+    for sec in d["sections"]:
+        blocks = [f'<h2>{esc(sec["heading"])}</h2>']
+        for it in sec["items"]:
+            sid = slug(it["title"])
+            toc.append(f'<div>{it["num"]}. <a href="#{sid}">{esc(it["title"])}</a></div>')
+            exs = []
+            for e in it["excerpts"]:
+                url = article_url(e["eb"], e["ident"], e["line"], 0)
+                note = (f'<span class="exnote">{esc(e["note"])}</span>'
+                        if e.get("note") else "")
+                exs.append(
+                    f'<figure class="excerpt"><blockquote>{esc(e["text"])}</blockquote>'
+                    f'<figcaption>{note}{EDITION_LABEL.get(e["eb"], e["eb"])} · '
+                    f'<a href="{url}">read the full article</a></figcaption></figure>')
+            lins = " · ".join(
+                f'<a href="{lineage_url(k, 0)}">{esc(k)}</a>' for k in it["lineages"])
+            blocks.append(
+                f'<section class="reading" id="{sid}">'
+                f'<h3><span class="rnum">{it["num"]:02d}</span>{esc(it["title"])}</h3>'
+                f'<p class="hook">{esc(it["hook"])}</p>'
+                + "".join(exs)
+                + f'<p class="rq"><b>To consider</b> — {esc(it["question"])}</p>'
+                + f'<p class="rlinks">Topic history, all editions: {lins}</p></section>')
+        secs.append("".join(blocks))
+    home = (SITE_WIKI + "/") if DEPLOY else "index.html"
+    body = (f'<div class="eyebrow">{esc(d["eyebrow"])}</div>'
+            + f'<h1 class="headword">{esc(d["title"])}</h1>'
+            + "".join(f'<p class="meta" style="max-width:44rem">{esc(p)}</p>'
+                      for p in d["intro"])
+            + '<div class="eyebrow">The readings</div>'
+            + f'<div class="readings-toc">{"".join(toc)}</div>'
+            + "".join(secs)
+            + f'<p style="margin-top:3rem"><a href="{home}">'
+              '&larr; Back to the encyclopedia</a></p>')
+    (out / "readings.html").write_text(
+        page(d["title"], body, 0,
+             canonical=f"{SITE_WIKI}/readings.html",
+             description=("Fifteen classroom readings on the Industrial "
+                          "Revolution drawn from the Encyclopædia Britannica, "
+                          "1771–1860, with excerpts and links to the full "
+                          "articles and page scans.")))
+    return '<a href="readings.html">Class readings: the Industrial Revolution</a> · '
+
+
+def article_reading_order(rows):
+    """Place appended recoveries after their source without renumbering URLs."""
+    after = defaultdict(list)
+    roots = []
+    for i, row in enumerate(rows):
+        previous = row.get("provenance", {}).get("reading_order_after")
+        if previous is None:
+            roots.append(i)
+        elif type(previous) is not int or not 0 <= previous < i:
+            raise ValueError(f"Invalid reading_order_after for article {i}: {previous!r}")
+        else:
+            after[previous].append(i)
+    order = []
+    pending = list(reversed(roots))
+    while pending:
+        i = pending.pop()
+        order.append(i)
+        pending.extend(reversed(after[i]))
+    return order
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--article-dir", default="article_data")
@@ -359,25 +422,33 @@ def main():
     ap.add_argument("--out", default="wiki")
     ap.add_argument("--deploy", action="store_true",
                     help="absolute cross-links for the split GitHub Pages repos")
+    ap.add_argument("--later", default="", help="comma list of later editions, e.g. ED11")
+    ap.add_argument("--later-dir", default=None, help="article dir for --later editions")
+    ap.add_argument("--later-matches", default=None, help="JSON from match_later.py")
+    ap.add_argument("--later-review", default=None,
+                    help="reviewed pointers and match corrections (review_pointers.py)")
     args = ap.parse_args()
     global DEPLOY
     DEPLOY = args.deploy
+    enable_later([c for c in args.later.split(",") if c])
+    later = json.load(open(args.later_matches)) if args.later_matches else {}
+    later_match, later_topics = later.get("matches", {}), later.get("topics", {})
+    review = json.load(open(args.later_review)) if args.later_review else {}
+    for ref, fix in review.get("matches", {}).items():
+        later_match[ref] = {**later_match.get(ref, {}), **fix}
+    later_pointers = review.get("pointers", {})
     out = Path(args.out)
     out.mkdir(exist_ok=True)
-    # self-hosted fonts: article repos load them cross-origin from the wiki site
-    # (GitHub Pages serves Access-Control-Allow-Origin: *)
-    fontbase = f"{SITE_WIKI}/fonts" if DEPLOY else "fonts"
-    fonts_src = Path("wiki-fonts")
-    faces = ""
-    if (fonts_src / "fontfaces.css.tmpl").exists():
-        faces = (fonts_src / "fontfaces.css.tmpl").read_text().replace("FONTBASE", fontbase)
-        (out / "fonts").mkdir(exist_ok=True)
-        for f in fonts_src.glob("*.woff2"):
-            (out / "fonts" / f.name).write_bytes(f.read_bytes())
-    (out / "style.css").write_text(CSS.replace("FONTFACES", faces))
+    # fonts, stylesheet and script: deploy_wiki.sh copies them to every repo
+    (out / "fonts").mkdir(exist_ok=True)
+    for f in site_design.FONTS:
+        (out / "fonts" / f).write_bytes((Path("wiki-fonts") / f).read_bytes())
+    (out / "style.css").write_text(site_design.CSS + (LATER_CSS if LATER_ON else ""))
+    (out / "site.js").write_text(site_design.JS)
 
     lineages = [json.loads(l) for l in open(args.lineages)]
     by_key = {l["key"]: l for l in lineages}
+    TOPIC_KEYS.update(by_key)
     # display names + printed variants resolve references like "NOVA SCOTIA"
     # whose lineage key (SCOTIA) keeps only the base headword; ascending sort
     # lets the most substantial lineage win a contested alias, and variants go
@@ -407,22 +478,29 @@ def main():
 
     # ---------- pass 1: article pages + sketches ----------
     sketches, n_pages = {}, 0
-    for path in sorted(Path(args.article_dir).glob("*.jsonl")):
+    paths = sorted(Path(args.article_dir).glob("*.jsonl"))
+    if args.later_dir:
+        paths += sorted(Path(args.later_dir).glob("*.jsonl"))
+    for path in paths:
         rows = [json.loads(l) for l in path.open()]
         ident = path.name.rsplit("_", 1)[-1].split(".jsonl")[0]
         eb = rows[0]["eb_code"] if rows else "?"
         adir = out / "a" / eb / ident
         adir.mkdir(parents=True, exist_ok=True)
+        reading_order = article_reading_order(rows)
+        previous_article = dict(zip(reading_order[1:], reading_order[:-1]))
+        next_article = dict(zip(reading_order[:-1], reading_order[1:]))
         for i, r in enumerate(rows):
             ref = f"{path.name}:{i}"
             if ref in need_sketch:
                 sketches[ref] = sketch(r["body_text"])
             key = norm_headword(r["base_headword"])
             lin = by_key.get(key)
-            prev_a = (f'<a href="{i-1}.html">‹ {esc(rows[i-1]["headword"][:34])}</a>'
-                      if i > 0 else "<span></span>")
-            next_a = (f'<a href="{i+1}.html">{esc(rows[i+1]["headword"][:34])} ›</a>'
-                      if i + 1 < len(rows) else "<span></span>")
+            prev_i, next_i = previous_article.get(i), next_article.get(i)
+            prev_a = (f'<a href="{prev_i}.html">‹ {esc(rows[prev_i]["headword"][:34])}</a>'
+                      if prev_i is not None else "<span></span>")
+            next_a = (f'<a href="{next_i}.html">{esc(rows[next_i]["headword"][:34])} ›</a>'
+                      if next_i is not None else "<span></span>")
             folio = (f'<div class="folio">{prev_a}'
                      f'<span class="pg">{EDITION_LABEL.get(eb, eb)} · vol. {r["volume_num"]}'
                      f' · p. {r["printed_page_start"]}</span>{next_a}</div>')
@@ -435,10 +513,16 @@ def main():
             # IIIF canvas index; image_page_start is 1-based METS order).
             # Plain links only — no tile/manifest embedding, out of respect
             # for the library's infrastructure and bot defences.
+            nls = None
             if r.get("image_page_start") and r.get("identifier"):
                 nls = ("https://digital.nls.uk/encyclopaedia-britannica/archive/"
                        f'{r["identifier"]}#?c=0&m=0&s=0&cv={int(r["image_page_start"]) - 1}')
                 prov.append(f'<a href="{nls}">page image at NLS ↗</a>')
+            for label, url in r.get("source_links") or []:
+                prov.append(f'<a href="{esc(url)}">{esc(label)}</a>')
+                nls = nls or url
+            if r.get("contributors"):
+                prov.append("by " + esc(", ".join(dict.fromkeys(r["contributors"]))))
             xr = ""
             if r.get("cross_refs"):
                 links = []
@@ -454,7 +538,9 @@ def main():
             # where a self-link is the point, not noise
             body_self = None if r["is_cross_reference"] else key
             bh = r.get("body_html") or ""
-            if "<" in bh:
+            if eb in LATER:
+                paras = bh   # carries the edition's own cross-reference links
+            elif "<" in bh:
                 # parser HTML keeps the print's paragraphs, italics, tables,
                 # and MathML — link its text nodes and render it directly
                 paras = link_html(bh, body_self, seen_links,
@@ -472,12 +558,39 @@ def main():
             body = (folio
                     + f'<h1 class="{hcls}">{esc(hw)}</h1>'
                     + f'<p class="provenance">{" · ".join(prov)}</p>' + xr
+                    + (f'<p class="notice">{esc(r["notice"])}</p>' if r.get("notice") else "")
                     + f'<div class="article-body">{paras}</div>')
+            # SEO layer: canonical + description everywhere; noindex the
+            # thin pages (stubs under 300 chars and pure redirects) so the
+            # property's indexable set is its substantive pages; JSON-LD
+            # provenance (digitized primary source) on the indexable ones.
+            canonical = f'{SITE_ARTICLES[eb]}/a/{eb}/{ident}/{i}.html'
+            thin = r["is_cross_reference"] or r["char_count"] < 300
+            desc_src = " ".join(r["body_text"].split())
+            desc = (desc_src[:157] + "…") if len(desc_src) > 158 else desc_src
+            jsonld = None
+            if not thin:
+                jsonld = {
+                    "@context": "https://schema.org",
+                    "@type": "CreativeWork",
+                    "name": r["headword"],
+                    "url": canonical,
+                    "inLanguage": "en",
+                    "datePublished": EDITION_YEAR.get(eb),
+                    "isPartOf": {"@type": "CreativeWork",
+                                 "name": f"Encyclopædia Britannica, "
+                                         f"{EDITION_LABEL.get(eb, eb)}"},
+                }
+                if nls:
+                    jsonld["isBasedOn"] = nls
             (adir / f"{i}.html").write_text(
                 page(f'{r["headword"]} — {EDITION_LABEL.get(eb, eb)}', body, 3,
                      pagefind=not r["is_cross_reference"],
                      filters={"edition": EDITION_LABEL.get(eb, eb), "type": r["type"]},
-                     home=(SITE_WIKI + "/" if DEPLOY else None)))
+                     home=(SITE_WIKI + "/" if DEPLOY else None),
+                     canonical=canonical, description=desc,
+                     jsonld=jsonld, noindex=thin,
+                     footer=LATER_FOOTER if eb in LATER else None))
             n_pages += 1
 
     # ---------- pass 2: lineage pages ----------
@@ -500,9 +613,23 @@ def main():
         subs = sorted((m for m in l["members"] if not m["is_redirect"]),
                       key=lambda m: (ORD[m["eb"]], -m["chars"]))
         threads, thread_of = [], {}
+        if key in later_topics:
+            # topics settled by match_later.py: overlap threads with the fragments
+            # of one rewritten topic already merged
+            byref = {m["ref"]: m for m in subs}
+            threads = sorted((sorted((byref[r] for r in t if r in byref),
+                                     key=lambda m: ORD[m["eb"]]) for t in later_topics[key]),
+                             key=lambda t: (ORD[t[0]["eb"]], -t[0]["chars"]))
+            thread_of = {m["ref"]: ti for ti, t in enumerate(threads) for m in t}
         for m in subs:
+            if m["ref"] in thread_of:
+                continue
             best, bj = None, 0.15   # below this overlap = a different topic
-            for ti, t in enumerate(threads):
+            # later editions are rewrites: use the subject match, not phrasing
+            lm = later_match.get(m["ref"])
+            if lm and lm["to"]:
+                best = thread_of.get(lm["to"])
+            for ti, t in enumerate(threads if not lm else []):
                 if any(x["eb"] == m["eb"] for x in t):
                     continue   # coexisting same-edition entries never share
                 j = jaccard(sketches.get(t[-1]["ref"], b""),
@@ -542,15 +669,35 @@ def main():
                             jtxt = f'<span class="verdict {VCLASS[v]}">{v} · J {j:.2f}</span>'
                             if m is main.get(eb):
                                 vclass_by_ed[eb] = VCLASS[v]
-                                min_j = j if min_j is None else min(min_j, j)
+                                # nearly all of the 11th is new text; ranking it as
+                                # "most rewritten" would bury the earlier story
+                                if eb not in LATER:
+                                    min_j = j if min_j is None else min(min_j, j)
                     prev_by_thread[ti] = m
                 chip = (f'<span class="tchip">{chr(0x2460 + ti) if ti < 20 else ti + 1}</span> '
                         if multi and ti is not None else "")
+                trunk = thread_of.get(later_match.get(m["ref"], {}).get("split_of"))
+                if trunk is not None:
+                    note += f' · branches from {chr(0x2460 + trunk) if trunk < 20 else trunk + 1}'
+                lmr = later_match.get(m["ref"], {})
+                if lmr.get("to") and lmr.get("status") == "uncertain":
+                    note += ' · match uncertain'
                 rows_html.append(
                     f'<tr><td>{EDITION_LABEL.get(eb, eb)}</td>'
                     f'<td>{chip}<a href="{url}">{esc(m["headword"][:60])}</a></td>'
                     f'<td>{note}</td><td class="num">{m["chars"]:,}</td>'
                     f'<td>vol. {m["vol"]}, p. {m["page"]}</td><td>{jtxt}</td></tr>')
+        if key in later_pointers and "ED11" in LATER_ON:
+            # no 11th ed. entry under this name: say where the subject went
+            pt = later_pointers[key]
+            links = " and ".join(
+                f'<a href="{article_url("ED11", ident_of(t["ref"]), t["ref"].split(":")[1], 2)}">'
+                f'{esc(t["headword"])}</a>' for t in pt["to"])
+            what = ("no entry under this name" if pt["kind"] == "own" else "no separate entry")
+            rows_html.append(
+                f'<tr><td>{EDITION_LABEL["ED11"]}</td><td>see {links}</td><td>{what}</td>'
+                f'<td class="num"></td><td>vol. {pt["to"][0]["vol"]}, p. {pt["to"][0]["page"]}</td>'
+                '<td></td></tr>')
         redirect_eds = set(l.get("editions_redirect") or [])
         strips_small[key] = strip_html(l["chars_by_edition"], vclass_by_ed,
                                        redirect_eds, small=True)
@@ -561,15 +708,23 @@ def main():
             glosses.append(
                 f'<div class="gloss"><span class="mono">SAME NAME · '
                 f'{len(threads)} TOPICS</span>Distinct topics share this '
-                'headword; rows are marked ① ② … by text-overlap thread.</div>')
+                'headword; rows are marked ① ② … by topic.</div>')
         for e in l["events"]:
             label = e["event"].replace("_", " ")
             tgt = e.get("target")
             txt = ""
             if e["event"] == "BECOMES_REDIRECT" and tgt:
-                t = (f'<a href="{tgt[0]}/{tgt}.html">{esc(tgt)}</a>'
+                t = (f'<a href="../{tgt[0]}/{tgt}.html">{esc(tgt)}</a>'
                      if tgt in by_key else esc(tgt))
                 txt = f"The article merges into {t}."
+            if LATER_ON and "ED9" not in LATER_ON:
+                if e["event"] == "NEW_IN" and e["eb"] == "ED11":
+                    txt = ("Not in the 8th edition or earlier. The 9th (1875–89) is not on "
+                           "this site yet, so the topic may have first appeared there.")
+                elif e["event"] == "DROPPED_AFTER" and e["eb"] == "EB.16":
+                    txt = ("No article under this headword in the 11th. It may have been "
+                           "renamed, merged, or dropped as early as the 9th (1875–89), which "
+                           "is not on this site yet.")
             glosses.append(f'<div class="gloss"><span class="mono">{label} '
                            f'{ED_SHORT.get(e["eb"], e["eb"])}</span>{txt}</div>')
         if l.get("name_variants"):
@@ -578,7 +733,7 @@ def main():
         hcls = ("headword spaced"
                 if len(l["display"]) <= 24 and re.fullmatch(r"[A-ZÆŒ' -]+", l["display"])
                 else "headword")
-        body = (f'<div class="eyebrow">Topic · {len(l["editions_present"])} of 8 editions'
+        body = (f'<div class="eyebrow">Topic · {len(l["editions_present"])} of {len(MAIN_EDITIONS)} editions'
                 f' · peak {l["peak_chars"]:,} chars</div>'
                 f'<h1 class="{hcls}">{esc(l["display"])}</h1>'
                 f'{strip_html(l["chars_by_edition"], vclass_by_ed, redirect_eds, labels=True)}'
@@ -588,8 +743,14 @@ def main():
                 + "".join(rows_html) + "</table></div>"
                 + ("<aside>" + "".join(glosses) + "</aside>" if glosses else "<aside></aside>")
                 + "</div>")
+        n_eds = len(l["editions_present"])
         (ldir / f"{key}.html").write_text(
-            page(l["display"], body, 2, pagefind=True, filters={"kind": "lineage"}))
+            page(l["display"], body, 2, pagefind=True, filters={"kind": "lineage"},
+                 canonical=f"{SITE_WIKI}/l/{key[0]}/{key}.html",
+                 description=(f'{l["display"]} across the Encyclopædia Britannica, '
+                              f'{span()}: {l["n_records"]} printed versions in '
+                              f'{n_eds} of {len(MAIN_EDITIONS)} editions, with edition-by-edition '
+                              f'size, location, and change history.')))
         if min_j is not None and len(l["editions_present"]) >= 4 and l["peak_chars"] > 5000:
             changed_rank.append((min_j, key, l["display"], l["peak_chars"]))
 
@@ -620,8 +781,12 @@ def main():
                     key=lambda l: -l["peak_chars"])
         ixpage(f"new-{eb}", f"New in the {EDITION_LABEL[eb]}",
                [ixrow(l, f'{l["peak_chars"]:,} ch') for l in ls], f"{len(ls):,} topics")
+    # with the 9th missing, "dropped after the 8th" is not yet a finding
+    no9 = bool(LATER_ON) and "ED9" not in LATER_ON
     dropped = sorted((l for l in lineages
-                      if any(e["event"] in ("DROPPED_AFTER", "BECOMES_REDIRECT") for e in l["events"])
+                      if any(e["event"] in ("DROPPED_AFTER", "BECOMES_REDIRECT")
+                             and not (no9 and e["event"] == "DROPPED_AFTER" and e["eb"] == "EB.16")
+                             for e in l["events"])
                       and l["peak_chars"] > 5000), key=lambda l: -l["peak_chars"])
     ixpage("dropped", "Dropped or merged away",
            [ixrow(l, " ".join(("merged" if e["event"] == "BECOMES_REDIRECT" else "dropped")
@@ -634,9 +799,9 @@ def main():
     ixpage("changed", "Most rewritten",
            [ixrow(by_key[k], f"min J {j:.2f}") for j, k, d, pc in changed_rank[:800]],
            "Lowest text overlap across any transition")
-    full = sorted((l for l in lineages if len(l["editions_present"]) == 8),
+    full = sorted((l for l in lineages if len(l["editions_present"]) == len(MAIN_EDITIONS)),
                   key=lambda l: -l["peak_chars"])
-    ixpage("fullrun", "Present in all eight editions",
+    ixpage("fullrun", f"Present in all {NUM[len(MAIN_EDITIONS)]} editions",
            [ixrow(l, f'{l["peak_chars"]:,} ch') for l in full], f"{len(full):,} topics")
     tre = sorted((l for l in lineages if l["peak_chars"] > 100000), key=lambda l: -l["peak_chars"])
     ixpage("treatises", "Treatise-scale texts",
@@ -670,7 +835,7 @@ def main():
             'Verified misprints (SCARBOROUGH’s transposed latitude would put Yorkshire '
             'on the equator) are plotted at their true position, dashed, with the '
             'coordinate as printed in the popup.</p>'
-            '<div id="map" style="height:72vh;border:1px solid var(--ink)"></div>'
+            '<div id="map" style="height:72vh;border:1px solid var(--rule)"></div>'
             '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">'
             '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>'
             '<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">'
@@ -731,6 +896,19 @@ def main():
         '2nd (1778–83), 3rd (1797), Supplement to the 3rd (1801), 4th (1810), '
         '5th (1815), 6th (1823), Supplement to the 4th–6th (1824), 7th (1842) '
         'and 8th (1853–60).</p>'
+        + ('<h2>The 11th edition</h2>'
+           '<p>The 11th edition (1910–11) was not re-read for this project. Its text was '
+           'transcribed by <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica">'
+           'Wikisource</a> volunteers and is taken from the '
+           '<a href="https://britannica11.org/">britannica11.org</a> corpus, reused under '
+           '<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; the 11th '
+           'edition pages here carry the same licence. About 96% of its pages have been '
+           'proofread, and articles that touch unproofread pages say so. The 9th edition '
+           '(1875–89) is still to come. Because the 11th was largely rewritten, its articles '
+           'are matched to earlier ones by subject rather than by shared phrasing: distinctive '
+           'words in the opening lines, dates, and forenames. That matching is automatic '
+           '(a rule-based matcher checked by a language model, Qwen 4) and will contain '
+           'mistakes; matches where the two disagreed are marked uncertain.</p>' if LATER_ON else "") +
         '<h2>Text extraction</h2>'
         '<p>The NLS released OCR text with its scans, made with the best '
         'technology of the day; eighteenth-century print — the long s, dense '
@@ -781,6 +959,8 @@ def main():
         'this project’s own. Jim Clifford, 2026.</p>')
     (out / "about.html").write_text(page("About & method", about, 0))
 
+    readings_link = build_readings(out)
+
     # headword typeahead index: [key, display, n_editions, peak_chars]
     # + one row per redirect variant name pointing at its target lineage
     topics = []
@@ -814,13 +994,12 @@ def main():
             '<span class="l3"><b></b>reworked</span><span class="l4"><b></b>rewritten</span>'
             "</div></div></div>")
     body = ('<header class="site"><h1 class="site-title">Encyclopædia Britannica</h1>'
-            f'<p class="site-sub">Ten editions · 1771–1860 · {len(lineages):,} topics'
+            f'<p class="site-sub">{NUM[len(EDITION_ORDER)].capitalize()} editions · {span()} · {len(lineages):,} topics'
             f' · {n_pages:,} articles</p></header>'
             + specimen
             + '<div class="eyebrow">Find a topic</div>'
             '<input id="hwq" type="search" placeholder="Headword — TANNING, PHLOGISTON, QUEBEC…" '
-            'autocomplete="off" style="width:100%;max-width:34rem;font:1rem Literata,serif;'
-            'padding:.55rem .8rem;border:1px solid var(--ink);background:#FBF9F4;color:var(--ink)">'
+            'autocomplete="off">'
             '<div id="hwr"></div>'
             '<script>\n'
             'let TOPICS=null, hwT=null;\n'
@@ -844,10 +1023,10 @@ def main():
             'hwq.addEventListener("input",()=>{clearTimeout(hwT);hwT=setTimeout(()=>{'
             'TOPICS?hwrun():null;},120);});\n'
             '</script>'
-            f'<div class="eyebrow">Search the full text (211,000 articles — slower)</div><div id="search"></div>'
+            f'<div class="eyebrow">Search the full text ({n_pages // 1000:,},000 articles — slower)</div><div id="search"></div>'
             f'<div class="eyebrow">Browse the alphabet</div><p>{letters}</p>'
             f'<div class="eyebrow">Views</div>'
-            f'<p>{map_link}<a href="ix/fullrun.html">Present in all eight editions</a> · '
+            f'<p>{map_link}{readings_link}<a href="ix/fullrun.html">Present in all {NUM[len(MAIN_EDITIONS)]} editions</a> · '
             f'<a href="ix/treatises.html">Treatise-scale texts</a> · '
             f'<a href="ix/changed.html">Most rewritten</a> · '
             f'<a href="ix/dropped.html">Dropped &amp; merged</a></p>'
@@ -862,8 +1041,41 @@ def main():
                 + ']')
                if DEPLOY else "")
             + f'}});}});</script>')
+    dataset_ld = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Encyclopædia Britannica 1771–1860: a ten-edition digital corpus",
+        "description": (
+            "A navigable full-text corpus of the Encyclopædia Britannica as "
+            "printed in Edinburgh, 1771–1860: ten edition-units, 163 volumes, "
+            f"{n_pages:,} articles threaded into {len(lineages):,} cross-edition "
+            "topic lineages. OCR re-read from the National Library of "
+            "Scotland's page scans with a vision-language model; every article "
+            "links to its source page image."),
+        "url": SITE_WIKI + "/",
+        "inLanguage": "en",
+        "temporalCoverage": "1771/1860",
+        "isBasedOn": ("https://data.nls.uk/data/digitised-collections/"
+                      "encyclopaedia-britannica/"),
+        "creator": {"@type": "Person", "name": "Jim Clifford",
+                    "affiliation": {"@type": "Organization",
+                                    "name": "University of Saskatchewan"}},
+        "keywords": ["Encyclopædia Britannica", "history of knowledge",
+                     "18th century", "19th century", "digital humanities",
+                     "historical corpus"],
+    }
     (out / "index.html").write_text(
-        page("Encyclopædia Britannica 1771–1860", body, 0, crumb=False))
+        page(f"Encyclopædia Britannica {span()}", body, 0, crumb=False,
+             canonical=SITE_WIKI + "/", jsonld=dataset_ld,
+             description=(f"The Encyclopædia Britannica of {span()} as a navigable "
+                          f"corpus: {NUM[len(EDITION_ORDER)]} editions and supplements, "
+                          f"{n_pages // 1000},000 articles, {len(lineages) // 1000},000 topic "
+                          "histories, full-text search, and links to page scans.")))
+    if LATER_ON and DEPLOY and Path("tube_map.json").exists():
+        import front_page   # the editions as a tube map
+        ix_path = out / "index.html"
+        ix_path.write_text(front_page.assemble(ix_path.read_text(),
+                                               json.load(open("tube_map.json"))))
     print(f"article pages: {n_pages:,}   lineage pages: {len(lineages):,}   "
           f"sketches: {len(sketches):,}   changed-ranked: {len(changed_rank):,}")
 
