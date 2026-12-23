@@ -624,7 +624,7 @@ def main():
         for m in subs:
             if m["ref"] in thread_of:
                 continue
-            best, bj = None, 0.15   # below this overlap = a different topic
+            best, bj = None, 0.15   # below this overlap = a new text (other subject, or a rewrite)
             # later editions are rewrites: use the subject match, not phrasing
             lm = later_match.get(m["ref"])
             if lm and lm["to"]:
@@ -707,8 +707,10 @@ def main():
         if multi:
             glosses.append(
                 f'<div class="gloss"><span class="mono">SAME NAME · '
-                f'{len(threads)} TOPICS</span>Distinct topics share this '
-                'headword; rows are marked ① ② … by topic.</div>')
+                f'{len(threads)} TEXTS</span>Rows with the same number (① ② …) '
+                'share wording or were matched by subject. A new number can mean a '
+                'different subject with the same name, or the same subject '
+                'written afresh.</div>')
         for e in l["events"]:
             label = e["event"].replace("_", " ")
             tgt = e.get("target")
@@ -928,10 +930,12 @@ def main():
         'rewritten. The corpus is strongly bimodal — articles were mostly '
         'reprinted or torn up, rarely half-revised — which is itself a finding '
         'about how the Britannica was made. Verdicts compare consecutive main '
-        'editions only; the supplements are separate works. Where distinct '
-        'topics share one headword (ABERNETHY the minister, the surgeon, and '
-        'the Perthshire town), members are threaded by text overlap and '
-        'marked ① ② on the lineage page.</p>'
+        'editions only; the supplements are separate works. Articles under one '
+        'headword are grouped by shared wording, or by subject for the 11th, and the '
+        'groups are marked ① ② on the lineage page. A new number can mean a '
+        'different subject (ABERNETHY the minister, the surgeon, and the '
+        'Perthshire town) or the same subject written afresh, so the number '
+        'of groups is not a count of subjects.</p>'
         '<h2>The map</h2>'
         '<p>Gazetteer entries close with printed coordinates '
         '(“W. Long. 69. 48. N. Lat. 46. 55.”). These were extracted for '
